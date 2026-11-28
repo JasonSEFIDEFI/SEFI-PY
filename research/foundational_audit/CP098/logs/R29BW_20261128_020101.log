@@ -1,0 +1,85 @@
+=== CP098-T90C-R29BW ===
+PRODUCT COORDINATE CONSISTENCY REDUCTION
+
+STAGE 1: reconstruct certified polynomials
+G = 3664531328*t**2*x**2*y - 961*t*y*(1605632*x**3*y**2 - 476656*x**3*y - 802816*x**2*y**2 + 82661376*x**2*y - 19393941*x**2 - 41330688*x*y + 1063896192*x - 531948096) + (112*x*y + 2883)**4
+L = 29791*t*x*(3552*x**2*y**2 - 89373*x**2*y + 3398096*x*y + 66493512) - 2*(112*x*y + 2883)**2*(37632*x**2*y**2 - 29791*x**2*y + 2260272*x*y + 33246756)
+
+STAGE 2: exact coordinate transformation
+PASS: invertible positive-coordinate map
+A = 3664531328*s*x
+B = 961*s*(-1605632*s**2*x + 802816*s**2 + 476656*s*x**2 - 82661376*s*x + 41330688*s + 19393941*x**2 - 1063896192*x + 531948096)/x
+C = (112*s + 2883)**4
+alpha = -29791*x*(-3552*s**2 + 89373*s*x - 3398096*s - 66493512)
+beta = 2*(112*s + 2883)**2*(-37632*s**2 + 29791*s*x - 2260272*s - 33246756)
+
+STAGE 3: exceptional branch
+U = 3552*s**2 - 89373*s*x + 3398096*s + 66493512
+V = 37632*s**2 - 29791*s*x + 2260272*s + 33246756
+alpha zero at x = 8*(444*s**2 + 424762*s + 8311689)/(89373*s)
+beta zero at x = 12*(28*s + 961)*(112*s + 2883)/(29791*s)
+Exceptional root difference = 4*(27336*s**2 + 845680*s + 8311689)/(89373*s)
+CERTIFIED exceptional root difference: POSITIVE
+CERTIFIED: alpha=beta=0 impossible
+
+STAGE 4: positive t domain
+t = 2*(112*s + 2883)**2*(-37632*s**2 + 29791*s*x - 2260272*s - 33246756)/(29791*x*(-3552*s**2 + 89373*s*x - 3398096*s - 66493512))
+Positive t requires U and V
+to have the same nonzero sign.
+
+STAGE 5: reduced consistency polynomial
+PASS: exact resultant identity
+Resultant constant = 28629151
+Resultant denominator = 1
+
+Factor = 112*s + 2883
+Multiplicity = 2
+Degree x = 0
+Degree s = 1
+Total degree = 1
+Monomial count = 2
+CERTIFIED SIGN: POSITIVE
+
+Factor = 8666128922443776*s**7*x + 214623005442048*s**7 - 3127989065220096*s**6*x**2 + 1096733826814574592*s**6*x + 229263688467480576*s**6 - 6404037543205888*s**5*x**3 + 89663512268374016*s**5*x**2 + 54552078981839323136*s**5*x + 27915967894530293760*s**5 + 5644267810099872*s**4*x**4 - 819270977998830400*s**4*x**3 + 27096331252868743168*s**4*x**2 + 1331488602402723655680*s**4*x + 1418797398699677122560*s**4 + 263179998987319134*s**3*x**4 - 35316730418462512896*s**3*x**3 + 1311806494329439908480*s**3*x**2 + 15908850484561024118784*s**3*x + 36270937815098072186880*s**3 + 2058086628608791311*s**2*x**4 - 586532559189757042008*s**2*x**3 + 28289773005936841876608*s**2*x**2 + 74135732636833426156032*s**2*x + 462829956709364479844352*s**2 - 3062432903369881470768*s*x**3 + 290700620117734555096128*s*x**2 + 2351948469788068969549824*s + 1139225040053595907125696*x**2
+Multiplicity = 1
+Degree x = 4
+Degree s = 7
+Total degree = 8
+Monomial count = 28
+MIXED COEFFICIENT SIGNS
+
+STAGE 6: nontrivial coefficient structure
+Degree in x = 4
+x^4 = 82537842333*s**2*(68384*s**2 + 3188598*s + 24935067)
+Coefficient sign: POSITIVE
+x^3 = -7388168*s*(866796416*s**4 + 110889597800*s**3 + 4780174248672*s**2 + 79388091769131*s + 414505044196326)
+Coefficient sign: NEGATIVE
+x^2 = -1984*(112*s + 2883)*(14076851712*s**5 - 765864875360*s**4 - 102227112419506*s**3 - 3272071646206506*s**2 - 43085496538406997*s - 199169673736334643)
+Coefficient sign: MIXED
+x^1 = 512*s**2*(112*s + 2883)**2*(1349332992*s**3 + 101297018808*s**2 + 2384804584216*s + 17420809754349)
+Coefficient sign: POSITIVE
+x^0 = 12288*s*(28*s + 961)*(112*s + 2883)**3*(444*s**2 + 424762*s + 8311689)
+Coefficient sign: POSITIVE
+
+STAGE 7: exact rational sign diagnostics
+Positive residual samples: 125
+Negative residual samples: 0
+Exact zero samples: 0
+Excluded samples: 19
+
+Sign = 1
+x = 1/10
+s = 1/10
+t = 2803818651026041604/995502958425745
+Residual = 1317296691607263383319308845527314135706/865399519037789994094375
+
+===== R29BW SUMMARY =====
+COORDINATE EQUIVALENCE: PASS
+RESULTANT IDENTITY: PASS
+EXCEPTIONAL BRANCH: ANALYZED
+POSITIVE ROOT DOMAIN: REDUCED
+EXACT SIGN DIAGNOSTICS: COMPLETE
+GLOBAL CONSISTENCY CLASSIFICATION: OPEN
+FULL DIRAC CLOSURE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 5.091

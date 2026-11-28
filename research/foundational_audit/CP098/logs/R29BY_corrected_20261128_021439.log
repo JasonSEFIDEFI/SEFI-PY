@@ -1,0 +1,60 @@
+=== CP098-T90C-R29BY ===
+INDEPENDENT RESULTANT-FREE CERTIFICATE
+
+STAGE 1: original family expressions
+
+STAGE 2: boundary and elimination checks
+Excluded boundary: rho = 0
+Excluded boundary: z = 0
+PASS: exact elimination
+PASS: denominators nonzero on domain
+
+STAGE 3: direct positive-variable mapping
+PASS: exact coordinate equivalence
+
+STAGE 4: reconstruct linear equation
+alpha = -59582*x*(-3552*s**2 + 89373*s*x - 3398096*s - 66493512)
+beta = 4*(112*s + 2883)**2*(-37632*s**2 + 29791*s*x - 2260272*s - 33246756)
+a = 8*(444*s**2 + 424762*s + 8311689)/(89373*s)
+c = 12*(28*s + 961)*(112*s + 2883)/(29791*s)
+PASS: 0 < a < c
+PASS: boundary factors have equal sign
+PASS: exceptional simultaneous zero excluded
+Exact preservation root = 2*(112*s + 2883)**2*(-37632*s**2 + 29791*s*x - 2260272*s - 33246756)/(29791*x*(-3552*s**2 + 89373*s*x - 3398096*s - 66493512))
+
+STAGE 5: direct substitution into D
+PASS: D evaluated on J=0
+No resultant computation used
+
+STAGE 6: independent domain maps
+PASS: both maps invertible
+
+STAGE 7: strict positivity certificates
+
+REGION I
+PASS: t strictly positive
+Numerator monomials = 35
+Denominator monomials = 15
+Positive numerator coefficients = 35
+Negative numerator coefficients = 0
+CERTIFIED: D > 0 on F=J=0
+
+REGION II
+PASS: t strictly positive
+Numerator monomials = 35
+Denominator monomials = 9
+Positive numerator coefficients = 35
+Negative numerator coefficients = 0
+CERTIFIED: D > 0 on F=J=0
+
+===== R29BY SUMMARY =====
+ORIGINAL EXPRESSION REDUCTION: PASS
+BOUNDARY EXCLUSIONS: PASS
+EXCEPTIONAL BRANCH: EXCLUDED
+REGION I: CERTIFIED POSITIVE
+REGION II: CERTIFIED POSITIVE
+RESULTANT-FREE VERIFICATION: PASS
+RESTRICTED DEGENERATE LOCUS: EMPTY
+UNRESTRICTED DIRAC CLOSURE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 9.507
