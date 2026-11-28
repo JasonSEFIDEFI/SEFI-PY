@@ -1,5 +1,9 @@
 # SEFI-PY — SEFI Research Program
 
+**SEFI Research — Scientific Engineering and Field Integration**
+
+Broad scientific and engineering research spanning computational physics, photonics, quantum information, scientific software, and applied engineering. The original Single Entity Field Interpretation is a specific research hypothesis within this broader program; its historical terminology and mathematical definitions are retained.
+
 **Geometric foundations · Mathematical analysis · Reproducible computational research**
 
 **Researcher:** Jason Duran Dutton  
@@ -16,7 +20,7 @@ The SEFI Research Program examines this question through mathematical derivation
 | Framework | Research direction |
 | --- | --- |
 | **GWFM — Geometric Worldline Foundations Model** | Worldline-based geometric foundations |
-| **SEFI — Single Entity Field Interpretation** | Proposed mathematical interpretation of physical entities |
+| **Original SEFI hypothesis — Single Entity Field Interpretation** | Proposed mathematical interpretation of physical entities |
 | **DEFI — Dynamic Entity Field Integration** | Coupled dynamics and interacting structures |
 | **Warp geometry** | Exploratory geometric transformations and constraints |
 
