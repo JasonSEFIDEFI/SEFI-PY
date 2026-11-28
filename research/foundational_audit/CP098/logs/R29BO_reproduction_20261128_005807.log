@@ -1,0 +1,19 @@
+=== CP098-T90C-R29BO ===
+INDEPENDENT RECONSTRUCTION
+STAGE 1: verify family
+PASS: family constraints
+STAGE 2: construct canonical D
+D = (3694084*b**2*w**4 + 7626496*b*rho*w**4*z + 802816*rho**4*w**4 + 476656*rho**2*w**6 + 41330688*rho**2*w**2 + 3813248*w**4*z**2 + 19393941*w**4 + 531948096)/(14776336*w**2)
+STAGE 3: primary generator actions
+STAGE 4: Jacobi reconstruction
+{D,phi1} = 0
+{D,phi2} = (3694084*b**2*w**4 + 3813248*b*rho*w**4*z - 802816*rho**4*w**6 + 802816*rho**4*w**4 + 476656*rho**2*w**6 - 41330688*rho**2*w**4 + 41330688*rho**2*w**2 + 3813248*w**4*z**2 + 19393941*w**4 - 531948096*w**2 + 531948096)/(7388168*w**2)
+PASS: {D,phi1}=0 on restricted family
+{D,phi2} = (3694084*b**2*w**4 + 3813248*b*rho*w**4*z - 802816*rho**4*w**6 + 802816*rho**4*w**4 + 476656*rho**2*w**6 - 41330688*rho**2*w**4 + 41330688*rho**2*w**2 + 3813248*w**4*z**2 + 19393941*w**4 - 531948096*w**2 + 531948096)/(7388168*w**2)
+R29BO RECONSTRUCTION COMPLETE
+D-BRACKET WITH PHI1: VERIFIED ZERO
+D-BRACKET WITH PHI2: REPORTED
+D-PRESERVATION: NOT YET CLASSIFIED
+FULL DIRAC CLOSURE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS = 174.148

@@ -1,0 +1,45 @@
+=== CP098-T90C-R29BP ===
+EXACT PRIMARY-BRACKET REDUCTION
+
+STAGE 1: exact bracket decomposition
+K2 - 2*D = -8*(59582*b*rho*w**2*z + 12544*rho**4*w**4 + 645792*rho**2*w**2 + 8311689)/923521
+PASS: exact decomposition
+
+STAGE 2: restricted D=0 reduction
+Reduced K2 numerator = -64*w**2*(59582*b*rho*w**2*z + 12544*rho**4*w**4 + 645792*rho**2*w**2 + 8311689)
+PASS: exact polynomial reduction
+
+STAGE 3: degeneracy equation
+NK - ND = -64*w**2*(59582*b*rho*w**2*z + 12544*rho**4*w**4 + 645792*rho**2*w**2 + 8311689)
+On D=0, K2=0 iff:
+Eq(-64*w**2*(59582*b*rho*w**2*z + 12544*rho**4*w**4 + 645792*rho**2*w**2 + 8311689), 0)
+
+STAGE 4: eliminate b
+Resultant in b = 15130968064*w**8*(157351936*rho**8*w**8 - 1543012352*rho**6*w**6*z**2 + 16201629696*rho**6*w**6 + 771506176*rho**6*w**4*z**2 + 458066416*rho**4*w**6*z**2 - 79437582336*rho**4*w**4*z**2 + 625570960896*rho**4*w**4 + 39718791168*rho**4*w**2*z**2 + 3664531328*rho**2*w**4*z**4 + 18637577301*rho**2*w**4*z**2 - 1022404240512*rho**2*w**2*z**2 + 10735244525376*rho**2*w**2 + 511202120256*rho**2*z**2 + 69084174032721)
+PASS: resultant not identically zero
+
+STAGE 5: inspect exceptional factors
+Constant coefficient: 15130968064
+Factor 1, multiplicity 8:
+w
+Factor 2, multiplicity 1:
+157351936*rho**8*w**8 - 1543012352*rho**6*w**6*z**2 + 16201629696*rho**6*w**6 + 771506176*rho**6*w**4*z**2 + 458066416*rho**4*w**6*z**2 - 79437582336*rho**4*w**4*z**2 + 625570960896*rho**4*w**4 + 39718791168*rho**4*w**2*z**2 + 3664531328*rho**2*w**4*z**4 + 18637577301*rho**2*w**4*z**2 - 1022404240512*rho**2*w**2*z**2 + 10735244525376*rho**2*w**2 + 511202120256*rho**2*z**2 + 69084174032721
+
+STAGE 6: quadratic discriminant
+Discriminant of D numerator in b:
+14776336*w**4*(-802816*rho**4*w**4 - 476656*rho**2*w**6 + 3936256*rho**2*w**4*z**2 - 41330688*rho**2*w**2 - 3813248*w**4*z**2 - 19393941*w**4 - 531948096)
+
+STAGE 7: exceptional rho=0 branch
+D at rho=0 = (124*b**2*w**4 + 128*w**4*z**2 + 651*w**4 + 17856)/(496*w**2)
+PASS: D strictly positive at rho=0
+CERTIFIED: rho=0 excluded from D=0
+
+===== R29BP SUMMARY =====
+EXACT K2 REDUCTION: PASS
+DEGENERACY RESULTANT: CONSTRUCTED
+RHO=0 BRANCH: EXCLUDED
+GENERAL DEGENERACY CLASSIFICATION: OPEN
+NECESSITY OF Q PRESERVATION: OPEN
+FULL DIRAC CLOSURE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 1.235

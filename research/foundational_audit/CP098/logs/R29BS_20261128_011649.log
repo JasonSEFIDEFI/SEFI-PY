@@ -1,0 +1,96 @@
+=== CP098-T90C-R29BS ===
+EXACT SECOND HAMILTONIAN DERIVATIVE
+=== CP098-T90C-R29BO ===
+INDEPENDENT RECONSTRUCTION
+
+STAGE 1: symbol provenance
+Exported D = (3813248*t**2 + 593952197)/14776336
+Exported D symbols = {t}
+Exported D will not be used.
+Canonical D is defined exclusively as {B,H}.
+
+STAGE 2: exact witness
+PASS: exact witness reconstructed
+
+STAGE 3: verify canonical constraints
+phi1 = 0
+phi2 = 0
+chi = 0
+psi = 0
+theta = 0
+A = 0
+B = 0
+Q = 0
+H = 0
+PASS: nine canonical conditions
+
+STAGE 4: Hamiltonian vector field
+Vector component 1 of 22 complete
+Vector component 2 of 22 complete
+Vector component 3 of 22 complete
+Vector component 4 of 22 complete
+Vector component 5 of 22 complete
+Vector component 6 of 22 complete
+Vector component 7 of 22 complete
+Vector component 8 of 22 complete
+Vector component 9 of 22 complete
+Vector component 10 of 22 complete
+Vector component 11 of 22 complete
+Vector component 12 of 22 complete
+Vector component 13 of 22 complete
+Vector component 14 of 22 complete
+Vector component 15 of 22 complete
+Vector component 16 of 22 complete
+Vector component 17 of 22 complete
+Vector component 18 of 22 complete
+Vector component 19 of 22 complete
+Vector component 20 of 22 complete
+Vector component 21 of 22 complete
+Vector component 22 of 22 complete
+PASS: exact Hamiltonian vector field
+
+STAGE 5: first derivative of B
+Canonical D = 0
+PASS: canonical D vanishes
+
+STAGE 6: second derivative of B
+Active vector components: 8
+Hessian row 1 complete
+Hessian row 6 complete
+Hessian row 10 complete
+Hessian row 12 complete
+Hessian row 16 complete
+Hessian row 17 complete
+Hessian row 20 complete
+Hessian row 21 complete
+Hessian contribution = sqrt(31)*(-1089594570033346015 + 655154689*sqrt(49457608917137985))/(35500147240*sqrt(7*sqrt(49457608917137985) + 3684473575))
+Vector derivative row 0 complete
+Vector derivative row 1 complete
+Vector derivative row 4 complete
+Vector derivative row 5 complete
+Vector derivative row 8 complete
+Vector derivative row 10 complete
+Vector derivative row 13 complete
+Vector derivative row 17 complete
+Vector derivative row 19 complete
+Vector-field contribution = 110*(-16653*sqrt(1533185876431277535) + 4532639059283*sqrt(31))/(887503681*sqrt(7*sqrt(49457608917137985) + 3684473575))
+
+STAGE 7: exact preservation residual
+J = {D,H} = (-1069650958172500815*sqrt(31) + 581881489*sqrt(1533185876431277535))/(35500147240*sqrt(7*sqrt(49457608917137985) + 3684473575))
+Numerical diagnostic = -2036.93163960487582459091809496
+
+STAGE 8: exact algebraic classification
+Minimal polynomial = 80053246576197121056554896977181564000*s**4 - 1662727923734467959941343593646378285464421075*s**2 + 5520695841440472324869858305389511874821857179364324
+CERTIFIED: J != 0
+D PRESERVATION OBSTRUCTION AT WITNESS
+PRIMARY MULTIPLIER REMOVAL: IMPOSSIBLE
+Subject to reproduced R29BO primary brackets
+
+===== R29BS SUMMARY =====
+CANONICAL WITNESS: PASS
+FIRST HAMILTONIAN DERIVATIVE: PASS
+SECOND HAMILTONIAN DERIVATIVE: CLASSIFIED
+EXPORTED D PROVENANCE: OPEN
+UNRESTRICTED DIRAC CLOSURE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 101.208

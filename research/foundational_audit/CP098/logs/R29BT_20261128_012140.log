@@ -1,0 +1,72 @@
+=== CP098-T90C-R29BT ===
+INDEPENDENT DIRECT BRACKET VERIFICATION
+=== CP098-T90C-R29BO ===
+INDEPENDENT RECONSTRUCTION
+
+STAGE 1: exact algebraic witness
+PASS: witness reconstructed
+
+STAGE 2: canonical conditions
+phi1 = 0
+phi2 = 0
+chi = 0
+psi = 0
+theta = 0
+A = 0
+B = 0
+Q = 0
+H = 0
+PASS: nine selected conditions
+
+STAGE 3: direct first bracket
+D = 0
+PASS: D=0
+
+STAGE 4: direct primary generator actions
+phi1 active components: 2
+phi2 active components: 2
+H active components: 8
+
+STAGE 5: required canonical D derivatives
+Derivative 1 of 11 | u1 | complete
+Derivative 2 of 11 | p11 | complete
+Derivative 3 of 11 | p12 | complete
+Derivative 4 of 11 | q0 | complete
+Derivative 5 of 11 | q1 | complete
+Derivative 6 of 11 | P1 | complete
+Derivative 7 of 11 | q2 | complete
+Derivative 8 of 11 | P2 | complete
+Derivative 9 of 11 | pS | complete
+Derivative 10 of 11 | IW | complete
+Derivative 11 of 11 | pW | complete
+
+STAGE 6: reconstruct nested brackets
+{D,phi1} = 0
+{D,phi2} = 0
+{D,H} = (-211607440541242963*sqrt(31)/7100029448 - 82*sqrt(1599061531550*sqrt(49457608917137985) + 495961819216204298590)/923521 + 603946049*sqrt(1533185876431277535)/35500147240)/sqrt(7*sqrt(49457608917137985) + 3684473575)
+PASS: both primary brackets vanish
+
+STAGE 7: compare R29BS exactly
+Difference from R29BS = 0
+PASS: exact independent agreement
+
+STAGE 8: certify nonzero residual
+Minimal polynomial = 80053246576197121056554896977181564000*s**4 - 1662727923734467959941343593646378285464421075*s**2 + 5520695841440472324869858305389511874821857179364324
+Numerical diagnostic = -2036.93163960487582459091809496
+CERTIFIED: J != 0
+
+STAGE 9: multiplier obstruction
+PASS: preservation residual multiplier-independent
+
+===== R29BT SUMMARY =====
+SELECTED CANONICAL CONDITIONS: PASS
+CANONICAL D: PASS
+DIRECT PRIMARY BRACKETS: PASS
+INDEPENDENT R29BS AGREEMENT: PASS
+EXACT NONZERO RESIDUAL: CERTIFIED
+RESTRICTED WITNESS OBSTRUCTION: CERTIFIED
+COMPLETE CONSTRAINT CLASSIFICATION: OPEN
+EXPORTED D PROVENANCE: OPEN
+UNRESTRICTED DIRAC CLOSURE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 256.133
