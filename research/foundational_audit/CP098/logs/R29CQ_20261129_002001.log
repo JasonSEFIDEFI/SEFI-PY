@@ -1,0 +1,88 @@
+=== CP098-T90C-R29CQ ===
+TERTIARY PRESERVATION AND HAMILTONIAN IDENTITY
+=== CP098-T90C-R29CP ===
+UNRESTRICTED PRIMARY CONSTRAINT PROPAGATION
+
+STAGE 1: exact Hamiltonian identity
+CHECK: theta = 2*psi - H
+PASS: theta = 2*psi - H SECONDS: 0.0
+PASS: tertiary constraint equivalent
+      to H=0 on psi=0
+
+STAGE 2: direct tertiary-primary brackets
+CHECK: {theta,phi1} = chi - phi2
+PASS: {theta,phi1} = chi - phi2 SECONDS: 1.714
+CHECK: {theta,phi2} = psi + 2*g
+PASS: {theta,phi2} = psi + 2*g SECONDS: 2.425
+
+STAGE 3: direct tertiary Hamiltonian bracket
+CHECK: {theta,H} = 2*B
+PASS: {theta,H} = 2*B SECONDS: 670.565
+
+STAGE 4: independent algebraic reconstruction
+CHECK: tertiary bracket linearity 1
+PASS: tertiary bracket linearity 1 SECONDS: 3.344
+CHECK: tertiary bracket linearity 2
+PASS: tertiary bracket linearity 2 SECONDS: 3.338
+CHECK: tertiary Hamiltonian linearity
+PASS: tertiary Hamiltonian linearity SECONDS: 614.144
+
+STAGE 5: total tertiary propagation
+CHECK: exact total tertiary propagation
+PASS: exact total tertiary propagation SECONDS: 722.781
+theta_dot =
+2*B + lambda1*(chi-phi2)
+    + lambda2*(psi+2*g)
+
+STAGE 6: constraint redundancy
+CHECK: tertiary-secondary rate relation
+PASS: tertiary-secondary rate relation SECONDS: 0.109
+CHECK: weak tertiary redundancy
+PASS: weak tertiary redundancy SECONDS: 0.0
+On primary-secondary surface:
+theta_dot = 2*psi_dot
+PASS: tertiary preservation introduces
+      no independent multiplier equation
+
+STAGE 7: Hamiltonian preservation
+CHECK: exact Hamiltonian evolution
+PASS: exact Hamiltonian evolution SECONDS: 637.93
+H_dot = lambda1*(chi-phi2)+lambda2*psi
+PASS: H weakly preserved on
+      primary-secondary surface
+
+STAGE 8: branch invariance distinction
+CHECK: A definition
+PASS: A definition SECONDS: 0.0
+CHECK: unrestricted A evolution
+PASS: unrestricted A evolution SECONDS: 0.032
+CHECK: fixed IA branch tangency
+PASS: fixed IA branch tangency SECONDS: 0.0
+CHECK: fixed IS branch tangency
+PASS: fixed IS branch tangency SECONDS: 0.001
+A=0 has two algebraic branches:
+  IA=-3/2
+  IS=0
+Persistent IA branch, IS!=0:
+  pA=0 is necessary
+Persistent IS branch, IA!=-3/2:
+  pS=0 is necessary
+LIMIT: instantaneous A=0 does not
+       establish persistent A=0
+
+===== R29CQ SUMMARY =====
+EXACT HAMILTONIAN IDENTITY: PASS
+TERTIARY-PRIMARY ALGEBRA: PASS
+TERTIARY HAMILTONIAN BRACKET: PASS
+INDEPENDENT ALGEBRAIC RECONSTRUCTION: PASS
+TOTAL TERTIARY PROPAGATION: PASS
+TERTIARY PRESERVATION REDUNDANCY: PASS
+WEAK HAMILTONIAN PRESERVATION: PASS
+UNRESTRICTED A EVOLUTION: PASS
+FIXED-BRANCH TANGENCY: PASS
+FULL DIRAC MATRIX CLASSIFICATION: OPEN
+DEGENERATE BRANCH CLOSURE: OPEN
+Q UNIVERSAL NECESSITY: OPEN
+ORIGINAL ACTION EQUIVALENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 2670.659

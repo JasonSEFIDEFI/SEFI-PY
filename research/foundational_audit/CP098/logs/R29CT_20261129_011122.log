@@ -1,0 +1,81 @@
+=== CP098-T90C-R29CT ===
+REGULAR-SECTOR CONSTRAINT CLOSURE
+
+STAGE 1: prerequisite provenance
+CP098_T90C_R29CP.py 89b2601abfc05c0ab98c1a0e0e11aeeec9dd5beee24650959623931d466a4e5f
+CP098_T90C_R29CQ.py ea933b743976644180c120d7d14cab314460802c48ce51d65227bea0c22b4fbb
+CP098_T90C_R29CR.py 71d10f5a7c4d3756fcae3de96393a9cce69e0fb4f060371e5a922c3558197f37
+CP098_T90C_R29CS.py 125b4f68cfc4550d91b5ff405b86395809a01f7efca8b3afbc4e174cb2ce439a
+PASS: prerequisite sources located
+LIMIT: isolated reproduction at Git gate
+
+STAGE 2: exact abstract constraint algebra
+PASS: exact abstract matrix
+PASS: regular weak rank two
+
+STAGE 3: regular multiplier substitution
+PASS: multiplier-substituted rates
+PASS: all five weak rates vanish
+
+STAGE 4: phase-dependent multiplier correction
+PASS: phase-dependent multiplier terms
+      vanish on the constraint surface
+
+STAGE 5: explicit ideal membership
+PASS: exact constraint ideal membership
+C_dot = M_effective*C
+
+STAGE 6: first-class combinations
+PASS: all first-class combinations
+      commute weakly with all five constraints
+
+STAGE 7: second-class bracket inverse
+PASS: exact second-class inverse
+
+STAGE 8: weak Dirac bracket reduction
+PASS: reduced weak constraint algebra
+      vanishes under Dirac bracket
+
+STAGE 9: invertible constraint basis
+PASS: invertible constraint basis
+PASS: first/second-class separation
+
+STAGE 10: local dimension accounting
+Constraint surface dimension = 25
+Local reduced dimension = 22
+Local canonical-pair count = 11
+
+STAGE 11: scope and stop gates
+Domain assumptions:
+  v > 0
+  W > 0
+  C != 0
+  g != 0
+  smooth canonical Hamiltonian
+  finite smooth multiplier
+Closure established for candidate
+Hamiltonian and specified primary set.
+LIMIT: original action equivalence open
+LIMIT: primary-set completeness relative
+       to original action remains open
+LIMIT: no global gauge quotient asserted
+LIMIT: degenerate-sector closure open
+
+===== R29CT SUMMARY =====
+PREREQUISITE PROVENANCE: RECORDED
+EXACT ABSTRACT ALGEBRA: PASS
+REGULAR MULTIPLIER CONSISTENCY: PASS
+PHASE-DEPENDENT CORRECTIONS: PASS
+CONSTRAINT IDEAL MEMBERSHIP: PASS
+REGULAR FIRST-CLASS COMBINATIONS: PASS
+SECOND-CLASS BRACKET INVERSE: PASS
+WEAK DIRAC BRACKET REDUCTION: PASS
+INVERTIBLE CONSTRAINT BASIS: PASS
+REGULAR CANDIDATE HAMILTONIAN CLOSURE: PASS
+LOCAL REDUCED DIMENSION: 22
+LOCAL CANONICAL-PAIR COUNT: 11
+ORIGINAL ACTION EQUIVALENCE: OPEN
+DEGENERATE SECTOR CLOSURE: OPEN
+GLOBAL GAUGE QUOTIENT: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 1.111

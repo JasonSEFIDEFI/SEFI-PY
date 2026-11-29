@@ -1,0 +1,123 @@
+=== CP098-T90C-R29CP ===
+UNRESTRICTED PRIMARY CONSTRAINT PROPAGATION
+
+STAGE 1: complete canonical phase space
+CHECK: canonical spacetime pair 0
+PASS: canonical spacetime pair 0 SECONDS: 0.0
+CHECK: cyclic momentum conservation 0
+PASS: cyclic momentum conservation 0 SECONDS: 0.0
+CHECK: canonical spacetime pair 1
+PASS: canonical spacetime pair 1 SECONDS: 0.0
+CHECK: cyclic momentum conservation 1
+PASS: cyclic momentum conservation 1 SECONDS: 0.0
+CHECK: canonical spacetime pair 2
+PASS: canonical spacetime pair 2 SECONDS: 0.0
+CHECK: cyclic momentum conservation 2
+PASS: cyclic momentum conservation 2 SECONDS: 0.0
+CHECK: canonical spacetime pair 3
+PASS: canonical spacetime pair 3 SECONDS: 0.0
+CHECK: cyclic momentum conservation 3
+PASS: cyclic momentum conservation 3 SECONDS: 0.0
+Canonical pairs = 15
+Phase-space dimension = 30
+
+STAGE 2: primary algebra
+{phi1,phi2} = -P0*u0 - P1*u1 - P2*u2 - P3*u3
+CHECK: primary bracket identity
+PASS: primary bracket identity SECONDS: 0.0
+CHECK: primary self bracket 1
+PASS: primary self bracket 1 SECONDS: 0.0
+CHECK: primary self bracket 2
+PASS: primary self bracket 2 SECONDS: 0.0
+
+STAGE 3: primary propagation
+{phi1,H} = P0*q0 + P1*q1 + P2*q2 + P3*q3 - u0*(IS*(2*IA + 3)*(-2*q0 - 2*u0*(-q0*u0 + q1*u1 + q2*u2 + q3*u3)/(u0**2 - u1**2 - u2**2 - u3**2))/(u0**2 - u1**2 - u2**2 - u3**2)**(3/2) + p10 - (-2*q0 - 2*u0*(-q0*u0 + q1*u1 + q2*u2 + q3*u3)/(u0**2 - u1**2 - u2**2 - u3**2))*(-P0**2 + P1**2 + P2**2 + P3**2)*sqrt(u0**2 - u1**2 - u2**2 - u3**2)/(4*IW*(3*IA**2/2 + IA + 2))) - u1*(IS*(2*IA + 3)*(2*q1 + 2*u1*(-q0*u0 + q1*u1 + q2*u2 + q3*u3)/(u0**2 - u1**2 - u2**2 - u3**2))/(u0**2 - u1**2 - u2**2 - u3**2)**(3/2) + p11 - (2*q1 + 2*u1*(-q0*u0 + q1*u1 + q2*u2 + q3*u3)/(u0**2 - u1**2 - u2**2 - u3**2))*(-P0**2 + P1**2 + P2**2 + P3**2)*sqrt(u0**2 - u1**2 - u2**2 - u3**2)/(4*IW*(3*IA**2/2 + IA + 2))) - u2*(IS*(2*IA + 3)*(2*q2 + 2*u2*(-q0*u0 + q1*u1 + q2*u2 + q3*u3)/(u0**2 - u1**2 - u2**2 - u3**2))/(u0**2 - u1**2 - u2**2 - u3**2)**(3/2) + p12 - (2*q2 + 2*u2*(-q0*u0 + q1*u1 + q2*u2 + q3*u3)/(u0**2 - u1**2 - u2**2 - u3**2))*(-P0**2 + P1**2 + P2**2 + P3**2)*sqrt(u0**2 - u1**2 - u2**2 - u3**2)/(4*IW*(3*IA**2/2 + IA + 2))) - u3*(IS*(2*IA + 3)*(2*q3 + 2*u3*(-q0*u0 + q1*u1 + q2*u2 + q3*u3)/(u0**2 - u1**2 - u2**2 - u3**2))/(u0**2 - u1**2 - u2**2 - u3**2)**(3/2) + p13 - (2*q3 + 2*u3*(-q0*u0 + q1*u1 + q2*u2 + q3*u3)/(u0**2 - u1**2 - u2**2 - u3**2))*(-P0**2 + P1**2 + P2**2 + P3**2)*sqrt(u0**2 - u1**2 - u2**2 - u3**2)/(4*IW*(3*IA**2/2 + IA + 2)))
+{phi2,H} computed; operations = 509
+CHECK: first secondary strong identity
+PASS: first secondary strong identity SECONDS: 1.916
+CHECK: second secondary constraint
+PASS: second secondary constraint SECONDS: 2.519
+CHECK: total primary propagation 1
+PASS: total primary propagation 1 SECONDS: 2.148
+CHECK: total primary propagation 2
+PASS: total primary propagation 2 SECONDS: 3.362
+PASS: secondary generation without
+      internal stationarity restrictions
+
+STAGE 4: secondary-primary algebra
+{chi,phi1} = computed; operations = 8
+{chi,phi2} = computed; operations = 0
+{psi,phi1} = computed; operations = 156
+{psi,phi2} = computed; operations = 148
+CHECK: {chi,phi1}
+PASS: {chi,phi1} SECONDS: 0.0
+CHECK: {chi,phi2}
+PASS: {chi,phi2} SECONDS: 0.0
+CHECK: {psi,phi1}
+PASS: {psi,phi1} SECONDS: 0.391
+CHECK: {psi,phi2} identity
+PASS: {psi,phi2} identity SECONDS: 0.388
+PASS: complete strong secondary-primary matrix
+PASS: exact weak-matrix decomposition
+Weak matrix rank:
+  rank 1 when A*W != 0
+  rank 0 when A*W == 0
+LIMIT: this is not the full Dirac matrix
+
+STAGE 5: secondary Hamiltonian brackets
+{chi,H} computed; operations = 973
+{psi,H} computed; operations = 1741
+CHECK: tangent tertiary identity
+PASS: tangent tertiary identity SECONDS: 13.781
+CHECK: normal secondary identity
+PASS: normal secondary identity SECONDS: 153.288
+
+STAGE 6: full secondary propagation
+CHECK: chi total propagation
+PASS: chi total propagation SECONDS: 15.418
+CHECK: psi total propagation
+PASS: psi total propagation SECONDS: 188.212
+chi_dot operations = 981
+psi_dot operations = 1765
+
+STAGE 7: branch separation
+On primary-secondary surface:
+chi_dot = theta
+psi_dot = B + lambda2*(2*A*W/v**3)
+CHECK: A nonzero multiplier solution
+PASS: A nonzero multiplier solution SECONDS: 0.0
+A != 0:
+lambda2 = -B*v**3/(2*A*W)
+A = 0:
+B = 0 becomes necessary at that point
+LIMIT: preservation of A=0 over time
+       has not been imposed or established
+
+STAGE 8: internal equations
+CHECK: unrestricted IA evolution
+PASS: unrestricted IA evolution SECONDS: 0.0
+CHECK: unrestricted pA evolution
+PASS: unrestricted pA evolution SECONDS: 0.0
+CHECK: Q as restricted momentum derivative
+PASS: Q as restricted momentum derivative SECONDS: 0.0
+PASS: no internal stationarity
+      assumption used in propagation
+
+===== R29CP SUMMARY =====
+CANONICAL PHASE-SPACE DIMENSION: 30
+CYCLIC MOMENTUM CONSERVATION: PASS
+PRIMARY ALGEBRA: PASS
+SECONDARY GENERATION: PASS
+SECONDARY-PRIMARY ALGEBRA: PASS
+TANGENT TERTIARY IDENTITY: PASS
+NORMAL SECONDARY IDENTITY: PASS
+TOTAL SECONDARY PROPAGATION: PASS
+A NONZERO MULTIPLIER SOLUTION: PASS
+A ZERO BRANCH SEPARATION: PASS
+INTERNAL STATIONARITY: NOT IMPOSED
+Q UNIVERSAL NECESSITY: OPEN
+TERTIARY PRESERVATION: OPEN
+UNRESTRICTED DIRAC CLOSURE: OPEN
+ORIGINAL ACTION EQUIVALENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 396.409

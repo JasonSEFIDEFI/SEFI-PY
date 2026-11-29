@@ -1,0 +1,246 @@
+=== CP098-T90C-R29CO ===
+INTERNAL LEGENDRE RANK AND Q NECESSITY
+
+STAGE 1: recover historical Legendre source
+SOURCE = CP098_T90C_R26A.py
+SHA256 = fc3ad38e56659e9c4869df02f8fd01099166549e537198a9a692165c2140fa1b
+   1: import sympy as S
+   2: from time import monotonic
+   3: 
+   4: start = monotonic()
+   5: print("=== CP098-T90C-R26A ===", flush=True)
+   6: 
+   7: v, m = S.symbols("v m", positive=True)
+   8: 
+   9: hA, hS, hW = S.symbols(
+  10:     "hA hS hW", positive=True
+  11: )
+  12: kA, kS, kW = S.symbols(
+  13:     "kA kS kW", real=True
+  14: )
+  15: 
+  16: IA, IS, IW = S.symbols("IA IS IW", real=True)
+  17: dA, dS, dW = S.symbols("dA dS dW", real=True)
+  18: 
+  19: hs = (hA, hS, hW)
+  20: ks = (kA, kS, kW)
+  21: positions = (IA, IS, IW)
+  22: velocities = (dA, dS, dW)
+  23: 
+  24: K = sum(
+  25:     hs[i]*velocities[i]**2/2
+  26:     for i in range(3)
+  27: )
+  28: 
+  29: V = sum(
+  30:     ks[i]*positions[i]**2/2
+  31:     for i in range(3)
+  32: )
+  33: 
+  34: Lextra = -m*v + K/v - v*V
+  35: 
+  36: print("STAGE 1: identity Legendre map", flush=True)
+  37: 
+  38: momenta = [
+  39:     S.diff(Lextra, velocity)
+  40:     for velocity in velocities
+  41: ]
+  42: 
+  43: expected = [
+  44:     hs[i]*velocities[i]/v
+  45:     for i in range(3)
+  46: ]
+  47: 
+  48: assert all(
+  49:     S.simplify(momenta[i]-expected[i]) == 0
+  50:     for i in range(3)
+  51: )
+  52: 
+  53: print("IDENTITY MOMENTA =", momenta)
+  54: 
+  55: velocity_hessian = S.hessian(
+  56:     Lextra, velocities
+  57: )
+  58: 
+  59: expected_hessian = S.diag(
+  60:     hA/v, hS/v, hW/v
+  61: )
+  62: 
+  63: assert velocity_hessian == expected_hessian
+  64: 
+  65: determinant = S.factor(velocity_hessian.det())
+  66: 
+  67: print("VELOCITY HESSIAN DETERMINANT =", determinant)
+  68: assert determinant == hA*hS*hW/v**3
+  69: 
+  70: print("STAGE 1 PASS", flush=True)
+  71: 
+  72: print("STAGE 2: partial identity Hamiltonian", flush=True)
+  73: 
+  74: pA, pS, pW = S.symbols("pA pS pW", real=True)
+  75: ps = (pA, pS, pW)
+  76: 
+  77: inverse = {
+  78:     velocities[i]: v*ps[i]/hs[i]
+  79:     for i in range(3)
+  80: }
+  81: 
+  82: for i in range(3):
+  83:     assert S.simplify(
+  84:         momenta[i].subs(inverse)-ps[i]
+  85:     ) == 0
+  86: 
+  87: Hidentity = sum(
+  88:     momenta[i]*velocities[i]
+  89:     for i in range(3)
+  90: ) - (K/v-v*V)
+  91: 
+  92: Hidentity = S.factor(Hidentity.subs(inverse))
+  93: 
+  94: expected_Hidentity = v*(
+  95:     sum(ps[i]**2/(2*hs[i]) for i in range(3))
+  96:     + V
+  97: )
+  98: 
+  99: assert S.simplify(
+ 100:     Hidentity-expected_Hidentity
+ 101: ) == 0
+ 102: 
+ 103: print("PARTIAL IDENTITY HAMILTONIAN =", Hidentity)
+ 104: print("STAGE 2 PASS", flush=True)
+ 105: 
+ 106: print("STAGE 3: full p0 contribution", flush=True)
+ 107: 
+ 108: # From R25A:
+ 109: # delta_p0 = (m + V + K/v**2)*eta*u/v
+ 110: #
+ 111: # Since u dot_eta u = -v**2,
+ 112: # delta_p0 dot u = -v*(m+V+K/v**2).
+ 113: 
+ 114: delta_p0_dot_u = -v*(m+V+K/v**2)
+ 115: 
+ 116: # Extra-sector contribution to the COMPLETE
+ 117: # Ostrogradsky canonical energy.
+ 118: #
+ 119: # The geometric contribution was checked in R24.
+ 120: Hextra = (
+ 121:     delta_p0_dot_u
+ 122:     + sum(
+ 123:         momenta[i]*velocities[i]
+ 124:         for i in range(3)
+ 125:     )
+ 126:     - Lextra
+ 127: )
+ 128: 
+ 129: Hextra = S.factor(Hextra)
+ 130: 
+ 131: print("EXTRA CANONICAL ENERGY =", Hextra)
+ 132: assert Hextra == 0
+ 133: 
+ 134: print("STAGE 3 PASS", flush=True)
+ 135: 
+ 136: print("STAGE 4: independent algebraic identity",
+ 137:       flush=True)
+ 138: 
+ 139: # Sum pI*I' = 2K/v.
+ 140: kinetic_identity = S.factor(
+ 141:     sum(
+ 142:         momenta[i]*velocities[i]
+ 143:         for i in range(3)
+ 144:     ) - 2*K/v
+ 145: )
+ 146: 
+ 147: assert kinetic_identity == 0
+ 148: 
+ 149: # Independent decomposition of the extra
+ 150: # canonical energy.
+ 151: decomposition = S.factor(
+ 152:     delta_p0_dot_u
+ 153:     + 2*K/v
+ 154:     + m*v
+ 155:     - K/v
+ 156:     + v*V
+ 157: )
+ 158: 
+ 159: assert decomposition == 0
+ 160: 
+ 161: print("KINETIC IDENTITY RESIDUAL =", kinetic_identity)
+ 162: print("FULL CANCELLATION RESIDUAL =", decomposition)
+ 163: 
+ 164: print("STAGE 4 PASS", flush=True)
+ 165: 
+ 166: print()
+ 167: print("R26A COMPLETE")
+ 168: print("IDENTITY LEGENDRE MAP: INVERTIBLE")
+ 169: print("PARTIAL IDENTITY HAMILTONIAN: VERIFIED")
+ 170: print("EXTRA CANONICAL ENERGY: IDENTICALLY ZERO")
+ 171: print("FULL GEOMETRIC ENERGY: PREVIOUSLY CHECKED")
+ 172: print("FULL CANONICAL ENERGY: ZERO CONDITIONAL ON R24")
+ 173: print("PRIMARY CONSTRAINT CLASSIFICATION: OPEN")
+ 174: print("FULL DIRAC ALGORITHM: OPEN")
+ 175: print("DEFI CORRESPONDENCE: OPEN")
+ 176: print("PHYSICAL VALIDATION: NOT CLAIMED")
+ 177: print("ELAPSED SECONDS =",
+ 178:       round(monotonic()-start, 3))
+PASS: historical source recovered
+
+STAGE 2: independent internal action
+L_internal = -v*(IA**2*kA + IS**2*kS + IW**2*kW)/2 + (a**2*hA + hS*s**2 + hW*w**2)/(2*v)
+Momentum map = Matrix([[a*hA/v], [hS*s/v], [hW*w/v]])
+PASS: exact internal momentum map
+
+STAGE 3: internal Legendre rank
+Hessian = Matrix([[hA/v, 0, 0], [0, hS/v, 0], [0, 0, hW/v]])
+Determinant = hA*hS*hW/v**3
+Rank = 3
+Nullity = 0
+PASS: internal Legendre map invertible
+
+STAGE 4: inverse momentum map
+Inverse map = Matrix([[pA*v/hA], [pS*v/hS], [pW*v/hW]])
+H_internal = v*(IA**2*hA*hS*hW*kA + IS**2*hA*hS*hW*kS + IW**2*hA*hS*hW*kW + hA*hS*pW**2 + hA*hW*pS**2 + hS*hW*pA**2)/(2*hA*hS*hW)
+PASS: exact Legendre transformation
+
+STAGE 5: reconstruct Q
+IA_dot = pA*v/hA
+pA_dot = -IA*kA*v - 2*IS*W/v**3 + P2*W*v*(-3*IA - 1)/(4*IW*(3*IA**2/2 + IA + 2)**2)
+Q = (-3844*IS*IW*W + 2883*IW*kA*v**4 + 112*P2*W*v**4)/(1922*IW*v**3)
+PASS: historical Q independently derived
+
+STAGE 6: canonical primary multipliers
+PASS: both primary constraints
+      independent of internal variables
+PASS: canonical Q identity
+PASS: internal equations unaffected
+      by the two primary multipliers
+
+STAGE 7: fixed-branch necessity
+Fixed branch: IA = -3/2, pA = 0
+IA_ddot on branch = (-3844*IS*IW*W + 2883*IW*kA*v**4 + 112*P2*W*v**4)/(1922*IW*hA*v**2)
+PASS: Q=0 necessary for fixed-branch
+      preservation
+
+STAGE 8: nonstationary internal data
+Example IA_dot = 2
+Example pA_dot = 11019/3844
+PASS: regular internal Legendre data
+      permit nonzero internal momentum
+LIMIT: not a full Dirac-admissible witness
+
+===== R29CO SUMMARY =====
+HISTORICAL LEGENDRE SOURCE: RECOVERED
+INTERNAL MOMENTUM MAP: PASS
+INTERNAL HESSIAN RANK: THREE
+INTERNAL HESSIAN NULLITY: ZERO
+INVERSE LEGENDRE MAP: PASS
+INTERNAL HAMILTONIAN: PASS
+CANONICAL Q IDENTITY: PASS
+PRIMARY MULTIPLIER INDEPENDENCE: PASS
+FIXED-BRANCH Q NECESSITY: PASS
+INTERNAL PRIMARY DEGENERACY: ABSENT
+UNIVERSAL SECONDARY NECESSITY: OPEN
+ORIGINAL ACTION EQUIVALENCE: OPEN
+UNRESTRICTED DIRAC CLOSURE: OPEN
+PREVIOUS OBSTRUCTION THEOREM: PRESERVED
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 14.62

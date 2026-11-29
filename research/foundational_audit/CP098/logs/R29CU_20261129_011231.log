@@ -1,0 +1,135 @@
+=== CP098-T90C-R29CU ===
+DEGENERATE-SECTOR BRANCH TANGENCY
+=== CP098-T90C-R29CP ===
+UNRESTRICTED PRIMARY CONSTRAINT PROPAGATION
+
+STAGE 1: unrestricted internal evolution
+CHECK: IA evolution
+PASS: IA evolution SECONDS: 0.0
+CHECK: IS evolution
+PASS: IS evolution SECONDS: 0.0
+CHECK: pA evolution
+PASS: pA evolution SECONDS: 0.0
+CHECK: pS evolution
+PASS: pS evolution SECONDS: 0.0
+CHECK: compact pS force
+PASS: compact pS force SECONDS: 0.0
+pS_dot = -v*IS - (3+2*IA)*W/v**3
+
+STAGE 2: multiplier independence
+CHECK: internal bracket with phi1: IA
+PASS: internal bracket with phi1: IA SECONDS: 0.0
+CHECK: internal bracket with phi2: IA
+PASS: internal bracket with phi2: IA SECONDS: 0.0
+CHECK: internal bracket with phi1: IS
+PASS: internal bracket with phi1: IS SECONDS: 0.0
+CHECK: internal bracket with phi2: IS
+PASS: internal bracket with phi2: IS SECONDS: 0.0
+CHECK: internal bracket with phi1: IW
+PASS: internal bracket with phi1: IW SECONDS: 0.0
+CHECK: internal bracket with phi2: IW
+PASS: internal bracket with phi2: IW SECONDS: 0.0
+CHECK: internal bracket with phi1: pA
+PASS: internal bracket with phi1: pA SECONDS: 0.0
+CHECK: internal bracket with phi2: pA
+PASS: internal bracket with phi2: pA SECONDS: 0.0
+CHECK: internal bracket with phi1: pS
+PASS: internal bracket with phi1: pS SECONDS: 0.0
+CHECK: internal bracket with phi2: pS
+PASS: internal bracket with phi2: pS SECONDS: 0.0
+CHECK: internal bracket with phi1: pW
+PASS: internal bracket with phi1: pW SECONDS: 0.0
+CHECK: internal bracket with phi2: pW
+PASS: internal bracket with phi2: pW SECONDS: 0.0
+PASS: primary multipliers cannot
+      directly alter internal forces
+
+STAGE 3: degenerate branch factorization
+CHECK: A factorization
+PASS: A factorization SECONDS: 0.0
+CHECK: A evolution
+PASS: A evolution SECONDS: 0.032
+CHECK: IA branch tangency
+PASS: IA branch tangency SECONDS: 0.0
+CHECK: IS branch tangency
+PASS: IS branch tangency SECONDS: 0.0
+PASS: both branch tangency identities
+
+STAGE 4: persistent IA branch
+CHECK: restricted pA force equals Q
+PASS: restricted pA force equals Q SECONDS: 0.0
+CHECK: compact Q expression
+PASS: compact Q expression SECONDS: 0.0
+CHECK: exact Q factorization
+PASS: exact Q factorization SECONDS: 0.23
+CHECK: Q vanishes at required IS
+PASS: Q vanishes at required IS SECONDS: 0.151
+Persistent IA=-3/2, IS!=0 requires:
+  pA=0
+  Q=0
+  IS = 3*(u0**2 - u1**2 - u2**2 - u3**2)**2/(-4*q0**2 + 4*q1**2 + 4*q2**2 + 4*q3**2 + 4*(-q0*u0 + q1*u1 + q2*u2 + q3*u3)**2/(u0**2 - u1**2 - u2**2 - u3**2)) + (-28*P0**2 + 28*P1**2 + 28*P2**2 + 28*P3**2)*(u0**2 - u1**2 - u2**2 - u3**2)**2/(961*IW)
+LIMIT: these are necessary conditions
+       not a complete closure proof
+
+STAGE 5: persistent IS branch
+CHECK: IS branch momentum force
+PASS: IS branch momentum force SECONDS: 0.0
+For IS=0 and IA!=-3/2:
+  persistence requires pS=0
+  pS_dot=-(3+2*IA)*W/v**3
+  pS_dot cannot vanish when W>0
+PASS: persistent IS-only branch
+      is obstructed
+
+STAGE 6: persistent intersection
+CHECK: intersection IA rate
+PASS: intersection IA rate SECONDS: 0.0
+CHECK: intersection IS rate
+PASS: intersection IS rate SECONDS: 0.0
+CHECK: intersection pS force
+PASS: intersection pS force SECONDS: 0.0
+CHECK: intersection pA force
+PASS: intersection pA force SECONDS: 0.0
+CHECK: intersection force decomposition
+PASS: intersection force decomposition SECONDS: 0.0
+Intersection pA force:
+  Q = 3*v/2 + 56*v*W*P2/(961*IW)
+PASS: strictly positive under
+      v>0, W>0, IW>0, P2>=0
+PASS: persistent intersection
+      is obstructed on this domain
+
+STAGE 7: geometric sign certificate
+PASS: rest-frame nonnegative norm
+Invariant argument:
+  timelike u admits a Lorentz rest frame
+  u^T P=0 implies P is transverse
+  transverse covector norm is nonnegative
+
+STAGE 8: instantaneous versus persistent
+At an instantaneous A=0 point:
+  B=0 is necessary
+  A_dot need not vanish
+For persistent A=0:
+  A_dot=0 is additionally necessary
+LIMIT: do not impose Q=0 universally
+LIMIT: crossing trajectories not excluded
+LIMIT: restricted-family obstruction
+       is not unrestricted nonexistence
+
+===== R29CU SUMMARY =====
+UNRESTRICTED INTERNAL EQUATIONS: PASS
+PRIMARY MULTIPLIER INDEPENDENCE: PASS
+DEGENERATE BRANCH FACTORIZATION: PASS
+FIXED IA BRANCH Q NECESSITY: PASS
+EXACT REQUIRED IS RELATION: PASS
+PERSISTENT IS-ONLY BRANCH: OBSTRUCTED
+PERSISTENT INTERSECTION: OBSTRUCTED
+TRANSVERSE NORM SIGN CERTIFICATE: PASS
+INSTANTANEOUS/PERSISTENT DISTINCTION: PASS
+PERSISTENT IA BRANCH FULL CLOSURE: OPEN
+GENERAL CROSSING DYNAMICS: OPEN
+Q UNIVERSAL NECESSITY: NOT ESTABLISHED
+ORIGINAL ACTION EQUIVALENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 17.931

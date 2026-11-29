@@ -1,0 +1,117 @@
+=== CP098-T90C-R29CV ===
+CONSOLIDATED AUDIT AND EXACT REGULAR WITNESS
+
+STAGE 1: checkpoint provenance
+CP098_T90C_R29CM.py 2440fbd00b6f194463340f5794460a77ad54bb8a8cc4ca0e5d7ccc6e028f60f0
+CP098_T90C_R29CN.py 37a138e1cb7da2a4f39e1dc08bd4c88d51cbcbb2e07768ac97bf53ebee001c89
+CP098_T90C_R29CO.py c5359df907dd1c761ce203d86ba5c699206624cbb2caa7723029193c861e5736
+CP098_T90C_R29CP.py 89b2601abfc05c0ab98c1a0e0e11aeeec9dd5beee24650959623931d466a4e5f
+CP098_T90C_R29CQ.py ea933b743976644180c120d7d14cab314460802c48ce51d65227bea0c22b4fbb
+CP098_T90C_R29CR.py 71d10f5a7c4d3756fcae3de96393a9cce69e0fb4f060371e5a922c3558197f37
+CP098_T90C_R29CS.py 125b4f68cfc4550d91b5ff405b86395809a01f7efca8b3afbc4e174cb2ce439a
+CP098_T90C_R29CT.py e347d627625ea83ade65074b47ab4e4f4d9004f08e40dda3ceda0bd4bfb1e04c
+CP098_T90C_R29CU.py 115ba35cb149952f121da1f71427e83ab59b842a1e3fe59d11eeb2278189c7c1
+PASS: nine prerequisite sources located
+LIMIT: source inventory is not reproduction
+
+STAGE 2: recover canonical construction
+=== CP098-T90C-R29CP ===
+UNRESTRICTED PRIMARY CONSTRAINT PROPAGATION
+PASS: complete canonical phase space
+
+STAGE 3: construct exact regular witness
+Exact momentum solution: {a: -3/4, b: -27/16}
+u = Matrix([[2], [0], [0], [0]])
+q = Matrix([[0], [1], [0], [0]])
+P = Matrix([[0], [0], [1], [0]])
+p1 = Matrix([[0], [-3/4], [0], [0]])
+p0 = Matrix([[-27/16], [0], [0], [0]])
+
+STAGE 4: exact admissibility
+PASS: phi1 = 0
+PASS: phi2 = 0
+PASS: chi = 0
+PASS: psi = 0
+PASS: H = 0
+v = 2
+W = 1
+A = 3
+C = 2
+g = 3/4
+B = 0
+PASS: regular constraint surface nonempty
+
+STAGE 5: direct canonical bracket matrix
+Bracket 0 1 = 0
+Bracket 0 2 = 0
+Bracket 0 3 = 0
+Bracket 0 4 = 0
+Bracket 1 2 = 0
+Bracket 1 3 = -3/4
+Bracket 1 4 = 0
+Bracket 2 3 = 3/2
+Bracket 2 4 = 0
+Bracket 3 4 = 0
+PASS: direct canonical matrix regression
+PASS: exact rank two at regular witness
+
+STAGE 6: direct gradient rank
+PASS: exact witness Jacobian rank five
+
+STAGE 7: direct multiplier consistency
+Exact lambda2 = 0
+PASS: three exact lambda1 regressions
+PASS: direct effective rate phi1
+PASS: direct effective rate phi2
+PASS: direct effective rate chi
+PASS: direct effective rate psi
+PASS: direct effective rate H
+PASS: arbitrary symbolic lambda1
+      at exact regular witness
+
+STAGE 8: branch scope regression
+PASS: degenerate branch identities
+Persistent IA branch requires Q=0
+Instantaneous A=0 does not require Q=0
+Restricted-family obstruction remains
+restricted to its certified family
+
+STAGE 9: consolidated dimension accounting
+Regular candidate Hamiltonian:
+  Phase-space dimension: 30
+  Independent constraints: 5
+  First-class constraints: 3
+  Second-class constraints: 2
+  Local reduced dimension: 22
+  Local canonical pairs: 11
+
+STAGE 10: explicit research stop gates
+Established:
+  Regular candidate Hamiltonian closure
+  Functional independence
+  Regular constraint surface nonempty
+  Local presymplectic reduction
+  Persistent branch tangency conditions
+Not established:
+  Original action equivalence
+  Unrestricted degenerate closure
+  General branch-crossing dynamics
+  Global gauge quotient
+  Physical correspondence
+  Consciousness or subjective experience
+
+===== R29CV SUMMARY =====
+PREREQUISITE SOURCE INVENTORY: PASS
+EXACT REGULAR WITNESS: PASS
+REGULAR SURFACE NONEMPTY: PASS
+DIRECT CANONICAL MATRIX REGRESSION: PASS
+DIRECT GRADIENT RANK: PASS
+DIRECT EFFECTIVE HAMILTONIAN RATES: PASS
+DEGENERATE BRANCH REGRESSION: PASS
+REGULAR LOCAL REDUCED DIMENSION: 22
+REGULAR LOCAL CANONICAL PAIRS: 11
+ORIGINAL ACTION EQUIVALENCE: OPEN
+UNRESTRICTED DEGENERATE CLOSURE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+GIT GATE: READY FOR ISOLATED REPRODUCTION
+ELAPSED SECONDS: 93.973

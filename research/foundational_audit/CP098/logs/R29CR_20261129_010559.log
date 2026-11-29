@@ -1,0 +1,98 @@
+=== CP098-T90C-R29CR ===
+DIRAC MATRIX AND REGULAR-SECTOR RANK
+=== CP098-T90C-R29CP ===
+UNRESTRICTED PRIMARY CONSTRAINT PROPAGATION
+
+STAGE 1: source provenance
+CP098_T90C_R29CP.py 89b2601abfc05c0ab98c1a0e0e11aeeec9dd5beee24650959623931d466a4e5f
+CP098_T90C_R29CQ.py ea933b743976644180c120d7d14cab314460802c48ce51d65227bea0c22b4fbb
+PASS: prerequisite sources located
+LIMIT: prior PASS logs require
+       isolated reproduction at Git gate
+
+STAGE 2: remaining independent bracket
+Raw bracket operations = 388
+{chi,psi} = (12*IA*IS*q0**2*u1**2 + 12*IA*IS*q0**2*u2**2 + 12*IA*IS*q0**2*u3**2 - 24*IA*IS*q0*q1*u0*u1 - 24*IA*IS*q0*q2*u0*u2 - 24*IA*IS*q0*q3*u0*u3 + 12*IA*IS*q1**2*u0**2 - 12*IA*IS*q1**2*u2**2 - 12*IA*IS*q1**2*u3**2 + 24*IA*IS*q1*q2*u1*u2 + 24*IA*IS*q1*q3*u1*u3 + 12*IA*IS*q2**2*u0**2 - 12*IA*IS*q2**2*u1**2 - 12*IA*IS*q2**2*u3**2 + 24*IA*IS*q2*q3*u2*u3 + 12*IA*IS*q3**2*u0**2 - 12*IA*IS*q3**2*u1**2 - 12*IA*IS*q3**2*u2**2 + 18*IS*q0**2*u1**2 + 18*IS*q0**2*u2**2 + 18*IS*q0**2*u3**2 - 36*IS*q0*q1*u0*u1 - 36*IS*q0*q2*u0*u2 - 36*IS*q0*q3*u0*u3 + 18*IS*q1**2*u0**2 - 18*IS*q1**2*u2**2 - 18*IS*q1**2*u3**2 + 36*IS*q1*q2*u1*u2 + 36*IS*q1*q3*u1*u3 + 18*IS*q2**2*u0**2 - 18*IS*q2**2*u1**2 - 18*IS*q2**2*u3**2 + 36*IS*q2*q3*u2*u3 + 18*IS*q3**2*u0**2 - 18*IS*q3**2*u1**2 - 18*IS*q3**2*u2**2 + p10*q0*u0**4*sqrt(u0**2 - u1**2 - u2**2 - u3**2) - 2*p10*q0*u0**2*u1**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) - 2*p10*q0*u0**2*u2**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) - 2*p10*q0*u0**2*u3**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + p10*q0*u1**4*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + 2*p10*q0*u1**2*u2**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + 2*p10*q0*u1**2*u3**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + p10*q0*u2**4*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + 2*p10*q0*u2**2*u3**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + p10*q0*u3**4*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + p11*q1*u0**4*sqrt(u0**2 - u1**2 - u2**2 - u3**2) - 2*p11*q1*u0**2*u1**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) - 2*p11*q1*u0**2*u2**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) - 2*p11*q1*u0**2*u3**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + p11*q1*u1**4*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + 2*p11*q1*u1**2*u2**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + 2*p11*q1*u1**2*u3**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + p11*q1*u2**4*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + 2*p11*q1*u2**2*u3**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + p11*q1*u3**4*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + p12*q2*u0**4*sqrt(u0**2 - u1**2 - u2**2 - u3**2) - 2*p12*q2*u0**2*u1**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) - 2*p12*q2*u0**2*u2**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) - 2*p12*q2*u0**2*u3**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + p12*q2*u1**4*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + 2*p12*q2*u1**2*u2**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + 2*p12*q2*u1**2*u3**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + p12*q2*u2**4*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + 2*p12*q2*u2**2*u3**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + p12*q2*u3**4*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + p13*q3*u0**4*sqrt(u0**2 - u1**2 - u2**2 - u3**2) - 2*p13*q3*u0**2*u1**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) - 2*p13*q3*u0**2*u2**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) - 2*p13*q3*u0**2*u3**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + p13*q3*u1**4*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + 2*p13*q3*u1**2*u2**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + 2*p13*q3*u1**2*u3**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + p13*q3*u2**4*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + 2*p13*q3*u2**2*u3**2*sqrt(u0**2 - u1**2 - u2**2 - u3**2) + p13*q3*u3**4*sqrt(u0**2 - u1**2 - u2**2 - u3**2))/(u0**2 - u1**2 - u2**2 - u3**2)**(5/2)
+CHECK: secondary bracket antisymmetry
+PASS: secondary bracket antisymmetry SECONDS: 1.836
+
+STAGE 3: assemble exact Dirac matrix
+PASS: exact antisymmetric matrix
+
+STAGE 4: weak matrix decomposition
+Weak Dirac matrix:
+⎡0  0  0   0   0⎤
+⎢               ⎥
+⎢0  0  0   -c  0⎥
+⎢               ⎥
+⎢0  0  0   z   0⎥
+⎢               ⎥
+⎢0  c  -z  0   b⎥
+⎢               ⎥
+⎣0  0  0   -b  0⎦
+PASS: exact constraint-term decomposition
+CHECK: theta constraint equivalence
+PASS: theta constraint equivalence SECONDS: 0.001
+
+STAGE 5: exact rank upper bound
+PASS: decomposable antisymmetric matrix
+Rank at most two for all b,c,z
+
+STAGE 6: regular-sector rank
+Nonzero minor determinant = c**2
+When c != 0: rank exactly two
+PASS: generic symbolic rank
+
+STAGE 7: regular-sector null basis
+Null basis:
+⎡1  0  0 ⎤
+⎢        ⎥
+⎢0  z  -b⎥
+⎢        ⎥
+⎢0  c  0 ⎥
+⎢        ⎥
+⎢0  0  0 ⎥
+⎢        ⎥
+⎣0  0  c ⎦
+PASS: three independent null directions
+      when c != 0
+
+STAGE 8: multiplier consistency
+PASS: regular-sector multiplier
+lambda2 = -B/g
+lambda1 remains undetermined
+at this preservation level
+
+STAGE 9: degenerate-sector classification
+At g=0:
+  preservation requires B=0
+  rank two if Z != 0
+  rank zero if Z = 0
+LIMIT: additional degenerate constraints
+       may change the full classification
+
+STAGE 10: conditional degree count
+Conditional first-class count = 3
+Conditional second-class count = 2
+Conditional reduced dimension = 22
+Conditional configuration DOF = 11
+LIMIT: constraint-gradient independence
+       must be independently established
+LIMIT: original action equivalence remains open
+
+===== R29CR SUMMARY =====
+SOURCE PROVENANCE: RECORDED
+REMAINING SECONDARY BRACKET: PASS
+EXACT DIRAC MATRIX ASSEMBLY: PASS
+WEAK MATRIX DECOMPOSITION: PASS
+REGULAR-SECTOR MATRIX RANK: TWO
+REGULAR-SECTOR NULLITY: THREE
+NULL BASIS INDEPENDENCE: PASS
+REGULAR MULTIPLIER CONSISTENCY: PASS
+DEGENERATE RANK CONDITIONS: PASS
+CONSTRAINT GRADIENT INDEPENDENCE: OPEN
+PHYSICAL DOF COUNT: CONDITIONAL
+DEGENERATE BRANCH CLOSURE: OPEN
+ORIGINAL ACTION EQUIVALENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 32.7

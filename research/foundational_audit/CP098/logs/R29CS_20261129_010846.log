@@ -1,0 +1,90 @@
+=== CP098-T90C-R29CS ===
+EXACT CONSTRAINT GRADIENT INDEPENDENCE
+=== CP098-T90C-R29CP ===
+UNRESTRICTED PRIMARY CONSTRAINT PROPAGATION
+
+STAGE 1: compact secondary bracket
+CHECK: Z = psi + 2*g
+PASS: Z = psi + 2*g SECONDS: 0.866
+PASS: compact strong bracket identity
+Weak Z = 2*g
+
+STAGE 2: simplified weak Dirac matrix
+PASS: regular rank-two minor
+PASS: degenerate five-constraint matrix
+      vanishes when g=B=0
+
+STAGE 3: momentum Jacobian
+PASS: primary P derivatives
+PASS: primary p1 derivatives vanish
+PASS: primary p0 derivatives vanish
+PASS: secondary P derivatives vanish
+PASS: secondary p1 derivatives
+PASS: secondary p0 derivatives vanish
+PASS: Hamiltonian p0 derivatives
+PASS: exact block momentum Jacobian
+
+STAGE 4: geometric independence
+CHECK: timelike normalization
+PASS: timelike normalization SECONDS: 0.0
+CHECK: transverse Gram determinant
+PASS: transverse Gram determinant SECONDS: 0.155
+det(Gram) = -v**2*W
+For v>0 and W>0:
+  u is nonzero
+  u and q are independent
+  UQ has rank two
+
+STAGE 5: exact Jacobian rank certificate
+PASS: upper diagonal Gram block
+PASS: middle diagonal Gram block
+PASS: upper off-diagonal block
+PASS: middle left block
+PASS: middle right block
+CHECK: final diagonal block
+PASS: final diagonal block SECONDS: 0.0
+CHECK: exact determinant certificate
+PASS: exact determinant certificate SECONDS: 1.753
+det(Jac*R) = -v**6*W**2
+Nonzero throughout v>0, W>0
+PASS: momentum Jacobian rank five
+PASS: full constraint gradients independent
+
+STAGE 6: regular-sector first-class candidates
+PASS: independent weak null basis
+Candidate first-class combinations:
+  F1 = phi1
+  F2 = 2*phi2 + chi
+  F3 = H - (B/g)*phi2
+
+STAGE 7: second-class pair
+Candidate second-class pair:
+  phi2, psi
+PASS: invertible weak bracket matrix
+      when g != 0
+
+STAGE 8: dimension accounting
+Constraint surface dimension = 25
+First-class count = 3
+Second-class count = 2
+Candidate reduced dimension = 22
+Candidate configuration DOF = 11
+LIMIT: complete regular-sector closure
+       remains a separate checkpoint
+
+===== R29CS SUMMARY =====
+COMPACT SECONDARY BRACKET: PASS
+SIMPLIFIED WEAK DIRAC MATRIX: PASS
+DEGENERATE FIVE-CONSTRAINT RANK: ZERO
+MOMENTUM JACOBIAN STRUCTURE: PASS
+GEOMETRIC GRAM IDENTITY: PASS
+EXACT RANK-FIVE CERTIFICATE: PASS
+CONSTRAINT GRADIENT INDEPENDENCE: PASS
+REGULAR FIRST-CLASS NULL BASIS: PASS
+REGULAR SECOND-CLASS PAIR: PASS
+REGULAR CONFIGURATION DOF: CONDITIONAL 11
+REGULAR SECTOR COMPLETENESS: OPEN
+DEGENERATE BRANCH CLOSURE: OPEN
+ORIGINAL ACTION EQUIVALENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 17.476

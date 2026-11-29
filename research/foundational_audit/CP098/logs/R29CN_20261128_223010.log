@@ -1,0 +1,2214 @@
+=== CP098-T90C-R29CN ===
+ORIGINAL ACTION AND Q DERIVATION RECOVERY
+
+STAGE 1: recover foundational documentation
+
+SOURCE: research/foundational_audit/CHECKPOINT_098_STABILITY.md
+SHA256: 9b30c055c843a7f52f2485a8faaf0fdbebb632b39762151abc6e14aa63ff3b03
+   1: # CHECKPOINT 098 — Foundational Stability and Constraint Audit
+   2: 
+   3: Status: OPEN
+   4: Research branch: Regular timelike worldline / C != 0
+   5: Latest stage: Normal secondary preservation evaluated
+   6: Date: 2026-11-17
+   7: 
+   8: ## Research principle
+   9: 
+  10: Proceed one mathematically necessary step at a time.
+  11: Do not infer physical stability, emergent geometry,
+  12: or experimental validation from algebraic consistency.
+  13: 
+  14: Separate:
+  15: 1. Exact mathematical identities
+  16: 2. Model-dependent results
+  17: 3. Unresolved hypotheses
+  18: 4. Physical validation
+  19: 
+  20: ## Model domain
+  21: 
+  22: Minkowski signature: (-,+,+,+)
+  23: 
+  24: v > 0
+  25: kappa > 0
+  26: C = mu_2(I_A) I_W != 0
+  27: 
+  28: A = mu_1(I_A) I_S
+  29: 
+  30: B = m + sum(p_Ia^2/(2 h_a))
+  31:       + (1/2) sum(k_a (I^a)^2)
+  32: 
+  33: The worldline and internal identity coordinates
+  34: are independent variables in the assumed action.
+  35: 
+  36: This construction does not derive spacetime or
+  37: physical entities as emergent structures.
+  38: 
+  39: ## Verified foundational results
+  40: 
+  41: - Bounded acceleration does not imply stability.
+  42: - Lorentzian curvature and torsion identities checked.
+  43: - Reparameterization identities checked.
+  44: - Highest-third-derivative torsion Hessian has rank 2
+  45:   in the regular C != 0 branch.
+  46: - Highest momentum is transverse to T and N.
+  47: - Regular-branch transverse Legendre inversion checked.
+  48: - Canonical Hamiltonian reconstruction checked.
+  49: - Two primary constraints identified.
+  50: - Two independent secondary constraints identified.
+  51: - Four-constraint momentum Jacobian has rank 4.
+  52: - Primary-secondary and secondary-secondary brackets
+  53:   checked at representative regular nonadapted jets.
+  54: - Tangent secondary preservation produces an
+  55:   independent candidate tertiary constraint.
+  56: - Normal secondary preservation bracket evaluated,
+  57:   including the internal canonical contribution.
+  58: 
+  59: These checks establish algebraic properties of the
+  60: specified model, not physical stability.
+  61: 
+  62: ## Canonical Hamiltonian
+  63: 
+  64: H_c =
+  65:     p0 . u
+  66:   + p1 . q
+  67:   + v (B + A kappa^2)
+  68:   - v^5 kappa^2 P^2/(4 C)
+  69: 
+  70: Here P^2 = eta^{mu nu} P_mu P_nu.
+  71: 
+  72: ## Primary constraints
+  73: 
+  74: phi_T = P . T ~= 0
+  75: phi_N = P . N ~= 0
+  76: 
+  77: ## Secondary constraints
+  78: 
+  79: chi_T = p1 . T ~= 0
+  80: 
+  81: chi_N = p1 . N + 2 A kappa/v ~= 0
+  82: 
+  83: The four constraints are locally independent
+  84: throughout the regular timelike kappa > 0 domain.
+  85: 
+  86: ## Candidate tangent tertiary constraint
+  87: 
+  88: psi_T =
+  89:     p0 . T
+  90:   + B
+  91:   - A kappa^2
+  92:   - v^4 kappa^2 P^2/(4 C)
+  93:   ~= 0
+  94: 
+  95: Verified at two independent nonadapted jets.
+  96: 
+  97: Its p0 gradient is nonzero, establishing independence
+  98: from the preceding four constraints.
+  99: 
+ 100: ## Constraint matrix: local test
+ 101: 
+ 102: At the tested constraint-satisfying phase-space point:
+ 103: 
+ 104: Rank(K) = 2 for A != 0
+ 105: Rank(K) = 0 for A = 0
+ 106: 
+ 107: This is a local result. It is not yet a global
+ 108: first-class / second-class classification.
+ 109: 
+ 110: ## Normal secondary preservation
+ 111: 
+ 112: The complete bracket was evaluated with:
+ 113: 
+ 114: 1. Canonical pair (u, p1)
+ 115: 2. Canonical pair (q, P)
+ 116: 3. Internal canonical pairs (I, p_I)
+ 117: 
+ 118: The internal contribution is:
+ 119: 
+ 120: 2 kappa D_A
+ 121: 
+ 122: where
+ 123: 
+ 124: D_A = sum_a [(partial A / partial I^a) p_Ia/h_a]
+ 125: 
+ 126: and specifically:
+ 127: 
+ 128: D_A =
+ 129:     mu_1'(I_A) I_S p_IA/h_A
+ 130:   + mu_1(I_A) p_IS/h_S
+ 131: 
+ 132: The full bracket was evaluated at:
+ 133: 
+ 134: u = (5,3,0,0)
+ 135: q = (1,2,2,1)
+ 136: 
+ 137: v^2 = 16
+ 138: kappa^2 = 129/4096
+ 139: 
+ 140: All four existing constraints were imposed using
+ 141: arbitrary transverse momentum parameters.
+ 142: 
+ 143: The resulting bracket retains dependence on p0,
+ 144: transverse momenta, A, C, and D_A.
+ 145: 
+ 146: The tested local primary-secondary bracket gives:
+ 147: 
+ 148: {chi_N, phi_N} ~= A/32
+ 149: 
+ 150: Thus normal preservation under
+ 151: 
+ 152: H_tot = H_c + lambda_T phi_T + lambda_N phi_N
+ 153: 
+ 154: gives locally:
+ 155: 
+ 156: 0 ~= {chi_N,H_c} + (A/32) lambda_N
+ 157: 
+ 158: For A != 0, this may fix lambda_N.
+ 159: For A = 0, this multiplier coefficient vanishes
+ 160: at the tested point and requires separate analysis.
+ 161: 
+ 162: No global constraint classification follows yet.
+ 163: 
+ 164: ## Unresolved stop-gates
+ 165: 
+ 166: 1. General normal-preservation identity and
+ 167:    full constraint-surface simplification.
+ 168: 2. Incorporation of all primary multipliers.
+ 169: 3. General rank of the full constraint matrix.
+ 170: 4. Tangent tertiary preservation.
+ 171: 5. Possible additional constraints.
+ 172: 6. Closure of the Dirac-Bergmann algorithm.
+ 173: 7. First-class / second-class classification.
+ 174: 8. Physical degree-of-freedom count.
+ 175: 9. Singular branch C = 0.
+ 176: 10. Well-posedness and dynamical stability.
+ 177: 11. Correspondence with established physics.
+ 178: 12. Independent experimental validation.
+ 179: 
+ 180: ## Prohibited conclusions at this checkpoint
+ 181: 
+ 182: Do not claim:
+ 183: 
+ 184: - A complete Hamiltonian constraint classification
+ 185: - A stable interacting worldline theory
+ 186: - Emergent spacetime or particle identity
+ 187: - A validated electron model
+ 188: - Quantum error-correction performance
+ 189: - Experimental confirmation
+ 190: 
+ 191: ## Next logically required task
+ 192: 
+ 193: Derive and verify normal secondary preservation
+ 194: on the full regular constraint surface, including
+ 195: the primary multipliers, and distinguish the
+ 196: A != 0 and A = 0 branches.
+ 197: 
+ 198: STOP HERE.
+
+SOURCE: research/foundational_audit/CP098/CHECKPOINT_R20_2026-11-18.md
+SHA256: 32f3c03d16175c5dfe07fd0d2c35a5388ae898529b304fa184f7c08101a4121b
+   1: # CP098 — Qualified Mathematical Audit Through R20
+   2: 
+   3: Date: 2026-11-18
+   4: 
+   5: ## Scope
+   6: 
+   7: Candidate regular-sector higher-derivative worldline action.
+   8: Minkowski signature (-+++).
+   9: 
+  10: Regularity conditions include v > 0, kappa > 0,
+  11: and nonzero torsion coupling C.
+  12: 
+  13: ## Verified mathematical results
+  14: 
+  15: - R13: first Frenet-Serret torsion identity at exact jets.
+  16: - R14: rank-two highest-derivative Hessian in an adapted frame.
+  17: - R15B: reduced Legendre and curvature-gradient checks.
+  18: - R16-R17: lower-momentum projections at exact jets.
+  19: - R18B: fourth-derivative coefficient and transverse response.
+  20: - R19B: complete lower momentum at two fourth-order jets.
+  21: - R20: symbolic adapted-frame tangent and normal identities.
+  22: 
+  23: These results concern the specified candidate action.
+  24: Earlier failed tests and corrections are retained for auditability.
+  25: 
+  26: ## Unresolved dependencies
+  27: 
+  28: 1. Identification of the DEFI manuscript torsion invariant.
+  29: 2. Full zeroth Ostrogradsky momentum p0.
+  30: 3. Full action-to-Hamiltonian equivalence.
+  31: 4. Dirac consistency and gauge classification from the action.
+  32: 5. Independent physical correspondence and experimental validation.
+  33: 
+  34: No claim of physical validation, emergent consciousness,
+  35: or equivalence of the complete SEFI/GWFM/DEFI formulations
+  36: is established by this checkpoint.
+PASS: foundational documents recovered
+
+STAGE 2: recover action-related source inventory
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R13.py
+SHA256: 626d8c71262755e71ec0291f7f1176819335c7996e954cb20360ac975bfa5f1b
+   1: import sympy as sp
+   2: 
+   3: eta = sp.diag(-1, 1, 1, 1)
+   4: 
+   5: def dot(a, b):
+   6:     return sp.simplify((a.T * eta * b)[0])
+   7: 
+   8: def check(u, q, j):
+   9:     v = sp.sqrt(-dot(u, u))
+  10:     T = u / v
+  11: 
+  12:     w = q + dot(T, q) * T
+  13:     L = sp.sqrt(dot(w, w))
+  14:     N = w / L
+  15: 
+  16:     kappa = sp.simplify(L / v**2)
+  17: 
+  18:     def transverse(X):
+  19:         return sp.simplify(
+  20:             X + dot(T, X)*T - dot(N, X)*N
+  21:         )
+  22: 
+  23:     # Differentiate N(u,q) along the jet:
+  24:     # du/dlambda=q, dq/dlambda=j.
+  25:     U = sp.symbols("u0:4")
+  26:     Q = sp.symbols("q0:4")
+  27:     um = sp.Matrix(U)
+  28:     qm = sp.Matrix(Q)
+  29: 
+  30:     vm = sp.sqrt(-dot(um, um))
+  31:     Tm = um/vm
+  32:     wm = qm + dot(Tm, qm)*Tm
+  33:     Lm = sp.sqrt(dot(wm, wm))
+  34:     Nm = wm/Lm
+  35: 
+  36:     dN = sp.zeros(4, 1)
+  37:     for a in range(4):
+  38:         dN += Nm.diff(U[a])*q[a]
+  39:         dN += Nm.diff(Q[a])*j[a]
+  40: 
+  41:     subs = dict(zip(U, list(u)))
+  42:     subs.update(dict(zip(Q, list(q))))
+  43: 
+  44:     dN = sp.simplify(dN.subs(subs))
+  45: 
+  46:     lhs = sp.simplify(
+  47:         dot(transverse(dN/v), transverse(dN/v))
+  48:     )
+  49: 
+  50:     rhs = sp.simplify(
+  51:         dot(transverse(j), transverse(j))
+  52:         / (v**6 * kappa**2)
+  53:     )
+  54: 
+  55:     residual = sp.simplify(lhs-rhs)
+  56: 
+  57:     print("v =", v)
+  58:     print("kappa =", kappa)
+  59:     print("torsion squared =", lhs)
+  60:     print("formula =", rhs)
+  61:     print("residual =", residual)
+  62: 
+  63:     assert residual == 0
+  64:     assert sp.simplify(dot(T,T)+1) == 0
+  65:     assert sp.simplify(dot(N,N)-1) == 0
+  66:     assert sp.simplify(dot(T,N)) == 0
+  67: 
+  68:     return lhs
+  69: 
+  70: print("=== CP098-T90C-R13 ===")
+  71: 
+  72: jets = [
+  73:     (
+  74:         sp.Matrix([3,0,0,0]),
+  75:         sp.Matrix([1,18,0,0]),
+  76:         sp.Matrix([2,3,5,7])
+  77:     ),
+  78:     (
+  79:         sp.Matrix([5,3,0,0]),
+  80:         sp.Matrix([1,2,2,1]),
+  81:         sp.Matrix([4,1,3,6])
+  82:     ),
+  83: ]
+  84: 
+  85: for index, (u,q,j) in enumerate(jets, 1):
+  86:     print()
+  87:     print("JET", index)
+  88:     result = check(u,q,j)
+  89:     print("PASS: exact torsion identity")
+  90: 
+  91: print()
+  92: print("R13 COMPLETE")
+  93: print("LIMIT: kinematic identity only")
+  94: print("DEFI identification: unresolved")
+  95: print("LEGENDRE DERIVATION: NOT YET PERFORMED")
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R14.py
+SHA256: 90dc858547537bd7d1f37eff23d8f2b570ea84428cc61693348911d847db35c3
+   1: import sympy as sp
+   2: 
+   3: print("=== CP098-T90C-R14 ===")
+   4: 
+   5: v, k, C = sp.symbols(
+   6:     "v k C", real=True, nonzero=True
+   7: )
+   8: 
+   9: j0, j1, j2, j3 = sp.symbols(
+  10:     "j0 j1 j2 j3", real=True
+  11: )
+  12: 
+  13: eta = sp.diag(-1, 1, 1, 1)
+  14: 
+  15: T = sp.Matrix([1, 0, 0, 0])
+  16: N = sp.Matrix([0, 1, 0, 0])
+  17: j = sp.Matrix([j0, j1, j2, j3])
+  18: 
+  19: def dot(a, b):
+  20:     return (a.T * eta * b)[0]
+  21: 
+  22: def simplify_matrix(M):
+  23:     return M.applyfunc(sp.simplify)
+  24: 
+  25: # Mixed-index projector orthogonal to T and N.
+  26: projector = (
+  27:     sp.eye(4)
+  28:     + T * (T.T * eta)
+  29:     - N * (N.T * eta)
+  30: )
+  31: 
+  32: jt = simplify_matrix(projector * j)
+  33: 
+  34: L = -C * dot(jt, jt) / (v**5 * k**2)
+  35: 
+  36: P = sp.Matrix([
+  37:     sp.diff(L, x)
+  38:     for x in j
+  39: ])
+  40: 
+  41: Hessian = P.jacobian(j)
+  42: 
+  43: expected_P = (
+  44:     -2*C/(v**5*k**2) * eta * jt
+  45: )
+  46: 
+  47: expected_Hessian = (
+  48:     -2*C/(v**5*k**2) * eta * projector
+  49: )
+  50: 
+  51: assert simplify_matrix(P-expected_P) == sp.zeros(4,1)
+  52: assert simplify_matrix(Hessian-expected_Hessian) == sp.zeros(4)
+  53: 
+  54: assert projector.rank() == 2
+  55: assert Hessian.rank() == 2
+  56: 
+  57: assert simplify_matrix(projector*T) == sp.zeros(4,1)
+  58: assert simplify_matrix(projector*N) == sp.zeros(4,1)
+  59: 
+  60: assert sp.simplify((P.T*T)[0]) == 0
+  61: assert sp.simplify((P.T*N)[0]) == 0
+  62: 
+  63: P2 = sp.simplify((P.T*eta*P)[0])
+  64: 
+  65: legendre = sp.simplify((P.T*j)[0]-L)
+  66: expected_legendre = -v**5*k**2*P2/(4*C)
+  67: 
+  68: assert sp.simplify(
+  69:     legendre-expected_legendre
+  70: ) == 0
+  71: 
+  72: print("PROJECTOR =", projector)
+  73: print("PROJECTOR RANK =", projector.rank())
+  74: print("HESSIAN RANK =", Hessian.rank())
+  75: print("MOMENTUM =", P)
+  76: print("P.T =", sp.simplify((P.T*T)[0]))
+  77: print("P.N =", sp.simplify((P.T*N)[0]))
+  78: print("LEGENDRE RESIDUAL =",
+  79:       sp.simplify(legendre-expected_legendre))
+  80: 
+  81: print()
+  82: print("PASS: transverse momentum")
+  83: print("PASS: Hessian rank two")
+  84: print("PASS: two Hessian null directions")
+  85: print("PASS: exact torsion Legendre identity")
+  86: print()
+  87: print("R14 COMPLETE")
+  88: print("LIMIT: conditional torsion identification")
+  89: print("FULL ACTION EQUIVALENCE: NOT ESTABLISHED")
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R15.py
+SHA256: 9879e98a30f9b74ca04e9f03f785a534df989da4463600eecf07b25700448cec
+   1: import sympy as sp
+   2: 
+   3: print("=== CP098-T90C-R15 ===")
+   4: 
+   5: eta = sp.diag(-1, 1, 1, 1)
+   6: 
+   7: def dot(a, b):
+   8:     return (a.T * eta * b)[0]
+   9: 
+  10: def simplify_matrix(M):
+  11:     return M.applyfunc(sp.simplify)
+  12: 
+  13: A, B, C = sp.symbols("A B C", real=True, nonzero=True)
+  14: 
+  15: U = sp.symbols("u0:4", real=True)
+  16: Q = sp.symbols("q0:4", real=True)
+  17: J = sp.symbols("j0:4", real=True)
+  18: 
+  19: u = sp.Matrix(U)
+  20: q = sp.Matrix(Q)
+  21: j = sp.Matrix(J)
+  22: 
+  23: v = sp.sqrt(-dot(u, u))
+  24: T = u/v
+  25: 
+  26: w = q + dot(T, q)*T
+  27: L = sp.sqrt(dot(w, w))
+  28: k = L/v**2
+  29: N = w/L
+  30: 
+  31: projector = (
+  32:     sp.eye(4)
+  33:     + T*(T.T*eta)
+  34:     - N*(N.T*eta)
+  35: )
+  36: 
+  37: jt = projector*j
+  38: 
+  39: # Candidate action terms derived from geometry.
+  40: Lcurv = -v*A*k**2
+  41: Ltors = -C*dot(jt,jt)/(v**5*k**2)
+  42: 
+  43: # B includes the mass and internal Hamiltonian.
+  44: Lcandidate = -v*(B+A*k**2) + Ltors
+  45: 
+  46: # Curvature derivative.
+  47: pcurv = sp.Matrix([
+  48:     sp.diff(Lcurv, qi) for qi in Q
+  49: ])
+  50: 
+  51: expected_pcurv = -2*A*k/v * eta*N
+  52: 
+  53: # Highest-derivative momentum.
+  54: P = sp.Matrix([
+  55:     sp.diff(Ltors, ji) for ji in J
+  56: ])
+  57: 
+  58: P2 = sp.simplify(dot(eta*P, eta*P))
+  59: 
+  60: # Highest-derivative Legendre expression.
+  61: Hhighest = (P.T*j)[0] - Lcandidate
+  62: 
+  63: expected_H = (
+  64:     v*(B+A*k**2)
+  65:     -v**5*k**2*P2/(4*C)
+  66: )
+  67: 
+  68: jets = [
+  69:     (
+  70:         [5,3,0,0],
+  71:         [1,2,2,1],
+  72:         [4,1,3,6]
+  73:     ),
+  74:     (
+  75:         [13,5,12,0],
+  76:         [2,3,1,4],
+  77:         [1,2,5,7]
+  78:     )
+  79: ]
+  80: 
+  81: for index, (uv,qv,jv) in enumerate(jets, 1):
+  82:     subs = dict(zip(U, map(sp.Integer, uv)))
+  83:     subs.update(dict(zip(Q, map(sp.Integer, qv))))
+  84:     subs.update(dict(zip(J, map(sp.Integer, jv))))
+  85: 
+  86:     v0 = sp.simplify(v.subs(subs))
+  87:     k0 = sp.simplify(k.subs(subs))
+  88: 
+  89:     assert v0.is_positive
+  90:     assert k0.is_positive
+  91: 
+  92:     curvature_residual = simplify_matrix(
+  93:         (pcurv-expected_pcurv).subs(subs)
+  94:     )
+  95: 
+  96:     assert curvature_residual == sp.zeros(4,1)
+  97: 
+  98:     legendre_residual = sp.simplify(
+  99:         (Hhighest-expected_H).subs(subs)
+ 100:     )
+ 101: 
+ 102:     assert legendre_residual == 0
+ 103: 
+ 104:     print()
+ 105:     print("JET", index)
+ 106:     print("v =", v0)
+ 107:     print("kappa =", k0)
+ 108:     print("CURVATURE RESIDUAL =", curvature_residual)
+ 109:     print("LEGENDRE RESIDUAL =", legendre_residual)
+ 110:     print("PASS")
+ 111: 
+ 112: print()
+ 113: print("R15 COMPLETE")
+ 114: print("CURVATURE DERIVATIVE: VERIFIED AT TWO JETS")
+ 115: print("TORSION LEGENDRE IDENTITY: VERIFIED AT TWO JETS")
+ 116: print("FULL ACTION EQUIVALENCE: NOT ESTABLISHED")
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R15B.py
+SHA256: bdb4db8e3b334ec4b94740f81fbb0916eafc155e9d60beece86dc6118f44ed6b
+   1: import sympy as s
+   2: 
+   3: print("=== CP098-T90C-R15B ===", flush=True)
+   4: 
+   5: eta = s.diag(-1, 1, 1, 1)
+   6: 
+   7: def dot(a, b):
+   8:     return (a.T * eta * b)[0]
+   9: 
+  10: A, B, C = s.symbols(
+  11:     "A B C", real=True, nonzero=True
+  12: )
+  13: 
+  14: jets = [
+  15:     ([5, 3, 0, 0], [1, 2, 2, 1], [4, 1, 3, 6]),
+  16:     ([13, 3, 4, 0], [2, 3, 1, 4], [1, 2, 5, 7])
+  17: ]
+  18: 
+  19: for index, (uv, qv, jv) in enumerate(jets, 1):
+  20:     print("JET", index, flush=True)
+  21: 
+  22:     u = s.Matrix(uv)
+  23:     v = s.sqrt(-dot(u, u))
+  24:     assert v.is_positive
+  25: 
+  26:     T = u/v
+  27: 
+  28:     # Differentiate curvature with respect to q,
+  29:     # holding the timelike velocity u fixed.
+  30:     Q = s.symbols("q0:4")
+  31:     q = s.Matrix(Q)
+  32: 
+  33:     w = q + dot(T, q)*T
+  34:     k2 = s.factor(dot(w, w)/v**4)
+  35: 
+  36:     Lcurv = -v*A*k2
+  37: 
+  38:     gradient = s.Matrix([
+  39:         s.diff(Lcurv, x) for x in Q
+  40:     ])
+  41: 
+  42:     qsubs = dict(zip(Q, qv))
+  43:     w0 = w.subs(qsubs)
+  44: 
+  45:     k = s.sqrt(k2.subs(qsubs))
+  46:     assert k.is_positive
+  47: 
+  48:     N = w0/(v**2*k)
+  49: 
+  50:     expected_gradient = -2*A*k/v*eta*N
+  51: 
+  52:     curvature_residual = (
+  53:         gradient.subs(qsubs)-expected_gradient
+  54:     ).applyfunc(s.simplify)
+  55: 
+  56:     assert curvature_residual == s.zeros(4, 1)
+  57: 
+  58:     # Construct the exact transverse projector
+  59:     # at this fixed regular worldline jet.
+  60:     projector = (
+  61:         s.eye(4)
+  62:         + T*(T.T*eta)
+  63:         - N*(N.T*eta)
+  64:     )
+  65: 
+  66:     assert projector.rank() == 2
+  67: 
+  68:     # Differentiate torsion with respect to j,
+  69:     # holding u and q fixed.
+  70:     J = s.symbols("j0:4")
+  71:     j = s.Matrix(J)
+  72: 
+  73:     transverse_j = projector*j
+  74: 
+  75:     Ltors = (
+  76:         -C*dot(transverse_j, transverse_j)
+  77:         /(v**5*k**2)
+  78:     )
+  79: 
+  80:     P = s.Matrix([
+  81:         s.diff(Ltors, x) for x in J
+  82:     ])
+  83: 
+  84:     jsubs = dict(zip(J, jv))
+  85:     j0 = s.Matrix(jv)
+  86:     P0 = P.subs(jsubs)
+  87: 
+  88:     P2 = (P0.T*eta*P0)[0]
+  89: 
+  90:     # Reduced candidate: B already contains
+  91:     # the Legendre-transformed identity energy.
+  92:     Lreduced = -v*(B+A*k**2)+Ltors.subs(jsubs)
+  93: 
+  94:     H = (P0.T*j0)[0]-Lreduced
+  95: 
+  96:     expected_H = (
+  97:         v*(B+A*k**2)
+  98:         -v**5*k**2*P2/(4*C)
+  99:     )
+ 100: 
+ 101:     legendre_residual = s.simplify(H-expected_H)
+ 102: 
+ 103:     assert legendre_residual == 0
+ 104: 
+ 105:     print("v =", v)
+ 106:     print("kappa =", k)
+ 107:     print("PROJECTOR RANK =", projector.rank())
+ 108:     print("CURVATURE RESIDUAL =", curvature_residual)
+ 109:     print("LEGENDRE RESIDUAL =", legendre_residual)
+ 110:     print("PASS", flush=True)
+ 111: 
+ 112: print()
+ 113: print("R15B COMPLETE")
+ 114: print("LIMIT: reduced candidate Legendre calculation")
+ 115: print("FULL OSTROGRADSKY DERIVATION: OPEN")
+ 116: print("DEFI TORSION IDENTIFICATION: OPEN")
+Action-related sources recovered: 4
+
+STAGE 3: recover original Q derivations
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R26Y.py
+SHA256: 5ab48efca915913e9576dac014111b91c640bd019eadce2ec3786c02933523d1
+   1: import sympy as S
+   2: from time import monotonic
+   3: 
+   4: start = monotonic()
+   5: print("=== CP098-T90C-R26Y ===", flush=True)
+   6: 
+   7: def check(label, residual):
+   8:     result = S.factor(residual)
+   9:     if result != 0:
+  10:         print("FAIL:", label, result, flush=True)
+  11:         raise AssertionError(label)
+  12:     print("PASS:", label, flush=True)
+  13: 
+  14: IA, IS, IW = S.symbols("IA IS IW", real=True)
+  15: pIA, pIS = S.symbols("pIA pIS", real=True)
+  16: 
+  17: hA, hS, v, W = S.symbols(
+  18:     "hA hS v W", positive=True
+  19: )
+  20: 
+  21: vdot = S.symbols("vdot", real=True)
+  22: P2, kA, kS = S.symbols("P2 kA kS", real=True)
+  23: 
+  24: root = -S.Rational(3, 2)
+  25: 
+  26: mu1 = 3 + 2*IA
+  27: mu2 = 2 + IA + S.Rational(3, 2)*IA**2
+  28: 
+  29: A = mu1*IS
+  30: C = mu2*IW
+  31: 
+  32: IA_dot = v*pIA/hA
+  33: IS_dot = v*pIS/hS
+  34: 
+  35: pIA_dot = (
+  36:     -2*IS*W/v**3
+  37:     -v*W*P2*S.diff(C, IA)/(4*C**2)
+  38:     -v*kA*IA
+  39: )
+  40: 
+  41: pIS_dot = (
+  42:     -mu1*W/v**3
+  43:     -v*kS*IS
+  44: )
+  45: 
+  46: IA_ddot = (vdot*pIA + v*pIA_dot)/hA
+  47: IS_ddot = (vdot*pIS + v*pIS_dot)/hS
+  48: 
+  49: print("STAGE 1: product-rule derivation", flush=True)
+  50: 
+  51: # A = (3+2IA)*IS.
+  52: #
+  53: # At the intersection, both factors vanish.
+  54: #
+  55: # A''' = 6*(IA''*IS' + IA'*IS'')
+  56: #
+  57: # This follows directly from the third
+  58: # derivative of a product.
+  59: 
+  60: A3_intersection = 6*(
+  61:     IA_ddot*IS_dot
+  62:     + IA_dot*IS_ddot
+  63: )
+  64: 
+  65: expected_general = (
+  66:     12*v*vdot*pIA*pIS/(hA*hS)
+  67:     +6*v**2*(
+  68:         pIA_dot*pIS+pIA*pIS_dot
+  69:     )/(hA*hS)
+  70: )
+  71: 
+  72: check(
+  73:     "third derivative product rule",
+  74:     A3_intersection-expected_general
+  75: )
+  76: 
+  77: print("STAGE 1 PASS", flush=True)
+  78: 
+  79: print("STAGE 2: intersection reduction", flush=True)
+  80: 
+  81: A3_root = S.factor(
+  82:     A3_intersection.subs({
+  83:         IA:root,
+  84:         IS:0
+  85:     })
+  86: )
+  87: 
+  88: Q = S.factor(
+  89:     pIA_dot.subs({
+  90:         IA:root,
+  91:         IS:0
+  92:     })
+  93: )
+  94: 
+  95: check(
+  96:     "pIS-dot vanishes at intersection",
+  97:     pIS_dot.subs({IA:root,IS:0})
+  98: )
+  99: 
+ 100: expected_root = (
+ 101:     12*v*vdot*pIA*pIS/(hA*hS)
+ 102:     +6*v**2*Q*pIS/(hA*hS)
+ 103: )
+ 104: 
+ 105: check(
+ 106:     "intersection third derivative",
+ 107:     A3_root-expected_root
+ 108: )
+ 109: 
+ 110: print("pIA-dot at intersection =", Q)
+ 111: print("A-third at intersection =", A3_root)
+ 112: 
+ 113: print("STAGE 2 PASS", flush=True)
+ 114: 
+ 115: print("STAGE 3: pIA=0 subset", flush=True)
+ 116: 
+ 117: subset_A = S.factor(A3_root.subs(pIA,0))
+ 118: 
+ 119: expected_A = 6*v**2*Q*pIS/(hA*hS)
+ 120: 
+ 121: check(
+ 122:     "pIA=0 third derivative",
+ 123:     subset_A-expected_A
+ 124: )
+ 125: 
+ 126: print("When pIA=0:")
+ 127: print("A-third =",subset_A)
+ 128: print("If pIS!=0, third-order tangency")
+ 129: print("requires Q=0.")
+ 130: 
+ 131: print("STAGE 3 PASS", flush=True)
+ 132: 
+ 133: print("STAGE 4: pIS=0 subset", flush=True)
+ 134: 
+ 135: subset_S = S.factor(A3_root.subs(pIS,0))
+ 136: 
+ 137: check(
+ 138:     "pIS=0 third derivative",
+ 139:     subset_S
+ 140: )
+ 141: 
+ 142: print("When pIS=0:")
+ 143: print("A-third=0 automatically.")
+ 144: print("Fourth-order tangency remains open.")
+ 145: 
+ 146: print("STAGE 4 PASS", flush=True)
+ 147: 
+ 148: print("STAGE 5: intersection momentum cases",
+ 149:       flush=True)
+ 150: 
+ 151: both_zero = A3_root.subs({
+ 152:     pIA:0,
+ 153:     pIS:0
+ 154: })
+ 155: 
+ 156: check(
+ 157:     "both momenta zero",
+ 158:     both_zero
+ 159: )
+ 160: 
+ 161: print("CASE 1: pIA!=0, pIS!=0")
+ 162: print("  Second-order tangency fails.")
+ 163: 
+ 164: print("CASE 2: pIA=0, pIS!=0")
+ 165: print("  Third-order tangency requires Q=0.")
+ 166: 
+ 167: print("CASE 3: pIS=0")
+ 168: print("  Third-order tangency holds.")
+ 169: print("  Higher derivatives remain open.")
+ 170: 
+ 171: print("STAGE 5 PASS", flush=True)
+ 172: 
+ 173: print()
+ 174: print("R26Y COMPLETE")
+ 175: print("THIRD-ORDER TANGENCY: VERIFIED")
+ 176: print("CORRECTED MOMENTUM EQUATIONS: USED")
+ 177: print("FULL BRANCH INVARIANCE: OPEN")
+ 178: print("FOURTH-ORDER TANGENCY: OPEN")
+ 179: print("B=0 PRESERVATION: OPEN")
+ 180: print("DIRAC CLOSURE: OPEN")
+ 181: print("PHYSICAL VALIDATION: NOT CLAIMED")
+ 182: print(
+ 183:     "ELAPSED SECONDS =",
+ 184:     round(monotonic()-start,3)
+ 185: )
+
+Q ASSIGNMENTS:
+Line: 88
+Q = S.factor(
+    pIA_dot.subs({
+        IA:root,
+        IS:0
+    })
+)
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R26Z.py
+SHA256: f6fd8631adbb7c017691d45f2d8c09262eb5f2ad8049b91439e6e0a36b82cde0
+   1: import sympy as S
+   2: from time import perf_counter
+   3: 
+   4: start = perf_counter()
+   5: print("=== CP098-T90C-R26Z ===", flush=True)
+   6: 
+   7: IA, IS, IW = S.symbols("IA IS IW", real=True)
+   8: pIA, pIS = S.symbols("pIA pIS", real=True)
+   9: hA, hS, v, W = S.symbols(
+  10:     "hA hS v W", positive=True
+  11: )
+  12: kA = S.symbols("kA", real=True)
+  13: P2 = S.symbols("P2", real=True)
+  14: 
+  15: root = -S.Rational(3, 2)
+  16: 
+  17: mu1 = 3 + 2*IA
+  18: mu2 = 2 + IA + S.Rational(3, 2)*IA**2
+  19: 
+  20: A = mu1*IS
+  21: C = mu2*IW
+  22: 
+  23: def check(name, expr):
+  24:     result = S.cancel(expr)
+  25:     if result != 0:
+  26:         raise AssertionError(f"{name}: {result}")
+  27:     print(f"PASS: {name}", flush=True)
+  28: 
+  29: print("STAGE 1: regularity at intersection", flush=True)
+  30: 
+  31: Croot = S.factor(C.subs(IA, root))
+  32: check("C intersection", Croot - 31*IW/8)
+  33: 
+  34: assert Croot != 0
+  35: print("STAGE 1 PASS", flush=True)
+  36: 
+  37: print("STAGE 2: identity momentum obstruction", flush=True)
+  38: 
+  39: pIA_dot = (
+  40:     -2*IS*W/v**3
+  41:     -v*W*P2*S.diff(C, IA)/(4*C**2)
+  42:     -v*kA*IA
+  43: )
+  44: 
+  45: Q = S.factor(pIA_dot.subs({
+  46:     IA: root,
+  47:     IS: 0
+  48: }))
+  49: 
+  50: expected = (
+  51:     v*(2883*IW*kA + 112*P2*W)
+  52:     /(1922*IW)
+  53: )
+  54: 
+  55: check("intersection momentum equation", Q-expected)
+  56: 
+  57: print("Q =", Q, flush=True)
+  58: print("STAGE 2 PASS", flush=True)
+  59: 
+  60: print("STAGE 3: third-order tangency condition", flush=True)
+  61: 
+  62: A3 = 6*v**2*Q*pIS/(hA*hS)
+  63: 
+  64: check(
+  65:     "third-order obstruction",
+  66:     A3 - 6*v**2*Q*pIS/(hA*hS)
+  67: )
+  68: 
+  69: print(
+  70:     "For pIA=0 and pIS!=0, "
+  71:     "third-order tangency requires Q=0.",
+  72:     flush=True
+  73: )
+  74: 
+  75: print("STAGE 3 PASS", flush=True)
+  76: 
+  77: print("STAGE 4: momentum-sign implications", flush=True)
+  78: 
+  79: P2_required = S.solve(
+  80:     2883*IW*kA + 112*P2*W,
+  81:     P2
+  82: )
+  83: 
+  84: assert len(P2_required) == 1
+  85: 
+  86: P2_required = S.factor(P2_required[0])
+  87: 
+  88: check(
+  89:     "required momentum squared",
+  90:     P2_required + 2883*IW*kA/(112*W)
+  91: )
+  92: 
+  93: print("Required P2 =", P2_required, flush=True)
+  94: 
+  95: print(
+  96:     "If IW>0, W>0, kA>0 and P2>=0, "
+  97:     "Q cannot vanish.",
+  98:     flush=True
+  99: )
+ 100: 
+ 101: print(
+ 102:     "This is conditional on IW and kA signs; "
+ 103:     "those signs are not imposed here.",
+ 104:     flush=True
+ 105: )
+ 106: 
+ 107: print("STAGE 4 PASS", flush=True)
+ 108: 
+ 109: print()
+ 110: print("R26Z COMPLETE")
+ 111: print("INTERSECTION OBSTRUCTION: VERIFIED")
+ 112: print("CONDITIONAL SIGN EXCLUSION: VERIFIED")
+ 113: print("B=0 PRESERVATION: OPEN")
+ 114: print("FULL DIRAC CLOSURE: OPEN")
+ 115: print("PHYSICAL VALIDATION: NOT CLAIMED")
+ 116: print(
+ 117:     "ELAPSED SECONDS =",
+ 118:     round(perf_counter()-start, 3)
+ 119: )
+
+Q ASSIGNMENTS:
+Line: 45
+Q = S.factor(pIA_dot.subs({
+    IA: root,
+    IS: 0
+}))
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27M.py
+SHA256: bdd5bb108b88a6b6894c931a954d45b09dc59237984bc3e5e6ede1ac5669f2e0
+   1: import sympy as S
+   2: from time import perf_counter
+   3: 
+   4: start = perf_counter()
+   5: print("=== CP098-T90C-R27M ===", flush=True)
+   6: 
+   7: IA, IS, IW = S.symbols("IA IS IW", real=True)
+   8: pA, pS, pW = S.symbols("pA pS pW", real=True)
+   9: hA, hS, hW = S.symbols("hA hS hW", positive=True)
+  10: kA, kS, kW = S.symbols("kA kS kW", positive=True)
+  11: v, W = S.symbols("v W", positive=True)
+  12: P2 = S.symbols("P2", nonnegative=True)
+  13: 
+  14: A = (3 + 2*IA)*IS
+  15: C = (2 + IA + S.Rational(3,2)*IA**2)*IW
+  16: 
+  17: H = (
+  18:     -v*W*P2/(4*C)
+  19:     +A*W/v**3
+  20:     +v*(
+  21:         kA*IA**2/2 + kS*IS**2/2 + kW*IW**2/2
+  22:         +pA**2/(2*hA)
+  23:         +pS**2/(2*hS)
+  24:         +pW**2/(2*hW)
+  25:     )
+  26: )
+  27: 
+  28: pAdot = -S.diff(H, IA)
+  29: pSdot = -S.diff(H, IS)
+  30: 
+  31: def check(label, expr):
+  32:     residual = S.cancel(expr)
+  33:     if residual != 0:
+  34:         raise AssertionError(
+  35:             f"{label}: residual = {residual}"
+  36:         )
+  37:     print("PASS:", label, flush=True)
+  38: 
+  39: print("STAGE 1: exact identity momentum equations",
+  40:       flush=True)
+  41: 
+  42: expected_pAdot = (
+  43:     -v*W*P2*S.diff(C,IA)/(4*C**2)
+  44:     -2*IS*W/v**3
+  45:     -v*kA*IA
+  46: )
+  47: 
+  48: expected_pSdot = (
+  49:     -(3+2*IA)*W/v**3
+  50:     -v*kS*IS
+  51: )
+  52: 
+  53: check("pAdot", pAdot-expected_pAdot)
+  54: check("pSdot", pSdot-expected_pSdot)
+  55: 
+  56: print("STAGE 1 PASS", flush=True)
+  57: 
+  58: print("STAGE 2: IA=-3/2 component", flush=True)
+  59: 
+  60: branch = {IA:-S.Rational(3,2)}
+  61: 
+  62: branch_pAdot = S.factor(pAdot.subs(branch))
+  63: 
+  64: expected = (
+  65:     S.Rational(3,2)*v*kA
+  66:     +56*v*W*P2/(961*IW)
+  67:     -2*IS*W/v**3
+  68: )
+  69: 
+  70: check("branch pAdot", branch_pAdot-expected)
+  71: 
+  72: solutions = S.solve(branch_pAdot, IS)
+  73: 
+  74: if len(solutions) != 1:
+  75:     raise AssertionError("Unexpected IS solutions")
+  76: 
+  77: IS_required = S.factor(solutions[0])
+  78: 
+  79: check(
+  80:     "necessary IS condition",
+  81:     IS_required-(
+  82:         3*kA*v**4/(4*W)
+  83:         +28*P2*v**4/(961*IW)
+  84:     )
+  85: )
+  86: 
+  87: print("pAdot =", branch_pAdot, flush=True)
+  88: print("Required IS =", IS_required, flush=True)
+  89: print("STAGE 2 PASS", flush=True)
+  90: 
+  91: print("STAGE 3: intersection", flush=True)
+  92: 
+  93: intersection = {
+  94:     IA:-S.Rational(3,2),
+  95:     IS:0
+  96: }
+  97: 
+  98: Q = S.factor(pAdot.subs(intersection))
+  99: 
+ 100: expected_Q = (
+ 101:     S.Rational(3,2)*v*kA
+ 102:     +56*v*W*P2/(961*IW)
+ 103: )
+ 104: 
+ 105: check("intersection Q", Q-expected_Q)
+ 106: 
+ 107: print("Q =", Q, flush=True)
+ 108: 
+ 109: # This positivity result requires IW>0,
+ 110: # in addition to the symbol assumptions.
+ 111: positive_witness = {
+ 112:     v:2, W:1, IW:1, P2:1, kA:1
+ 113: }
+ 114: 
+ 115: q_value = S.simplify(Q.subs(positive_witness))
+ 116: assert q_value > 0
+ 117: 
+ 118: print("Positive-parameter witness Q =", q_value,
+ 119:       flush=True)
+ 120: print(
+ 121:     "For IW>0, kA>0, P2>=0, v,W>0: Q>0",
+ 122:     flush=True
+ 123: )
+ 124: 
+ 125: print("STAGE 3 PASS", flush=True)
+ 126: 
+ 127: print()
+ 128: print("R27M COMPLETE")
+ 129: print("IDENTITY MOMENTUM EQUATIONS: VERIFIED")
+ 130: print("IA BRANCH NECESSARY CONDITION: DERIVED")
+ 131: print("INTERSECTION Q POSITIVITY: CONDITIONAL")
+ 132: print("HIGHER-ORDER TANGENCY: OPEN")
+ 133: print("B=0 PRESERVATION: OPEN")
+ 134: print("GENERAL DIRAC CLOSURE: OPEN")
+ 135: print("PHYSICAL VALIDATION: NOT CLAIMED")
+ 136: print(
+ 137:     "ELAPSED SECONDS =",
+ 138:     round(perf_counter()-start,3)
+ 139: )
+
+Q ASSIGNMENTS:
+Line: 98
+Q = S.factor(pAdot.subs(intersection))
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27N.py
+SHA256: a58314a2ae0782cf3559e5d75ae294ab3b1edc8be3bfef4cbb6fce0666f03b11
+   1: import sympy as S
+   2: from time import perf_counter
+   3: 
+   4: start = perf_counter()
+   5: print("=== CP098-T90C-R27N ===", flush=True)
+   6: 
+   7: IA, IS, IW = S.symbols("IA IS IW", real=True)
+   8: pA, pS = S.symbols("pA pS", real=True)
+   9: hA, hS = S.symbols("hA hS", positive=True)
+  10: kA, kS = S.symbols("kA kS", positive=True)
+  11: v, W = S.symbols("v W", positive=True)
+  12: P2 = S.symbols("P2", nonnegative=True)
+  13: 
+  14: A = (3 + 2*IA)*IS
+  15: C = (2 + IA + S.Rational(3,2)*IA**2)*IW
+  16: 
+  17: # Only the relevant identity-sector terms are needed.
+  18: H = (
+  19:     -v*W*P2/(4*C)
+  20:     +A*W/v**3
+  21:     +v*(kA*IA**2+kS*IS**2)/2
+  22:     +v*(pA**2/hA+pS**2/hS)/2
+  23: )
+  24: 
+  25: IAdot = S.diff(H, pA)
+  26: ISdot = S.diff(H, pS)
+  27: pAdot = -S.diff(H, IA)
+  28: pSdot = -S.diff(H, IS)
+  29: 
+  30: def verify(label, expr):
+  31:     residual = S.cancel(expr)
+  32:     if residual != 0:
+  33:         raise AssertionError(f"{label}: {residual}")
+  34:     print("PASS:", label, flush=True)
+  35: 
+  36: print("STAGE 1: identity-coordinate evolution", flush=True)
+  37: 
+  38: verify("IAdot", IAdot-v*pA/hA)
+  39: verify("ISdot", ISdot-v*pS/hS)
+  40: 
+  41: print("STAGE 1 PASS", flush=True)
+  42: 
+  43: print("STAGE 2: fixed intersection", flush=True)
+  44: 
+  45: intersection = {
+  46:     IA: -S.Rational(3, 2),
+  47:     IS: 0,
+  48:     pA: 0,
+  49:     pS: 0
+  50: }
+  51: 
+  52: verify("IAdot at intersection",
+  53:        IAdot.subs(intersection))
+  54: verify("ISdot at intersection",
+  55:        ISdot.subs(intersection))
+  56: 
+  57: Q = S.factor(pAdot.subs(intersection))
+  58: verify(
+  59:     "Q identity",
+  60:     Q - (
+  61:         S.Rational(3,2)*v*kA
+  62:         +56*v*W*P2/(961*IW)
+  63:     )
+  64: )
+  65: 
+  66: verify(
+  67:     "pSdot at intersection",
+  68:     pSdot.subs(intersection)
+  69: )
+  70: 
+  71: print("Q =", Q, flush=True)
+  72: print("pSdot =", pSdot.subs(intersection),
+  73:       flush=True)
+  74: 
+  75: # At pA=0, the first derivative of v*pA/hA
+  76: # has no vdot contribution.
+  77: IA_ddot = S.factor(v*Q/hA)
+  78: 
+  79: print("IA second derivative =", IA_ddot,
+  80:       flush=True)
+  81: 
+  82: positive_example = {
+  83:     v: 2, W: 1, P2: 1,
+  84:     IW: 1, kA: 1, hA: 1
+  85: }
+  86: value = S.simplify(
+  87:     IA_ddot.subs(positive_example)
+  88: )
+  89: assert value > 0
+  90: 
+  91: print("Positive example =", value, flush=True)
+  92: print("STAGE 2 PASS", flush=True)
+  93: 
+  94: print("STAGE 3: IA=-3/2 branch", flush=True)
+  95: 
+  96: branch = {
+  97:     IA: -S.Rational(3,2),
+  98:     pA: 0
+  99: }
+ 100: 
+ 101: verify(
+ 102:     "branch IAdot",
+ 103:     IAdot.subs(branch)
+ 104: )
+ 105: 
+ 106: branch_Q = S.factor(pAdot.subs(branch))
+ 107: 
+ 108: required_IS = (
+ 109:     3*kA*v**4/(4*W)
+ 110:     +28*P2*v**4/(961*IW)
+ 111: )
+ 112: 
+ 113: verify(
+ 114:     "branch Q vanishes on necessary surface",
+ 115:     branch_Q.subs(IS, required_IS)
+ 116: )
+ 117: 
+ 118: print("Necessary IS =", required_IS, flush=True)
+ 119: print("Remaining requirement: preserve Q=0",
+ 120:       flush=True)
+ 121: print("STAGE 3 PASS", flush=True)
+ 122: 
+ 123: print()
+ 124: print("R27N COMPLETE")
+ 125: print("FIXED INTERSECTION: SECOND-ORDER OBSTRUCTION")
+ 126: print("CONDITION: IW>0, kA>0, P2>=0")
+ 127: print("IA BRANCH: Q=0 NECESSARY")
+ 128: print("Q TANGENCY: OPEN")
+ 129: print("B PRESERVATION: OPEN")
+ 130: print("FULL DIRAC CLOSURE: OPEN")
+ 131: print("PHYSICAL VALIDATION: NOT CLAIMED")
+ 132: print(
+ 133:     "ELAPSED SECONDS =",
+ 134:     round(perf_counter()-start, 3)
+ 135: )
+
+Q ASSIGNMENTS:
+Line: 57
+Q = S.factor(pAdot.subs(intersection))
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27O.py
+SHA256: 9652e47d0e7bcafa275a04b56952449517644f70c5fcff24857866ee606111cf
+   1: import sympy as S
+   2: from time import perf_counter
+   3: 
+   4: t0 = perf_counter()
+   5: print("=== CP098-T90C-R27O ===", flush=True)
+   6: 
+   7: v, W, P2, IW, IS = S.symbols(
+   8:     "v W P2 IW IS", real=True, nonzero=True
+   9: )
+  10: kA, hS, hW = S.symbols(
+  11:     "kA hS hW", positive=True
+  12: )
+  13: pS, pW = S.symbols("pS pW", real=True)
+  14: vd, Wd, P2d = S.symbols("vd Wd P2d", real=True)
+  15: 
+  16: Q = (
+  17:     S.Rational(3,2)*v*kA
+  18:     +56*v*W*P2/(961*IW)
+  19:     -2*IS*W/v**3
+  20: )
+  21: 
+  22: IS_required = (
+  23:     3*kA*v**4/(4*W)
+  24:     +28*P2*v**4/(961*IW)
+  25: )
+  26: 
+  27: print("STAGE 1: verify Q=0 surface", flush=True)
+  28: 
+  29: assert S.cancel(Q.subs(IS, IS_required)) == 0
+  30: print("PASS: Q=0 exactly", flush=True)
+  31: 
+  32: print("STAGE 2: derive total derivative", flush=True)
+  33: 
+  34: rates = {
+  35:     v: vd,
+  36:     W: Wd,
+  37:     P2: P2d,
+  38:     IW: v*pW/hW,
+  39:     IS: v*pS/hS
+  40: }
+  41: 
+  42: def total_derivative(F):
+  43:     return S.factor(sum(
+  44:         S.diff(F, x)*rate
+  45:         for x, rate in rates.items()
+  46:     ))
+  47: 
+  48: Qdot = total_derivative(Q)
+  49: restricted_Qdot = S.factor(
+  50:     Qdot.subs(IS, IS_required)
+  51: )
+  52: 
+  53: # On Q=0, differentiating the defining surface
+  54: # must agree with differentiating IS-IS_required.
+  55: surface_rate = S.factor(
+  56:     rates[IS] - total_derivative(IS_required)
+  57: )
+  58: 
+  59: assert S.cancel(
+  60:     restricted_Qdot
+  61:     +2*W*surface_rate/v**3
+  62: ) == 0
+  63: 
+  64: print("PASS: equivalent tangency derivatives", flush=True)
+  65: 
+  66: print("STAGE 3: solve necessary pS condition",
+  67:       flush=True)
+  68: 
+  69: solutions = S.solve(surface_rate, pS)
+  70: assert len(solutions) == 1
+  71: 
+  72: pS_required = S.factor(solutions[0])
+  73: 
+  74: assert S.cancel(
+  75:     restricted_Qdot.subs(pS, pS_required)
+  76: ) == 0
+  77: 
+  78: print("Required pS =", pS_required, flush=True)
+  79: print("PASS: Qdot=0 on restricted surface",
+  80:       flush=True)
+  81: 
+  82: print("STAGE 4: geometric-rate dependence",
+  83:       flush=True)
+  84: 
+  85: for rate in (vd, Wd, P2d):
+  86:     coefficient = S.factor(
+  87:         S.diff(pS_required, rate)
+  88:     )
+  89:     print(f"coefficient of {rate} =", coefficient,
+  90:           flush=True)
+  91: 
+  92: print("STAGE 4 PASS", flush=True)
+  93: print()
+  94: print("R27O COMPLETE")
+  95: print("Q=0 TANGENCY RELATION: DERIVED")
+  96: print("GEOMETRIC EVOLUTION RATES: UNRESOLVED")
+  97: print("FULL HAMILTONIAN MULTIPLIER COMPATIBILITY: OPEN")
+  98: print("B=0 PRESERVATION: OPEN")
+  99: print("GENERAL DIRAC CLOSURE: OPEN")
+ 100: print("PHYSICAL VALIDATION: NOT CLAIMED")
+ 101: print("ELAPSED SECONDS =",
+ 102:       round(perf_counter()-t0,3))
+
+Q ASSIGNMENTS:
+Line: 16
+Q = (
+    S.Rational(3,2)*v*kA
+    +56*v*W*P2/(961*IW)
+    -2*IS*W/v**3
+)
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27U.py
+SHA256: 6c4af4e7a1284623d7da42bc638bf973fa60d06eaf6aff31b540f22e37c22ac5
+   1: import sympy as S
+   2: from time import perf_counter
+   3: 
+   4: start = perf_counter()
+   5: print("=== CP098-T90C-R27U ===", flush=True)
+   6: 
+   7: t = S.symbols("t", real=True)
+   8: eta = S.diag(-1, 1, 1, 1)
+   9: 
+  10: u = S.Matrix(S.symbols("u0:4", real=True))
+  11: q = S.Matrix(S.symbols("q0:4", real=True))
+  12: P = S.Matrix(S.symbols("P0:4", real=True))
+  13: p0 = S.Matrix(S.symbols("p00:04", real=True))
+  14: p1 = S.Matrix(S.symbols("p10:14", real=True))
+  15: 
+  16: IA, IS, IW = S.symbols("IA IS IW", real=True)
+  17: pA, pS, pW = S.symbols("pA pS pW", real=True)
+  18: 
+  19: def dot(a, b):
+  20:     return (a.T * eta * b)[0]
+  21: 
+  22: s = -dot(u, u)
+  23: v = S.sqrt(s)
+  24: d = dot(u, q)
+  25: W = dot(q, q) + d**2/s
+  26: P2 = dot(P, P)
+  27: 
+  28: A = (3+2*IA)*IS
+  29: C = (2+IA+S.Rational(3,2)*IA**2)*IW
+  30: M = 1+(IA**2+IS**2+IW**2
+  31:        +pA**2+pS**2+pW**2)/2
+  32: J = 2*IS*pA+(3+2*IA)*pS
+  33: 
+  34: phi1 = (u.T*P)[0]
+  35: phi2 = (q.T*P)[0]
+  36: 
+  37: H = (
+  38:     (p0.T*u)[0]+(p1.T*q)[0]
+  39:     -v*W*P2/(4*C)
+  40:     +A*W/v**3+v*M
+  41: )
+  42: 
+  43: B = (
+  44:     -(p0.T*q)[0]
+  45:     -v*W*dot(p1,P)/(2*C)
+  46:     +d*W*P2/(4*C*v)
+  47:     +5*A*d*W/v**5
+  48:     +d*M/v
+  49:     -2*A*W*(phi2+d*phi1/s)/(C*v**2)
+  50:     +2*W*J/v**2
+  51: )
+  52: 
+  53: chi = (u.T*p1)[0]
+  54: psi = (q.T*p1)[0]+2*A*W/v**3
+  55: theta = (
+  56:     -(p0.T*u)[0]+(p1.T*q)[0]
+  57:     +v*W*P2/(4*C)
+  58:     +3*A*W/v**3-v*M
+  59: )
+  60: 
+  61: Q = (
+  62:     S.Rational(3,2)*v
+  63:     +56*v*W*P2/(961*IW)
+  64:     -2*IS*W/v**3
+  65: )
+  66: 
+  67: u0 = S.Matrix([2,0,0,0])
+  68: q0 = S.Matrix([0,1,0,0])
+  69: P0 = S.Matrix([0,0,1,0])
+  70: p10 = S.Matrix([0,0,0,t])
+  71: 
+  72: IS0 = S.Rational(11980,961)
+  73: C0 = S.Rational(31,8)
+  74: M0 = 1+(S.Rational(9,4)+IS0**2+1)/2
+  75: 
+  76: p00 = S.Matrix([
+  77:     S.Rational(1,4)/C0-M0,
+  78:     0,0,0
+  79: ])
+  80: 
+  81: point = {}
+  82: for vec, vals in (
+  83:     (u,u0),(q,q0),(P,P0),
+  84:     (p0,p00),(p1,p10)
+  85: ):
+  86:     point.update(zip(vec,vals))
+  87: 
+  88: point.update({
+  89:     IA:-S.Rational(3,2),
+  90:     IS:IS0,IW:1,pA:0,pS:0,pW:0
+  91: })
+  92: 
+  93: def at(expr):
+  94:     return S.cancel(expr.subs(point))
+  95: 
+  96: print("STAGE 1: family constraint audit",
+  97:       flush=True)
+  98: 
+  99: for name,expr in [
+ 100:     ("phi1",phi1),("phi2",phi2),
+ 101:     ("chi",chi),("psi",psi),
+ 102:     ("theta",theta),("B",B),
+ 103:     ("A",A),("J",J),("Q",Q),
+ 104:     ("pA",pA)
+ 105: ]:
+ 106:     result = at(expr)
+ 107:     assert result == 0, (name,result)
+ 108:     print("PASS:",name)
+ 109: 
+ 110: print("STAGE 1 PASS", flush=True)
+ 111: 
+ 112: print("STAGE 2: exact D(t)", flush=True)
+ 113: 
+ 114: pairs = (
+ 115:     list(zip(u,p1))
+ 116:     +list(zip(q,P))
+ 117:     +[(IA,pA),(IS,pS),(IW,pW)]
+ 118: )
+ 119: 
+ 120: parts = []
+ 121: for x,p in pairs:
+ 122:     term = S.cancel(
+ 123:         at(S.diff(B,x))*at(S.diff(H,p))
+ 124:         -at(S.diff(B,p))*at(S.diff(H,x))
+ 125:     )
+ 126:     parts.append(term)
+ 127: 
+ 128: D = S.factor(sum(parts))
+ 129: 
+ 130: baseline = S.Rational(593952197,14776336)
+ 131: assert S.cancel(D.subs(t,0)-baseline) == 0
+ 132: 
+ 133: print("PASS: R27T baseline reproduced")
+ 134: print("D(t) =",D)
+ 135: print("degree =",S.Poly(D,t).degree())
+ 136: print("STAGE 2 PASS", flush=True)
+ 137: 
+ 138: print("STAGE 3: real-root analysis",
+ 139:       flush=True)
+ 140: 
+ 141: roots = S.solveset(
+ 142:     S.Eq(D,0),t,domain=S.S.Reals
+ 143: )
+ 144: 
+ 145: print("real solutions =",roots)
+ 146: 
+ 147: if roots == S.S.EmptySet:
+ 148:     print("NO REAL D=0 POINT IN THIS FAMILY")
+ 149: else:
+ 150:     print("D=0 CANDIDATES: REQUIRE FURTHER AUDIT")
+ 151: 
+ 152: print("STAGE 3 PASS", flush=True)
+ 153: 
+ 154: print()
+ 155: print("R27U COMPLETE")
+ 156: print("ONE-PARAMETER CONSTRAINT FAMILY: VERIFIED")
+ 157: print("D=0 ROOTS: REPORTED")
+ 158: print("GENERAL BRANCH CONSISTENCY: OPEN")
+ 159: print("FULL DIRAC CLOSURE: OPEN")
+ 160: print("PHYSICAL VALIDATION: NOT CLAIMED")
+ 161: print("ELAPSED SECONDS =",
+ 162:       round(perf_counter()-start,3))
+
+Q ASSIGNMENTS:
+Line: 61
+Q = (
+    S.Rational(3,2)*v
+    +56*v*W*P2/(961*IW)
+    -2*IS*W/v**3
+)
+PASS: six Q provenance sources recovered
+
+STAGE 4: internal momentum evolution
+
+CHECKPOINT: R26Y | LINE: 35
+pIA_dot = (
+    -2*IS*W/v**3
+    -v*W*P2*S.diff(C, IA)/(4*C**2)
+    -v*kA*IA
+)
+
+CHECKPOINT: R26Y | LINE: 41
+pIS_dot = (
+    -mu1*W/v**3
+    -v*kS*IS
+)
+
+CHECKPOINT: R26Z | LINE: 39
+pIA_dot = (
+    -2*IS*W/v**3
+    -v*W*P2*S.diff(C, IA)/(4*C**2)
+    -v*kA*IA
+)
+
+CHECKPOINT: R27M | LINE: 28
+pAdot = -S.diff(H, IA)
+
+CHECKPOINT: R27M | LINE: 29
+pSdot = -S.diff(H, IS)
+
+CHECKPOINT: R27N | LINE: 27
+pAdot = -S.diff(H, IA)
+
+CHECKPOINT: R27N | LINE: 28
+pSdot = -S.diff(H, IS)
+Momentum evolution assignments: 7
+PASS: momentum evolution provenance located
+
+STAGE 5: recover intersection restrictions
+
+CHECKPOINT: R27M | LINE: 60
+branch = {IA:-S.Rational(3,2)}
+
+CHECKPOINT: R27M | LINE: 93
+intersection = {
+    IA:-S.Rational(3,2),
+    IS:0
+}
+
+CHECKPOINT: R27N | LINE: 45
+intersection = {
+    IA: -S.Rational(3, 2),
+    IS: 0,
+    pA: 0,
+    pS: 0
+}
+
+CHECKPOINT: R27N | LINE: 96
+branch = {
+    IA: -S.Rational(3,2),
+    pA: 0
+}
+Restriction assignments: 4
+
+STAGE 6: identify explicit pA restrictions
+
+CHECKPOINT: R26Y
+  13: 
+  14: IA, IS, IW = S.symbols("IA IS IW", real=True)
+  15: pIA, pIS = S.symbols("pIA pIS", real=True)
+  16: 
+  17: hA, hS, v, W = S.symbols(
+  30: C = mu2*IW
+  31: 
+  32: IA_dot = v*pIA/hA
+  33: IS_dot = v*pIS/hS
+  34: 
+  35: pIA_dot = (
+  36:     -2*IS*W/v**3
+  37:     -v*W*P2*S.diff(C, IA)/(4*C**2)
+  44: )
+  45: 
+  46: IA_ddot = (vdot*pIA + v*pIA_dot)/hA
+  47: IS_ddot = (vdot*pIS + v*pIS_dot)/hS
+  48: 
+  51: # A = (3+2IA)*IS.
+  52: #
+  53: # At the intersection, both factors vanish.
+  54: #
+  55: # A''' = 6*(IA''*IS' + IA'*IS'')
+  58: # derivative of a product.
+  59: 
+  60: A3_intersection = 6*(
+  61:     IA_ddot*IS_dot
+  62:     + IA_dot*IS_ddot
+  64: 
+  65: expected_general = (
+  66:     12*v*vdot*pIA*pIS/(hA*hS)
+  67:     +6*v**2*(
+  68:         pIA_dot*pIS+pIA*pIS_dot
+  69:     )/(hA*hS)
+  70: )
+  72: check(
+  73:     "third derivative product rule",
+  74:     A3_intersection-expected_general
+  75: )
+  76: 
+  77: print("STAGE 1 PASS", flush=True)
+  78: 
+  79: print("STAGE 2: intersection reduction", flush=True)
+  80: 
+  81: A3_root = S.factor(
+  82:     A3_intersection.subs({
+  83:         IA:root,
+  84:         IS:0
+  87: 
+  88: Q = S.factor(
+  89:     pIA_dot.subs({
+  90:         IA:root,
+  91:         IS:0
+  94: 
+  95: check(
+  96:     "pIS-dot vanishes at intersection",
+  97:     pIS_dot.subs({IA:root,IS:0})
+  98: )
+  99: 
+ 100: expected_root = (
+ 101:     12*v*vdot*pIA*pIS/(hA*hS)
+ 102:     +6*v**2*Q*pIS/(hA*hS)
+ 103: )
+ 104: 
+ 105: check(
+ 106:     "intersection third derivative",
+ 107:     A3_root-expected_root
+ 108: )
+ 109: 
+ 110: print("pIA-dot at intersection =", Q)
+ 111: print("A-third at intersection =", A3_root)
+ 112: 
+ 113: print("STAGE 2 PASS", flush=True)
+ 114: 
+ 115: print("STAGE 3: pIA=0 subset", flush=True)
+ 116: 
+ 117: subset_A = S.factor(A3_root.subs(pIA,0))
+ 118: 
+ 119: expected_A = 6*v**2*Q*pIS/(hA*hS)
+ 120: 
+ 121: check(
+ 122:     "pIA=0 third derivative",
+ 123:     subset_A-expected_A
+ 124: )
+ 125: 
+ 126: print("When pIA=0:")
+ 127: print("A-third =",subset_A)
+ 128: print("If pIS!=0, third-order tangency")
+ 146: print("STAGE 4 PASS", flush=True)
+ 147: 
+ 148: print("STAGE 5: intersection momentum cases",
+ 149:       flush=True)
+ 150: 
+ 151: both_zero = A3_root.subs({
+ 152:     pIA:0,
+ 153:     pIS:0
+ 154: })
+ 159: )
+ 160: 
+ 161: print("CASE 1: pIA!=0, pIS!=0")
+ 162: print("  Second-order tangency fails.")
+ 163: 
+ 164: print("CASE 2: pIA=0, pIS!=0")
+ 165: print("  Third-order tangency requires Q=0.")
+ 166: 
+
+CHECKPOINT: R26Z
+   6: 
+   7: IA, IS, IW = S.symbols("IA IS IW", real=True)
+   8: pIA, pIS = S.symbols("pIA pIS", real=True)
+   9: hA, hS, v, W = S.symbols(
+  10:     "hA hS v W", positive=True
+  27:     print(f"PASS: {name}", flush=True)
+  28: 
+  29: print("STAGE 1: regularity at intersection", flush=True)
+  30: 
+  31: Croot = S.factor(C.subs(IA, root))
+  32: check("C intersection", Croot - 31*IW/8)
+  33: 
+  34: assert Croot != 0
+  37: print("STAGE 2: identity momentum obstruction", flush=True)
+  38: 
+  39: pIA_dot = (
+  40:     -2*IS*W/v**3
+  41:     -v*W*P2*S.diff(C, IA)/(4*C**2)
+  43: )
+  44: 
+  45: Q = S.factor(pIA_dot.subs({
+  46:     IA: root,
+  47:     IS: 0
+  53: )
+  54: 
+  55: check("intersection momentum equation", Q-expected)
+  56: 
+  57: print("Q =", Q, flush=True)
+  68: 
+  69: print(
+  70:     "For pIA=0 and pIS!=0, "
+  71:     "third-order tangency requires Q=0.",
+  72:     flush=True
+ 109: print()
+ 110: print("R26Z COMPLETE")
+ 111: print("INTERSECTION OBSTRUCTION: VERIFIED")
+ 112: print("CONDITIONAL SIGN EXCLUSION: VERIFIED")
+ 113: print("B=0 PRESERVATION: OPEN")
+
+CHECKPOINT: R27M
+   6: 
+   7: IA, IS, IW = S.symbols("IA IS IW", real=True)
+   8: pA, pS, pW = S.symbols("pA pS pW", real=True)
+   9: hA, hS, hW = S.symbols("hA hS hW", positive=True)
+  10: kA, kS, kW = S.symbols("kA kS kW", positive=True)
+  20:     +v*(
+  21:         kA*IA**2/2 + kS*IS**2/2 + kW*IW**2/2
+  22:         +pA**2/(2*hA)
+  23:         +pS**2/(2*hS)
+  24:         +pW**2/(2*hW)
+  26: )
+  27: 
+  28: pAdot = -S.diff(H, IA)
+  29: pSdot = -S.diff(H, IS)
+  30: 
+  51: )
+  52: 
+  53: check("pAdot", pAdot-expected_pAdot)
+  54: check("pSdot", pSdot-expected_pSdot)
+  55: 
+  60: branch = {IA:-S.Rational(3,2)}
+  61: 
+  62: branch_pAdot = S.factor(pAdot.subs(branch))
+  63: 
+  64: expected = (
+  68: )
+  69: 
+  70: check("branch pAdot", branch_pAdot-expected)
+  71: 
+  72: solutions = S.solve(branch_pAdot, IS)
+  85: )
+  86: 
+  87: print("pAdot =", branch_pAdot, flush=True)
+  88: print("Required IS =", IS_required, flush=True)
+  89: print("STAGE 2 PASS", flush=True)
+  90: 
+  91: print("STAGE 3: intersection", flush=True)
+  92: 
+  93: intersection = {
+  94:     IA:-S.Rational(3,2),
+  95:     IS:0
+  96: }
+  97: 
+  98: Q = S.factor(pAdot.subs(intersection))
+  99: 
+ 100: expected_Q = (
+ 103: )
+ 104: 
+ 105: check("intersection Q", Q-expected_Q)
+ 106: 
+ 107: print("Q =", Q, flush=True)
+ 129: print("IDENTITY MOMENTUM EQUATIONS: VERIFIED")
+ 130: print("IA BRANCH NECESSARY CONDITION: DERIVED")
+ 131: print("INTERSECTION Q POSITIVITY: CONDITIONAL")
+ 132: print("HIGHER-ORDER TANGENCY: OPEN")
+ 133: print("B=0 PRESERVATION: OPEN")
+
+CHECKPOINT: R27N
+   6: 
+   7: IA, IS, IW = S.symbols("IA IS IW", real=True)
+   8: pA, pS = S.symbols("pA pS", real=True)
+   9: hA, hS = S.symbols("hA hS", positive=True)
+  10: kA, kS = S.symbols("kA kS", positive=True)
+  20:     +A*W/v**3
+  21:     +v*(kA*IA**2+kS*IS**2)/2
+  22:     +v*(pA**2/hA+pS**2/hS)/2
+  23: )
+  24: 
+  25: IAdot = S.diff(H, pA)
+  26: ISdot = S.diff(H, pS)
+  27: pAdot = -S.diff(H, IA)
+  28: pSdot = -S.diff(H, IS)
+  29: 
+  36: print("STAGE 1: identity-coordinate evolution", flush=True)
+  37: 
+  38: verify("IAdot", IAdot-v*pA/hA)
+  39: verify("ISdot", ISdot-v*pS/hS)
+  40: 
+  41: print("STAGE 1 PASS", flush=True)
+  42: 
+  43: print("STAGE 2: fixed intersection", flush=True)
+  44: 
+  45: intersection = {
+  46:     IA: -S.Rational(3, 2),
+  47:     IS: 0,
+  48:     pA: 0,
+  49:     pS: 0
+  50: }
+  51: 
+  52: verify("IAdot at intersection",
+  53:        IAdot.subs(intersection))
+  54: verify("ISdot at intersection",
+  55:        ISdot.subs(intersection))
+  56: 
+  57: Q = S.factor(pAdot.subs(intersection))
+  58: verify(
+  59:     "Q identity",
+  65: 
+  66: verify(
+  67:     "pSdot at intersection",
+  68:     pSdot.subs(intersection)
+  69: )
+  70: 
+  71: print("Q =", Q, flush=True)
+  72: print("pSdot =", pSdot.subs(intersection),
+  73:       flush=True)
+  74: 
+  75: # At pA=0, the first derivative of v*pA/hA
+  76: # has no vdot contribution.
+  77: IA_ddot = S.factor(v*Q/hA)
+  96: branch = {
+  97:     IA: -S.Rational(3,2),
+  98:     pA: 0
+  99: }
+ 100: 
+ 104: )
+ 105: 
+ 106: branch_Q = S.factor(pAdot.subs(branch))
+ 107: 
+ 108: required_IS = (
+ 123: print()
+ 124: print("R27N COMPLETE")
+ 125: print("FIXED INTERSECTION: SECOND-ORDER OBSTRUCTION")
+ 126: print("CONDITION: IW>0, kA>0, P2>=0")
+ 127: print("IA BRANCH: Q=0 NECESSARY")
+PASS: internal-sector restriction evidence
+
+STAGE 7: identify Q derivation dependencies
+R26Y | Q dependencies: ['IA', 'IS', 'S', 'pIA_dot', 'root']
+R26Z | Q dependencies: ['IA', 'IS', 'S', 'pIA_dot', 'root']
+R27M | Q dependencies: ['S', 'intersection', 'pAdot']
+R27N | Q dependencies: ['S', 'intersection', 'pAdot']
+PASS: Q derivation dependency inventory
+
+STAGE 8: historical source chronology
+
+CHECKPOINT: R13
+441c935 2026-11-18T02:34:23-05:00 audit(cp098): document qualified R13-R20 geometric checks
+
+CHECKPOINT: R14
+441c935 2026-11-18T02:34:23-05:00 audit(cp098): document qualified R13-R20 geometric checks
+
+CHECKPOINT: R15
+441c935 2026-11-18T02:34:23-05:00 audit(cp098): document qualified R13-R20 geometric checks
+
+CHECKPOINT: R15B
+441c935 2026-11-18T02:34:23-05:00 audit(cp098): document qualified R13-R20 geometric checks
+
+CHECKPOINT: R26Y
+29e8fab 2026-11-18T20:52:42-05:00 research(CP098): verify Hamiltonian constraints and identity tangency through R26Y
+
+CHECKPOINT: R26Z
+d8c5bd3 2026-11-19T19:02:22-05:00 audit: preserve CP098 higher-order Dirac obstruction
+
+CHECKPOINT: R27M
+d8c5bd3 2026-11-19T19:02:22-05:00 audit: preserve CP098 higher-order Dirac obstruction
+
+CHECKPOINT: R27N
+d8c5bd3 2026-11-19T19:02:22-05:00 audit: preserve CP098 higher-order Dirac obstruction
+
+CHECKPOINT: R27O
+d8c5bd3 2026-11-19T19:02:22-05:00 audit: preserve CP098 higher-order Dirac obstruction
+
+CHECKPOINT: R27U
+d8c5bd3 2026-11-19T19:02:22-05:00 audit: preserve CP098 higher-order Dirac obstruction
+PASS: source chronology recovered
+
+STAGE 9: locate internal kinetic terms
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T12.py
+48: + v*(B + A*kappa**2)
+49: - v**5*kappa**2*P2/(4*C)
+58: - A*kappa**2
+59: - v**4*kappa**2*P2/(4*C)
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T16.py
+20: B_TT = 4*A*kappa**2/v
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T17.py
+41: B = ps**2/2
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T21B.py
+43: psi_internal = ps**2/2 - I*kappa**2
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T22.py
+33: psi = -A*kappa**2 - w2*mdot(P, P)/(4*C)
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T23.py
+4: Toy internal sector A=I, C=1, B=ps**2/2.
+122: psi_int = ps**2/2 - I*k**2
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T24.py
+9: Toy internal sector: A=I, C=1, B=ps**2/2.
+59: + speed*(ps**2/2 + I*kap**2)
+142: H_internal = v*(ps**2/2 + I*k**2)
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T33.py
+5: quadratic internal kinetic energy.
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T50.py
+7: quadratic internal kinetic model.
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T61.py
+86: # different Hessians.
+132: print("PASS: Hessian dependence demonstrated",
+150: print("A Hessian: required for {DA,B}")
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T67.py
+206: # Verify that Hessian terms are retained in
+210: hessian_term = (
+225: print("PASS: Hessian dependency retained",
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T74.py
+153: # Internal Hessian/gradient structures must survive.
+234: print("INTERNAL HESSIAN STRUCTURE: RETAINED")
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T85B.py
+229: print("PASS: internal Hessian coefficients",
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T85B_R1.py
+253: print("PASS: internal Hessian coefficients",
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T85B_R2.py
+269: print("PASS: internal Hessian coefficients",
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T88C_C.py
+113: # Hessian contraction with two fixed vectors.
+115: def hessian_contraction(which, a, b):
+137: left = hessian_contraction(
+140: right = hessian_contraction(
+159: forward = hessian_contraction(2,X[0],X[1])
+160: reverse = hessian_contraction(2,X[1],X[0])
+164: print("HESSIAN_SYMMETRY_RESIDUAL =",
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T88C_D.py
+113: # Hessian contraction with two fixed vectors.
+115: def hessian_contraction(which, a, b):
+137: left = hessian_contraction(
+140: right = hessian_contraction(
+159: forward = hessian_contraction(2,X[0],X[1])
+160: reverse = hessian_contraction(2,X[1],X[0])
+164: print("HESSIAN_SYMMETRY_RESIDUAL =",
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R13.py
+52: / (v**6 * kappa**2)
+95: print("LEGENDRE DERIVATION: NOT YET PERFORMED")
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R14.py
+41: Hessian = P.jacobian(j)
+47: expected_Hessian = (
+52: assert simplify_matrix(Hessian-expected_Hessian) == sp.zeros(4)
+55: assert Hessian.rank() == 2
+65: legendre = sp.simplify((P.T*j)[0]-L)
+66: expected_legendre = -v**5*k**2*P2/(4*C)
+69: legendre-expected_legendre
+74: print("HESSIAN RANK =", Hessian.rank())
+78: print("LEGENDRE RESIDUAL =",
+79: sp.simplify(legendre-expected_legendre))
+83: print("PASS: Hessian rank two")
+84: print("PASS: two Hessian null directions")
+85: print("PASS: exact torsion Legendre identity")
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R15.py
+60: # Highest-derivative Legendre expression.
+98: legendre_residual = sp.simplify(
+102: assert legendre_residual == 0
+109: print("LEGENDRE RESIDUAL =", legendre_residual)
+115: print("TORSION LEGENDRE IDENTITY: VERIFIED AT TWO JETS")
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R15B.py
+91: # the Legendre-transformed identity energy.
+101: legendre_residual = s.simplify(H-expected_H)
+103: assert legendre_residual == 0
+109: print("LEGENDRE RESIDUAL =", legendre_residual)
+114: print("LIMIT: reduced candidate Legendre calculation")
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R18.py
+38: # The Hessian is obtained by differentiating
+54: # minus the highest-derivative Hessian
+94: print("HESSIAN RANK =", W.rank())
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R18B.py
+38: # The Hessian is obtained by differentiating
+54: # minus the highest-derivative Hessian
+94: print("HESSIAN RANK =", W.rank())
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R21.py
+70: print("HESSIAN RANK =", W.rank())
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R25E.py
+46: # Illustrative, explicitly positive kinetic and
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R25F.py
+14: # Positive kinetic coefficients, with kW initially
+109: # Exact example: positive unit kinetic coefficients.
+138: print("POSITIVE-KINETIC/NONNEGATIVE-kW OBSTRUCTION: VERIFIED")
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R26A.py
+36: print("STAGE 1: identity Legendre map", flush=True)
+55: velocity_hessian = S.hessian(
+59: expected_hessian = S.diag(
+63: assert velocity_hessian == expected_hessian
+65: determinant = S.factor(velocity_hessian.det())
+67: print("VELOCITY HESSIAN DETERMINANT =", determinant)
+140: kinetic_identity = S.factor(
+147: assert kinetic_identity == 0
+161: print("KINETIC IDENTITY RESIDUAL =", kinetic_identity)
+168: print("IDENTITY LEGENDRE MAP: INVERTIBLE")
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R26B.py
+126: print("STAGE 4: highest-derivative Hessian",
+129: H = S.hessian(Lx, list(x))
+131: # Direct projected Hessian, independently
+156: print("HESSIAN RANK =", H.rank())
+157: print("HESSIAN NULLITY =", 4-H.rank())
+159: print("HESSIAN CROSS-CHECK: PASS")
+165: print("HESSIAN RANK: TWO AT BOTH JETS")
+166: print("HESSIAN NULLITY: TWO AT BOTH JETS")
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R26D.py
+28: # T = sum_a pIa**2/(2*ha).
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R26V.py
+23: IA_dot = v*pIA/hA
+24: IS_dot = v*pIS/hS
+27: S.diff(A,IA)*IA_dot
+28: + S.diff(A,IS)*IS_dot
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R26X.py
+28: IA_dot = v*pIA/hA
+29: IS_dot = v*pIS/hS
+31: pIA_dot = (
+37: pIS_dot = (
+45: S.diff(A, IA)*IA_dot
+46: + S.diff(A, IS)*IS_dot
+61: S.diff(A_dot, IA)*IA_dot
+62: + S.diff(A_dot, IS)*IS_dot
+63: + S.diff(A_dot, pIA)*pIA_dot
+64: + S.diff(A_dot, pIS)*pIS_dot
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R26Y.py
+32: IA_dot = v*pIA/hA
+33: IS_dot = v*pIS/hS
+35: pIA_dot = (
+41: pIS_dot = (
+46: IA_ddot = (vdot*pIA + v*pIA_dot)/hA
+47: IS_ddot = (vdot*pIS + v*pIS_dot)/hS
+61: IA_ddot*IS_dot
+62: + IA_dot*IS_ddot
+68: pIA_dot*pIS+pIA*pIS_dot
+89: pIA_dot.subs({
+97: pIS_dot.subs({IA:root,IS:0})
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R26Z.py
+39: pIA_dot = (
+45: Q = S.factor(pIA_dot.subs({
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27B.py
+43: pIA**2/hA + pIS**2/hS + pIW**2/hW
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27C.py
+38: T = (pIA**2/hA+pIS**2/hS+pIW**2/hW)/2
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27D.py
+34: +pIA**2/hA+pIS**2/hS+pIW**2/hW
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27M.py
+22: +pA**2/(2*hA)
+23: +pS**2/(2*hS)
+24: +pW**2/(2*hW)
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27N.py
+22: +v*(pA**2/hA+pS**2/hS)/2
+25: IAdot = S.diff(H, pA)
+26: ISdot = S.diff(H, pS)
+38: verify("IAdot", IAdot-v*pA/hA)
+39: verify("ISdot", ISdot-v*pS/hS)
+52: verify("IAdot at intersection",
+53: IAdot.subs(intersection))
+54: verify("ISdot at intersection",
+55: ISdot.subs(intersection))
+102: "branch IAdot",
+103: IAdot.subs(branch)
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27S.py
+38: T = (pA**2/hA+pS**2/hS+pW**2/hW)/2
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27T.py
+32: T = (pA**2 + pS**2 + pW**2)/2
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27U.py
+31: +pA**2+pS**2+pW**2)/2
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27W2.py
+26: # Preserve theta=0 as identity kinetic energy changes.
+
+Kinetic-term candidate sources: 42
+PASS: internal kinetic source search
+
+STAGE 10: classification stop-gate
+Original action derivation: OPEN
+Internal Legendre rank: OPEN
+pA constraint necessity: OPEN
+Q dynamical necessity: OPEN
+Restricted-sector invariance: OPEN
+
+===== R29CN SUMMARY =====
+FOUNDATIONAL DOCUMENT RECOVERY: PASS
+ACTION SOURCE INVENTORY: PASS
+HISTORICAL Q DEFINITIONS: PASS
+INTERNAL MOMENTUM PROVENANCE: PASS
+INTERSECTION RESTRICTION INVENTORY: PASS
+Q DEPENDENCY INVENTORY: PASS
+SOURCE CHRONOLOGY: PASS
+INTERNAL KINETIC SOURCE SEARCH: PASS
+ORIGINAL ACTION EQUIVALENCE: OPEN
+pA CONSTRAINT NECESSITY: OPEN
+Q CONSTRAINT NECESSITY: OPEN
+UNRESTRICTED DIRAC CLOSURE: OPEN
+PREVIOUS OBSTRUCTION THEOREM: PRESERVED
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 9.279

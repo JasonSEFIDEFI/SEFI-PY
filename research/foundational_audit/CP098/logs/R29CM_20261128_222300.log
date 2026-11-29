@@ -1,0 +1,488 @@
+=== CP098-T90C-R29CM ===
+FOUNDATIONAL CONSTRAINT PROVENANCE
+SOURCE AND DERIVATION INVENTORY
+
+STAGE 1: verify canonical source provenance
+Canonical source = research/foundational_audit/CP098/tests/CP098_T90C_R27U.py
+Baseline = d9afd1650c1285b140edf4073fc99f9933ed698c
+SHA256 = 6c4af4e7a1284623d7da42bc638bf973fa60d06eaf6aff31b540f22e37c22ac5
+PASS: canonical source matches published baseline
+
+STAGE 2: canonical assignment inventory
+
+SYMBOL: A
+Assignment count: 1
+Line: 28
+A = (3+2*IA)*IS
+Dependencies: ['IA', 'IS']
+
+SYMBOL: B
+Assignment count: 1
+Line: 43
+B = (
+    -(p0.T*q)[0]
+    -v*W*dot(p1,P)/(2*C)
+    +d*W*P2/(4*C*v)
+    +5*A*d*W/v**5
+    +d*M/v
+    -2*A*W*(phi2+d*phi1/s)/(C*v**2)
+    +2*W*J/v**2
+)
+Dependencies: ['A', 'C', 'J', 'M', 'P', 'P2', 'W', 'd', 'dot', 'p0', 'p1', 'phi1', 'phi2', 'q', 's', 'v']
+
+SYMBOL: D
+Assignment count: 1
+Line: 128
+D = S.factor(sum(parts))
+Dependencies: ['S', 'parts', 'sum']
+
+SYMBOL: H
+Assignment count: 1
+Line: 37
+H = (
+    (p0.T*u)[0]+(p1.T*q)[0]
+    -v*W*P2/(4*C)
+    +A*W/v**3+v*M
+)
+Dependencies: ['A', 'C', 'M', 'P2', 'W', 'p0', 'p1', 'q', 'u', 'v']
+
+SYMBOL: HT
+Assignment count: 0
+
+SYMBOL: H_T
+Assignment count: 0
+
+SYMBOL: H_c
+Assignment count: 0
+
+SYMBOL: Hc
+Assignment count: 0
+
+SYMBOL: IA
+Assignment count: 1
+Line: 16
+IA, IS, IW = S.symbols("IA IS IW", real=True)
+Dependencies: ['S']
+
+SYMBOL: IS
+Assignment count: 1
+Line: 16
+IA, IS, IW = S.symbols("IA IS IW", real=True)
+Dependencies: ['S']
+
+SYMBOL: IW
+Assignment count: 1
+Line: 16
+IA, IS, IW = S.symbols("IA IS IW", real=True)
+Dependencies: ['S']
+
+SYMBOL: L
+Assignment count: 0
+
+SYMBOL: Lagrangian
+Assignment count: 0
+
+SYMBOL: P
+Assignment count: 1
+Line: 12
+P = S.Matrix(S.symbols("P0:4", real=True))
+Dependencies: ['S']
+
+SYMBOL: Q
+Assignment count: 1
+Line: 61
+Q = (
+    S.Rational(3,2)*v
+    +56*v*W*P2/(961*IW)
+    -2*IS*W/v**3
+)
+Dependencies: ['IS', 'IW', 'P2', 'S', 'W', 'v']
+
+SYMBOL: action
+Assignment count: 0
+
+SYMBOL: chi
+Assignment count: 1
+Line: 53
+chi = (u.T*p1)[0]
+Dependencies: ['p1', 'u']
+
+SYMBOL: p0
+Assignment count: 1
+Line: 13
+p0 = S.Matrix(S.symbols("p00:04", real=True))
+Dependencies: ['S']
+
+SYMBOL: p1
+Assignment count: 1
+Line: 14
+p1 = S.Matrix(S.symbols("p10:14", real=True))
+Dependencies: ['S']
+
+SYMBOL: pA
+Assignment count: 1
+Line: 17
+pA, pS, pW = S.symbols("pA pS pW", real=True)
+Dependencies: ['S']
+
+SYMBOL: pS
+Assignment count: 1
+Line: 17
+pA, pS, pW = S.symbols("pA pS pW", real=True)
+Dependencies: ['S']
+
+SYMBOL: pW
+Assignment count: 1
+Line: 17
+pA, pS, pW = S.symbols("pA pS pW", real=True)
+Dependencies: ['S']
+
+SYMBOL: phi1
+Assignment count: 1
+Line: 34
+phi1 = (u.T*P)[0]
+Dependencies: ['P', 'u']
+
+SYMBOL: phi2
+Assignment count: 1
+Line: 35
+phi2 = (q.T*P)[0]
+Dependencies: ['P', 'q']
+
+SYMBOL: psi
+Assignment count: 1
+Line: 54
+psi = (q.T*p1)[0]+2*A*W/v**3
+Dependencies: ['A', 'W', 'p1', 'q', 'v']
+
+SYMBOL: q
+Assignment count: 1
+Line: 11
+q = S.Matrix(S.symbols("q0:4", real=True))
+Dependencies: ['S']
+
+SYMBOL: theta
+Assignment count: 1
+Line: 55
+theta = (
+    -(p0.T*u)[0]+(p1.T*q)[0]
+    +v*W*P2/(4*C)
+    +3*A*W/v**3-v*M
+)
+Dependencies: ['A', 'C', 'M', 'P2', 'W', 'p0', 'p1', 'q', 'u', 'v']
+
+SYMBOL: u
+Assignment count: 1
+Line: 10
+u = S.Matrix(S.symbols("u0:4", real=True))
+Dependencies: ['S']
+
+PASS: required canonical definitions located
+
+STAGE 3: inspect Q definition context
+
+Q context: 41 through 85
+   41: )
+   42: 
+   43: B = (
+   44:     -(p0.T*q)[0]
+   45:     -v*W*dot(p1,P)/(2*C)
+   46:     +d*W*P2/(4*C*v)
+   47:     +5*A*d*W/v**5
+   48:     +d*M/v
+   49:     -2*A*W*(phi2+d*phi1/s)/(C*v**2)
+   50:     +2*W*J/v**2
+   51: )
+   52: 
+   53: chi = (u.T*p1)[0]
+   54: psi = (q.T*p1)[0]+2*A*W/v**3
+   55: theta = (
+   56:     -(p0.T*u)[0]+(p1.T*q)[0]
+   57:     +v*W*P2/(4*C)
+   58:     +3*A*W/v**3-v*M
+   59: )
+   60: 
+   61: Q = (
+   62:     S.Rational(3,2)*v
+   63:     +56*v*W*P2/(961*IW)
+   64:     -2*IS*W/v**3
+   65: )
+   66: 
+   67: u0 = S.Matrix([2,0,0,0])
+   68: q0 = S.Matrix([0,1,0,0])
+   69: P0 = S.Matrix([0,0,1,0])
+   70: p10 = S.Matrix([0,0,0,t])
+   71: 
+   72: IS0 = S.Rational(11980,961)
+   73: C0 = S.Rational(31,8)
+   74: M0 = 1+(S.Rational(9,4)+IS0**2+1)/2
+   75: 
+   76: p00 = S.Matrix([
+   77:     S.Rational(1,4)/C0-M0,
+   78:     0,0,0
+   79: ])
+   80: 
+   81: point = {}
+   82: for vec, vals in (
+   83:     (u,u0),(q,q0),(P,P0),
+   84:     (p0,p00),(p1,p10)
+   85: ):
+
+STAGE 4: inspect canonical helper functions
+FUNCTION: dot | line: 19
+FUNCTION: at | line: 93
+
+STAGE 5: dependency closure
+H => ['A', 'C', 'H', 'IA', 'IS', 'IW', 'M', 'P', 'P2', 'W', 'd', 'p0', 'p1', 'pA', 'pS', 'pW', 'q', 's', 'u', 'v']
+phi1 => ['P', 'phi1', 'u']
+phi2 => ['P', 'phi2', 'q']
+chi => ['chi', 'p1', 'u']
+psi => ['A', 'IA', 'IS', 'W', 'd', 'p1', 'psi', 'q', 's', 'u', 'v']
+theta => ['A', 'C', 'IA', 'IS', 'IW', 'M', 'P', 'P2', 'W', 'd', 'p0', 'p1', 'pA', 'pS', 'pW', 'q', 's', 'theta', 'u', 'v']
+A => ['A', 'IA', 'IS']
+B => ['A', 'B', 'C', 'IA', 'IS', 'IW', 'J', 'M', 'P', 'P2', 'W', 'd', 'p0', 'p1', 'pA', 'pS', 'pW', 'phi1', 'phi2', 'q', 's', 'u', 'v']
+D => ['D', 'parts']
+Q => ['IS', 'IW', 'P', 'P2', 'Q', 'W', 'd', 'q', 's', 'u', 'v']
+PASS: static dependency inventory
+
+STAGE 6: committed research inventory
+Committed research source count = 442
+Candidate foundational sources = 305
+
+STAGE 7: locate original Q definitions
+
+SOURCE: research/2026-10-19/vortex-extended/vacuum_spherical.py
+72: Q=model.Q,lambda_sigma=model.lam,L=model.L,h=h,reason=reason,iterations=iteration,
+
+SOURCE: research/emergent_consciousness/math/diagnose_active_vertices.py
+51: Q = (P.value + P.value.T)/2
+
+SOURCE: research/emergent_consciousness/math/diagnose_boundary_metric.py
+52: Q = (P.value+P.value.T)/2
+
+SOURCE: research/emergent_consciousness/math/verify_boundary_metric_exact.py
+71: Q = sp.Matrix([
+
+SOURCE: research/emergent_consciousness/math/verify_certificate_vs_stability.py
+49: Q = np.linalg.solve(A, rhs)
+50: Q = Q.reshape((2, 2), order="F")
+51: Q = (Q + Q.T) / 2
+
+SOURCE: research/emergent_consciousness/math/verify_checkpoint_046_interior_margin.py
+15: Q = (B-C).T*P*(B-C)
+
+SOURCE: research/emergent_consciousness/math/verify_checkpoint_050_variable_metric.py
+84: Q=sp.Matrix([[p,q],[q,r]])
+
+SOURCE: research/emergent_consciousness/math/verify_optimal_quadratic_boundary.py
+43: Q = np.asarray(P.value)
+44: Q = (Q+Q.T)/2
+
+SOURCE: research/emergent_consciousness/math/verify_rational_certificate.py
+50: Q = (P.value + P.value.T) / 2
+
+SOURCE: research/emergent_consciousness/math/verify_singular_threshold.py
+11: Q = sp.Matrix([
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T34.py
+23: Q = r*x + s*y
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T59.py
+27: Q = r*x+s*y
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T65.py
+90: Q = sp.Matrix(sp.symbols("Q0:4",real=True))
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T89B.py
+10: Q = sp.Rational
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T89G.py
+30: Q = sp.Rational
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T89H.py
+129: Q = sp.Rational
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90B.py
+12: Q = sp.Rational
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R13.py
+26: Q = sp.symbols("q0:4")
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R15.py
+16: Q = sp.symbols("q0:4", real=True)
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R15B.py
+30: Q = s.symbols("q0:4")
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R22B.py
+211: Q = s.Matrix(q0)
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R25C.py
+32: Q = dot(q, q)
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R25E.py
+22: Q = dot(q, q)
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R26P.py
+34: Q = dot(q, q)
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R26Y.py
+88: Q = S.factor(
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R26Z.py
+45: Q = S.factor(pIA_dot.subs({
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27M.py
+98: Q = S.factor(pAdot.subs(intersection))
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27N.py
+57: Q = S.factor(pAdot.subs(intersection))
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27O.py
+16: Q = (
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27Q.py
+60: Q = (
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27R.py
+17: Q = (
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27S.py
+71: Q = (
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27T.py
+117: Q = (
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27U.py
+61: Q = (
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R28R.py
+20: Q = base["Q"]
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R28Z.py
+30: Q = S.Rational(3,2)*v + 56*v*W*PP/(961*IW) - 2*IS*W/v**3
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R29BQ.py
+126: Q = S.Poly(R, t)
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R29CB.py
+45: Q = ns["Q"]
+
+SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R29G.py
+39: Q = (
+
+SOURCE: research/gwfm/verify_checkpoint_090_observable_classification.py
+162: Q = psi*psi.conjugate().T
+
+Q definition sources = 40
+PASS: committed Q source inventory
+
+STAGE 8: action and constraint derivation search
+
+CATEGORY: ACTION
+Total matches: 26
+research/2026-10-18/sefi-dynamics/MODEL-ORIGIN.tex:21: Three kinds of statement are kept distinct: \textbf{source equations} transcribed from the author's files; \textbf{conditional deductions} following after stated assumptions; and \textbf{candidate additions} that require the author's assessment and independent evidence. Nothing in the candidate action below is represented as an already established 
+research/2026-10-18/sefi-dynamics/MODEL-ORIGIN.tex:48: A local conserved charge requires a specified current $j^\mu$ with $\partial_\mu j^\mu=0$ (or its curved-space version), an integration hypersurface, and boundary conditions excluding unaccounted flux. A symmetry and action can establish such a current through Noether's theorem; topological constructions require their own field domain and boundary 
+research/2026-10-18/sefi-dynamics/MODEL-ORIGIN.tex:109: \label{action}
+research/2026-10-18/sefi-dynamics/MODEL-ORIGIN.tex:122: Both equations follow from the same candidate action, so the field and matter exchange momentum consistently. A static point source has
+research/2026-10-18/sefi-dynamics/MODEL-ORIGIN.tex:142: For $W_0>0$ the source is negative near the center and positive outside $r=\ell\sqrt{3+\mu^2\ell^2}$. The sign convention reverses with $W_0$. The Gaussian extends to infinity; it is an analytic example, not a compact vehicle shell. If matter only supplies positive $g_i$ in Eq.~\eqref{action}, this profile cannot be realized with those sources alon
+research/2026-10-18/sefi-source-coupling/sefi-source-coupling.tex:21: Three kinds of statement are kept distinct: \textbf{source equations} transcribed from the author's files; \textbf{conditional deductions} following after stated assumptions; and \textbf{candidate additions} that require the author's assessment and independent evidence. Nothing in the candidate action below is represented as an already established 
+research/2026-10-18/sefi-source-coupling/sefi-source-coupling.tex:48: A local conserved charge requires a specified current $j^\mu$ with $\partial_\mu j^\mu=0$ (or its curved-space version), an integration hypersurface, and boundary conditions excluding unaccounted flux. A symmetry and action can establish such a current through Noether's theorem; topological constructions require their own field domain and boundary 
+research/2026-10-18/sefi-source-coupling/sefi-source-coupling.tex:109: \label{action}
+research/2026-10-18/sefi-source-coupling/sefi-source-coupling.tex:122: Both equations follow from the same candidate action, so the field and matter exchange momentum consistently. A static point source has
+research/2026-10-18/sefi-source-coupling/sefi-source-coupling.tex:142: For $W_0>0$ the source is negative near the center and positive outside $r=\ell\sqrt{3+\mu^2\ell^2}$. The sign convention reverses with $W_0$. The Gaussian extends to infinity; it is an analytic example, not a compact vehicle shell. If matter only supplies positive $g_i$ in Eq.~\eqref{action}, this profile cannot be realized with those sources alon
+research/2026-10-19/vortex-comparison/COMPARISON.md:19: It is of the global Witten quartic two-field form. Coefficients have been chosen to match the console's effective rest functional; this is not a reproduction of the published paper's numerical parameter runs. With its full complex kinetic convention the paper's potential is 2 U0: lambda_phi=2, lambda_sigma=2 lambda, eta_phi=1, eta_sigma^2=3/lambda,
+research/2026-10-19/vortex-extended/SPHERICAL_DERIVATION.md:5: ## Action, equations and conserved charge
+research/2026-10-19/vortex-extended/SPHERICAL_DERIVATION.md:7: Write rho=|Phi|^2, eta=|Sigma|^2, with two complex scalar fields on flat spacetime of signature (+---). The canonical real-component action reconstructed from the implemented potential family is
+research/2026-10-19/vortex-extended/SPHERICAL_DERIVATION.md:30: Its T00 integrates to positive kinetic and spatial-gradient terms plus V. This action explains the particular numerical equations used here. It is not a derivation of these fields or coefficients from the author's broader identity axioms.
+research/2026-10-19/vortex-survival/AUTHORSHIP_SCOPE.md:10: 2. DEFI Formal Construction, coupling/action sections: an independent I_A coordinate appears in mu_1(I_A) and mu_2(I_A). Its equation is beta I_A'' = -beta I_A - mu_1'(I_A) kappa^2 I_S - mu_2'(I_A) tau_g^2 I_W. Primes on coupling functions mean differentiation with respect to I_A; time derivatives follow the source's worldline parameter.
+research/2026-10-19/vortex-survival/AUTHORSHIP_SCOPE.md:13: The DEFI equation supplies a candidate worldline internal dynamics. It does not by itself define a spatial field I_A(t,x), an observation map from Phi/Sigma to identity coordinates, a unique vortex-core worldline, coupling functions with calibrated coefficients, or the reciprocal variation of a vortex-field action. Spatial ring curvature is not aut
+research/FOUNDATIONAL_DEPENDENCY_AUDIT_2026-11-16.md:21: - The October 18 scalar-field source/coupling action is **explicitly a candidate addition**, not a theorem of the author's full SEFI theory. The associated numerical recoil study verifies momentum accounting within that assumed model, not a measured novel force.
+research/FOUNDATIONAL_DEPENDENCY_AUDIT_2026-11-16.md:22: - The September 30 two-complex-field action's principal symbol is the Minkowski wave operator times an identity matrix; the microscopic null cone is **assumed** through the action. Different low-energy excitation sectors have different phase dispersion, and a universal emergent metric does not follow in that model. The analysis explicitly records t
+research/foundational_audit/CHECKPOINT_098_STABILITY.md:34: are independent variables in the assumed action.
+research/foundational_audit/CP098/CHECKPOINT_R20_2026-11-18.md:7: Candidate regular-sector higher-derivative worldline action.
+research/foundational_audit/CP098/CHECKPOINT_R20_2026-11-18.md:23: These results concern the specified candidate action.
+research/foundational_audit/CP098/CHECKPOINT_R20_2026-11-18.md:30: 3. Full action-to-Hamiltonian equivalence.
+research/foundational_audit/CP098/CHECKPOINT_R20_2026-11-18.md:31: 4. Dirac consistency and gauge classification from the action.
+research/foundational_audit/CP098/CHECKPOINT_R29BT_2026-11-28.md:147: - Establish correspondence to the intended physical action.
+research/foundational_audit/CP098/CHECKPOINT_R29BY_2026-11-28.md:231: - Action-Hamiltonian correspondence.
+Additional matches omitted: 1
+
+CATEGORY: LEGENDRE
+Total matches: 9
+research/2026-10-18/sefi-dynamics/MODEL-ORIGIN.tex:61: \subsection{The Hessian term carries no linear curvature here}
+research/2026-10-18/sefi-dynamics/MODEL-ORIGIN.tex:78: Consequently the conformal part, rather than the constant-coefficient Hessian alone, is the leading curvature-bearing part of this restricted ansatz. This is a mathematical result about the stated metric, not evidence that hardware can generate $W$.
+research/2026-10-18/sefi-source-coupling/sefi-source-coupling.tex:61: \subsection{The Hessian term carries no linear curvature here}
+research/2026-10-18/sefi-source-coupling/sefi-source-coupling.tex:78: Consequently the conformal part, rather than the constant-coefficient Hessian alone, is the leading curvature-bearing part of this restricted ansatz. This is a mathematical result about the stated metric, not evidence that hardware can generate $W$.
+research/FOUNDATIONAL_DEPENDENCY_AUDIT_2026-11-16.md:20: - In the weak-field Minkowski-background metric ansatz `g_tilde=(1+alpha W)g+beta Hessian(W)`, the constant-coefficient Hessian perturbation is pure gauge at first order, with zero linearized Riemann curvature. The conformal term contributes linear curvature. This is a restricted calculation, not an emergent metric derivation.
+research/foundational_audit/CHECKPOINT_098_STABILITY.md:44: - Highest-third-derivative torsion Hessian has rank 2
+research/foundational_audit/CHECKPOINT_098_STABILITY.md:47: - Regular-branch transverse Legendre inversion checked.
+research/foundational_audit/CP098/CHECKPOINT_R20_2026-11-18.md:16: - R14: rank-two highest-derivative Hessian in an adapted frame.
+research/foundational_audit/CP098/CHECKPOINT_R20_2026-11-18.md:17: - R15B: reduced Legendre and curvature-gradient checks.
+
+CATEGORY: PRIMARY
+Total matches: 6
+research/foundational_audit/CHECKPOINT_098_STABILITY.md:49: - Two primary constraints identified.
+research/foundational_audit/CHECKPOINT_098_STABILITY.md:72: ## Primary constraints
+research/foundational_audit/CP098/CHECKPOINT_R29BT_2026-11-28.md:30: preservation of D on the primary constraint surface
+research/foundational_audit/CP098/CHECKPOINT_R29BY_2026-11-28.md:183: on the primary constraint surface:
+research/foundational_audit/CP098/CHECKPOINT_R29CL_2026-11-28.md:392: Distinguish primary constraints, secondary
+research/foundational_audit/CP098/TEST_INDEX.md:342: - Primary constraints satisfied
+
+CATEGORY: SECONDARY
+Total matches: 2
+research/foundational_audit/CHECKPOINT_098_STABILITY.md:50: - Two independent secondary constraints identified.
+research/foundational_audit/CHECKPOINT_098_STABILITY.md:77: ## Secondary constraints
+
+CATEGORY: TOTAL_HAMILTONIAN
+Total matches: 8
+research/2026-10-19/vortex-survival/README.md:57: Constitutive forces cancel in this rate. These finite-box terms reduce to boundary contributions under the relevant discrete summation identities. They are not a new source of energy or a new charge violation in the continuum theory. Directional differentiation checks this rate and verifies H_T=0 at a perturbed state with nonzero velocities. RK4 qu
+research/foundational_audit/CP098/CHECKPOINT_R29BT_2026-11-28.md:26: For the candidate total Hamiltonian
+research/foundational_audit/CP098/CHECKPOINT_R29BT_2026-11-28.md:28: H_T = H + lambda1*phi1 + lambda2*phi2
+research/foundational_audit/CP098/CHECKPOINT_R29BY_2026-11-28.md:179: For the candidate total Hamiltonian:
+research/foundational_audit/CP098/CHECKPOINT_R29BY_2026-11-28.md:181: H_T = H + lambda1*phi1 + lambda2*phi2
+research/foundational_audit/CP098/CHECKPOINT_R29CI_2026-11-28.md:21: H_T = H + lambda1 phi1 + lambda2 phi2.
+research/foundational_audit/CP098/CHECKPOINT_R29CL_2026-11-28.md:43: The candidate total Hamiltonian is
+research/foundational_audit/CP098/CHECKPOINT_R29CL_2026-11-28.md:45: H_T = H + lambda1 phi1 + lambda2 phi2.
+
+CATEGORY: Q_PROVENANCE
+Total matches: 9
+research/foundational_audit/CP098/CHECKPOINT_R29BT_2026-11-28.md:86: that Q preservation is a necessary dynamical condition.
+research/foundational_audit/CP098/CHECKPOINT_R29BT_2026-11-28.md:144: - Establish necessity of Q preservation.
+research/foundational_audit/CP098/CHECKPOINT_R29BY_2026-11-28.md:229: - Necessity of Q preservation.
+research/foundational_audit/CP098/CHECKPOINT_R29CI_2026-11-28.md:45: D and Q preservation at that witness.
+research/foundational_audit/CP098/CHECKPOINT_R29CI_2026-11-28.md:229: - Necessity and provenance of Q preservation.
+research/foundational_audit/CP098/CHECKPOINT_R29CL_2026-11-28.md:1: # CP098 — Global Restricted-Family D-Q Preservation Obstruction
+research/foundational_audit/CP098/CHECKPOINT_R29CL_2026-11-28.md:35: The necessity of Q preservation and unrestricted
+research/foundational_audit/CP098/CHECKPOINT_R29CL_2026-11-28.md:91: Since T is strictly positive, Q preservation
+research/foundational_audit/CP098/CHECKPOINT_R29CL_2026-11-28.md:309: Q preservation uniquely fixes lambda2=lambda_Q.
+PASS: foundational source search
+
+STAGE 9: canonical source history
+d8c5bd3 2026-11-19 audit: preserve CP098 higher-order Dirac obstruction
+
+STAGE 10: classification stop-gate
+phi1 | provenance classification: OPEN
+phi2 | provenance classification: OPEN
+chi | provenance classification: OPEN
+psi | provenance classification: OPEN
+theta | provenance classification: OPEN
+A | provenance classification: OPEN
+B | provenance classification: OPEN
+D | provenance classification: OPEN
+Q | provenance classification: OPEN
+
+===== R29CM SUMMARY =====
+CANONICAL SOURCE INTEGRITY: PASS
+CANONICAL ASSIGNMENT INVENTORY: PASS
+STATIC DEPENDENCY INVENTORY: PASS
+COMMITTED Q SOURCE INVENTORY: PASS
+FOUNDATIONAL SOURCE SEARCH: PASS
+CANONICAL SOURCE HISTORY: RECORDED
+CONSTRAINT CLASSIFICATION: OPEN
+ORIGINAL ACTION RECONSTRUCTION: OPEN
+Q CONSTRAINT NECESSITY: OPEN
+UNRESTRICTED DIRAC CLOSURE: OPEN
+PREVIOUS OBSTRUCTION THEOREM: PRESERVED
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 8.498
