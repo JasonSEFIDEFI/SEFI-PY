@@ -1,0 +1,57 @@
+===== CP098 R29DD =====
+DEGENERATE CONSTRAINT PRESERVATION
+SymPy: 1.14.0
+Exact backend: flint
+SOURCE SHA256: 6c4af4e7a1284623d7da42bc638bf973fa60d06eaf6aff31b540f22e37c22ac5
+AVAILABLE CORES: [0, 1]
+STAGE P1: first-primary degeneracy algebra
+STAGE P2: second-primary degeneracy algebra
+PASS: g with phi2 (0.260s)
+PASS: g with phi1 (0.219s)
+PASS: psi with phi1 (0.398s)
+PASS: psi with phi2 (0.517s)
+PASS: B with phi1 (133.405s)
+FIRST WORKER: PASS
+PASS: B with phi2 (958.529s)
+SECOND WORKER: PASS
+
+STAGE D1: exact preservation identities
+PASS: weak first preservation equation (0.000s)
+PASS: degenerate g derivative (0.000s)
+PASS: degenerate B derivative (0.000s)
+PASS: second preservation at degeneracy (0.000s)
+SECOND PRESERVATION: D + 2*V*lambda2
+
+STAGE D2: persistent degenerate sector
+PASS: persistent degeneracy requires D=0 (0.000s)
+PASS: persistent B preservation (0.000s)
+NECESSARY PERSISTENT CONDITIONS: g=B=V=D=0
+
+STAGE D3: transverse crossing condition
+PASS: transverse crossing multiplier (0.000s)
+PASS: transverse derivative of g (0.000s)
+PASS: transverse derivative of B (0.000s)
+CROSSING MULTIPLIER: -D/(2*V)
+
+STAGE D4: regular multiplier limit
+PASS: regular multiplier crossing limit (0.000s)
+CROSSING LIMIT: -D0/(2*V0)
+
+STAGE D5: obstruction classification
+PASS: zero-V obstruction independent of multiplier (0.000s)
+V=0 AND D!=0: SECOND PRESERVATION IMPOSSIBLE
+V!=0: NECESSARY MULTIPLIER DETERMINED
+V=D=0: HIGHER PRESERVATION REQUIRED
+
+===== R29DD SUMMARY =====
+CANONICAL DEGENERACY ALGEBRA: PASS
+STRONG SECOND PRESERVATION: PASS
+PERSISTENT DEGENERACY CONDITIONS: PASS
+TRANSVERSE CROSSING CONDITION: PASS
+CONDITIONAL MULTIPLIER LIMIT: PASS
+SECOND-ORDER OBSTRUCTION: PASS
+ACTUAL CROSSING EXISTENCE: OPEN
+HIGHER DEGENERATE PRESERVATION: OPEN
+HISTORICAL ACTION EQUIVALENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 974.127

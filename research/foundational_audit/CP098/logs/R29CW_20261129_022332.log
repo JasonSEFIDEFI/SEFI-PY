@@ -1,0 +1,77 @@
+===== CP098 R29CW =====
+JOINT GEOMETRIC-INTERNAL LEGENDRE MAP
+SymPy: 1.14.0
+
+STAGE 1: geometric domain
+PASS: Gram determinant
+PASS: Gram inverse
+Gram determinant: -W*v**2
+
+STAGE 2: abstract projector identities
+PASS: projector idempotence coefficient
+PASS: tangent annihilation coefficient
+PASS: metric self-adjointness coefficient
+PASS: projector trace
+TRANSVERSE PROJECTOR RANK: 2
+TRANSVERSE PROJECTOR NULLITY: 2
+
+STAGE 3: adapted-frame Legendre map
+PASS: joint Hessian
+PASS: first tangent momentum
+PASS: second tangent momentum
+PASS: internal momentum map
+PASS: nonzero rank-five minor
+JOINT HESSIAN RANK: 5
+JOINT HESSIAN NULLITY: 2
+RANK-FIVE MINOR: 4*C**2*h0*h1*h2/(W**2*v**5)
+
+STAGE 4: exact inverse Legendre map
+PASS: transverse inverse momentum map
+PASS: internal inverse momentum map
+PASS: reduced Legendre Hamiltonian
+PASS: first arbitrary tangent velocity independence
+PASS: second arbitrary tangent velocity independence
+REDUCED HAMILTONIAN:
+A*W/v**3 + v*(V + m) + v*(pI2**2/h2 + pI1**2/h1 + pI0**2/h0)/2 - W*v*(P2**2 + P3**2)/(4*C)
+
+STAGE 5: non-adapted rational witness
+PASS: witness Gram determinant
+PASS: witness idempotence
+PASS: witness tangent kernel
+PASS: witness metric self-adjointness
+PASS: covariant transverse momentum
+PASS: first primary constraint
+PASS: second primary constraint
+PASS: geometric Hessian tangent kernel
+PASS: non-adapted joint kernel
+PASS: witness torsion Legendre energy
+WITNESS s: 7
+WITNESS W: 29/7
+WITNESS PROJECTOR RANK: 2
+WITNESS JOINT HESSIAN RANK: 5
+
+STAGE 6: primary constraint completeness
+PASS: momentum image containment
+GEOMETRIC MOMENTUM IMAGE DIMENSION: 2
+GEOMETRIC PRIMARY CONSTRAINT COUNT: 2
+INTERNAL PRIMARY CONSTRAINT COUNT: 0
+
+===== R29CW SUMMARY =====
+GEOMETRIC GRAM IDENTITY: PASS
+ABSTRACT PROJECTOR IDENTITIES: PASS
+TRANSVERSE PROJECTOR RANK: TWO
+JOINT HESSIAN RANK: FIVE
+JOINT HESSIAN NULLITY: TWO
+INTERNAL MOMENTUM MAP: PASS
+TRANSVERSE INVERSE LEGENDRE MAP: PASS
+INTERNAL INVERSE LEGENDRE MAP: PASS
+REDUCED LEGENDRE HAMILTONIAN: PASS
+ARBITRARY TANGENT VELOCITY INDEPENDENCE: PASS
+NON-ADAPTED GEOMETRIC WITNESS: PASS
+PRIMARY CONSTRAINT COMPLETENESS: PASS
+INTERNAL PRIMARY DEGENERACY: ABSENT
+RECONSTRUCTED CANDIDATE ACTION: EXPLICIT
+HISTORICAL ORIGINAL ACTION EQUIVALENCE: OPEN
+CANONICAL SOURCE MATCH: NEXT CHECKPOINT
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 4.157

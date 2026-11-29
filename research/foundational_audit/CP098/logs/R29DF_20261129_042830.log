@@ -1,0 +1,74 @@
+===== CP098 R29DF =====
+ANALYTIC TRANSVERSE CROSSING CERTIFICATE
+SymPy: 1.14.0
+Exact backend: flint
+SOURCE SHA256: 6c4af4e7a1284623d7da42bc638bf973fa60d06eaf6aff31b540f22e37c22ac5
+R29DE SHA256: 1479731d92f2d0666ebbdbd908a632452c4eef156d33cefded08b7304e80bd67
+
+STAGE W: canonical witness reconstruction
+PASS: phi1 witness (0.000s)
+PASS: phi2 witness (0.000s)
+PASS: chi witness (0.000s)
+PASS: psi witness (0.000s)
+PASS: theta witness (0.000s)
+PASS: H witness (0.000s)
+PASS: B witness (0.000s)
+PASS: A witness (0.000s)
+PASS: g witness (0.000s)
+PASS: v witness (0.000s)
+PASS: W witness (0.000s)
+PASS: C witness (0.000s)
+PASS: canonical V (0.000s)
+PASS: canonical D (0.000s)
+PASS: crossing multiplier (0.000s)
+PASS: canonical transverse derivative (0.000s)
+V0: 1
+D0: 73/16
+LAMBDA0: -73/32
+CANONICAL ANALYTIC DOMAIN: v>0, W>0, C!=0
+
+STAGE S: regular-singular system
+PASS: nonzero independent-variable derivative (0.000s)
+PASS: singular equation compatibility (0.000s)
+PASS: multiplier linearization (0.000s)
+MULTIPLIER LINEARIZATION: -2
+PASS: full linearization characteristic polynomial (0.016s)
+LINEARIZATION EIGENVALUES: {0: 30, -2: 1}
+PASS: all-order recurrence determinant (0.010s)
+NONRESONANCE CERTIFICATE: k**30*(k + 2)
+POSITIVE-INTEGER RESONANCES: NONE
+
+STAGE X: independent-variable consistency
+PASS: independent-variable difference equation (0.033s)
+DIFFERENCE ODE: E'=2*lambda2*E/U
+
+STAGE C: strong constraint propagation
+PASS: strong residual propagation identity (0.021s)
+PASS: psi propagation through residual (0.013s)
+PASS: homogeneous constraint evolution (0.001s)
+PASS: zero initial constraint solution (0.001s)
+CONSTRAINT PROPAGATION MATRIX: Matrix([[-lambda2, 1, -1, 0, 0, 0], [0, 0, 0, -1, 0, 0], [0, 0, 0, 2, -1, 0], [0, 0, 0, lambda2, 0, 1], [0, 0, 0, lambda2, 0, 0], [0, 0, 0, 0, 0, lambda2]])
+HOMOGENEOUS CONSTRAINT SYSTEM: PASS
+
+STAGE T: crossing orientation
+PASS: positive crossing orientation (0.000s)
+d(g)/d(tau) AT CROSSING: 1
+
+===== R29DF SUMMARY =====
+EXACT WITNESS REGRESSION: PASS
+ANALYTIC DOMAIN CONDITIONS: PASS
+REGULAR-SINGULAR SYSTEM: PASS
+CROSSING COMPATIBILITY: PASS
+LINEARIZATION SPECTRUM: PASS
+ALL-ORDER NONRESONANCE: PASS
+INDEPENDENT-VARIABLE CONSISTENCY: PASS
+STRONG CONSTRAINT PROPAGATION: PASS
+TRANSVERSE ORIENTATION: PASS
+BRIOT-BOUQUET ALGEBRAIC CONDITIONS: PASS
+ANALYTIC EXISTENCE THEOREM: EXTERNAL
+GAUGE CHOICE: LAMBDA1=0
+GLOBAL EXISTENCE: OPEN
+PERSISTENT DEGENERATE DYNAMICS: OPEN
+HISTORICAL ACTION EQUIVALENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 65.129

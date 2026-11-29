@@ -1,0 +1,60 @@
+===== CP098 R29DB =====
+HAMILTONIAN REPARAMETRIZATION GENERATOR
+SymPy: 1.14.0
+Exact backend: flint
+SOURCE SHA256: 6c4af4e7a1284623d7da42bc638bf973fa60d06eaf6aff31b540f22e37c22ac5
+AVAILABLE CORES: [0, 1]
+GEOMETRY WORKER: CPU 0
+INTERNAL WORKER: CPU 1
+STAGE I1: internal scalar transformations
+PASS: internal Hamiltonian velocity (0.000s)
+PASS: internal derivative generator (0.000s)
+PASS: internal primary generator (0.000s)
+PASS: internal scalar reparametrization (0.000s)
+STAGE I2: internal momentum transformations
+STAGE G1: canonical velocities
+PASS: internal Hamiltonian force (0.000s)
+PASS: internal momentum derivative generator (0.000s)
+PASS: internal momentum primary generator (0.000s)
+PASS: X Hamiltonian velocity (0.000s)
+PASS: u Hamiltonian velocity (0.000s)
+PASS: internal momentum reparametrization (0.434s)
+STAGE I3: first-class candidate algebra
+PASS: F with phi1 (0.000s)
+PASS: F with phi2 (0.000s)
+PASS: F with chi (0.000s)
+PASS: q Hamiltonian velocity (0.000s)
+STAGE G2: derivative generator
+PASS: X derivative generator (0.000s)
+PASS: u derivative generator (0.000s)
+PASS: q derivative generator (0.000s)
+PASS: X primary generator (0.000s)
+PASS: u primary generator (0.000s)
+PASS: q primary generator (0.000s)
+STAGE G3: full transformations
+PASS: spacetime reparametrization (0.000s)
+PASS: F with psi (1.862s)
+PASS: velocity reparametrization (0.000s)
+PASS: acceleration reparametrization (0.000s)
+GEOMETRY WORKER: PASS
+PASS: F with H (18.607s)
+INTERNAL WORKER: PASS
+STAGE M1: phase-dependent multiplier correction
+PASS: product-rule correction (0.011s)
+PASS: weak multiplier correction (0.000s)
+PHASE-DEPENDENT MULTIPLIER: WEAK CORRECTION CERTIFIED
+
+===== R29DB SUMMARY =====
+GEOMETRIC TRANSFORMATIONS: PASS
+INTERNAL TRANSFORMATIONS: PASS
+INTERNAL MOMENTUM TRANSFORMATIONS: PASS
+FIRST-CLASS CANDIDATE ALGEBRA: PASS
+WEAK MULTIPLIER CORRECTION: PASS
+DUAL-CORE EXECUTION: PASS
+KINEMATIC GENERATOR CORRESPONDENCE: PASS
+FULL HAMILTONIAN ACTION SYMMETRY: OPEN
+MULTIPLIER TRANSFORMATION LAW: OPEN
+DEGENERATE-SECTOR EXTENSION: OPEN
+HISTORICAL ORIGINAL ACTION EQUIVALENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 38.346

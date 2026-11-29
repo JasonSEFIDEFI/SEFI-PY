@@ -1,0 +1,94 @@
+===== CP098 R29CZ =====
+INFINITESIMAL REPARAMETRIZATION IDENTITIES
+SymPy: 1.14.0
+
+STAGE 1: infinitesimal jet transformations
+PASS: first jet variation
+PASS: second jet variation
+PASS: third jet variation
+
+STAGE 2: unrestricted scalar invariants
+TRANSVERSE JERK NORM:
+(N*Q*s + N*d**2 + Q*R**2 - 2*R*T*d - T**2*s)/(Q*s + d**2)
+
+STAGE 3: infinitesimal invariant generators
+PASS: speed infinitesimal weight
+PASS: W infinitesimal weight
+PASS: W second-derivative invariance
+PASS: W third-derivative invariance
+PASS: projected jerk norm weight
+PASS: projected jerk second-derivative invariance
+PASS: projected jerk third-derivative invariance
+
+STAGE 4: termwise Zermelo identities
+PASS: mass and potential weighted Euler identity
+PASS: mass and potential second-derivative identity
+PASS: mass and potential third-derivative identity
+PASS: curvature weighted Euler identity
+PASS: curvature second-derivative identity
+PASS: curvature third-derivative identity
+PASS: torsion weighted Euler identity
+PASS: torsion second-derivative identity
+PASS: torsion third-derivative identity
+PASS: internal kinetic weighted Euler identity
+PASS: internal kinetic second-derivative identity
+PASS: internal kinetic third-derivative identity
+PASS: complete first Zermelo identity
+PASS: complete second Zermelo identity
+PASS: complete third Zermelo identity
+
+STAGE 5: independent component regression
+PASS: epsilon prime component chain rule 0
+PASS: epsilon prime component chain rule 1
+PASS: epsilon prime component chain rule 2
+PASS: epsilon prime component chain rule 3
+PASS: epsilon prime component chain rule 4
+PASS: epsilon prime component chain rule 5
+PASS: epsilon prime component chain rule 6
+PASS: epsilon prime component chain rule 7
+PASS: epsilon prime component chain rule 8
+PASS: epsilon double prime component chain rule 0
+PASS: epsilon double prime component chain rule 1
+PASS: epsilon double prime component chain rule 2
+PASS: epsilon double prime component chain rule 3
+PASS: epsilon double prime component chain rule 4
+PASS: epsilon double prime component chain rule 5
+PASS: epsilon double prime component chain rule 6
+PASS: epsilon double prime component chain rule 7
+PASS: epsilon double prime component chain rule 8
+PASS: epsilon triple prime component chain rule 0
+PASS: epsilon triple prime component chain rule 1
+PASS: epsilon triple prime component chain rule 2
+PASS: epsilon triple prime component chain rule 3
+PASS: epsilon triple prime component chain rule 4
+PASS: epsilon triple prime component chain rule 5
+PASS: epsilon triple prime component chain rule 6
+PASS: epsilon triple prime component chain rule 7
+PASS: epsilon triple prime component chain rule 8
+
+STAGE 6: direct component-gradient witness
+PASS: direct highest derivative identity
+PASS: direct second derivative identity
+PASS: direct weighted Euler identity
+PASS: direct second geometric primary
+
+STAGE 7: complete infinitesimal density law
+PASS: complete infinitesimal density variation
+
+===== R29CZ SUMMARY =====
+INFINITESIMAL JET TRANSFORMATIONS: PASS
+UNRESTRICTED GRAM INVARIANTS: PASS
+INFINITESIMAL GEOMETRIC WEIGHTS: PASS
+PROJECTED JERK IDENTITIES: PASS
+TERM-WISE ZERMELO IDENTITIES: PASS
+COMPLETE ZERMELO IDENTITIES: PASS
+UNRESTRICTED COMPONENT CHAIN RULE: PASS
+DIRECT COMPONENT-GRADIENT REGRESSION: PASS
+GEOMETRIC PRIMARY REGRESSION: PASS
+INFINITESIMAL DENSITY VARIATION: PASS
+CANDIDATE INFINITESIMAL SYMMETRY: PASS
+NOETHER DIFFERENTIAL IDENTITY: NEXT CHECKPOINT
+HAMILTONIAN GAUGE GENERATOR: OPEN
+HISTORICAL ORIGINAL ACTION EQUIVALENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 53.844

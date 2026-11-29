@@ -1,0 +1,80 @@
+===== SEFI SCIENTIFIC EXECUTION =====
+Command: timeout 3600 python -u research/foundational_audit/CP098/tests/CP098_T90C_R29DB.py
+Log: /home/d/Research/runlogs/20261129_034547_lfpbmga2.log
+Monitoring interval: 5
+CPU cores: 2
+Started: 2026-11-29 03:45:47.260059
+
+===== FIVE-SECOND SCIENCE STATUS =====
+Time: 2026-11-29 03:45:47.288138
+Elapsed: 0.03
+Root PID: 109613
+Scientific processes: 1
+CPU 0: 100.0%
+CPU 1: 100.0%
+Scientific CPU: 0.0%
+Scientific RSS sum: 2.1 MiB
+Available RAM: 1599.1 MiB
+Swap used: 1089.3 MiB
+Temperature acpitz : 36.0 C
+Temperature coretemp Core 0: 42.0 C
+Temperature coretemp Core 1: 42.0 C
+Temperature soc_dts0 : 42.0 C
+Temperature soc_dts1 : 42.0 C
+
+LATEST OUTPUT:
+
+
+===== FIVE-SECOND SCIENCE STATUS =====
+Time: 2026-11-29 03:45:52.402598
+Elapsed: 5.14
+Root PID: 109613
+Scientific processes: 4
+CPU 0: 62.1%
+CPU 1: 48.2%
+Scientific CPU: 0.0%
+Scientific RSS sum: 179.1 MiB
+Available RAM: 1542.2 MiB
+Swap used: 1089.3 MiB
+Temperature acpitz : 36.0 C
+Temperature coretemp Core 0: 43.0 C
+Temperature coretemp Core 1: 43.0 C
+Temperature soc_dts0 : 41.0 C
+Temperature soc_dts1 : 43.0 C
+
+LATEST OUTPUT:
+===== CP098 R29DB =====
+HAMILTONIAN REPARAMETRIZATION GENERATOR
+SymPy: 1.14.0
+Exact backend: flint
+SOURCE SHA256: 6c4af4e7a1284623d7da42bc638bf973fa60d06eaf6aff31b540f22e37c22ac5
+AVAILABLE CORES: [0, 1]
+GEOMETRY WORKER: CPU 0
+INTERNAL WORKER: CPU 1
+
+===== FIVE-SECOND SCIENCE STATUS =====
+Time: 2026-11-29 03:45:57.516025
+Elapsed: 10.26
+Root PID: 109613
+Scientific processes: 4
+CPU 0: 100.0%
+CPU 1: 100.0%
+Scientific CPU: 147.3%
+Scientific RSS sum: 180.8 MiB
+Available RAM: 1768.1 MiB
+Swap used: 1089.3 MiB
+Temperature acpitz : 36.0 C
+Temperature coretemp Core 0: 43.0 C
+Temperature coretemp Core 1: 43.0 C
+Temperature soc_dts0 : 41.0 C
+Temperature soc_dts1 : 42.0 C
+
+LATEST OUTPUT:
+===== CP098 R29DB =====
+HAMILTONIAN REPARAMETRIZATION GENERATOR
+SymPy: 1.14.0
+Exact backend: flint
+SOURCE SHA256: 6c4af4e7a1284623d7da42bc638bf973fa60d06eaf6aff31b540f22e37c22ac5
+AVAILABLE CORES: [0, 1]
+GEOMETRY WORKER: CPU 0
+INTERNAL WORKER: CPU 1

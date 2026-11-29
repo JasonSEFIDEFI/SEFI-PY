@@ -1,0 +1,53 @@
+===== CP098 R29DC =====
+HAMILTONIAN ACTION SYMMETRY
+SymPy: 1.14.0
+Exact backend: flint
+SOURCE SHA256: 6c4af4e7a1284623d7da42bc638bf973fa60d06eaf6aff31b540f22e37c22ac5
+AVAILABLE CORES: [0, 1]
+STAGE P: canonical primary algebra
+STAGE G: canonical generator algebra
+PASS: primary-primary bracket (0.000s)
+PASS: primary-Hamiltonian bracket (2.781s)
+PASS: primary-total Hamiltonian bracket (2.412s)
+PASS: F-primary1 bracket (0.000s)
+PASS: F-primary2 bracket (0.000s)
+PRIMARY WORKER: PASS
+PASS: F-Hamiltonian strong identity (19.376s)
+PASS: F-total Hamiltonian strong identity (20.802s)
+PASS: total Hamiltonian antisymmetry (0.000s)
+GENERATOR WORKER: PASS
+
+STAGE A: exact action variation
+PASS: Hamiltonian coefficient cancellation (0.000s)
+PASS: secondary constraint cancellation (0.000s)
+PASS: first multiplier coefficient (0.000s)
+PASS: second multiplier coefficient (0.000s)
+PASS: strong off-shell bulk action identity (0.089s)
+DELTA LAMBDA1: dlambda1*epsilon + 2*epsilon1*lambda1 - epsilon2*lambda2 + epsilon3
+DELTA LAMBDA2: dlambda2*epsilon + epsilon1*lambda2 + 3*epsilon2
+
+STAGE U: multiplier uniqueness
+PASS: unique first multiplier law (0.000s)
+PASS: unique second multiplier law (0.000s)
+
+STAGE B: canonical boundary identity
+PASS: generic canonical action variation (0.000s)
+BOUNDARY TERM: sum(P_i*delta Q_i)-G
+
+STAGE C: canonical composition
+PASS: lambda1 reparametrization closure (0.000s)
+PASS: lambda2 reparametrization closure (0.000s)
+
+===== R29DC SUMMARY =====
+CANONICAL PRIMARY ALGEBRA: PASS
+CANONICAL GENERATOR ALGEBRA: PASS
+MULTIPLIER TRANSFORMATION LAWS: PASS
+FORMAL MULTIPLIER UNIQUENESS: PASS
+OFF-SHELL BULK ACTION IDENTITY: PASS
+CANONICAL BOUNDARY IDENTITY: PASS
+MULTIPLIER ALGEBRA CLOSURE: PASS
+HAMILTONIAN ACTION SYMMETRY: PASS
+DEGENERATE DYNAMICAL EXTENSION: OPEN
+HISTORICAL ACTION EQUIVALENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 57.070

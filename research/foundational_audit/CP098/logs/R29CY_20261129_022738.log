@@ -1,0 +1,35 @@
+===== CP098 R29CY =====
+EXACT REPARAMETRIZATION INVARIANCE
+SymPy: 1.14.0
+
+STAGE 1: derivative transformation
+PASS: first derivative chain rule
+PASS: second derivative chain rule
+PASS: third derivative chain rule
+
+STAGE 2: geometric scalar weights
+PASS: speed weight
+PASS: transverse norm weight
+PASS: curvature squared invariance
+TRANSFORMED SPEED: a*v
+TRANSFORMED W: W*a**4
+
+STAGE 3: abstract Gram transformation
+PASS: transformed Gram matrix
+PASS: tangent basis invertibility
+PASS: Gram determinant scaling
+PASS: transformed inverse Gram matrix
+PASS: projector basis invariance coefficient
+ABSTRACT PROJECTOR INVARIANCE: PASS
+
+STAGE 4: adapted-frame jerk transformation
+PASS: transformed tangent kernel
+PASS: transverse jerk scaling
+PASS: transverse jerk norm weight
+Traceback (most recent call last):
+  File "/home/d/Research/Repositories/SEFI-PY/research/foundational_audit/CP098/tests/CP098_T90C_R29CY.py", line 193, in <module>
+    check(
+  File "/home/d/Research/Repositories/SEFI-PY/research/foundational_audit/CP098/tests/CP098_T90C_R29CY.py", line 16, in check
+    assert result == 0, (label, result)
+           ^^^^^^^^^^^
+AssertionError: ('torsion squared invariance', (-a**2*(j2**2 + j3**2) + j2**2 + j3**2)/(W*a**2*v**4))

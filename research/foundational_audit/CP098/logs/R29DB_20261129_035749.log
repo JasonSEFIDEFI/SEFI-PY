@@ -1,0 +1,57 @@
+===== CP098 R29DB =====
+HAMILTONIAN REPARAMETRIZATION GENERATOR
+SymPy: 1.14.0
+Exact backend: flint
+SOURCE SHA256: 6c4af4e7a1284623d7da42bc638bf973fa60d06eaf6aff31b540f22e37c22ac5
+AVAILABLE CORES: [0, 1]
+GEOMETRY WORKER: CPU 0
+INTERNAL WORKER: CPU 1
+STAGE I1: internal scalar transformations
+STAGE G1: canonical velocities
+PASS: internal Hamiltonian velocity (0.000s)
+PASS: X Hamiltonian velocity (0.000s)
+PASS: internal derivative generator (0.000s)
+PASS: internal primary generator (0.000s)
+PASS: u Hamiltonian velocity (0.000s)
+PASS: q Hamiltonian velocity (0.000s)
+STAGE G2: derivative generator
+PASS: X derivative generator (0.000s)
+PASS: u derivative generator (0.000s)
+PASS: q derivative generator (0.000s)
+PASS: X primary generator (0.000s)
+PASS: u primary generator (0.000s)
+PASS: internal scalar reparametrization (0.000s)
+STAGE I2: internal momentum transformations
+PASS: q primary generator (0.000s)
+STAGE G3: full transformations
+PASS: internal Hamiltonian force (0.000s)
+PASS: internal momentum derivative generator (0.000s)
+PASS: internal momentum primary generator (0.000s)
+PASS: spacetime reparametrization (0.000s)
+PASS: internal momentum reparametrization (0.397s)
+STAGE I3: first-class candidate algebra
+PASS: F with phi1 (0.000s)
+PASS: F with phi2 (0.000s)
+PASS: velocity reparametrization (0.000s)
+PASS: acceleration reparametrization (0.000s)
+GEOMETRY WORKER: PASS
+FAILED: F with chi
+RESIDUAL: 12*IS*(2*IA + 3)*(-q0**2 + q1**2 + q2**2 + q3**2 + (-q0*u0 + q1*u1 + q2*u2 + q3*u3)**2/(u0**2 - u1**2 - u2**2 - u3**2))/(u0**2 - u1**2 - u2**2 - u3**2)**(3/2) + 2*p10*q0 + 2*p11*q1 + 2*p12*q2 + 2*p13*q3
+Process ForkProcess-2:
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/d/Research/Repositories/SEFI-PY/research/foundational_audit/CP098/tests/CP098_T90C_R29DB.py", line 295, in internal_worker
+    check(
+  File "/home/d/Research/Repositories/SEFI-PY/research/foundational_audit/CP098/tests/CP098_T90C_R29DB.py", line 50, in check
+    raise AssertionError(label)
+AssertionError: F with chi
+Traceback (most recent call last):
+  File "/home/d/Research/Repositories/SEFI-PY/research/foundational_audit/CP098/tests/CP098_T90C_R29DB.py", line 422, in <module>
+    main()
+  File "/home/d/Research/Repositories/SEFI-PY/research/foundational_audit/CP098/tests/CP098_T90C_R29DB.py", line 395, in main
+    assert worker.exitcode == 0, (
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError: (112422, 1)

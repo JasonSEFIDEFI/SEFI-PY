@@ -1,0 +1,70 @@
+===== CP098 R29DE =====
+EXACT TRANSVERSE CROSSING WITNESS
+SymPy: 1.14.0
+Exact backend: flint
+SOURCE SHA256: 6c4af4e7a1284623d7da42bc638bf973fa60d06eaf6aff31b540f22e37c22ac5
+STAGE W: exact crossing witness
+STAGE R: degenerate surface rank
+SPACETIME MOMENTUM: [-29/8, 1, 0, 0]
+PASS: phi1 witness
+PASS: phi2 witness
+PASS: chi witness
+PASS: psi witness
+PASS: theta witness
+PASS: H witness
+PASS: A witness
+PASS: B witness
+PASS: g witness
+PASS: v witness
+PASS: W witness
+C: 31/8
+FIVE-CONSTRAINT BRACKET RANK: 0
+MOMENTUM JACOBIAN RANK: 5
+PASS: transverse A derivative
+PASS: transverse g derivative
+V: 1
+D: 73/16
+PASS: first B-primary bracket
+PASS: second B-primary bracket
+CROSSING LAMBDA2: -73/32
+PASS: second-order crossing compatibility
+WITNESS WORKER: PASS
+EXTENDED SEVEN-CONSTRAINT RANK: 7
+RANK WORKER: PASS
+
+STAGE T: canonical tangent certificate
+PASS: phi1 first-order tangency
+PASS: phi2 first-order tangency
+PASS: chi first-order tangency
+PASS: psi first-order tangency
+PASS: theta first-order tangency
+PASS: H first-order tangency
+PASS: nonzero g crossing rate
+PASS: B crossing rate
+PASS: lambda1 derivative coefficient
+PASS: lambda2 derivative coefficient
+PASS: direct canonical second-order tangency
+SECOND-ORDER TANGENCY: PASS
+
+STAGE L: local desingularization
+PASS: desingularized multiplier equation
+REGULAR MULTIPLIER ODE: (-D - 2*V*lambda2 - g*lambda2**2)/g
+DESINGULARIZED EQUATION: D + 2*V*lambda2 + g*lambda2**2 + g*lambda2_dot
+PASS: crossing compatibility regression
+LOCAL DESINGULARIZATION: PASS
+
+===== R29DE SUMMARY =====
+EXACT DEGENERATE WITNESS: PASS
+NONZERO TRANSVERSE RATE: PASS
+DEGENERATE BRACKET RANK: PASS
+CONSTRAINT INDEPENDENCE: PASS
+EXTENDED JACOBIAN RANK: 7
+FINITE CROSSING MULTIPLIER: PASS
+FIRST-ORDER TANGENCY: PASS
+SECOND-ORDER TANGENCY: PASS
+DESINGULARIZED MULTIPLIER ODE: PASS
+ACTUAL LOCAL SOLUTION EXISTENCE: OPEN
+HIGHER-ORDER PRESERVATION: OPEN
+HISTORICAL ACTION EQUIVALENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 265.305

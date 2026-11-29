@@ -1,0 +1,79 @@
+===== CP098 R29CX =====
+EXACT CANONICAL HAMILTONIAN CORRESPONDENCE
+SymPy: 1.14.0
+
+STAGE 1: committed source provenance
+CANONICAL SOURCE: research/foundational_audit/CP098/tests/CP098_T90C_R27U.py
+CANONICAL SHA256: 6c4af4e7a1284623d7da42bc638bf973fa60d06eaf6aff31b540f22e37c22ac5
+COMMITTED SOURCE INTEGRITY: PASS
+
+STAGE 2: independent reconstruction
+PASS: speed correspondence
+PASS: transverse norm correspondence
+PASS: A correspondence
+PASS: C correspondence
+PASS: internal energy correspondence
+PASS: exact unrestricted Hamiltonian identity
+HAMILTONIAN RESIDUAL: ZERO
+
+STAGE 3: primary constraint correspondence
+PASS: first primary constraint identity
+PASS: second primary constraint identity
+PASS: phi1 internal independence IA
+PASS: phi2 internal independence IA
+PASS: phi1 internal independence IS
+PASS: phi2 internal independence IS
+PASS: phi1 internal independence IW
+PASS: phi2 internal independence IW
+PASS: phi1 internal independence pA
+PASS: phi2 internal independence pA
+PASS: phi1 internal independence pS
+PASS: phi2 internal independence pS
+PASS: phi1 internal independence pW
+PASS: phi2 internal independence pW
+
+STAGE 4: canonical velocity reconstruction
+PASS: Ostrogradsky position velocity
+PASS: Ostrogradsky first derivative velocity
+PASS: Ostrogradsky highest derivative velocity
+PASS: internal velocity reconstruction
+HIGHEST DERIVATIVE VELOCITY:
+j = -v*W*eta*P/(2*C) + lambda1*u + lambda2*q
+
+STAGE 5: abstract inverse momentum map
+PASS: adapted projector
+PASS: primary momentum annihilation
+PASS: inverse geometric momentum map
+PASS: inverse internal momentum map
+PASS: first multiplier lies in Hessian kernel
+PASS: second multiplier lies in Hessian kernel
+
+STAGE 6: reverse Legendre reconstruction
+PASS: reverse Legendre identity
+PASS: Lagrangian first multiplier independence
+PASS: Lagrangian second multiplier independence
+
+STAGE 7: non-adapted exact regression
+PASS: non-adapted primary constraints
+PASS: non-adapted inverse momentum map
+PASS: non-adapted reverse Legendre identity
+
+===== R29CX SUMMARY =====
+COMMITTED CANONICAL SOURCE INTEGRITY: PASS
+INDEPENDENT GEOMETRIC RECONSTRUCTION: PASS
+INTERNAL ENERGY CORRESPONDENCE: PASS
+EXACT UNRESTRICTED HAMILTONIAN IDENTITY: PASS
+PRIMARY CONSTRAINT CORRESPONDENCE: PASS
+INTERNAL PRIMARY INDEPENDENCE: PASS
+OSTROGRADSKY VELOCITY RECONSTRUCTION: PASS
+INTERNAL VELOCITY RECONSTRUCTION: PASS
+INVERSE GEOMETRIC MOMENTUM MAP: PASS
+INVERSE INTERNAL MOMENTUM MAP: PASS
+PRIMARY MULTIPLIER KERNEL: PASS
+REVERSE LEGENDRE IDENTITY: PASS
+NON-ADAPTED EXACT REGRESSION: PASS
+RECONSTRUCTED CANDIDATE HAMILTONIAN MATCH: PASS
+HISTORICAL ORIGINAL ACTION EQUIVALENCE: OPEN
+REPARAMETRIZATION INVARIANCE: NEXT CHECKPOINT
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 19.773

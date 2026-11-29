@@ -1,0 +1,81 @@
+===== CP098 R29CY =====
+EXACT REPARAMETRIZATION INVARIANCE
+SymPy: 1.14.0
+
+STAGE 1: derivative transformation
+PASS: first derivative chain rule
+PASS: second derivative chain rule
+PASS: third derivative chain rule
+
+STAGE 2: geometric scalar weights
+PASS: speed weight
+PASS: transverse norm weight
+PASS: curvature squared invariance
+TRANSFORMED SPEED: a*v
+TRANSFORMED W: W*a**4
+
+STAGE 3: abstract Gram transformation
+PASS: transformed Gram matrix
+PASS: tangent basis invertibility
+PASS: Gram determinant scaling
+PASS: transformed inverse Gram matrix
+PASS: projector basis invariance coefficient
+ABSTRACT PROJECTOR INVARIANCE: PASS
+
+STAGE 4: adapted-frame jerk transformation
+PASS: transformed tangent kernel
+PASS: transverse jerk scaling
+PASS: transverse jerk norm weight
+PASS: torsion squared invariance
+
+STAGE 5: termwise Lagrangian covariance
+PASS: mass and potential density weight
+PASS: curvature density weight
+PASS: torsion density weight
+PASS: internal kinetic density weight
+PASS: complete Lagrangian density covariance
+COMPLETE ACTION DENSITY WEIGHT: ONE
+
+STAGE 6: momentum transformation
+PASS: highest derivative momentum weight
+PASS: internal momentum invariance
+PASS: first primary constraint
+PASS: second primary constraint
+PASS: transformed first primary constraint
+PASS: transformed second primary constraint
+
+STAGE 7: non-adapted exact regression
+PASS: non-adapted projector invariance
+PASS: non-adapted transverse jerk scaling
+PASS: non-adapted full density covariance
+
+STAGE 8: nonlinear transformation composition
+PASS: composed first derivative
+PASS: composed second derivative
+PASS: composed third derivative
+PASS: composed action density weight
+
+===== R29CY SUMMARY =====
+THIRD-ORDER CHAIN RULE: PASS
+GEOMETRIC SPEED WEIGHT: PASS
+TRANSVERSE NORM WEIGHT: PASS
+CURVATURE INVARIANCE: PASS
+GRAM TRANSFORMATION: PASS
+ABSTRACT PROJECTOR INVARIANCE: PASS
+TRANSVERSE JERK TRANSFORMATION: PASS
+TORSION INVARIANCE: PASS
+TERM-WISE DENSITY COVARIANCE: PASS
+COMPLETE ACTION DENSITY COVARIANCE: PASS
+GEOMETRIC MOMENTUM WEIGHT: PASS
+INTERNAL MOMENTUM INVARIANCE: PASS
+PRIMARY CONSTRAINT COVARIANCE: PASS
+NON-ADAPTED EXACT REGRESSION: PASS
+NONLINEAR TRANSFORMATION COMPOSITION: PASS
+CANDIDATE REPARAMETRIZATION INVARIANCE: PASS
+ORIENTATION-PRESERVING DOMAIN: REQUIRED
+INTERNAL SCALAR TRANSFORMATION: ASSUMED
+INFINITESIMAL NOETHER IDENTITIES: OPEN
+HAMILTONIAN GAUGE GENERATOR: OPEN
+HISTORICAL ORIGINAL ACTION EQUIVALENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 6.785
