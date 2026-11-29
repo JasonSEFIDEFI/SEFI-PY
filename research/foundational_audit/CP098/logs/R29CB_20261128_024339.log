@@ -1,0 +1,79 @@
+=== CP098-T90C-R29CB ===
+GENERAL Q-PRESERVATION COMPATIBILITY
+
+STAGE 1: canonical definitions
+=== CP098-T90C-R29BO ===
+INDEPENDENT RECONSTRUCTION
+
+STAGE 2: general family conditions
+phi1 = 0
+phi2 = 0
+chi = 0
+psi = 0
+theta = 0
+A = 0
+B = 0
+Q = 0
+H = 0
+PASS: nine general family conditions
+
+STAGE 3: general canonical Q brackets
+{Q,H} = -224*rho*w**2*(b*rho + z)/961
+{Q,phi1} = 0
+{Q,phi2} = -2*(112*rho**2*w**2 + 2883)/961
+PASS: canonical differentiation before restriction
+CERTIFIED: first multiplier absent
+
+STAGE 4: published D expressions
+
+STAGE 5: exact witness regression
+PASS: exact R29CA bracket agreement
+
+STAGE 6: eliminate second multiplier
+Full compatibility = -4*(25858588*b**3*rho**2*w**4 + 133463680*b**2*rho**3*w**4*z + 25858588*b**2*rho*w**4*z + 2748398496*b**2*rho*w**2*z + 5619712*b*rho**6*w**4 + 16682960*b*rho**4*w**6 + 289314816*b*rho**4*w**2 + 106770944*b*rho**2*w**4*z**2 + 479307399*b*rho**2*w**4 + 3723636672*b*rho**2 + 1374199248*b*w**2*z**2 + 5221888*rho**5*w**6*z + 5619712*rho**5*w**4*z + 13346368*rho**3*w**6*z + 187802464*rho**3*w**4*z + 289314816*rho**3*w**2*z + 26692736*rho*w**4*z**3 + 393419946*rho*w**4*z + 1374199248*rho*w**2*z + 3723636672*rho*z)/887503681
+D=0 compatibility = -4*w**2*(2583168*b**2*rho**3*w**2*z + 88658016*b**2*rho*z + 430528*b*rho**4*w**4 + 861056*b*rho**2*w**2*z**2 + 11082252*b*rho**2*w**2 + 44329008*b*z**2 + 168448*rho**5*w**4*z + 322896*rho**3*w**4*z + 6058144*rho**3*w**2*z + 8311689*rho*w**2*z + 44329008*rho*z)/28629151
+PASS: exact surface reduction
+PASS: multiplier elimination identity
+Domain: w!=0, D=0, F!=0
+
+STAGE 7: witness obstruction regression
+Compatibility at witness = -200467551960813200/27512614111 - 277118091720*sqrt(70680867)/887503681
+Q residual at witness = -38616815796556445216726/28695297062321326905 - 35937563110848049*sqrt(70680867)/925654743945849255
+Numerical diagnostic = -1672.1544577109740590
+CERTIFIED: exact witness incompatibility
+
+STAGE 8: polynomial structure
+Compatibility numerator = -4*w**2*(2583168*b**2*rho**3*w**2*z + 88658016*b**2*rho*z + 430528*b*rho**4*w**4 + 861056*b*rho**2*w**2*z**2 + 11082252*b*rho**2*w**2 + 44329008*b*z**2 + 168448*rho**5*w**4*z + 322896*rho**3*w**4*z + 6058144*rho**3*w**2*z + 8311689*rho*w**2*z + 44329008*rho*z)/28629151
+Compatibility denominator = 1
+PASS: denominator nonzero for w!=0
+Total degree = 12
+Degree w = 6
+Degree rho = 5
+Degree z = 2
+Degree b = 2
+Monomial count = 11
+
+STAGE 9: reduce modulo D
+Reduced compatibility = 4*(-413737408*b*rho**4*w**8 + 5125005312*b*rho**4*w**6*z**2 - 827474816*b*rho**2*w**6*z**2 - 10650044172*b*rho**2*w**6 + 175897503744*b*rho**2*w**4*z**2 - 42600176688*b*w**4*z**2 + 539492352*rho**7*w**6*z + 158434304*rho**5*w**8*z + 46290370560*rho**5*w**4*z - 310303056*rho**3*w**8*z + 2562502656*rho**3*w**6*z**3 + 18204445952*rho**3*w**6*z + 1310720108544*rho**3*w**2*z - 7987533129*rho*w**6*z + 87948751872*rho*w**4*z**3 + 404701678536*rho*w**4*z + 12268850886144*rho*z)/(27512614111*w**2)
+Reduced numerator = 4*(-413737408*b*rho**4*w**8 + 5125005312*b*rho**4*w**6*z**2 - 827474816*b*rho**2*w**6*z**2 - 10650044172*b*rho**2*w**6 + 175897503744*b*rho**2*w**4*z**2 - 42600176688*b*w**4*z**2 + 539492352*rho**7*w**6*z + 158434304*rho**5*w**8*z + 46290370560*rho**5*w**4*z - 310303056*rho**3*w**8*z + 2562502656*rho**3*w**6*z**3 + 18204445952*rho**3*w**6*z + 1310720108544*rho**3*w**2*z - 7987533129*rho*w**6*z + 87948751872*rho*w**4*z**3 + 404701678536*rho*w**4*z + 12268850886144*rho*z)
+Reduced denominator = 27512614111*w**2
+PASS: exact quadratic reduction
+PASS: reduced denominator domain
+
+STAGE 10: reduced coefficient structure
+b^1 = 476656*w**4*(-3472*rho**4*w**4 + 43008*rho**4*w**2*z**2 - 6944*rho**2*w**2*z**2 - 89373*rho**2*w**2 + 1476096*rho**2*z**2 - 357492*z**2)
+b^0 = 4*rho*z*(539492352*rho**6*w**6 + 158434304*rho**4*w**8 + 46290370560*rho**4*w**4 - 310303056*rho**2*w**8 + 2562502656*rho**2*w**6*z**2 + 18204445952*rho**2*w**6 + 1310720108544*rho**2*w**2 - 7987533129*w**6 + 87948751872*w**4*z**2 + 404701678536*w**4 + 12268850886144)
+
+===== R29CB SUMMARY =====
+GENERAL FAMILY CONDITIONS: PASS
+GENERAL Q BRACKETS: COMPUTED
+FIRST MULTIPLIER ABSENT: CERTIFIED
+R29CA WITNESS AGREEMENT: PASS
+EXACT COMPATIBILITY CONDITION: PASS
+WITNESS INCOMPATIBILITY: CERTIFIED
+QUADRATIC REDUCTION: PASS
+GENERAL REAL COMPATIBILITY LOCUS: OPEN
+Q CONSTRAINT NECESSITY: OPEN
+UNRESTRICTED DIRAC CLOSURE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 35.376

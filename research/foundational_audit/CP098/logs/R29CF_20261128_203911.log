@@ -1,0 +1,86 @@
+=== CP098-T90C-R29CF ===
+EXACT POSITIVE MULTIPLIER SEARCH
+
+STAGE 1: reconstruct verified polynomial
+=== CP098-T90C-R29CD ===
+EXACT REAL COMPATIBILITY SEARCH
+
+STAGE 1: reduced coordinate construction
+PASS: reduced coordinate expressions
+
+STAGE 2: original-expression regression
+Remainder normalization = 1/(961*w**2)
+PASS: original D equivalence
+PASS: original compatibility equivalence
+PASS: nonzero normalization
+
+STAGE 3: exact resultant
+PASS: direct elimination identity
+PASS: product-coordinate equivalence
+Cubic monomials = 63
+PASS: cubic compatibility factor
+Original monomials = 63
+PASS: positive orientation
+PASS: exact integer representation
+
+STAGE 2: sparse multiplication engine
+PASS: sparse multiplication identities
+
+STAGE 3: original coefficient structure
+Positive coefficients = 46
+Negative coefficients = 17
+
+STAGE 4: exact multiplier search
+Step 1 | variable = x | scale = 10 | terms = 96 | negative = 17 | fraction = 17/96
+Step 2 | variable = t | scale = 1/10 | terms = 145 | negative = 20 | fraction = 4/29
+Step 3 | variable = x | scale = 1 | terms = 175 | negative = 18 | fraction = 18/175
+Step 4 | variable = t | scale = 1/10 | terms = 232 | negative = 20 | fraction = 5/58
+Step 5 | variable = s | scale = 1/10 | terms = 274 | negative = 20 | fraction = 10/137
+Step 6 | variable = x | scale = 1/10 | terms = 318 | negative = 20 | fraction = 10/159
+Step 7 | variable = s | scale = 1 | terms = 366 | negative = 20 | fraction = 10/183
+Step 8 | variable = x | scale = 1/10 | terms = 416 | negative = 20 | fraction = 5/104
+Step 9 | variable = x | scale = 1/10 | terms = 466 | negative = 20 | fraction = 10/233
+Step 10 | variable = t | scale = 1/10 | terms = 571 | negative = 21 | fraction = 21/571
+Step 11 | variable = t | scale = 1/10 | terms = 676 | negative = 21 | fraction = 21/676
+Step 12 | variable = s | scale = 1/10 | terms = 760 | negative = 20 | fraction = 1/38
+Step 13 | variable = x | scale = 1 | terms = 838 | negative = 19 | fraction = 19/838
+Step 14 | variable = s | scale = 1 | terms = 930 | negative = 19 | fraction = 19/930
+Step 15 | variable = t | scale = 1/10 | terms = 1071 | negative = 20 | fraction = 20/1071
+Step 16 | variable = s | scale = 1/10 | terms = 1176 | negative = 20 | fraction = 5/294
+Step 17 | variable = x | scale = 1/10 | terms = 1283 | negative = 20 | fraction = 20/1283
+Step 18 | variable = x | scale = 1/10 | terms = 1390 | negative = 20 | fraction = 2/139
+Step 19 | variable = x | scale = 1/10 | terms = 1497 | negative = 20 | fraction = 20/1497
+Step 20 | variable = x | scale = 1/10 | terms = 1604 | negative = 19 | fraction = 19/1604
+Step 21 | variable = s | scale = 1 | terms = 1745 | negative = 19 | fraction = 19/1745
+Step 22 | variable = x | scale = 1/10 | terms = 1861 | negative = 19 | fraction = 19/1861
+Step 23 | variable = x | scale = 1/10 | terms = 1977 | negative = 19 | fraction = 19/1977
+Step 24 | variable = x | scale = 1/10 | terms = 2093 | negative = 20 | fraction = 20/2093
+
+STAGE 5: exact reconstruction
+Multiplier = (s + 1)**3*(10*s + 1)**3*(10*t + 1)**5*(x + 1)**2*(x + 10)*(10*x + 1)**10
+Multiplier degree = 24
+Final monomials = 2093
+Final negative count = 20
+Best negative count = 17
+CERTIFIED: multiplier strictly positive
+
+STAGE 6: independent polynomial verification
+PASS: independent multiplication agreement
+
+STAGE 7: global certificate classification
+No positive multiplier certificate found.
+The finite multiplier search does not establish nonpositivity.
+Global compatibility remains unresolved.
+
+===== R29CF SUMMARY =====
+CUBIC RECONSTRUCTION: PASS
+SPARSE MULTIPLICATION: PASS
+POSITIVE MULTIPLIER DOMAIN: CERTIFIED
+EXACT MULTIPLIER SEARCH: COMPLETE
+INDEPENDENT PRODUCT VERIFICATION: PASS
+GLOBAL STRICT POSITIVITY: OPEN
+RESTRICTED D-Q COMPATIBILITY LOCUS: OPEN
+Q CONSTRAINT NECESSITY: OPEN
+UNRESTRICTED DIRAC CLOSURE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 9.828

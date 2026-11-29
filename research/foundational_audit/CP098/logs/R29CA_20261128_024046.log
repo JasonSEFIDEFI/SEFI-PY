@@ -1,0 +1,118 @@
+=== CP098-T90C-R29CA ===
+SIMULTANEOUS CONSTRAINT PRESERVATION
+
+STAGE 1: load canonical definitions
+=== CP098-T90C-R29BO ===
+INDEPENDENT RECONSTRUCTION
+Canonical pairs: 11
+
+STAGE 2: exact nondegenerate witness
+phi1 = 0
+phi2 = 0
+chi = 0
+psi = 0
+theta = 0
+A = 0
+B = 0
+Q = 0
+H = 0
+PASS: nine selected expressions vanish
+Canonical D = 0
+
+STAGE 3: certified multiplier
+lambda2 = 58196394295138631*sqrt(70680867)/9256547439458492550 + 32252413966700597837/149299152249330525
+Numerical diagnostic = 268.88188139534948747
+PASS: certified D-preservation multiplier
+
+STAGE 4: canonical preservation matrix
+
+Constraint candidate: phi1
+{C,H} = 0
+{C,phi1} = 0
+{C,phi2} = 0
+Residual after lambda2 = 0
+
+Constraint candidate: phi2
+{C,H} = 0
+{C,phi1} = 0
+{C,phi2} = 0
+Residual after lambda2 = 0
+
+Constraint candidate: chi
+{C,H} = 0
+{C,phi1} = 0
+{C,phi2} = 0
+Residual after lambda2 = 0
+
+Constraint candidate: psi
+{C,H} = 0
+{C,phi1} = 0
+{C,phi2} = 0
+Residual after lambda2 = 0
+
+Constraint candidate: theta
+{C,H} = 0
+{C,phi1} = 0
+{C,phi2} = 0
+Residual after lambda2 = 0
+
+Constraint candidate: A
+{C,H} = 0
+{C,phi1} = 0
+{C,phi2} = 0
+Residual after lambda2 = 0
+
+Constraint candidate: B
+{C,H} = 0
+{C,phi1} = 0
+{C,phi2} = 0
+Residual after lambda2 = 0
+
+Constraint candidate: Q
+{C,H} = 22400/29791 + 336*sqrt(70680867)/923521
+{C,phi1} = 0
+{C,phi2} = -5990/961
+Residual after lambda2 = -38616815796556445216726/28695297062321326905 - 35937563110848049*sqrt(70680867)/925654743945849255
+
+Constraint candidate: H
+{C,H} = 0
+{C,phi1} = 0
+{C,phi2} = 0
+Residual after lambda2 = 0
+
+STAGE 5: exact consistency classification
+phi1 : AUTOMATIC PRESERVATION
+phi2 : AUTOMATIC PRESERVATION
+chi : AUTOMATIC PRESERVATION
+psi : AUTOMATIC PRESERVATION
+theta : AUTOMATIC PRESERVATION
+A : AUTOMATIC PRESERVATION
+B : AUTOMATIC PRESERVATION
+Q : MULTIPLIER-INDEPENDENT OBSTRUCTION
+H : AUTOMATIC PRESERVATION
+
+STAGE 6: multiplier compatibility
+
+STAGE 7: rank classification
+Coefficient rank = 0
+Augmented rank = 1
+CERTIFIED: selected preservation equations incompatible
+
+===== R29CA SUMMARY =====
+CANONICAL WITNESS: PASS
+NINE SELECTED CONDITIONS: PASS
+D-PRESERVATION MULTIPLIER: PASS
+PRESERVATION MATRIX: COMPUTED
+Automatic equations: ['phi1', 'phi2', 'chi', 'psi', 'theta', 'A', 'B', 'H']
+Independent obstructions: ['Q']
+Multiplier-determining equations: []
+Multiplier conflicts: []
+Coefficient rank: 0
+Augmented rank: 1
+SELECTED SYSTEM: INCOMPATIBLE
+EXACT WITNESS CLASSIFICATION: COMPLETE
+GENERAL NONDEGENERATE CLASSIFICATION: OPEN
+CONSTRAINT NECESSITY: OPEN
+UNRESTRICTED DIRAC CLOSURE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 67.669

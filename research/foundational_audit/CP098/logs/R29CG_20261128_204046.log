@@ -1,0 +1,94 @@
+=== CP098-T90C-R29CG ===
+NEWTON POLYTOPE ANALYSIS
+
+STAGE 1: reconstruct verified cubic
+=== CP098-T90C-R29CD ===
+EXACT REAL COMPATIBILITY SEARCH
+
+STAGE 1: reduced coordinate construction
+PASS: reduced coordinate expressions
+
+STAGE 2: original-expression regression
+Remainder normalization = 1/(961*w**2)
+PASS: original D equivalence
+PASS: original compatibility equivalence
+PASS: nonzero normalization
+
+STAGE 3: exact resultant
+PASS: direct elimination identity
+PASS: product-coordinate equivalence
+Cubic monomials = 63
+PASS: cubic compatibility factor
+Support size = 63
+Negative monomials = 17
+PASS: verified polynomial reconstructed
+
+STAGE 2: exact directional search
+Primitive directions = 12674
+Exposed vertices found = 16
+Distinct exposed faces = 42
+Negative exposed vertices = 0
+
+STAGE 3: vertex classification
+Exponent = (0, 1, 1) | coefficient = 150524702066436414051188736 | direction = (-12, -12, -11) | sign = POSITIVE
+Exponent = (0, 7, 1) | coefficient = 291051997866491904 | direction = (-12, 1, -12) | sign = POSITIVE
+Exponent = (2, 1, 2) | coefficient = 1079030122340045978861568 | direction = (-5, -3, 11) | sign = POSITIVE
+Exponent = (3, 0, 2) | coefficient = 261327607754229885505536 | direction = (-7, -12, 10) | sign = POSITIVE
+Exponent = (3, 2, 0) | coefficient = 16332975484639367844096 | direction = (-3, -2, -12) | sign = POSITIVE
+Exponent = (3, 5, 2) | coefficient = 1712781039274819584 | direction = (1, 2, 2) | sign = POSITIVE
+Exponent = (3, 6, 0) | coefficient = 37201361225383936 | direction = (-3, 1, -12) | sign = POSITIVE
+Exponent = (4, 2, 3) | coefficient = 75122970087961657344 | direction = (-5, -1, 12) | sign = POSITIVE
+Exponent = (4, 3, 3) | coefficient = 2188806620669018112 | direction = (-4, 1, 11) | sign = POSITIVE
+Exponent = (5, 0, 2) | coefficient = 9527569032706297909056 | direction = (1, -12, -10) | sign = POSITIVE
+Exponent = (5, 0, 3) | coefficient = 1873316184618135379968 | direction = (-5, -12, 11) | sign = POSITIVE
+Exponent = (5, 2, 0) | coefficient = 595473064544143619316 | direction = (1, -10, -12) | sign = POSITIVE
+Exponent = (5, 2, 3) | coefficient = 706802137924370432 | direction = (2, 1, 2) | sign = POSITIVE
+Exponent = (5, 5, 0) | coefficient = 22087566810136576 | direction = (1, 1, -12) | sign = POSITIVE
+Exponent = (6, 1, 1) | coefficient = 63800685486872530641 | direction = (1, -12, -12) | sign = POSITIVE
+Exponent = (6, 3, 1) | coefficient = 96287986562939136 | direction = (2, 1, 1) | sign = POSITIVE
+PASS: exact exposure inequalities
+
+STAGE 4: face polynomial construction
+Faces containing negative terms = 4
+
+Face 1
+Direction = (0, -1, -1)
+Monomials = 10
+Face polynomial = 7088965054096947849*(84*s**2*x**5 + 2304*s**2*x**3 + 9*s*t*x**6 - 240*s*t*x**5 + 23104*s*t*x**4 - 9216*s*t*x**3 + 1400832*s*t*x**2 + 21233664*s*t + 1344*t**2*x**5 + 36864*t**2*x**3)
+
+Face 2
+Direction = (1, 1, 1)
+Monomials = 9
+Face polynomial = 11584647424*s**2*x**3*(147849216*s**3*t**2 - 33386496*s**3*t*x + 1906624*s**3*x**2 + 93454336*s**2*t**2*x - 8487552*s**2*t*x**2 + 188940288*s*t**3*x - 114397440*s*t**2*x**2 + 8311689*s*t*x**3 + 61011968*t**3*x**2)
+
+Face 3
+Direction = (1, 2, 1)
+Monomials = 6
+Face polynomial = 802816*s**5*(362538860544*s**2*t - 361064890368*s*t*x**2 + 46338589696*s*x**3 + 2133466497024*t**2*x**3 - 481767658944*t*x**4 + 27512614111*x**5)
+
+Face 4
+Direction = (2, 3, 2)
+Monomials = 3
+Face polynomial = 741417435136*s**5*x**3*(2310144*t**2 - 521664*t*x + 29791*x**2)
+
+STAGE 5: exact face sign search
+Exact face evaluations = 2048
+
+STAGE 6: asymptotic certification
+No asymptotic obstruction found.
+Finite directional and face search only.
+
+STAGE 7: positive-root consequence
+Positive-root existence remains unresolved.
+
+===== R29CG SUMMARY =====
+CUBIC RECONSTRUCTION: PASS
+EXACT DIRECTIONAL SEARCH: COMPLETE
+EXPOSED VERTEX VERIFICATION: PASS
+FACE POLYNOMIAL SEARCH: COMPLETE
+GLOBAL STRICT POSITIVITY: OPEN
+ORIGINAL COMPATIBILITY LOCUS: OPEN
+Q CONSTRAINT NECESSITY: OPEN
+UNRESTRICTED DIRAC CLOSURE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 9.026

@@ -1,0 +1,191 @@
+=== CP098-T90C-R29CH ===
+EXACT FACE POSITIVITY
+SQUARE DECOMPOSITION ANALYSIS
+
+STAGE 1: reconstruct verified cubic
+=== CP098-T90C-R29CD ===
+EXACT REAL COMPATIBILITY SEARCH
+
+STAGE 1: reduced coordinate construction
+PASS: reduced coordinate expressions
+
+STAGE 2: original-expression regression
+Remainder normalization = 1/(961*w**2)
+PASS: original D equivalence
+PASS: original compatibility equivalence
+PASS: nonzero normalization
+
+STAGE 3: exact resultant
+PASS: direct elimination identity
+PASS: product-coordinate equivalence
+Cubic monomials = 63
+PASS: cubic compatibility factor
+PASS: cubic reconstruction
+
+STAGE 2: reconstruct exposed faces
+
+Face 1
+Direction = (0, -1, -1)
+Monomials = 10
+Polynomial = 7088965054096947849*(84*s**2*x**5 + 2304*s**2*x**3 + 9*s*t*x**6 - 240*s*t*x**5 + 23104*s*t*x**4 - 9216*s*t*x**3 + 1400832*s*t*x**2 + 21233664*s*t + 1344*t**2*x**5 + 36864*t**2*x**3)
+
+Face 2
+Direction = (1, 1, 1)
+Monomials = 9
+Polynomial = 11584647424*s**2*x**3*(147849216*s**3*t**2 - 33386496*s**3*t*x + 1906624*s**3*x**2 + 93454336*s**2*t**2*x - 8487552*s**2*t*x**2 + 188940288*s*t**3*x - 114397440*s*t**2*x**2 + 8311689*s*t*x**3 + 61011968*t**3*x**2)
+
+Face 3
+Direction = (1, 2, 1)
+Monomials = 6
+Polynomial = 802816*s**5*(362538860544*s**2*t - 361064890368*s*t*x**2 + 46338589696*s*x**3 + 2133466497024*t**2*x**3 - 481767658944*t*x**4 + 27512614111*x**5)
+
+Face 4
+Direction = (2, 3, 2)
+Monomials = 3
+Polynomial = 741417435136*s**5*x**3*(2310144*t**2 - 521664*t*x + 29791*x**2)
+PASS: all four reported faces reconstructed
+
+STAGE 3: exact Face 4 certificate
+4*A*C-B^2 = 3152670720
+Square term = 2310144*(t - 2717*x/24064)**2
+Positive remainder = 256565*x**2/752
+CERTIFIED: Face 4 strictly positive
+
+STAGE 4: general exact AM-GM engine
+
+STAGE 5: exact face decomposition
+
+Face 1
+Original terms = 10
+Negative targets = 2
+Target = (5, 1, 1) | candidate pairs = 2
+Remaining negative coefficient = 0
+Target = (3, 1, 1) | candidate pairs = 2
+Remaining negative coefficient = 0
+
+Verifying exact decomposition
+PASS: exact coefficient reconstruction
+Certified square terms = 2
+Remaining negative terms = 0
+Remaining positive terms = 6
+CERTIFIED STRICTLY POSITIVE
+
+Face 2
+Original terms = 9
+Negative targets = 3
+Target = (5, 4, 1) | candidate pairs = 0
+Remaining negative coefficient = -8487552
+Target = (4, 5, 1) | candidate pairs = 1
+Remaining negative coefficient = 0
+Target = (5, 3, 2) | candidate pairs = 1
+Remaining negative coefficient = -35140569
+
+Verifying exact decomposition
+PASS: exact coefficient reconstruction
+Certified square terms = 2
+Remaining negative terms = 2
+Remaining positive terms = 4
+Certificate incomplete
+Unresolved term: (5, 3, 2) -35140569
+Unresolved term: (5, 4, 1) -8487552
+
+Face 3
+Original terms = 6
+Negative targets = 2
+Target = (2, 6, 1) | candidate pairs = 0
+Remaining negative coefficient = -361064890368
+Target = (4, 5, 1) | candidate pairs = 1
+Remaining negative coefficient = 0
+
+Verifying exact decomposition
+PASS: exact coefficient reconstruction
+Certified square terms = 1
+Remaining negative terms = 1
+Remaining positive terms = 3
+Certificate incomplete
+Unresolved term: (2, 6, 1) -361064890368
+
+Face 4
+Original terms = 3
+Negative targets = 1
+Target = (4, 5, 1) | candidate pairs = 1
+Remaining negative coefficient = 0
+
+Verifying exact decomposition
+PASS: exact coefficient reconstruction
+Certified square terms = 1
+Remaining negative terms = 0
+Remaining positive terms = 1
+CERTIFIED STRICTLY POSITIVE
+
+STAGE 6: full cubic decomposition
+
+Full compatibility cubic
+Original terms = 63
+Negative targets = 17
+Target = (2, 5, 1) | candidate pairs = 0
+Remaining negative coefficient = -17091368242976391168
+Target = (2, 6, 1) | candidate pairs = 0
+Remaining negative coefficient = -289868671025676288
+Target = (5, 1, 2) | candidate pairs = 0
+Remaining negative coefficient = -566527071961129651200
+Target = (5, 3, 1) | candidate pairs = 0
+Remaining negative coefficient = -7959806889202968576
+Target = (5, 4, 1) | candidate pairs = 0
+Remaining negative coefficient = -98325297412866048
+Target = (4, 5, 1) | candidate pairs = 1
+Remaining negative coefficient = 0
+Target = (5, 3, 2) | candidate pairs = 1
+Remaining negative coefficient = -407091098270708461
+Target = (5, 1, 1) | candidate pairs = 2
+Remaining negative coefficient = 0
+Target = (5, 2, 2) | candidate pairs = 1
+Remaining negative coefficient = -30585653694654668138
+Target = (3, 1, 1) | candidate pairs = 2
+Remaining negative coefficient = 0
+Target = (3, 5, 1) | candidate pairs = 2
+Remaining negative coefficient = 0
+Target = (4, 4, 1) | candidate pairs = 2
+Remaining negative coefficient = 0
+Target = (5, 2, 1) | candidate pairs = 0
+Remaining negative coefficient = -205838169479210439936
+Target = (3, 4, 1) | candidate pairs = 3
+Remaining negative coefficient = 0
+Target = (4, 3, 1) | candidate pairs = 2
+Remaining negative coefficient = 0
+Target = (3, 2, 1) | candidate pairs = 4
+Remaining negative coefficient = 0
+Target = (3, 3, 1) | candidate pairs = 3
+Remaining negative coefficient = 0
+
+Verifying exact decomposition
+PASS: exact coefficient reconstruction
+Certified square terms = 11
+Remaining negative terms = 8
+Remaining positive terms = 35
+Certificate incomplete
+Unresolved term: (2, 5, 1) -17091368242976391168
+Unresolved term: (2, 6, 1) -289868671025676288
+Unresolved term: (5, 1, 2) -566527071961129651200
+Unresolved term: (5, 2, 1) -205838169479210439936
+Unresolved term: (5, 2, 2) -30585653694654668138
+Unresolved term: (5, 3, 1) -7959806889202968576
+Unresolved term: (5, 3, 2) -407091098270708461
+Unresolved term: (5, 4, 1) -98325297412866048
+
+===== R29CH SUMMARY =====
+CUBIC RECONSTRUCTION: PASS
+FACE RECONSTRUCTION: PASS
+FACE 4 DIRECT CERTIFICATE: PASS
+EXACT SQUARE DECOMPOSITION: VERIFIED
+FACE 1: STRICTLY POSITIVE
+FACE 2: OPEN
+FACE 3: OPEN
+FACE 4: STRICTLY POSITIVE
+FULL CUBIC: OPEN
+GLOBAL STRICT POSITIVITY: OPEN
+RESTRICTED D-Q COMPATIBILITY LOCUS: OPEN
+Q CONSTRAINT NECESSITY: OPEN
+UNRESTRICTED DIRAC CLOSURE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 5.078

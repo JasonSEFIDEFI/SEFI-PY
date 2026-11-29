@@ -1,0 +1,73 @@
+=== CP098-T90C-R29BZ ===
+NONDEGENERATE MULTIPLIER ANALYSIS
+
+STAGE 1: reconstruct published expressions
+PASS: published family identity
+
+STAGE 2: exact multiplier
+General multiplier = 16*w**4*(953312*b**2*rho*z + 50176*b*rho**4*w**2 + 119164*b*rho**2*w**2 + 1291584*b*rho**2 + 476656*b*z**2 + 96800*rho**3*w**2*z + 89373*rho*w**2*z + 1768240*rho*z)/(3694084*b**2*w**4 + 3813248*b*rho*w**4*z - 802816*rho**4*w**6 + 802816*rho**4*w**4 + 476656*rho**2*w**6 - 41330688*rho**2*w**4 + 41330688*rho**2*w**2 + 3813248*w**4*z**2 + 19393941*w**4 - 531948096*w**2 + 531948096)
+D=0 multiplier = -w**2*(953312*b**2*rho*z + 50176*b*rho**4*w**2 + 119164*b*rho**2*w**2 + 1291584*b*rho**2 + 476656*b*z**2 + 96800*rho**3*w**2*z + 89373*rho*w**2*z + 1768240*rho*z)/(4*(59582*b*rho*w**2*z + 12544*rho**4*w**4 + 645792*rho**2*w**2 + 8311689))
+Preservation residual = -(3694084*b**2*w**4 + 7626496*b*rho*w**4*z + 802816*rho**4*w**4 + 476656*rho**2*w**6 + 41330688*rho**2*w**2 + 3813248*w**4*z**2 + 19393941*w**4 + 531948096)*(953312*b**2*rho*z + 50176*b*rho**4*w**2 + 119164*b*rho**2*w**2 + 1291584*b*rho**2 + 476656*b*z**2 + 96800*rho**3*w**2*z + 89373*rho*w**2*z + 1768240*rho*z)/(29552672*(59582*b*rho*w**2*z + 12544*rho**4*w**4 + 645792*rho**2*w**2 + 8311689))
+PASS: exact surface preservation identity
+Domain: D=0 and F!=0
+
+STAGE 3: real-root classification
+Quadratic coefficient A = 3694084*w**4
+Linear coefficient B = 7626496*rho*w**4*z
+Constant coefficient C = 802816*rho**4*w**4 + 476656*rho**2*w**6 + 41330688*rho**2*w**2 + 3813248*w**4*z**2 + 19393941*w**4 + 531948096
+Discriminant = 14776336*w**4*(-802816*rho**4*w**4 - 476656*rho**2*w**6 + 3936256*rho**2*w**4*z**2 - 41330688*rho**2*w**2 - 3813248*w**4*z**2 - 19393941*w**4 - 531948096)
+For real w!=0, A>0.
+Real b roots exist iff discriminant>=0.
+
+STAGE 4: exact admissible witness search
+w = 1
+rho = 1
+z = 100
+b = -3200/31 - 3*sqrt(70680867)/1922
+D = 0
+F = -606069975 - 9300*sqrt(70680867)
+K2 = 2400*sqrt(70680867)/29791 + 4848559800/923521
+J = -33494683931800/28629151 - 44739777228*sqrt(70680867)/887503681
+CERTIFIED: nondegenerate sector nonempty
+
+STAGE 5: exact witness multiplier
+lambda2 = 58196394295138631*sqrt(70680867)/9256547439458492550 + 32252413966700597837/149299152249330525
+Numerical diagnostic = 268.88188139534948747
+Preservation residual = 0
+CERTIFIED: finite real multiplier
+CERTIFIED: exact D preservation at witness
+
+STAGE 6: multiplier uniqueness
+PASS: unique second multiplier
+First multiplier absent from D equation
+
+STAGE 7: degenerate boundary obstruction
+Degenerate witness D = 0
+Degenerate witness F = 0
+Degenerate witness K2 = 0
+Degenerate witness J = sqrt(31)*(-1069650958172500815 + 581881489*sqrt(49457608917137985))/(35500147240*sqrt(7*sqrt(49457608917137985) + 3684473575))
+CERTIFIED: J remains nonzero at boundary
+
+STAGE 8: construct local D=0 branch
+PASS: exact local D=0 branch
+F derivative at boundary = (-320*sqrt(160185544561*sqrt(49457608917137985) + 37859472914789715641) + 903*sqrt(1022123917620851690) + 118109157280*sqrt(186))/sqrt(301*sqrt(49457608917137985) + 77785950835)
+CERTIFIED: simple zero of F on local branch
+
+STAGE 9: exact multiplier pole
+Pole coefficient = (-1069650958172500815 + 581881489*sqrt(49457608917137985))*sqrt(301*sqrt(49457608917137985) + 77785950835)/(307520*sqrt(7*sqrt(49457608917137985) + 3684473575)*(-320*sqrt(5167275631*sqrt(49457608917137985) + 1221273319831926311) + 903*sqrt(32971739278091990) + 118109157280*sqrt(6)))
+Numerical diagnostic = 407.75033364286008408
+CERTIFIED: nonzero simple-pole coefficient
+
+===== R29BZ SUMMARY =====
+PUBLISHED EXPRESSION IDENTITY: PASS
+EXACT MULTIPLIER FORMULA: PASS
+NONDEGENERATE SECTOR: NONEMPTY
+FINITE REAL MULTIPLIER WITNESS: PASS
+D PRESERVATION AT WITNESS: PASS
+MULTIPLIER UNIQUENESS: PASS
+DEGENERATE BOUNDARY REGRESSION: PASS
+LOCAL MULTIPLIER POLE: CERTIFIED
+REMAINING CONSTRAINT PRESERVATION: OPEN
+UNRESTRICTED DIRAC CLOSURE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 8.738

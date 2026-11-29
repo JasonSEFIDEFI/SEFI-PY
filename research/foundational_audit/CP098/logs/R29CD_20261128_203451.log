@@ -1,0 +1,40 @@
+=== CP098-T90C-R29CD ===
+EXACT REAL COMPATIBILITY SEARCH
+
+STAGE 1: reduced coordinate construction
+PASS: reduced coordinate expressions
+
+STAGE 2: original-expression regression
+Remainder normalization = 1/(961*w**2)
+PASS: original D equivalence
+PASS: original compatibility equivalence
+PASS: nonzero normalization
+
+STAGE 3: exact resultant
+PASS: direct elimination identity
+PASS: product-coordinate equivalence
+Cubic monomials = 63
+PASS: cubic compatibility factor
+
+STAGE 4: exact rational slice search
+Slices inspected = 169
+Positive-root slices = 0
+Exceptional roots encountered = 0
+
+STAGE 5: exact witness certification
+No regular witness found.
+FINITE SEARCH ONLY
+GLOBAL EXCLUSION NOT ESTABLISHED
+
+===== R29CD SUMMARY =====
+ORIGINAL EXPRESSION EQUIVALENCE: PASS
+EXACT ELIMINATION: PASS
+CUBIC REDUCTION: PASS
+EXACT REAL ROOT SEARCH: COMPLETE
+REGULAR COMPATIBILITY LOCUS: UNRESOLVED
+EXCEPTIONAL BRANCH: OPEN
+GENERAL LOCUS CLASSIFICATION: OPEN
+Q CONSTRAINT NECESSITY: OPEN
+UNRESTRICTED DIRAC CLOSURE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 17.848

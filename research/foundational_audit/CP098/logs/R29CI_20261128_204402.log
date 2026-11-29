@@ -1,0 +1,133 @@
+=== CP098-T90C-R29CI ===
+GENERALIZED WEIGHTED AM-GM CERTIFICATES
+
+STAGE 1: reconstruct verified polynomial
+=== CP098-T90C-R29CD ===
+EXACT REAL COMPATIBILITY SEARCH
+
+STAGE 1: reduced coordinate construction
+PASS: reduced coordinate expressions
+
+STAGE 2: original-expression regression
+Remainder normalization = 1/(961*w**2)
+PASS: original D equivalence
+PASS: original compatibility equivalence
+PASS: nonzero normalization
+
+STAGE 3: exact resultant
+PASS: direct elimination identity
+PASS: product-coordinate equivalence
+Cubic monomials = 63
+PASS: cubic compatibility factor
+PASS: cubic reconstruction
+
+STAGE 2: exact weighted certificate engine
+PASS: exact weighted inequality engine
+
+STAGE 3: reconstruct exposed faces
+PASS: four face supports reconstructed
+
+STAGE 4: weighted decomposition search
+
+STAGE 5: unresolved face certificates
+
+Face 2
+Original terms = 9
+Negative targets = 3
+Target (5, 4, 1) | verified candidates = 4
+Target (5, 3, 2) | verified candidates = 4
+Target (4, 5, 1) | verified candidates = 1
+Certified target = (4, 5, 1) | support size = 2 | weights = (1/2, 1/2)
+Unresolved target = (5, 3, 2)
+Unresolved target = (5, 4, 1)
+
+Exact certificate verification
+PASS: exact reconstruction
+Weighted certificates = 1
+Remaining negative terms = 2
+Remaining positive terms = 6
+Unresolved: (5, 3, 2) -1325254008608194560
+Unresolved: (5, 4, 1) -98325297412866048
+CERTIFICATE INCOMPLETE
+
+Face 3
+Original terms = 6
+Negative targets = 2
+Target (4, 5, 1) | verified candidates = 1
+Target (2, 6, 1) | verified candidates = 2
+Certified target = (4, 5, 1) | support size = 2 | weights = (1/2, 1/2)
+Unresolved target = (2, 6, 1)
+
+Exact certificate verification
+PASS: exact reconstruction
+Weighted certificates = 1
+Remaining negative terms = 1
+Remaining positive terms = 4
+Unresolved: (2, 6, 1) -289868671025676288
+CERTIFICATE INCOMPLETE
+
+STAGE 6: full cubic certificate
+
+Full compatibility cubic
+Original terms = 63
+Negative targets = 17
+Target (5, 4, 1) | verified candidates = 4
+Target (5, 3, 2) | verified candidates = 4
+Target (5, 3, 1) | verified candidates = 106
+Target (5, 2, 2) | verified candidates = 49
+Target (5, 2, 1) | verified candidates = 106
+Target (5, 1, 2) | verified candidates = 40
+Target (5, 1, 1) | verified candidates = 7
+Target (4, 5, 1) | verified candidates = 1
+Target (4, 4, 1) | verified candidates = 88
+Target (4, 3, 1) | verified candidates = 219
+Target (3, 5, 1) | verified candidates = 26
+Target (3, 4, 1) | verified candidates = 183
+Target (3, 3, 1) | verified candidates = 276
+Target (3, 2, 1) | verified candidates = 209
+Target (3, 1, 1) | verified candidates = 11
+Target (2, 6, 1) | verified candidates = 2
+Target (2, 5, 1) | verified candidates = 73
+Certified target = (4, 5, 1) | support size = 2 | weights = (1/2, 1/2)
+Unresolved target = (2, 6, 1)
+Unresolved target = (5, 3, 2)
+Unresolved target = (5, 4, 1)
+Certified target = (5, 1, 1) | support size = 2 | weights = (1/2, 1/2)
+Certified target = (3, 1, 1) | support size = 2 | weights = (1/2, 1/2)
+Certified target = (3, 5, 1) | support size = 2 | weights = (1/2, 1/2)
+Certified target = (5, 1, 2) | support size = 3 | weights = (1/3, 1/3, 1/3)
+Certified target = (5, 2, 2) | support size = 3 | weights = (1/3, 1/3, 1/3)
+Certified target = (2, 5, 1) | support size = 3 | weights = (1/3, 1/3, 1/3)
+Unresolved target = (4, 4, 1)
+Certified target = (5, 2, 1) | support size = 3 | weights = (1/3, 1/3, 1/3)
+Certified target = (5, 3, 1) | support size = 3 | weights = (1/3, 1/3, 1/3)
+Certified target = (3, 4, 1) | support size = 2 | weights = (1/2, 1/2)
+Certified target = (3, 2, 1) | support size = 2 | weights = (1/2, 1/2)
+Certified target = (4, 3, 1) | support size = 2 | weights = (1/2, 1/2)
+Certified target = (3, 3, 1) | support size = 3 | weights = (1/2, 1/4, 1/4)
+
+Exact certificate verification
+PASS: exact reconstruction
+Weighted certificates = 13
+Remaining negative terms = 4
+Remaining positive terms = 46
+Unresolved: (2, 6, 1) -289868671025676288
+Unresolved: (4, 4, 1) -30328977452916015104
+Unresolved: (5, 3, 2) -1325254008608194560
+Unresolved: (5, 4, 1) -98325297412866048
+CERTIFICATE INCOMPLETE
+
+===== R29CI SUMMARY =====
+CUBIC RECONSTRUCTION: PASS
+WEIGHTED INEQUALITY ENGINE: PASS
+FACE RECONSTRUCTION: PASS
+EXACT CERTIFICATE VERIFICATION: PASS
+FACE 2: OPEN
+FACE 3: OPEN
+FULL CUBIC: OPEN
+GLOBAL STRICT POSITIVITY: OPEN
+RESTRICTED D-Q COMPATIBILITY LOCUS: OPEN
+Q CONSTRAINT NECESSITY: OPEN
+UNRESTRICTED DIRAC CLOSURE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 56.39
