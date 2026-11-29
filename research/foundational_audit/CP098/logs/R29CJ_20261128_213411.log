@@ -1,0 +1,89 @@
+=== CP098-T90C-R29CJ ===
+ALTERNATIVE EXACT ELIMINATION
+ADMISSIBLE DOMAIN PARAMETERIZATION
+
+STAGE 1: reconstruct published expressions
+=== CP098-T90C-R29CD ===
+EXACT REAL COMPATIBILITY SEARCH
+
+STAGE 1: reduced coordinate construction
+PASS: reduced coordinate expressions
+
+STAGE 2: original-expression regression
+Remainder normalization = 1/(961*w**2)
+PASS: original D equivalence
+PASS: original compatibility equivalence
+PASS: nonzero normalization
+
+STAGE 3: exact resultant
+PASS: direct elimination identity
+PASS: product-coordinate equivalence
+Cubic monomials = 63
+PASS: cubic compatibility factor
+PASS: published expressions reconstructed
+
+STAGE 2: alternative D coordinates
+A = -119164*x**2*(-31*h**2 + 64*h*y - 32*y)/y
+B = 476656*x**3*y + 802816*x**2*y**2 + 19393941*x**2 + 41330688*x*y + 531948096
+PASS: exact linear D identity
+CERTIFIED: B strictly positive
+
+STAGE 3: necessary domain inequalities
+Normalized A = -119164*x**2*(-31*h**2 + 64*h*y - 32*y)/y
+CERTIFIED: D=0 requires h>1/2
+CERTIFIED: D=0 requires y>threshold
+Threshold = 31*h**2/(32*(2*h - 1))
+
+STAGE 4: positive-domain coordinates
+Mapped A = -488095744*r**2*v*x**2/(31*r**2 + 128*r*v + 62*r + 31)
+CERTIFIED: A strictly negative
+CERTIFIED: B strictly positive
+PASS: inverse coordinate identities
+CERTIFIED: complete admissible-domain map
+
+STAGE 5: exact elimination of t
+CERTIFIED: unique positive t solution
+PASS: exact D elimination
+
+STAGE 6: reconstruct compatibility numerator
+Compatibility normalization = -1/(1922*x**2)
+PASS: published compatibility equivalence
+CERTIFIED: nonzero normalization
+
+STAGE 7: linear compatibility structure
+W0 = (112*x*y + 2883)*(-3844*h*x + 1504*x*y + 2883*x + 15376)
+W1 = 15376*h*(168*h*x*y + 5766*h - 56*x*y - 2883)/y
+CERTIFIED: W1 strictly positive
+PASS: compatibility linear in t
+
+STAGE 8: resultant-free compatibility
+PASS: resultant-free elimination
+Reduced expression = 3844*(413737408*h**3*x**4*y + 10650044172*h**3*x**3 - 695733248*h**2*x**4*y**2 - 310303056*h**2*x**4*y + 539492352*h**2*x**3*y**3 - 3782742016*h**2*x**3*y - 7987533129*h**2*x**3 + 46290370560*h**2*x**2*y**2 + 404701678536*h**2*x**2 + 1310720108544*h**2*x*y + 12268850886144*h**2 + 334200832*h*x**4*y**3 + 960938496*h*x**4*y**2 - 179830784*h*x**3*y**3 + 12019357696*h*x**3*y**2 + 17642945184*h*x**3*y - 18516148224*h*x**2*y**2 + 87948751872*h*x**2*y - 223650927612*h*x**2 - 595781867520*h*x*y - 6134425443072*h - 167100416*x**4*y**3 - 320312832*x**4*y**2 - 6009678848*x**3*y**2 - 8245195488*x**3*y - 43974375936*x**2*y)/y
+
+STAGE 9: direct positivity certificate
+Numerator monomials = 65
+Numerator positive = 63
+Numerator negative = 2
+Denominator monomials = 4
+Denominator positive = 4
+Denominator negative = 0
+Exact denominator positivity = True
+Direct coefficient certificate incomplete
+Negative term: (4, 6, 1) -1539103157760
+Negative term: (4, 5, 2) -25843693453312
+
+===== R29CJ SUMMARY =====
+PUBLISHED EXPRESSION RECONSTRUCTION: PASS
+ALTERNATIVE D COORDINATES: PASS
+NECESSARY DOMAIN INEQUALITIES: CERTIFIED
+ADMISSIBLE DOMAIN PARAMETERIZATION: PASS
+UNIQUE POSITIVE t ELIMINATION: CERTIFIED
+PUBLISHED COMPATIBILITY EQUIVALENCE: PASS
+COMPATIBILITY SLOPE POSITIVITY: CERTIFIED
+RESULTANT-FREE REDUCTION: PASS
+DIRECT GLOBAL CERTIFICATE: OPEN
+RESTRICTED D-Q COMPATIBILITY LOCUS: OPEN
+Q CONSTRAINT NECESSITY: OPEN
+UNRESTRICTED DIRAC CLOSURE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 9.832

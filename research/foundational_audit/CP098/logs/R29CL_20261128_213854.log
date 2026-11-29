@@ -1,0 +1,69 @@
+=== CP098-T90C-R29CL ===
+INDEPENDENT CANONICAL RECONSTRUCTION
+COMPACT GLOBAL POSITIVITY PROOF
+
+STAGE 1: reconstruct canonical family
+=== CP098-T90C-R29BO ===
+INDEPENDENT RECONSTRUCTION
+PASS: canonical family reconstructed
+
+STAGE 2: reconstruct D before restriction
+PASS: canonical D identity
+
+STAGE 3: direct preservation brackets
+K1 = 0
+M1 = 0
+M2 = -2*(112*rho**2*w**2 + 2883)/961
+PASS: canonical preservation brackets
+
+STAGE 4: unique Q-preserving multiplier
+CERTIFIED: multiplier denominator positive
+CERTIFIED: unique Q-preserving lambda2
+PASS: exact D=0 preservation residual
+
+STAGE 5: exclude coordinate boundaries
+CERTIFIED: D=0 excludes rho=0
+CERTIFIED: D=0 excludes z=0
+
+STAGE 6: independent positive-coordinate reduction
+PASS: original canonical D equivalence
+PASS: original canonical residual equivalence
+
+STAGE 7: complete admissible domain
+CERTIFIED: complete positive domain
+CERTIFIED: unique positive t
+
+STAGE 8: independent positivity reduction
+CERTIFIED: denominator positive
+CERTIFIED: lower coefficients positive
+
+STAGE 9: compact leading coefficient proof
+Leading factor normalization = 834148
+4*a*c-beta^2 = 91636039680
+Quadratic square = 770048*(-837*r/3008 + v)**2
+Quadratic positive remainder = 1398255*r**2/47
+PASS: exact completion of squares
+CERTIFIED: quadratic strictly positive
+CERTIFIED: leading coefficient positive
+
+STAGE 10: global obstruction theorem
+CERTIFIED: C strictly positive
+CERTIFIED: W strictly positive on D=0
+CERTIFIED: canonical residual E nonzero
+CERTIFIED: no simultaneous finite multipliers
+
+===== R29CL SUMMARY =====
+CANONICAL D RECONSTRUCTION: PASS
+DIRECT CANONICAL BRACKETS: PASS
+COORDINATE BOUNDARY EXCLUSIONS: CERTIFIED
+ORIGINAL RESIDUAL EQUIVALENCE: PASS
+COMPLETE ADMISSIBLE DOMAIN: CERTIFIED
+RESULTANT-FREE ELIMINATION: PASS
+LOWER COEFFICIENT POSITIVITY: CERTIFIED
+COMPACT SQUARE CERTIFICATE: PASS
+GLOBAL STRICT POSITIVITY: CERTIFIED
+RESTRICTED D-Q COMPATIBILITY LOCUS: EMPTY
+Q CONSTRAINT NECESSITY: OPEN
+UNRESTRICTED DIRAC CLOSURE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 734.406
