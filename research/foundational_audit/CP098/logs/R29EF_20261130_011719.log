@@ -1,0 +1,168 @@
+===== CP098 R29EF =====
+EXACT GRAM COMPATIBILITY INVESTIGATION
+SymPy: 1.14.0
+
+STAGE 1: reconstruct verified EE source
+EE SHA256: 75b20126c8003cc935ecce95bc5b9b8ea807b1f96be73919d302208e304e5051
+PASS: verified EE equations reconstructed
+
+STAGE 2: admissible rank parameterization
+PASS: Gram minor parameterization (0.020s)
+PASS: normal-force elimination (0.030s)
+K > 0
+N > 0
+IW > 0
+IS determined by Q=0
+Z=R**2/N+delta
+delta >= 0
+
+STAGE 3: polynomial degree certificates
+Degree Ystar: 1
+Degree Lstar: 1
+Degree E_dynamic: 2
+PASS: Gram residual degree bound = 3
+
+STAGE 4: exact PSD classification
+PASS: exact PSD classifier controls
+
+STAGE 5: rational parameter slices
+Total exact slices: 225
+
+STAGE 6: exact polynomial investigation
+Completed 15/225 slices; compatible roots=0
+Completed 30/225 slices; compatible roots=0
+Completed 45/225 slices; compatible roots=0
+Completed 60/225 slices; compatible roots=0
+Completed 75/225 slices; compatible roots=0
+Completed 90/225 slices; compatible roots=0
+Completed 105/225 slices; compatible roots=0
+Completed 120/225 slices; compatible roots=0
+Completed 135/225 slices; compatible roots=0
+Completed 150/225 slices; compatible roots=0
+Completed 165/225 slices; compatible roots=0
+Completed 180/225 slices; compatible roots=0
+Completed 195/225 slices; compatible roots=0
+EXACT PSD-COMPATIBLE ROOT
+Parameters: (3, 4, -1, 1, (0, 0))
+Root: CRootOf(133828087454227300352*x**3 + 7307776607951946181632*x**2 - 1111944920982222517404*x + 6008774682645325369, 1)
+Multiplicity: 1
+EXACT PSD-COMPATIBLE ROOT
+Parameters: (3, 4, -1, 1, (0, 0))
+Root: CRootOf(133828087454227300352*x**3 + 7307776607951946181632*x**2 - 1111944920982222517404*x + 6008774682645325369, 2)
+Multiplicity: 1
+Completed 210/225 slices; compatible roots=2
+EXACT PSD-COMPATIBLE ROOT
+Parameters: (3, 4, 0, 1, (0, 0))
+Root: 0
+Multiplicity: 1
+EXACT PSD-COMPATIBLE ROOT
+Parameters: (3, 4, 0, 1, (0, 0))
+Root: CRootOf(23745224885420032*x**2 + 1281905879683828480*x - 633296532474730535, 1)
+Multiplicity: 1
+EXACT PSD-COMPATIBLE ROOT
+Parameters: (3, 4, 1, 1, (0, 0))
+Root: CRootOf(133828087454227300352*x**3 + 7307776607951946181632*x**2 - 1111944920982222517404*x + 6008774682645325369, 1)
+Multiplicity: 1
+EXACT PSD-COMPATIBLE ROOT
+Parameters: (3, 4, 1, 1, (0, 0))
+Root: CRootOf(133828087454227300352*x**3 + 7307776607951946181632*x**2 - 1111944920982222517404*x + 6008774682645325369, 2)
+Multiplicity: 1
+Completed 225/225 slices; compatible roots=6
+
+STAGE 7: rank-boundary certificate
+PASS: rank-boundary residual (0.000s)
+At Delta=0, Gram residual=-Jstar**2.
+
+STAGE 8: investigation results
+slices: 225
+negative_coefficients: 220
+positive_coefficients: 0
+mixed_coefficients: 5
+zero_polynomials: 0
+nonnegative_roots: 14
+negative_roots: 561
+PSD_COMPATIBLE: 6
+NON_PSD: 8
+UNRESOLVED: 0
+
+Mixed-sign polynomial examples:
+Parameters: (3, 4, -1, 1, (0, 0))
+Polynomial: -133828087454227300352*_delta**3 - 7307776607951946181632*_delta**2 + 1111944920982222517404*_delta - 6008774682645325369
+Parameters: (3, 4, -1, 1, (0, 1))
+Polynomial: -33457021863556825088*_delta**3 - 2110535495760163175168*_delta**2 + 1873423316573531958151*_delta - 7575887905326095908921
+Parameters: (3, 4, 0, 1, (0, 0))
+Polynomial: -23745224885420032*_delta**3 - 1281905879683828480*_delta**2 + 633296532474730535*_delta
+Parameters: (3, 4, 1, 1, (0, 0))
+Polynomial: -133828087454227300352*_delta**3 - 7307776607951946181632*_delta**2 + 1111944920982222517404*_delta - 6008774682645325369
+Parameters: (3, 4, 1, 1, (0, -1))
+Polynomial: -33457021863556825088*_delta**3 - 2110535495760163175168*_delta**2 + 1873423316573531958151*_delta - 7575887905326095908921
+
+PSD-compatible root examples:
+parameters: (3, 4, -1, 1, (0, 0))
+IS: 1409/3844
+root: CRootOf(133828087454227300352*x**3 + 7307776607951946181632*x**2 - 1111944920982222517404*x + 6008774682645325369, 1)
+multiplicity: 1
+polynomial: -133828087454227300352*_delta**3 - 7307776607951946181632*_delta**2 + 1111944920982222517404*_delta - 6008774682645325369
+minor: -(33457021863556825088*_delta**2 + 1821839492095958231808*_delta - 283524528822080260071)/115470774784449642496
+Ystar: -(3813248*_delta + 103393845)/7626496
+Lstar: 7*(3813248*_delta + 639422533)/1343216608
+E_dynamic: -(137823261528565071872*_delta**2 + 7699424336168103911424*_delta - 595540898360537525361607)/13870926820982013304832
+
+parameters: (3, 4, -1, 1, (0, 0))
+IS: 1409/3844
+root: CRootOf(133828087454227300352*x**3 + 7307776607951946181632*x**2 - 1111944920982222517404*x + 6008774682645325369, 2)
+multiplicity: 1
+polynomial: -133828087454227300352*_delta**3 - 7307776607951946181632*_delta**2 + 1111944920982222517404*_delta - 6008774682645325369
+minor: -(33457021863556825088*_delta**2 + 1821839492095958231808*_delta - 283524528822080260071)/115470774784449642496
+Ystar: -(3813248*_delta + 103393845)/7626496
+Lstar: 7*(3813248*_delta + 639422533)/1343216608
+E_dynamic: -(137823261528565071872*_delta**2 + 7699424336168103911424*_delta - 595540898360537525361607)/13870926820982013304832
+
+parameters: (3, 4, 0, 1, (0, 0))
+IS: 1409/3844
+root: 0
+multiplicity: 1
+polynomial: -23745224885420032*_delta**3 - 1281905879683828480*_delta**2 + 633296532474730535*_delta
+minor: -(23745224885420032*_delta**2 + 1281905879683828480*_delta - 633296532474730535)/81952288704364544
+Ystar: -(3813248*_delta + 102440533)/7626496
+Lstar: 0
+E_dynamic: -(97816367302033408*_delta**2 + 5438877931027185664*_delta - 426850118560312219975)/9844518680611790848
+
+parameters: (3, 4, 0, 1, (0, 0))
+IS: 1409/3844
+root: CRootOf(23745224885420032*x**2 + 1281905879683828480*x - 633296532474730535, 1)
+multiplicity: 1
+polynomial: -23745224885420032*_delta**3 - 1281905879683828480*_delta**2 + 633296532474730535*_delta
+minor: -(23745224885420032*_delta**2 + 1281905879683828480*_delta - 633296532474730535)/81952288704364544
+Ystar: -(3813248*_delta + 102440533)/7626496
+Lstar: 0
+E_dynamic: -(97816367302033408*_delta**2 + 5438877931027185664*_delta - 426850118560312219975)/9844518680611790848
+
+parameters: (3, 4, 1, 1, (0, 0))
+IS: 1409/3844
+root: CRootOf(133828087454227300352*x**3 + 7307776607951946181632*x**2 - 1111944920982222517404*x + 6008774682645325369, 1)
+multiplicity: 1
+polynomial: -133828087454227300352*_delta**3 - 7307776607951946181632*_delta**2 + 1111944920982222517404*_delta - 6008774682645325369
+minor: -(33457021863556825088*_delta**2 + 1821839492095958231808*_delta - 283524528822080260071)/115470774784449642496
+Ystar: -(3813248*_delta + 103393845)/7626496
+Lstar: -7*(3813248*_delta + 639422533)/1343216608
+E_dynamic: -(137823261528565071872*_delta**2 + 7699424336168103911424*_delta - 595540898360537525361607)/13870926820982013304832
+
+
+STAGE 9: interpretation stop-gate
+Instantaneous geometric compatibility found in selected slices.
+Higher preservation and conservation must still be verified.
+
+===== R29EF SUMMARY =====
+VERIFIED SOURCE RECONSTRUCTION: PASS
+ADMISSIBLE PARAMETERIZATION: PASS
+POLYNOMIAL DEGREE BOUND: PASS
+EXACT PSD CLASSIFIER: PASS
+RATIONAL SLICE INVESTIGATION: COMPLETE
+PSD-COMPATIBLE ROOTS: 6
+UNRESOLVED RECORDS: 0
+GLOBAL SIGN CLASSIFICATION: OPEN
+HIGHER CONSERVATION: OPEN
+PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 426.447

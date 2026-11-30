@@ -1,0 +1,129 @@
+===== CP098 R29EB =====
+COMPACT INVARIANT PRESERVATION EQUATIONS
+SymPy: 1.14.0
+
+STAGE 1: canonical vector rates
+PASS: u rate 0 (0.000s)
+PASS: q rate 0 (0.000s)
+PASS: u rate 1 (0.000s)
+PASS: q rate 1 (0.000s)
+PASS: u rate 2 (0.000s)
+PASS: q rate 2 (0.000s)
+PASS: u rate 3 (0.000s)
+PASS: q rate 3 (0.000s)
+
+STAGE 2: geometric differential identities
+PASS: speed derivative (0.062s)
+PASS: W longitudinal q derivative (0.136s)
+PASS: W scaling q derivative (0.138s)
+PASS: W geometric u derivative (0.232s)
+PASS: W momentum contraction (0.153s)
+
+STAGE 3: primary-surface W evolution
+PASS: exact W evolution (5.904s)
+On phi1=phi2=0:
+Wdot=2*W*(l+d/v**2)
+
+STAGE 4: geometric momentum evolution
+PASS: P rate 0 (0.148s)
+PASS: P rate 1 (0.115s)
+PASS: P rate 2 (0.116s)
+PASS: P rate 3 (0.125s)
+PASS: exact momentum norm evolution (3.115s)
+On phi1=phi2=0:
+P2dot=-2*R-2*l*P2
+
+STAGE 5: compact invariant chain rules
+PASS: K compact evolution (0.020s)
+PASS: N compact evolution (0.038s)
+PASS: KN compact evolution (0.028s)
+Kdot=K*(2*l+6*d/v**2)
+Ndot=-2*v**4*R-N*(2*l+4*d/v**2)
+(KN)dot=2*d*K*N/v**2-2*W*R
+
+STAGE 6: proper-time adapted gauge
+PASS: exact d evolution (0.596s)
+PASS: adapted gauge preservation (0.000s)
+On v=1,d=0 and primary surface:
+a=W=K
+Kdot=2*l*K
+Ndot=-2*R-2*l*N
+
+STAGE 7: internal canonical rates
+PASS: IS rate (0.000s)
+PASS: IW rate (0.000s)
+PASS: fixed branch pS rate (0.000s)
+PASS: fixed branch pW rate (0.000s)
+
+STAGE 8: normal-force reconstruction
+PASS: adapted normal-force rate (0.042s)
+PASS: unique adapted multiplier (0.039s)
+PASS: nonzero multiplier coefficient (0.000s)
+lambda2 =
+-14*n*pw/(961*s*w**2) - ps/(2*s) - 28*r/(961*s*w)
+
+STAGE 9: general parameter reconstruction
+PASS: general parameter multiplier (0.074s)
+PASS: adapted multiplier reduction (0.000s)
+General lambda2 =
+28*dd*n/(961*s*vv**2*w) - 3*dd/vv**2 - 14*n*pw*vv/(961*s*w**2) - ps*vv/(2*s) - 28*r*vv**4/(961*s*w)
+
+STAGE 10: exact canonical regressions
+PASS: case 1 phi1 (0.000s)
+PASS: case 1 phi2 (0.000s)
+PASS: case 1 normal force (0.000s)
+PASS: case 1 speed preservation (0.000s)
+PASS: case 1 d preservation (0.000s)
+PASS: case 1 canonical K rate (0.000s)
+PASS: case 1 canonical N rate (0.000s)
+PASS: case 1 normal-force preservation (0.000s)
+CASE 1
+K = 1
+N = 1
+R = 2
+IS = 2995/3844
+lambda2 = -12634/44925
+PASS: case 2 phi1 (0.000s)
+PASS: case 2 phi2 (0.000s)
+PASS: case 2 normal force (0.000s)
+PASS: case 2 speed preservation (0.000s)
+PASS: case 2 d preservation (0.000s)
+PASS: case 2 canonical K rate (0.000s)
+PASS: case 2 canonical N rate (0.000s)
+PASS: case 2 normal-force preservation (0.000s)
+CASE 2
+K = 4
+N = 4
+R = -2
+IS = 10441/46128
+lambda2 = -100088/156615
+PASS: case 3 phi1 (0.000s)
+PASS: case 3 phi2 (0.000s)
+PASS: case 3 normal force (0.000s)
+PASS: case 3 speed preservation (0.000s)
+PASS: case 3 d preservation (0.000s)
+PASS: case 3 canonical K rate (0.000s)
+PASS: case 3 canonical N rate (0.000s)
+PASS: case 3 normal-force preservation (0.000s)
+CASE 3
+K = 9
+N = 1
+R = 3
+IS = 1129/11532
+lambda2 = -12046/5645
+
+===== R29EB SUMMARY =====
+CANONICAL VECTOR RATES: PASS
+GEOMETRIC DIFFERENTIAL IDENTITIES: PASS
+EXACT W EVOLUTION: PASS
+EXACT MOMENTUM NORM EVOLUTION: PASS
+COMPACT INVARIANT CHAIN RULES: PASS
+ADAPTED GAUGE PRESERVATION: PASS
+INTERNAL CANONICAL RATES: PASS
+NORMAL-FORCE MULTIPLIER: PASS
+GENERAL PARAMETER RECONSTRUCTION: PASS
+EXACT CANONICAL REGRESSIONS: PASS
+FULL CANONICAL COMPATIBILITY: OPEN
+PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 212.599

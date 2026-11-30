@@ -1,0 +1,104 @@
+===== CP098 R29EE =====
+TRANSVERSE RANK AND SECOND PRESERVATION
+SymPy: 1.14.0
+
+STAGE 1: transverse rank evolution
+PASS: exact transverse rank evolution (0.139s)
+Delta'=-2*l*Delta+2*(R*Y-N*L)
+
+STAGE 2: transverse momentum norm
+PASS: Gram completed square (0.419s)
+PASS: rank-zero boundary derivative (0.000s)
+At Delta=0, realizability implies Delta'=0.
+
+STAGE 3: reconstruct ED elimination
+PASS: first compatibility L coefficient (0.000s)
+PASS: first compatibility reconstruction (0.225s)
+PASS: D derivative reconstruction (0.417s)
+Ystar and Lstar reconstructed.
+
+STAGE 4: second preservation
+PASS: second compatibility E coefficient (0.000s)
+PASS: second compatibility reconstruction (2.336s)
+PASS: dynamic E reconstruction (1.519s)
+E_dynamic determined without Gram division.
+E_dynamic operation count: 1090
+
+STAGE 5: division-free Gram compatibility
+PASS: division-free determinant identity (0.068s)
+Necessary compatibility:
+Delta*(N*Etrans_dynamic-Ystar**2)
+    -(N*Lstar-R*Ystar)**2 = 0
+
+STAGE 6: rank-deficient sector
+PASS: rank-deficient Gram identity (0.000s)
+Rank-deficient requirements:
+Z=R**2/N
+N*Lstar-R*Ystar=0
+N*Etrans_dynamic-Ystar**2 >= 0
+
+STAGE 7: reduced rank dynamics
+PASS: reduced rank equation (0.004s)
+PASS: second rank derivative (0.600s)
+PASS: rank boundary second derivative (0.000s)
+At a realizable Delta=0 point:
+Delta''=-2*J'
+A smooth realizable trajectory requires Delta''>=0.
+
+STAGE 8: exact reconstructed-state regressions
+PASS: case 1 D (0.000s)
+PASS: case 1 D prime (0.000s)
+PASS: case 1 second compatibility (0.000s)
+PASS: case 1 D second derivative (0.000s)
+PASS: case 1 Gram residual (0.000s)
+CASE 1
+Delta = 2
+Ystar = -96078909/7626496
+Lstar = 0
+E_dynamic = 453576640620607611831/20925715719256432640
+Gram determinant = -22442561038818502227/87099753253928960
+Realizability not assumed.
+PASS: case 2 D (0.000s)
+PASS: case 2 D prime (0.000s)
+PASS: case 2 second compatibility (0.000s)
+PASS: case 2 D second derivative (0.000s)
+PASS: case 2 Gram residual (0.000s)
+CASE 2
+Delta = 11
+Ystar = -5021404033/137276928
+Lstar = -6423635241013/662841646848
+E_dynamic = 1007725365753873701474889025/7818963812835521613889536
+Gram determinant = -486886406512376053027088731/146453016265389582778368
+Realizability not assumed.
+PASS: case 3 D (0.000s)
+PASS: case 3 D prime (0.000s)
+PASS: case 3 second compatibility (0.000s)
+PASS: case 3 D second derivative (0.000s)
+PASS: case 3 Gram residual (0.000s)
+CASE 3
+Delta = 9
+Ystar = -111273433/7626496
+Lstar = 422499881803/72299182080
+E_dynamic = 1057604027080798835531927/19622312624956837478400
+Gram determinant = -44456573475254436348841/104543434588739862528
+Realizability not assumed.
+
+STAGE 9: conservation compatibility
+Remaining necessary condition:
+sum(dE_dynamic/dx * x') = 0
+Global conservation compatibility: OPEN
+
+===== R29EE SUMMARY =====
+TRANSVERSE RANK EVOLUTION: PASS
+GRAM BOUNDARY TANGENCY: PASS
+ED ELIMINATION RECONSTRUCTION: PASS
+SECOND PRESERVATION: PASS
+DIVISION-FREE DYNAMIC E ELIMINATION: PASS
+GRAM COMPATIBILITY RECONSTRUCTION: PASS
+RANK-DEFICIENT CONDITIONS: PASS
+SECOND RANK DERIVATIVE: PASS
+EXACT SCALAR REGRESSIONS: PASS
+GLOBAL CONSERVATION COMPATIBILITY: OPEN
+PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 47.827

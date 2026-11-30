@@ -1,0 +1,118 @@
+===== CP098 R29EJ =====
+EXACT GRAM PROPAGATION AND RANK GEOMETRY
+SymPy: 1.14.0
+
+STAGE 1: verified source reconstruction
+PASS: EE source integrity
+PASS: EH source integrity
+PASS: EI source integrity
+PASS: full scalar equations reconstructed
+
+STAGE 2: geometric norm propagation
+PASS: canonical E conservation (0.000s)
+PASS: internal mass rate (0.023s)
+PASS: C rate (0.000s)
+PASS: geometric coupling rate (0.068s)
+PASS: T propagation (0.045s)
+PASS: transverse norm propagation (0.285s)
+PASS: transverse norm identity
+
+STAGE 3: Gram matrix propagation
+PASS: Gram propagation (0,0) (0.028s)
+PASS: Gram propagation (0,1) (0.004s)
+PASS: Gram propagation (0,2) (0.004s)
+PASS: Gram propagation (1,1) (0.000s)
+PASS: Gram propagation (1,2) (0.000s)
+PASS: Gram propagation (2,2) (0.139s)
+PASS: complete Gram propagation
+
+STAGE 4: determinant propagation
+PASS: abstract determinant evolution (0.150s)
+PASS: canonical determinant evolution (2.239s)
+PASS: determinant propagation without division by determinant
+
+STAGE 5: Gram minors and rank boundary
+PASS: Gram determinant decomposition (0.246s)
+PASS: transverse minor propagation (0.087s)
+PASS: off-diagonal minor propagation (0.226s)
+PASS: rank-boundary Delta (0.000s)
+PASS: rank-boundary J (0.000s)
+PASS: rank-boundary first derivative (0.075s)
+PASS: rank-boundary second derivative (0.265s)
+At a PSD rank boundary:
+Delta = J = Delta' = 0
+Delta'' = 2*minor >= 0
+
+STAGE 6: reduced reconstruction defect
+PASS: D vanishes on reconstruction (0.000s)
+PASS: Y reconstruction tangency (0.391s)
+PASS: L reconstruction tangency (2.301s)
+PASS: canonical E rate (0.000s)
+PASS: reconstructed vector field differs only in E conservation
+PASS: reconstructed Gram entry (0,0) (0.030s)
+PASS: reconstructed Gram entry (0,1) (0.003s)
+PASS: reconstructed Gram entry (0,2) (0.290s)
+PASS: reconstructed Gram entry (1,1) (0.000s)
+PASS: reconstructed Gram entry (1,2) (1.515s)
+PASS: reconstructed Gram entry (2,2) (0.290s)
+PASS: Gstar' = Astar.T*Gstar + Gstar*Astar + Eprime*U
+
+STAGE 7: reduced determinant defect
+PASS: abstract defect cofactor (0.000s)
+PASS: scaled Gram residual propagation (0.107s)
+Gamma' = (-2*R/N-4*lambda)*Gamma + N*Delta*E_dynamic'
+On Delta > 0, persistent Gamma=0 implies E_dynamic'=0.
+Conversely, E_dynamic'=0 preserves initial Gamma=0.
+
+STAGE 8: exact rank-boundary controls
+PASS: rank-one boundary control
+PASS: rank-two boundary control
+PASS: Schur congruence (0,0) (0.000s)
+PASS: Schur congruence (0,1) (0.000s)
+PASS: Schur congruence (0,2) (0.000s)
+PASS: Schur congruence (1,0) (0.000s)
+PASS: Schur congruence (1,1) (0.000s)
+PASS: Schur congruence (1,2) (0.000s)
+PASS: Schur congruence (2,0) (0.000s)
+PASS: Schur congruence (2,1) (0.000s)
+PASS: Schur congruence (2,2) (0.000s)
+PASS: exact Schur rank decomposition
+For PSD G and N>0, Delta=0 implies J=0.
+If rank(G)=2 at Delta=0, minor>0 and Delta''>0.
+If rank(G)=1, all transverse two-vector minors vanish.
+
+STAGE 9: congruence propagation theorem
+PASS: congruence product rule (0,0) (0.215s)
+PASS: congruence product rule (0,1) (0.219s)
+PASS: congruence product rule (0,2) (0.180s)
+PASS: congruence product rule (1,0) (0.228s)
+PASS: congruence product rule (1,1) (0.210s)
+PASS: congruence product rule (1,2) (0.175s)
+PASS: congruence product rule (2,0) (0.170s)
+PASS: congruence product rule (2,1) (0.164s)
+PASS: congruence product rule (2,2) (0.104s)
+PASS: congruence solution identity
+For continuous A, the fundamental matrix Phi remains invertible.
+Consequently PSD and full Gram rank are preserved on D=0 trajectories.
+Rank-two trajectories can touch Delta=0 only at isolated quadratic-contact points.
+
+STAGE 10: interpretation stop-gate
+Gram propagation is an exact conditional structural result.
+No persistent trajectory has been constructed by this test.
+Global obstruction remains open.
+
+===== R29EJ SUMMARY =====
+SOURCE INTEGRITY: PASS
+TRANSVERSE NORM PROPAGATION: PASS
+FULL GRAM PROPAGATION: PASS
+DETERMINANT PROPAGATION: PASS
+RANK-BOUNDARY IDENTITIES: PASS
+REDUCED RECONSTRUCTION DEFECT: PASS
+REDUCED DETERMINANT DEFECT: PASS
+SCHUR RANK DECOMPOSITION: PASS
+CONGRUENCE PROPAGATION: PASS
+CONDITIONAL RANK PRESERVATION: ESTABLISHED
+GLOBAL OBSTRUCTION: OPEN
+PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 31.448

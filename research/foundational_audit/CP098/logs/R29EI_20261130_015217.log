@@ -1,0 +1,108 @@
+===== CP098 R29EI =====
+SYMMETRIC-SECTOR COMMON-ROOT CLASSIFICATION
+SymPy: 1.14.0
+
+STAGE 1: verified EH reconstruction
+PASS: EH source integrity
+PASS: 24 derivative terms reconstructed
+
+STAGE 2: symmetric Gram reduction
+PASS: normal-force elimination (0.030s)
+PASS: symmetric Lstar (0.000s)
+Symmetric Gram residual = N*Z*minor
+
+STAGE 3: polynomial structure
+Gram minor degree: 2
+Term 1: degree 3
+Term 2: degree 1
+Term 3: degree 2
+Term 4: degree 1
+Term 5: degree 1
+Term 6: degree 1
+Term 7: degree 2
+Term 8: degree 1
+Term 9: degree 1
+Term 10: degree 2
+Term 11: degree 1
+Term 12: degree 1
+Term 13: degree 2
+Term 14: degree 1
+Term 15: degree 1
+Term 16: degree 3
+Term 17: degree 2
+Term 18: degree 2
+Term 20: degree 2
+Term 24: degree 2
+Second conservation degree bound: 3
+
+STAGE 4: exact common-root controls
+PASS: exact GCD controls
+
+STAGE 5: rational parameter domain
+Exact parameter slices: 100
+
+STAGE 6: classify both symmetric branches
+Completed 5/100; A survivors=0; B roots=0
+Completed 10/100; A survivors=0; B roots=0
+Completed 15/100; A survivors=0; B roots=0
+Completed 20/100; A survivors=0; B roots=0
+Completed 25/100; A survivors=0; B roots=0
+Completed 30/100; A survivors=0; B roots=0
+Completed 35/100; A survivors=0; B roots=0
+Completed 40/100; A survivors=0; B roots=0
+Completed 45/100; A survivors=0; B roots=0
+Completed 50/100; A survivors=0; B roots=0
+Completed 55/100; A survivors=0; B roots=0
+Completed 60/100; A survivors=0; B roots=0
+Completed 65/100; A survivors=0; B roots=0
+Completed 70/100; A survivors=0; B roots=0
+Completed 75/100; A survivors=0; B roots=0
+Completed 80/100; A survivors=0; B roots=0
+Completed 85/100; A survivors=0; B roots=0
+Completed 90/100; A survivors=0; B roots=0
+Completed 95/100; A survivors=0; B roots=0
+Completed 100/100; A survivors=0; B roots=0
+
+STAGE 7: classification audit
+slices: 100
+A_non_PSD: 84
+A_conservation_obstruction: 16
+A_survivors: 0
+B_coprime: 100
+B_no_positive_common_root: 0
+B_surviving_slices: 0
+B_surviving_roots: 0
+B_identically_zero_pair: 0
+unresolved: 0
+
+PSD-admissible Branch A signs:
+E'' positive: 6
+E'' negative: 10
+E'' zero: 0
+
+Surviving states:
+
+STAGE 8: reproduce EG parameter slice
+PASS: EG rational obstruction (0.000s)
+PASS: EG independent-sector common-root obstruction
+
+STAGE 9: interpretation stop-gate
+All selected symmetric slices excluded through second conservation.
+This is a finite-slice result, not a global obstruction theorem.
+
+===== R29EI SUMMARY =====
+EH SOURCE INTEGRITY: PASS
+SYMMETRIC GRAM REDUCTION: PASS
+POLYNOMIAL STRUCTURE: PASS
+EXACT GCD CONTROLS: PASS
+RATIONAL SLICES: 100
+BRANCH A SURVIVORS: 0
+BRANCH B SURVIVING ROOTS: 0
+BRANCH B ZERO PAIRS: 0
+UNRESOLVED: 0
+EG REGRESSION: PASS
+GLOBAL SIGN CLASSIFICATION: OPEN
+GLOBAL OBSTRUCTION: OPEN
+PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 277.903

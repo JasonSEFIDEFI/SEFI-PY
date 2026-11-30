@@ -1,0 +1,162 @@
+===== CP098 R29EC =====
+REDUCED CANONICAL VECTOR FIELD
+SymPy: 1.14.0
+
+STAGE 1: canonical momentum equations
+PASS: canonical P rate 0 (0.442s)
+PASS: Hamiltonian decomposition 0 (0.000s)
+PASS: linear momentum contribution 0 (0.000s)
+PASS: kinetic momentum contribution 0 (0.478s)
+PASS: geometric momentum contribution 0 (0.225s)
+PASS: internal momentum contribution 0 (0.000s)
+PASS: canonical p1 rate 0 (structural verification)
+PASS: canonical P rate 1 (0.279s)
+PASS: Hamiltonian decomposition 1 (0.002s)
+PASS: linear momentum contribution 1 (0.000s)
+PASS: kinetic momentum contribution 1 (0.231s)
+PASS: geometric momentum contribution 1 (0.167s)
+PASS: internal momentum contribution 1 (0.000s)
+PASS: canonical p1 rate 1 (structural verification)
+PASS: canonical P rate 2 (0.124s)
+PASS: Hamiltonian decomposition 2 (0.000s)
+PASS: linear momentum contribution 2 (0.000s)
+PASS: kinetic momentum contribution 2 (0.177s)
+PASS: geometric momentum contribution 2 (0.295s)
+PASS: internal momentum contribution 2 (0.000s)
+PASS: canonical p1 rate 2 (structural verification)
+PASS: canonical P rate 3 (0.132s)
+PASS: Hamiltonian decomposition 3 (0.000s)
+PASS: linear momentum contribution 3 (0.000s)
+PASS: kinetic momentum contribution 3 (0.289s)
+PASS: geometric momentum contribution 3 (0.195s)
+PASS: internal momentum contribution 3 (0.000s)
+PASS: canonical p1 rate 3 (structural verification)
+
+STAGE 2: geometric gradient reconstruction
+PASS: Wq component 0 (0.000s)
+PASS: Wu component 0 (0.013s)
+PASS: v gradient component 0 (0.000s)
+PASS: Wq component 1 (0.000s)
+PASS: Wu component 1 (0.014s)
+PASS: v gradient component 1 (0.000s)
+PASS: Wq component 2 (0.000s)
+PASS: Wu component 2 (0.014s)
+PASS: v gradient component 2 (0.000s)
+PASS: Wq component 3 (0.000s)
+PASS: Wu component 3 (0.015s)
+PASS: v gradient component 3 (0.000s)
+
+STAGE 3: adapted vector field
+u' = q
+q' = K*u+l*q-K*eta*P/(2*C)
+P' = -p1-l*P+N*eta*q/(2*C)
+p1' = -p0-K*P+(M-K*N/(4*C))*eta*u
+p0' = 0
+
+STAGE 4: contraction hierarchy
+PASS: abstract scalar namespace isolation
+PASS: substitution dictionary safety
+PASS: N vector contraction (0.270s)
+PASS: R vector contraction (0.452s)
+PASS: Z vector contraction (0.181s)
+PASS: Y vector contraction (0.165s)
+PASS: L vector contraction (0.158s)
+
+STAGE 5: secondary constraint reduction
+PASS: Hamiltonian constraint (0.000s)
+PASS: B constraint (0.000s)
+PASS: reduced N rate (0.012s)
+PASS: reduced R rate (0.000s)
+PASS: reduced Z rate (0.013s)
+PASS: reduced Y rate (0.030s)
+PASS: reduced L rate (0.039s)
+N' = -2*R-2*l*N
+R' = -Z-Y-l*R-K*N
+Z' = -2*L-2*K*R
+Y' = -L-l*Y-K*N*R/(4*C**2)
+L' = -E-K*Y-(M-K*N/(4*C))**2
+E' = 0
+
+STAGE 6: internal scalar closure
+PASS: internal mass evolution (0.026s)
+PASS: coupling evolution (0.000s)
+M' = -F*pW
+C' = 31*pW/8
+
+STAGE 7: B preservation reconstruction
+PASS: compact B preservation residual (0.120s)
+Candidate reduced D =
+_k*_m + _k**2*_n/(4*_c) + _k*_y/_c + _k*_z/(2*_c) + 31*_k*_pw*_r/(16*_c**2)
+
+STAGE 8: exact canonical regressions
+PASS: case 1 phi1 (0.000s)
+PASS: case 1 phi2 (0.000s)
+PASS: case 1 chi (0.000s)
+PASS: case 1 psi (0.000s)
+PASS: case 1 H (0.000s)
+PASS: case 1 B (0.000s)
+PASS: case 1 normal force (0.000s)
+PASS: case 1 N rate (0.000s)
+PASS: case 1 R rate (0.000s)
+PASS: case 1 Z rate (0.000s)
+PASS: case 1 Y rate (0.000s)
+PASS: case 1 L rate (0.000s)
+PASS: case 1 E rate (0.000s)
+PASS: case 1 B preservation (0.000s)
+CASE 1
+K = 1
+N = 1
+R = 2
+D candidate = 26122630381/6649351200
+PASS: case 2 phi1 (0.000s)
+PASS: case 2 phi2 (0.000s)
+PASS: case 2 chi (0.000s)
+PASS: case 2 psi (0.000s)
+PASS: case 2 H (0.000s)
+PASS: case 2 B (0.000s)
+PASS: case 2 normal force (0.000s)
+PASS: case 2 N rate (0.000s)
+PASS: case 2 R rate (0.000s)
+PASS: case 2 Z rate (0.000s)
+PASS: case 2 Y rate (0.000s)
+PASS: case 2 L rate (0.000s)
+PASS: case 2 E rate (0.000s)
+PASS: case 2 B preservation (0.000s)
+CASE 2
+K = 4
+N = 4
+R = -2
+D candidate = 268521563107/8865801600
+PASS: case 3 phi1 (0.000s)
+PASS: case 3 phi2 (0.000s)
+PASS: case 3 chi (0.000s)
+PASS: case 3 psi (0.000s)
+PASS: case 3 H (0.000s)
+PASS: case 3 B (0.000s)
+PASS: case 3 normal force (0.000s)
+PASS: case 3 N rate (0.000s)
+PASS: case 3 R rate (0.000s)
+PASS: case 3 Z rate (0.000s)
+PASS: case 3 Y rate (0.000s)
+PASS: case 3 L rate (0.000s)
+PASS: case 3 E rate (0.000s)
+PASS: case 3 B preservation (0.000s)
+CASE 3
+K = 9
+N = 1
+R = 3
+D candidate = 33466781981/738816800
+
+===== R29EC SUMMARY =====
+CANONICAL MOMENTUM EQUATIONS: PASS
+GEOMETRIC GRADIENTS: PASS
+ADAPTED VECTOR FIELD: DERIVED
+SCALAR CONTRACTION HIERARCHY: PASS
+SECONDARY CONSTRAINT REDUCTION: PASS
+INTERNAL SCALAR CLOSURE: PASS
+COMPACT B PRESERVATION: PASS
+EXACT CANONICAL REGRESSIONS: PASS
+FULL PRESERVATION HIERARCHY: OPEN
+PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 317.446

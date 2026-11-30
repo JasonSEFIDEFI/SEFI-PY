@@ -1,0 +1,80 @@
+===== CP098 R29EA =====
+CANONICAL COMPATIBILITY RECONSTRUCTION
+SymPy: 1.14.0
+
+STAGE 1: canonical reconstruction
+PASS: canonical Hamiltonian (0.000s)
+PASS: fixed branch A (0.000s)
+PASS: fixed branch C (0.000s)
+PASS: fixed branch B reconstruction (0.000s)
+
+STAGE 2: normal force
+PASS: canonical normal force (0.000s)
+PASS: fixed branch IA rate (0.000s)
+PASS: normalized normal force (56.739s)
+
+STAGE 3: restriction derivative defect
+PASS: normal derivative of B (0.030s)
+PASS: normal derivative defect (0.056s)
+D = Dstar + 4*W*IS*Q/v**2
+on the fixed IA,pA branch.
+Thus D=Dstar only when Q=0.
+
+STAGE 4: exact canonical regressions
+PASS: case 1 phi1 (0.000s)
+PASS: case 1 phi2 (0.000s)
+PASS: case 1 exact defect (0.000s)
+PASS: case 1 normal force (0.000s)
+PASS: case 1 reduction (0.000s)
+CASE 1
+Q = 0
+D = 4200439/111600
+Dstar = 4200439/111600
+Restriction defect = 0
+PASS: case 2 phi1 (0.000s)
+PASS: case 2 phi2 (0.000s)
+PASS: case 2 exact defect (0.000s)
+PASS: case 2 normal force (0.000s)
+PASS: case 2 reduction (0.000s)
+CASE 2
+Q = 0
+D = 17063125069/831168900
+Dstar = 17063125069/831168900
+Restriction defect = 0
+PASS: case 3 phi1 (0.000s)
+PASS: case 3 phi2 (0.000s)
+PASS: case 3 exact defect (0.000s)
+CASE 3
+Q = 5181/1922
+D = 30368329/384400
+Dstar = 377959/12400
+Restriction defect = 46629/961
+
+STAGE 5: higher derivative warning
+PASS: first derivative product rule (0.000s)
+On Q=0, the first derivative
+retains L*Qdot unless Qdot=0.
+Additional normal-direction terms
+must be audited for canonical derivatives.
+
+STAGE 6: compatibility reconstruction
+PASS: division-free elimination (0.036s)
+PASS: normal force preservation (0.000s)
+PASS: remaining preservation residual (0.038s)
+PASS: zero D2 compatibility (0.000s)
+No division by D2 required.
+Compatibility remains necessary,
+not sufficient for existence.
+
+===== R29EA SUMMARY =====
+CANONICAL RECONSTRUCTION: PASS
+FIXED BRANCH REDUCTION: PASS
+NORMAL FORCE: PASS
+RESTRICTION DERIVATIVE DEFECT: PASS
+EXACT CANONICAL REGRESSIONS: PASS
+HIGHER DERIVATIVE PRODUCT RULE: PASS
+DIVISION-FREE COMPATIBILITY: PASS
+FULL CANONICAL COMPATIBILITY: OPEN
+PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 219.869

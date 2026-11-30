@@ -1,0 +1,133 @@
+===== CP098 R29EH =====
+EXACT REVERSING SYMMETRY
+SymPy: 1.14.0
+
+STAGE 1: verified source reconstruction
+PASS: EE source integrity
+PASS: EE equations reconstructed
+
+STAGE 2: full scalar reversing symmetry
+PASS: involution _K (0.000s)
+PASS: involution _N (0.000s)
+PASS: involution _R (0.000s)
+PASS: involution _Z (0.000s)
+PASS: involution _Y (0.000s)
+PASS: involution _L (0.000s)
+PASS: involution _E (0.000s)
+PASS: involution _IS (0.000s)
+PASS: involution _IW (0.000s)
+PASS: involution _pS (0.000s)
+PASS: involution _pW (0.000s)
+PASS: C even (0.000s)
+PASS: M even (0.000s)
+PASS: T even (0.000s)
+PASS: F even (0.000s)
+PASS: lambda odd (0.000s)
+PASS: reversing vector field _K (0.002s)
+PASS: reversing vector field _N (0.005s)
+PASS: reversing vector field _R (0.004s)
+PASS: reversing vector field _Z (0.000s)
+PASS: reversing vector field _Y (0.004s)
+PASS: reversing vector field _L (0.000s)
+PASS: reversing vector field _E (0.000s)
+PASS: reversing vector field _IS (0.000s)
+PASS: reversing vector field _IW (0.000s)
+PASS: reversing vector field _pS (0.000s)
+PASS: reversing vector field _pW (0.000s)
+PASS: full scalar vector field reversible
+
+STAGE 3: preservation hierarchy parity
+PASS: Ystar even (0.000s)
+PASS: Lstar odd (0.012s)
+PASS: E_dynamic even (0.000s)
+PASS: transverse rank even (0.000s)
+PASS: transverse norm even (0.000s)
+PASS: Gram minor even (0.000s)
+PASS: Gram off-diagonal odd (0.013s)
+PASS: Gram residual is even
+
+STAGE 4: reduced vector field
+PASS: reduced reversibility _K (0.001s)
+PASS: reduced reversibility _N (0.002s)
+PASS: reduced reversibility _R (0.002s)
+PASS: reduced reversibility _Z (0.017s)
+PASS: reduced reversibility _IS (0.000s)
+PASS: reduced reversibility _IW (0.000s)
+PASS: reduced reversibility _pS (0.000s)
+PASS: reduced reversibility _pW (0.000s)
+
+STAGE 5: conservation derivative parity
+PASS: gradient parity _K (0.000s)
+PASS: gradient parity _N (0.000s)
+PASS: gradient parity _R (0.048s)
+PASS: gradient parity _Z (0.000s)
+PASS: gradient parity _IS (0.000s)
+PASS: gradient parity _IW (0.000s)
+PASS: gradient parity _pS (0.054s)
+PASS: gradient parity _pW (0.079s)
+PASS: first conservation derivative is odd
+Each directional derivative reverses observable parity.
+All odd conservation derivatives vanish at reflection-fixed states.
+
+STAGE 6: symmetric subspace
+PASS: symmetric lambda (0.000s)
+PASS: symmetric Lstar (0.000s)
+PASS: symmetric Gram off-diagonal (0.000s)
+PASS: first conservation vanishes identically (0.000s)
+Symmetric-subspace velocities:
+_K' = 0
+_N' = 0
+_R' = (124*_IS**2*_IW + 124*_IW**3 + 527*_IW - 48*_K*_N - 32*_Z)/64
+_Z' = 0
+_IS' = 0
+_IW' = 0
+_pS' = -_IS
+_pW' = -(31*_IW**3 + 2*_K*_N)/(31*_IW**2)
+PASS: symmetric pS velocity (0.000s)
+PASS: symmetric pW velocity (0.024s)
+PASS: symmetric subspace is not dynamically invariant
+
+STAGE 7: compact second derivative
+PASS: even velocity vanishes _K (0.000s)
+PASS: even velocity vanishes _N (0.000s)
+PASS: even velocity vanishes _Z (0.000s)
+PASS: even velocity vanishes _IS (0.000s)
+PASS: even velocity vanishes _IW (0.000s)
+PASS: odd gradient vanishes _R (0.000s)
+PASS: odd gradient vanishes _pS (0.000s)
+PASS: odd gradient vanishes _pW (0.000s)
+PASS: symmetric second derivative constructed from 24 terms
+Operation count: 1895
+
+STAGE 8: reproduce EG symmetric witnesses
+PASS: EG rational witness second derivative (0.000s)
+PASS: EG algebraic witness second derivative (0.000s)
+PASS: both EG obstructions reproduced
+
+STAGE 9: general symmetric structure
+PASS: normal-force elimination (0.035s)
+PASS: symmetric Gram rank (0.000s)
+Symmetric realizability conditions:
+K,N,IW > 0
+Z >= 0
+IS = 3/(4*K)+28*N/(961*IW)
+Lstar = 0
+Gram residual = N*Z*minor
+E_dynamic prime = 0
+E_dynamic second must vanish
+
+===== R29EH SUMMARY =====
+SOURCE INTEGRITY: PASS
+FULL SCALAR REVERSIBILITY: PASS
+PRESERVATION HIERARCHY PARITY: PASS
+REDUCED VECTOR FIELD REVERSIBILITY: PASS
+CONSERVATION DERIVATIVE PARITY: PASS
+SYMMETRIC FIRST DERIVATIVE: PASS
+SYMMETRIC SUBSPACE NONINVARIANCE: PASS
+COMPACT SECOND DERIVATIVE: PASS
+EG SYMMETRIC WITNESS REPRODUCTION: PASS
+GENERAL SIGN CLASSIFICATION: OPEN
+GLOBAL OBSTRUCTION: OPEN
+PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 29.309

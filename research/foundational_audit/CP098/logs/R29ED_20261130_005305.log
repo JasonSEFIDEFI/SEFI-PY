@@ -1,0 +1,101 @@
+===== CP098 R29ED =====
+GRAM REALIZABILITY AND DIFFERENTIATED COMPATIBILITY
+SymPy: 1.14.0
+
+STAGE 1: reduced scalar vector field
+PASS: mass evolution (0.020s)
+PASS: coupling evolution (0.000s)
+PASS: normal-force preservation (0.096s)
+
+STAGE 2: compact D elimination
+PASS: D elimination identity (0.086s)
+PASS: D vanishes at required Y (0.053s)
+PASS: unique Y coefficient (0.000s)
+Required Y =
+-31*_IW*(_IS**2/2 + _IW**2/2 + _pS**2/2 + _pW**2/2 + 17/8)/8 - _K*_N/4 - _Z/2 - _R*_pW/(2*_IW)
+
+STAGE 3: transverse Gram reconstruction
+PASS: unit timelike tangent (0.000s)
+PASS: curvature norm (0.000s)
+PASS: primary orthogonality (0.000s)
+PASS: secondary orthogonality (0.000s)
+PASS: p0 time projection (0.000s)
+PASS: p0 curvature projection (0.000s)
+PASS: transverse p0 norm (0.006s)
+PASS: Gram entry 0,0 (0.000s)
+PASS: Gram entry 0,1 (0.000s)
+PASS: Gram entry 0,2 (0.000s)
+PASS: Gram entry 1,0 (0.000s)
+PASS: Gram entry 1,1 (0.000s)
+PASS: Gram entry 1,2 (0.000s)
+PASS: Gram entry 2,0 (0.000s)
+PASS: Gram entry 2,1 (0.000s)
+PASS: Gram entry 2,2 (0.006s)
+
+STAGE 4: exact Gram certificates
+PASS: P-p1 Gram minor (0.035s)
+PASS: P-p0 Gram minor (0.034s)
+PASS: p1-p0 Gram minor (0.034s)
+PASS: rank-two Gram determinant (0.000s)
+PASS: abstract Gram determinant (0.718s)
+Necessary realizability conditions:
+N > 0
+Z >= 0
+Etrans >= 0
+N*Z-R**2 >= 0
+N*Etrans-Y**2 >= 0
+Z*Etrans-L**2 >= 0
+det(G) = 0
+
+STAGE 5: Gram rank stratification
+PASS: Gram determinant rearrangement (0.147s)
+PASS: Gram completed square (0.227s)
+PASS: rank-one determinant reduction (0.037s)
+If delta > 0:
+Etrans=(N*L**2-2*R*Y*L+Z*Y**2)/delta
+If delta = 0:
+L=R*Y/N
+Etrans >= Y**2/N
+
+STAGE 6: first differentiated compatibility
+PASS: D differentiated elimination (0.552s)
+PASS: compatibility rational reconstruction (0.000s)
+Compatibility numerator:
+357492*_IS**3*_IW**3*_pW - 119164*_IS**2*_IW**4*_pS - 6944*_IS**2*_IW**3*_R - 3472*_IS**2*_IW**2*_N*_pW + 357492*_IW**5*_IS*_pW - 184512*_IW**3*_IS*_K*_R - 246016*_IW**3*_IS*_L - 61504*_IW**3*_IS*_R + 357492*_IW**3*_pS**2*_IS*_pW + 357492*_IW**3*_pW**3*_IS + 1519341*_IW**3*_IS*_pW - 76880*_IW**2*_IS*_K*_N*_pW - 30752*_IW**2*_IS*_Z*_pW - 2048*_IS*_IW*_K*_N*_R - 30752*_pW**2*_IS*_IW*_R - 3968*_IS*_K*_N*_R - 119164*_IW**6*_pS - 6944*_IW**5*_R - 3472*_IW**4*_N*_pW - 119164*_IW**4*_pS**3 - 119164*_IW**4*_pW**2*_pS - 506447*_IW**4*_pS - 15376*_IW**3*_K*_N*_pS - 6944*_IW**3*_pS**2*_R - 6944*_IW**3*_pW**2*_R - 29512*_IW**3*_R - 30752*_IW**3*_Z*_pS - 896*_IW**2*_K*_N*_R - 3472*_IW**2*_pS**2*_N*_pW - 3472*_IW**2*_pW**3*_N - 14756*_IW**2*_N*_pW - 1792*_IW**2*_R*_Z - 448*_N**2*_IW*_K*_pW - 896*_IW*_N*_Z*_pW
+Compatibility denominator:
+123008*_IW**3*_IS
+
+STAGE 7: compatibility dependence on L
+PASS: affine L dependence (0.000s)
+PASS: L coefficient (0.000s)
+PASS: first preservation solves L (0.000s)
+Required L =
+(357492*_IS**3*_IW**3*_pW - 119164*_IS**2*_IW**4*_pS - 6944*_IS**2*_IW**3*_R - 3472*_IS**2*_IW**2*_N*_pW + 357492*_IW**5*_IS*_pW - 184512*_IW**3*_IS*_K*_R - 61504*_IW**3*_IS*_R + 357492*_IW**3*_pS**2*_IS*_pW + 357492*_IW**3*_pW**3*_IS + 1519341*_IW**3*_IS*_pW - 76880*_IW**2*_IS*_K*_N*_pW - 30752*_IW**2*_IS*_Z*_pW - 2048*_IS*_IW*_K*_N*_R - 30752*_pW**2*_IS*_IW*_R - 3968*_IS*_K*_N*_R - 119164*_IW**6*_pS - 6944*_IW**5*_R - 3472*_IW**4*_N*_pW - 119164*_IW**4*_pS**3 - 119164*_IW**4*_pW**2*_pS - 506447*_IW**4*_pS - 15376*_IW**3*_K*_N*_pS - 6944*_IW**3*_pS**2*_R - 6944*_IW**3*_pW**2*_R - 29512*_IW**3*_R - 30752*_IW**3*_Z*_pS - 896*_IW**2*_K*_N*_R - 3472*_IW**2*_pS**2*_N*_pW - 3472*_IW**2*_pW**3*_N - 14756*_IW**2*_N*_pW - 1792*_IW**2*_R*_Z - 448*_N**2*_IW*_K*_pW - 896*_IW*_N*_Z*_pW)/(246016*_IS*_IW**3)
+
+STAGE 8: Gram reduction on D=Ddot=0
+PASS: reduced determinant E coefficient (0.018s)
+PASS: rank-two E reconstruction (10.155s)
+For delta>0:
+D=0 determines Y.
+Ddot=0 determines L.
+Gram rank determines E.
+
+STAGE 9: exact realizability regression
+PASS: example Gram determinant (0.000s)
+PASS: exact rank-two realizability
+PASS: impossible Gram state rejection
+
+===== R29ED SUMMARY =====
+SCALAR VECTOR FIELD: PASS
+D ELIMINATION: PASS
+TRANSVERSE GRAM RECONSTRUCTION: PASS
+GRAM CERTIFICATES: PASS
+GRAM RANK STRATIFICATION: PASS
+FIRST DIFFERENTIATED COMPATIBILITY: PASS
+L ELIMINATION: PASS
+CONDITIONAL E ELIMINATION: PASS
+EXACT REALIZABILITY REGRESSIONS: PASS
+HIGHER PRESERVATION: OPEN
+PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 36.274

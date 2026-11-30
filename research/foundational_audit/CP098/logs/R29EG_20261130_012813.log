@@ -1,0 +1,164 @@
+===== CP098 R29EG =====
+HIGHER PRESERVATION OF EXACT ADMISSIBLE STATES
+SymPy: 1.14.0
+
+STAGE 1: reconstruct verified EE system
+PASS: EE source integrity
+PASS: canonical E conservation
+
+STAGE 2: reconstructed dynamical system
+PASS: normal-force tangency (0.078s)
+PASS: Y reconstruction tangency (0.388s)
+PASS: L reconstruction tangency (2.259s)
+PASS: eight-variable reduced system
+
+STAGE 3: exact algebraic state reconstruction
+PASS: all six EF roots reconstructed
+
+STAGE 4: exact algebraic arithmetic
+PASS: algebraic remainder controls
+
+STAGE 5: derivative preparation
+PASS: full conservation gradient
+
+STAGE 6: exact witness verification
+
+===== STATE 1 =====
+R = -1
+delta = CRootOf(133828087454227300352*x**3 + 7307776607951946181632*x**2 - 1111944920982222517404*x + 6008774682645325369, 1)
+delta approximate = 0.00561075575811
+Minimal polynomial degree: 3
+PASS: exact Gram determinant
+PASS: exact Gram PSD
+PASS: normal-force constraint
+Ystar = -(3813248*_delta + 103393845)/7626496
+Lstar = 7*(3813248*_delta + 639422533)/1343216608
+E_dynamic = -(137823261528565071872*_delta**2 + 7699424336168103911424*_delta - 595540898360537525361607)/13870926820982013304832
+
+First conservation compatibility
+E_dynamic prime remainder: 6272*_delta**2/1985281 - 163630661617299*_delta/333332801343356 - 8776027188658758337351/1271080638056949580288
+EXACT OBSTRUCTION: E_dynamic prime is nonzero.
+Approximate residual: -6.90713689645604
+State elapsed: 10.597s
+
+===== STATE 2 =====
+R = -1
+delta = CRootOf(133828087454227300352*x**3 + 7307776607951946181632*x**2 - 1111944920982222517404*x + 6008774682645325369, 2)
+delta approximate = 0.146141660217
+Minimal polynomial degree: 3
+PASS: exact Gram determinant
+PASS: exact Gram PSD
+PASS: normal-force constraint
+Ystar = -(3813248*_delta + 103393845)/7626496
+Lstar = 7*(3813248*_delta + 639422533)/1343216608
+E_dynamic = -(137823261528565071872*_delta**2 + 7699424336168103911424*_delta - 595540898360537525361607)/13870926820982013304832
+
+First conservation compatibility
+E_dynamic prime remainder: 6272*_delta**2/1985281 - 163630661617299*_delta/333332801343356 - 8776027188658758337351/1271080638056949580288
+EXACT OBSTRUCTION: E_dynamic prime is nonzero.
+Approximate residual: -6.97605512730378
+State elapsed: 10.078s
+
+===== STATE 3 =====
+R = 0
+delta = 0
+delta approximate = 0
+Minimal polynomial degree: 1
+PASS: exact Gram determinant
+PASS: exact Gram PSD
+PASS: normal-force constraint
+Ystar = -(3813248*_delta + 102440533)/7626496
+Lstar = 0
+E_dynamic = -(97816367302033408*_delta**2 + 5438877931027185664*_delta - 426850118560312219975)/9844518680611790848
+
+First conservation compatibility
+E_dynamic prime remainder: 0
+PASS: first conservation compatibility
+
+Second conservation compatibility
+PASS: second derivative structures constructed
+E_dynamic second remainder: -151975168122528419766344445/6879979703207078599196672
+EXACT OBSTRUCTION: E_dynamic second derivative is nonzero.
+Approximate residual: -22.0894791378070
+State elapsed: 22.402s
+
+===== STATE 4 =====
+R = 0
+delta = CRootOf(23745224885420032*x**2 + 1281905879683828480*x - 633296532474730535, 1)
+delta approximate = 0.489587349885
+Minimal polynomial degree: 2
+PASS: exact Gram determinant
+PASS: exact Gram PSD
+PASS: normal-force constraint
+Ystar = -(3813248*_delta + 102440533)/7626496
+Lstar = 0
+E_dynamic = -(97816367302033408*_delta**2 + 5438877931027185664*_delta - 426850118560312219975)/9844518680611790848
+
+First conservation compatibility
+E_dynamic prime remainder: 0
+PASS: first conservation compatibility
+
+Second conservation compatibility
+E_dynamic second remainder: 21749285481877937102389*_delta/1707353646974634230272 - 205144701240651277324641657635/6510562879618730029316243456
+EXACT OBSTRUCTION: E_dynamic second derivative is nonzero.
+Approximate residual: -25.2728638221298
+State elapsed: 11.996s
+
+===== STATE 5 =====
+R = 1
+delta = CRootOf(133828087454227300352*x**3 + 7307776607951946181632*x**2 - 1111944920982222517404*x + 6008774682645325369, 1)
+delta approximate = 0.00561075575811
+Minimal polynomial degree: 3
+PASS: exact Gram determinant
+PASS: exact Gram PSD
+PASS: normal-force constraint
+Ystar = -(3813248*_delta + 103393845)/7626496
+Lstar = -7*(3813248*_delta + 639422533)/1343216608
+E_dynamic = -(137823261528565071872*_delta**2 + 7699424336168103911424*_delta - 595540898360537525361607)/13870926820982013304832
+
+First conservation compatibility
+E_dynamic prime remainder: -6272*_delta**2/1985281 + 163630661617299*_delta/333332801343356 + 8776027188658758337351/1271080638056949580288
+EXACT OBSTRUCTION: E_dynamic prime is nonzero.
+Approximate residual: 6.90713689645604
+State elapsed: 10.060s
+
+===== STATE 6 =====
+R = 1
+delta = CRootOf(133828087454227300352*x**3 + 7307776607951946181632*x**2 - 1111944920982222517404*x + 6008774682645325369, 2)
+delta approximate = 0.146141660217
+Minimal polynomial degree: 3
+PASS: exact Gram determinant
+PASS: exact Gram PSD
+PASS: normal-force constraint
+Ystar = -(3813248*_delta + 103393845)/7626496
+Lstar = -7*(3813248*_delta + 639422533)/1343216608
+E_dynamic = -(137823261528565071872*_delta**2 + 7699424336168103911424*_delta - 595540898360537525361607)/13870926820982013304832
+
+First conservation compatibility
+E_dynamic prime remainder: -6272*_delta**2/1985281 + 163630661617299*_delta/333332801343356 + 8776027188658758337351/1271080638056949580288
+EXACT OBSTRUCTION: E_dynamic prime is nonzero.
+Approximate residual: 6.97605512730378
+State elapsed: 9.949s
+
+STAGE 7: classification audit
+verified_states: 6
+first_order_obstructions: 4
+second_order_obstructions: 2
+higher_order_required: 0
+Exact states excluded: 6
+All six EF states fail higher conservation compatibility.
+This excludes these six states from persistent trajectories.
+
+===== R29EG SUMMARY =====
+EE SOURCE INTEGRITY: PASS
+REDUCED VECTOR FIELD: PASS
+SIX EXACT ROOTS: PASS
+ALGEBRAIC ARITHMETIC: PASS
+GRAM REALIZABILITY: PASS
+HIGHER CONSERVATION TESTS: COMPLETE
+EXACT STATES EXCLUDED: 6
+STATES REQUIRING HIGHER ORDERS: 0
+GLOBAL OBSTRUCTION: OPEN
+PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 95.550
