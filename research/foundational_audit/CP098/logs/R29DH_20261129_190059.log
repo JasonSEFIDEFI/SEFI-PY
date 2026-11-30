@@ -1,0 +1,88 @@
+===== CP098 R29DH =====
+ALL-ORDER ANALYTIC MULTIPLIER RECURRENCE
+SymPy: 1.14.0
+
+STAGE 1: general coefficient structure
+PASS: symmetric nonlinear convolution weight
+PASS: highest-order linear coefficient
+PASS: initial coefficient compatibility
+GENERAL LINEAR WEIGHT: j + 2
+GENERAL NONLINEAR WEIGHT: n
+RECURRENCE DENOMINATOR: (n + 2)*V0
+ALL POSITIVE ORDERS: NONSINGULAR
+
+STAGE 2: symbolic coefficient extraction
+PASS: zeroth-order coefficient
+PASS: independent coefficient order 1
+PASS: new unknown coefficient order 1
+PASS: independent coefficient order 2
+PASS: new unknown coefficient order 2
+PASS: independent coefficient order 3
+PASS: new unknown coefficient order 3
+PASS: independent coefficient order 4
+PASS: new unknown coefficient order 4
+PASS: independent coefficient order 5
+PASS: new unknown coefficient order 5
+PASS: independent coefficient order 6
+PASS: new unknown coefficient order 6
+PASS: independent coefficient order 7
+PASS: new unknown coefficient order 7
+PASS: independent coefficient order 8
+PASS: new unknown coefficient order 8
+SYMBOLIC ORDERS VERIFIED: 8
+
+STAGE 3: explicit low-order recurrence
+PASS: first explicit recurrence
+PASS: second explicit recurrence
+l0 = -D0/(2*V0)
+l1 = -(D0**2 - 4*D0*V0*V1 + 4*D1*V0**2)/(12*V0**3)
+l2 = -(2*D0**3 - 11*D0**2*V0*V1 + 8*D0*D1*V0**2 - 12*D0*V0**3*V2 + 12*D0*V0**2*V1**2 - 12*D1*V0**3*V1 + 12*D2*V0**4)/(48*V0**5)
+
+STAGE 4: constructive exact recurrence
+PASS: positive orientation, orders 0-32
+INITIAL MULTIPLIER: -73/32
+FIRST COEFFICIENT: -55717/64512
+SECOND COEFFICIENT: -18807473/10321920
+EXACT RATIONAL ARITHMETIC: PASS
+PASS: negative orientation, orders 0-32
+INITIAL MULTIPLIER: 73/32
+FIRST COEFFICIENT: 125759/46080
+SECOND COEFFICIENT: 4569475223/567705600
+EXACT RATIONAL ARITHMETIC: PASS
+PASS: zero initial D, orders 0-32
+INITIAL MULTIPLIER: 0
+FIRST COEFFICIENT: -5/49
+SECOND COEFFICIENT: 45/2744
+EXACT RATIONAL ARITHMETIC: PASS
+
+STAGE 5: manufactured analytic solution
+MANUFACTURED SOLUTION: 5*x**3/13 - 3*x**2/11 + 2*x/7 - 73/32
+ALL 33 COEFFICIENTS RECOVERED EXACTLY
+PASS: manufactured analytic solution, orders 0-32
+EXACT HIGHER-ORDER TERMINATION: PASS
+
+STAGE 6: coupled recurrence structure
+PASS: triangular recurrence determinant
+PHASE COEFFICIENT DENOMINATOR: n
+MULTIPLIER DENOMINATOR: (n+2)*V0
+COUPLED ORDERING: PHASE THEN MULTIPLIER
+ACTUAL CANONICAL COEFFICIENTS: NEXT CHECKPOINT
+
+===== R29DH SUMMARY =====
+GENERAL CONVOLUTION IDENTITY: PASS
+ALL-ORDER DENOMINATOR: PASS
+SYMBOLIC COEFFICIENT EXTRACTION: PASS
+EXPLICIT LOW-ORDER RECURRENCE: PASS
+EXACT ORDER-32 SERIES REGRESSION: PASS
+BOTH TRANSVERSE ORIENTATIONS: PASS
+ZERO INITIAL D REGRESSION: PASS
+MANUFACTURED SOLUTION RECOVERY: PASS
+EXACT HIGHER-ORDER TERMINATION: PASS
+TRIANGULAR RECURRENCE STRUCTURE: PASS
+FORMAL MULTIPLIER RECURRENCE: PASS
+SYNTHETIC PROFILES: NOT PHYSICAL TRAJECTORIES
+CANONICAL TRAJECTORY RECONSTRUCTION: OPEN
+ANALYTIC CONVERGENCE: EXTERNAL THEOREM
+GLOBAL EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 5.635

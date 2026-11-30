@@ -1,0 +1,204 @@
+===== CP098 R29DM =====
+HIGHER-ORDER DEGENERACY CLASSIFICATION
+SymPy: 1.14.0
+
+STAGE 1: higher-order preservation
+PASS: zero-transversality preservation
+PASS: first differentiated compatibility
+PASS: second transverse derivative
+NECESSARY INITIAL CONDITIONS:
+g = B = V = D = 0
+Ddot + 2*l*Vdot = 0
+
+STAGE 2: second differentiated compatibility
+PASS: second differentiated multiplier equation
+SECOND COMPATIBILITY CONDITION:
+(-3*a(tau) + l(tau)**2)*Derivative(V(tau), tau) + 2*l(tau)*Derivative(V(tau), (tau, 2)) + Derivative(D(tau), (tau, 2)) + 5*Derivative(V(tau), tau)*Derivative(l(tau), tau)
+MULTIPLIER DERIVATIVE COEFFICIENT:
+5*Derivative(V(tau), tau)
+
+STAGE 3: canonical multiplier polynomial
+PASS: canonical compatibility polynomial
+QUADRATIC COEFFICIENT: 2*V2
+LINEAR COEFFICIENT: D2 + 2*V1*a0 + 2*VH
+CONSTANT COEFFICIENT: D1*a0 + DH
+DISCRIMINANT: -8*D1*V2*a0 + D2**2 + 4*D2*V1*a0 + 4*D2*VH - 8*DH*V2 + 4*V1**2*a0**2 + 8*V1*VH*a0 + 4*VH**2
+SECOND TRANSVERSE DERIVATIVE: V1*a0 + V2*l0 + VH
+
+STAGE 4: polynomial branch classification
+PASS: exact root TWO_REAL_ROOTS: -1
+PASS: exact root TWO_REAL_ROOTS: 1
+PASS: branch TWO_REAL_ROOTS
+PASS: exact root DOUBLE_ROOT: 1
+PASS: branch DOUBLE_ROOT
+PASS: branch NO_REAL_ROOT
+PASS: exact root LINEAR_ROOT: 3/2
+PASS: branch LINEAR_ROOT
+PASS: branch INCONSISTENT
+PASS: branch ALL_REAL_VALUES
+ALL POLYNOMIAL BRANCHES VERIFIED
+
+STAGE 5: second-order contact
+PASS: even-order contact symmetry
+PASS: second-order leading derivative
+POSITIVE SECOND DERIVATIVE: LOCAL MINIMUM
+NEGATIVE SECOND DERIVATIVE: LOCAL MAXIMUM
+SECOND-ORDER CONTACT: NO SIGN CHANGE
+
+STAGE 6: general contact-order recurrence
+PASS: contact recurrence order 0
+PASS: first nonzero coefficient order 1
+PASS: contact recurrence order 1
+PASS: first nonzero coefficient order 2
+PASS: contact recurrence order 2
+PASS: first nonzero coefficient order 3
+PASS: contact recurrence order 3
+PASS: first nonzero coefficient order 4
+PASS: contact recurrence order 4
+PASS: first nonzero coefficient order 5
+PASS: contact recurrence order 5
+PASS: first nonzero coefficient order 6
+PASS: contact recurrence order 6
+PASS: first nonzero coefficient order 7
+PASS: contact recurrence order 7
+PASS: first nonzero coefficient order 8
+PASS: contact recurrence order 8
+PASS: first nonzero coefficient order 9
+PASS: contact recurrence order 9
+PASS: first nonzero coefficient order 10
+PASS: contact recurrence order 10
+PASS: first nonzero coefficient order 11
+PASS: contact recurrence order 11
+PASS: first nonzero coefficient order 12
+PASS: contact recurrence order 12
+PASS: first nonzero coefficient order 13
+GENERAL CONTACT RECURRENCE:
+(n+1)*g[n+1] = V[n] + 2*(l*g)[n]
+IF g[0:n+1] = 0:
+g[n+1] = V[n]/(n+1)
+
+STAGE 7: contact parity
+PASS: contact parity order 1
+ORDER 1: CROSSING
+PASS: contact parity order 2
+ORDER 2: CONTACT
+PASS: contact parity order 3
+ORDER 3: CROSSING
+PASS: contact parity order 4
+ORDER 4: CONTACT
+PASS: contact parity order 5
+ORDER 5: CROSSING
+PASS: contact parity order 6
+ORDER 6: CONTACT
+PASS: contact parity order 7
+ORDER 7: CROSSING
+PASS: contact parity order 8
+ORDER 8: CONTACT
+PASS: contact parity order 9
+ORDER 9: CROSSING
+PASS: contact parity order 10
+ORDER 10: CONTACT
+PASS: contact parity order 11
+ORDER 11: CROSSING
+PASS: contact parity order 12
+ORDER 12: CONTACT
+
+STAGE 8: leading-order multiplier compatibility
+PASS: order 2: D coefficient 0
+PASS: order 2: leading D compatibility
+PASS: order 3: D coefficient 0
+PASS: order 3: D coefficient 1
+PASS: order 3: leading D compatibility
+PASS: order 4: D coefficient 0
+PASS: order 4: D coefficient 1
+PASS: order 4: D coefficient 2
+PASS: order 4: leading D compatibility
+PASS: order 5: D coefficient 0
+PASS: order 5: D coefficient 1
+PASS: order 5: D coefficient 2
+PASS: order 5: D coefficient 3
+PASS: order 5: leading D compatibility
+PASS: order 6: D coefficient 0
+PASS: order 6: D coefficient 1
+PASS: order 6: D coefficient 2
+PASS: order 6: D coefficient 3
+PASS: order 6: D coefficient 4
+PASS: order 6: leading D compatibility
+PASS: order 7: D coefficient 0
+PASS: order 7: D coefficient 1
+PASS: order 7: D coefficient 2
+PASS: order 7: D coefficient 3
+PASS: order 7: D coefficient 4
+PASS: order 7: D coefficient 5
+PASS: order 7: leading D compatibility
+PASS: order 8: D coefficient 0
+PASS: order 8: D coefficient 1
+PASS: order 8: D coefficient 2
+PASS: order 8: D coefficient 3
+PASS: order 8: D coefficient 4
+PASS: order 8: D coefficient 5
+PASS: order 8: D coefficient 6
+PASS: order 8: leading D compatibility
+PASS: order 9: D coefficient 0
+PASS: order 9: D coefficient 1
+PASS: order 9: D coefficient 2
+PASS: order 9: D coefficient 3
+PASS: order 9: D coefficient 4
+PASS: order 9: D coefficient 5
+PASS: order 9: D coefficient 6
+PASS: order 9: D coefficient 7
+PASS: order 9: leading D compatibility
+PASS: order 10: D coefficient 0
+PASS: order 10: D coefficient 1
+PASS: order 10: D coefficient 2
+PASS: order 10: D coefficient 3
+PASS: order 10: D coefficient 4
+PASS: order 10: D coefficient 5
+PASS: order 10: D coefficient 6
+PASS: order 10: D coefficient 7
+PASS: order 10: D coefficient 8
+PASS: order 10: leading D compatibility
+PASS: order 11: D coefficient 0
+PASS: order 11: D coefficient 1
+PASS: order 11: D coefficient 2
+PASS: order 11: D coefficient 3
+PASS: order 11: D coefficient 4
+PASS: order 11: D coefficient 5
+PASS: order 11: D coefficient 6
+PASS: order 11: D coefficient 7
+PASS: order 11: D coefficient 8
+PASS: order 11: D coefficient 9
+PASS: order 11: leading D compatibility
+PASS: order 12: D coefficient 0
+PASS: order 12: D coefficient 1
+PASS: order 12: D coefficient 2
+PASS: order 12: D coefficient 3
+PASS: order 12: D coefficient 4
+PASS: order 12: D coefficient 5
+PASS: order 12: D coefficient 6
+PASS: order 12: D coefficient 7
+PASS: order 12: D coefficient 8
+PASS: order 12: D coefficient 9
+PASS: order 12: D coefficient 10
+PASS: order 12: leading D compatibility
+GENERAL LEADING COMPATIBILITY:
+D[m-1] + 2*l0*V[m-1] = 0
+
+===== R29DM SUMMARY =====
+ZERO-TRANSVERSALITY NECESSITY: PASS
+FIRST DIFFERENTIATED COMPATIBILITY: PASS
+SECOND DIFFERENTIATED COMPATIBILITY: PASS
+CANONICAL MULTIPLIER POLYNOMIAL: PASS
+ALL POLYNOMIAL BRANCHES: PASS
+SECOND-ORDER CONTACT CLASSIFICATION: PASS
+GENERAL CONTACT RECURRENCE: PASS
+CONTACT PARITY CLASSIFICATION: PASS
+LEADING MULTIPLIER COMPATIBILITY: PASS
+EXACT REGRESSION ORDERS: 1-12
+DIVISION BY g OR V: NOT REQUIRED
+HIGHER-ORDER CONDITIONS: NECESSARY
+CANONICAL HIGHER-ORDER WITNESS: OPEN
+HIGHER-ORDER ANALYTIC EXISTENCE: OPEN
+PERSISTENT DEGENERACY: NEXT CHECKPOINT
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 2.264

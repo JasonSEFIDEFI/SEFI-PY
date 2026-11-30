@@ -1,0 +1,128 @@
+===== CP098 R29DP =====
+CONSOLIDATED MATHEMATICAL THEOREM AUDIT
+SymPy: 1.14.0
+
+STAGE 1: general Legendre residual
+PASS: general Gram determinant
+PASS: general Gram inverse
+PASS: general Legendre residual identity
+LEGENDRE RESIDUAL:
+(-W*phi1**2*v**2 + d**2*phi1**2 + 2*d*phi1*phi2*v**2 + phi2**2*v**4)/(4*C*v**3)
+PASS: residual vanishes on primary surface
+PASS: first derivative vanishes: v
+PASS: first derivative vanishes: W
+PASS: first derivative vanishes: C
+PASS: first derivative vanishes: d
+PASS: first derivative vanishes: phi1
+PASS: first derivative vanishes: phi2
+RESIDUAL VANISHES TO SECOND ORDER
+NO DIVISION BY g
+
+STAGE 2: differential compatibility
+PASS: arbitrary first variation of residual
+PASS: Legendre velocity differential cancellation
+FIRST-DERIVATIVE COMPATIBILITY: PASS
+REQUIRES PRIMARY LEGENDRE RELATIONS
+
+STAGE 3: canonical source reconstruction
+===== CP098 R29DI =====
+EXACT CANONICAL CROSSING COEFFICIENTS
+SymPy: 1.14.0
+
+STAGE 1: canonical crossing witness
+PASS: initial phi1
+PASS: initial phi2
+PASS: initial chi
+PASS: initial psi
+PASS: initial theta
+PASS: initial H
+PASS: initial A
+PASS: initial B
+PASS: initial g
+v = 2
+W = 1
+C = 31/8
+
+STAGE 4: nonadapted primary-surface regression
+PASS: nonadapted phi1
+PASS: nonadapted phi2
+NONADAPTED v = sqrt(7)
+NONADAPTED W = 29/7
+NONADAPTED C = 2
+Checking nonadapted Legendre map
+PASS: nonadapted geometric momentum
+PASS: nonadapted internal momentum
+PASS: nonadapted reverse Legendre identity
+
+STAGE 5: nonadapted derivative correspondence
+PASS: canonical jerk derivative
+PASS: canonical internal velocity derivative
+Computing nonadapted L_u
+PASS: worldline u derivative correspondence
+Computing nonadapted L_q
+PASS: worldline q derivative correspondence
+Computing nonadapted L_I
+PASS: internal derivative correspondence
+NONADAPTED FIRST DERIVATIVES: PASS
+
+STAGE 6: off-primary residual
+PASS: off-primary quadratic residual
+OFF-PRIMARY CONSTRAINT VECTOR: Matrix([[4, 6]])
+EXACT NONZERO RESIDUAL: 5*sqrt(7)/2
+OFF-PRIMARY IDENTITY: PASS
+
+STAGE 7: transverse crossing compatibility
+PASS: general transverse multiplier
+PASS: exact witness multiplier
+PASS: universal multiplier eigenvalue
+CROSSING MULTIPLIER: -D0/(2*V0)
+UNIVERSAL EIGENVALUE: -2
+
+STAGE 8: analytic crossing theorem certificates
+PASS: characteristic polynomial dimension 31
+DIMENSION 31: k**30*(k + 2)
+PASS: characteristic polynomial dimension 32
+DIMENSION 32: k**31*(k + 2)
+PASS: general homogeneous propagation
+PASS: zero constraint solution
+POSITIVE-INTEGER RESONANCES: NONE
+CONSTRAINT PROPAGATION: HOMOGENEOUS
+EXISTENCE THEOREM: EXTERNAL ANALYTIC RESULT
+
+STAGE 9: degenerate compatibility hierarchy
+PASS: higher-order linear compatibility
+PASS: persistent compatibility
+HIGHER-ORDER NECESSITY: DH + lambda2*(D2 + 2*VH)
+PERSISTENT NECESSITY: D2*lambda2 + DH
+ADDITIONAL PERSISTENT NECESSITY: VH=0
+PERSISTENT EXISTENCE: NOT ESTABLISHED
+
+STAGE 10: constraint rank theorem
+PASS: rank-two decomposition
+PASS: regular rank lower bound
+PASS: nonzero B rank lower bound
+PASS: degenerate rank-zero certificate
+REGULAR POISSON RANK: 2
+CONSISTENT DEGENERATE POISSON RANK: 0
+SINGULAR GAUGE COUNT: NOT INFERRED
+
+===== R29DP SUMMARY =====
+GENERAL LEGENDRE RESIDUAL: PASS
+GENERAL FIRST VARIATION: PASS
+NONADAPTED LEGENDRE REGRESSION: PASS
+NONADAPTED DERIVATIVE REGRESSION: PASS
+OFF-PRIMARY RESIDUAL REGRESSION: PASS
+TRANSVERSE MULTIPLIER CERTIFICATE: PASS
+ANALYTIC NONRESONANCE CERTIFICATES: PASS
+GENERAL CONSTRAINT PROPAGATION: PASS
+HIGHER-ORDER LINEAR COMPATIBILITY: PASS
+PERSISTENT NECESSARY CONDITIONS: PASS
+CONSTRAINT RANK CERTIFICATES: PASS
+VARIATIONAL CORRESPONDENCE: CONDITIONAL ON LEGENDRE DOMAIN
+TRANSVERSE EXISTENCE: EXTERNAL THEOREM APPLICATION
+HIGHER-ORDER EXISTENCE: OPEN
+PERSISTENT EXISTENCE: OPEN
+HISTORICAL ACTION EQUIVALENCE: OPEN
+PHYSICAL GAUGE EQUIVALENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 153.887

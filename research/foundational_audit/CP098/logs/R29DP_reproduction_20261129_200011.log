@@ -1,0 +1,1411 @@
+===== CP098 R29DP INDEPENDENT REPRODUCTION =====
+UTC: Mon Nov 30 01:00:11 AM UTC 2026
+BASELINE: 55ca2b8a6a4e0244f0f9371cdfee9c9dcca9340e
+ISOLATED DIRECTORY: /home/d/Research/R29DP_verify_xHgsfXFl
+
+===== BASELINE RECONSTRUCTION =====
+BASELINE RECONSTRUCTION: PASS
+
+===== SOFTWARE ENVIRONMENT =====
+Python: 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]
+Platform: Linux-7.0.0-43-generic-x86_64-with-glibc2.39
+SymPy: 1.14.0
+NumPy: 2.5.5
+SciPy: 1.18.1
+FLINT: 0.9.0
+GROUND_TYPES: flint
+ENVIRONMENT VALIDATION: PASS
+No broken requirements found.
+
+===== COPY AND VERIFY TEN CHECKPOINTS =====
+R29DG BYTE INTEGRITY: PASS
+430bb53b924cbd3854eb5aa10b8017a5146f3e9e586d78afcda0d40d51ab46e6  /home/d/Research/R29DP_verify_xHgsfXFl/research/foundational_audit/CP098/tests/CP098_T90C_R29DG.py
+R29DH BYTE INTEGRITY: PASS
+0559fb3b952f2aa7f6b8d1339ce14192bc862e86eab8700dec20ad12d76bce0c  /home/d/Research/R29DP_verify_xHgsfXFl/research/foundational_audit/CP098/tests/CP098_T90C_R29DH.py
+R29DI BYTE INTEGRITY: PASS
+57183277ffb9896db42e9e505e4ef53ec78fadc87c884fac6d95e0e1be3ee977  /home/d/Research/R29DP_verify_xHgsfXFl/research/foundational_audit/CP098/tests/CP098_T90C_R29DI.py
+R29DJ BYTE INTEGRITY: PASS
+fee6d5b80c8859a219acd35f46ac2ca891597013d92860a3683d8621bc50fe78  /home/d/Research/R29DP_verify_xHgsfXFl/research/foundational_audit/CP098/tests/CP098_T90C_R29DJ.py
+R29DK BYTE INTEGRITY: PASS
+08030d01901c819ed4960c0c2e0273110af9d6c657db2c91edf8f62c0eddf504  /home/d/Research/R29DP_verify_xHgsfXFl/research/foundational_audit/CP098/tests/CP098_T90C_R29DK.py
+R29DL BYTE INTEGRITY: PASS
+45db28c457fd64736e6f71b756c571a374038e3582e0b9984adc491a53179aa4  /home/d/Research/R29DP_verify_xHgsfXFl/research/foundational_audit/CP098/tests/CP098_T90C_R29DL.py
+R29DM BYTE INTEGRITY: PASS
+ae4e633e42bd319588731d079db17c0923514909797b7a6ec8d7d747266ee408  /home/d/Research/R29DP_verify_xHgsfXFl/research/foundational_audit/CP098/tests/CP098_T90C_R29DM.py
+R29DN BYTE INTEGRITY: PASS
+069902b2591e9d125a2d506cb16df328a25cd3927f7bec7330843317627d6724  /home/d/Research/R29DP_verify_xHgsfXFl/research/foundational_audit/CP098/tests/CP098_T90C_R29DN.py
+R29DO BYTE INTEGRITY: PASS
+0e7479bf5061fbfa84db23a0b59a798c38b020ce75924e815020760179eaa82e  /home/d/Research/R29DP_verify_xHgsfXFl/research/foundational_audit/CP098/tests/CP098_T90C_R29DO.py
+R29DP BYTE INTEGRITY: PASS
+ff385c8103f1649a5d24246f5c189cb40e1ff68262af6b112927d852c3836778  /home/d/Research/R29DP_verify_xHgsfXFl/research/foundational_audit/CP098/tests/CP098_T90C_R29DP.py
+
+===== REPRODUCTION EXECUTION =====
+
+========================================
+REPRODUCING R29DG
+========================================
+===== CP098 R29DG =====
+GENERAL TRANSVERSE CROSSING THEOREM
+SymPy: 1.14.0
+
+STAGE 1: arbitrary transverse initial data
+PASS: arbitrary crossing compatibility
+PASS: initial independent-variable derivative
+PASS: regular-singular equilibrium
+INITIAL MULTIPLIER: -D0/(2*V0)
+
+STAGE 2: universal linearization
+PASS: universal multiplier eigenvalue
+PASS: arbitrary V derivative
+PASS: arbitrary D derivative
+MULTIPLIER EIGENVALUE: -2
+
+STAGE 3: full 31-dimensional spectrum
+PASS: universal characteristic polynomial
+PASS: all-order recurrence determinant
+NONRESONANCE: k**30*(k + 2)
+POSITIVE-INTEGER RESONANCES: NONE
+
+STAGE 4: consistency of x = g
+PASS: exact independent-variable discrepancy
+E' = 2*lambda2*E/U
+INITIAL DISCREPANCY: ZERO
+ZERO DISCREPANCY PROPAGATES
+
+STAGE 5: strong residual propagation
+PASS: strong residual identity
+PASS: regular-singular multiplier correspondence
+PRESERVED RESIDUAL: B + lambda2*g
+
+STAGE 6: homogeneous propagation
+PASS: exact homogeneous constraint representation
+PASS: zero constraints remain zero
+PROPAGATION MATRIX:
+Matrix([[-lambda2, 1, -1, 0, 0, 0], [0, 0, 0, -1, 0, 0], [0, 0, 0, 2, -1, 0], [0, 0, 0, lambda2, 0, 1], [0, 0, 0, lambda2, 0, 0], [0, 0, 0, 0, 0, lambda2]])
+
+STAGE 7: crossing orientation
+PASS: crossing rate regression V0=1
+PASS: multiplier compatibility V0=1
+PASS: crossing rate regression V0=-1
+PASS: multiplier compatibility V0=-1
+PASS: crossing rate regression V0=7/3
+PASS: multiplier compatibility V0=7/3
+PASS: crossing rate regression V0=-7/3
+PASS: multiplier compatibility V0=-7/3
+POSITIVE ORIENTATION: ADMISSIBLE
+NEGATIVE ORIENTATION: ADMISSIBLE
+ZERO TRANSVERSE RATE: EXCLUDED
+
+STAGE 8: analytic existence application
+PHASE DIMENSION: 30
+AUGMENTED DIMENSION: 31
+ANALYTIC DOMAIN: v>0, W>0, C!=0
+INITIAL CONSTRAINTS: phi1=phi2=chi=psi=H=0
+INITIAL DEGENERACY: g=B=0
+TRANSVERSALITY: V0!=0
+INITIAL MULTIPLIER: -D0/(2*V0)
+GAUGE: lambda1=0
+MULTIPLIER TREATED AS INDEPENDENT VARIABLE
+LOCAL DENOMINATOR: U(0)=V0!=0
+HOLOMORPHIC EXTENSION: LOCAL ANALYTIC DOMAIN
+LINEARIZATION SPECTRUM: 0 AND -2
+EXTERNAL THEOREM: Rong 2013, Proposition 2.1
+THEOREM DOI: 10.1016/j.aim.2013.06.021
+FORMAL NONRESONANCE: VERIFIED
+CONVERGENCE: EXTERNAL THEOREM REQUIRED
+REAL SOLUTION: CONJUGATION AND UNIQUENESS
+TIME RECOVERY: d(tau)/dx=1/U
+LOCAL TIME INVERSION: U(0)!=0
+CROSSING RATE: dg/dtau=V0
+
+===== R29DG SUMMARY =====
+ARBITRARY CROSSING COMPATIBILITY: PASS
+UNIVERSAL LINEARIZATION: PASS
+FULL PHASE-SPACE SPECTRUM: PASS
+ALL-ORDER NONRESONANCE: PASS
+INDEPENDENT-VARIABLE CONSISTENCY: PASS
+STRONG RESIDUAL PROPAGATION: PASS
+HOMOGENEOUS CONSTRAINT PROPAGATION: PASS
+BOTH CROSSING ORIENTATIONS: PASS
+PARTICULAR NUMERICAL WITNESS: NOT REQUIRED
+GENERAL ALGEBRAIC CERTIFICATE: PASS
+CANONICAL IDENTITIES: R29DD-R29DF PREREQUISITES
+ANALYTIC EXISTENCE: EXTERNAL THEOREM APPLICATION
+EXISTENCE SCOPE: LOCAL REAL-ANALYTIC
+UNIQUENESS SCOPE: FIXED GAUGE AND INITIAL DATA
+GLOBAL EXISTENCE: OPEN
+ZERO-V DEGENERACY: OPEN
+GAUGE INDEPENDENCE: OPEN
+HISTORICAL ACTION EQUIVALENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 0.603
+
+R29DG INDEPENDENT REPRODUCTION: PASS
+ELAPSED: 2 seconds
+PROGRESS: 1/10
+
+========================================
+REPRODUCING R29DH
+========================================
+===== CP098 R29DH =====
+ALL-ORDER ANALYTIC MULTIPLIER RECURRENCE
+SymPy: 1.14.0
+
+STAGE 1: general coefficient structure
+PASS: symmetric nonlinear convolution weight
+PASS: highest-order linear coefficient
+PASS: initial coefficient compatibility
+GENERAL LINEAR WEIGHT: j + 2
+GENERAL NONLINEAR WEIGHT: n
+RECURRENCE DENOMINATOR: (n + 2)*V0
+ALL POSITIVE ORDERS: NONSINGULAR
+
+STAGE 2: symbolic coefficient extraction
+PASS: zeroth-order coefficient
+PASS: independent coefficient order 1
+PASS: new unknown coefficient order 1
+PASS: independent coefficient order 2
+PASS: new unknown coefficient order 2
+PASS: independent coefficient order 3
+PASS: new unknown coefficient order 3
+PASS: independent coefficient order 4
+PASS: new unknown coefficient order 4
+PASS: independent coefficient order 5
+PASS: new unknown coefficient order 5
+PASS: independent coefficient order 6
+PASS: new unknown coefficient order 6
+PASS: independent coefficient order 7
+PASS: new unknown coefficient order 7
+PASS: independent coefficient order 8
+PASS: new unknown coefficient order 8
+SYMBOLIC ORDERS VERIFIED: 8
+
+STAGE 3: explicit low-order recurrence
+PASS: first explicit recurrence
+PASS: second explicit recurrence
+l0 = -D0/(2*V0)
+l1 = -(D0**2 - 4*D0*V0*V1 + 4*D1*V0**2)/(12*V0**3)
+l2 = -(2*D0**3 - 11*D0**2*V0*V1 + 8*D0*D1*V0**2 - 12*D0*V0**3*V2 + 12*D0*V0**2*V1**2 - 12*D1*V0**3*V1 + 12*D2*V0**4)/(48*V0**5)
+
+STAGE 4: constructive exact recurrence
+PASS: positive orientation, orders 0-32
+INITIAL MULTIPLIER: -73/32
+FIRST COEFFICIENT: -55717/64512
+SECOND COEFFICIENT: -18807473/10321920
+EXACT RATIONAL ARITHMETIC: PASS
+PASS: negative orientation, orders 0-32
+INITIAL MULTIPLIER: 73/32
+FIRST COEFFICIENT: 125759/46080
+SECOND COEFFICIENT: 4569475223/567705600
+EXACT RATIONAL ARITHMETIC: PASS
+PASS: zero initial D, orders 0-32
+INITIAL MULTIPLIER: 0
+FIRST COEFFICIENT: -5/49
+SECOND COEFFICIENT: 45/2744
+EXACT RATIONAL ARITHMETIC: PASS
+
+STAGE 5: manufactured analytic solution
+MANUFACTURED SOLUTION: 5*x**3/13 - 3*x**2/11 + 2*x/7 - 73/32
+ALL 33 COEFFICIENTS RECOVERED EXACTLY
+PASS: manufactured analytic solution, orders 0-32
+EXACT HIGHER-ORDER TERMINATION: PASS
+
+STAGE 6: coupled recurrence structure
+PASS: triangular recurrence determinant
+PHASE COEFFICIENT DENOMINATOR: n
+MULTIPLIER DENOMINATOR: (n+2)*V0
+COUPLED ORDERING: PHASE THEN MULTIPLIER
+ACTUAL CANONICAL COEFFICIENTS: NEXT CHECKPOINT
+
+===== R29DH SUMMARY =====
+GENERAL CONVOLUTION IDENTITY: PASS
+ALL-ORDER DENOMINATOR: PASS
+SYMBOLIC COEFFICIENT EXTRACTION: PASS
+EXPLICIT LOW-ORDER RECURRENCE: PASS
+EXACT ORDER-32 SERIES REGRESSION: PASS
+BOTH TRANSVERSE ORIENTATIONS: PASS
+ZERO INITIAL D REGRESSION: PASS
+MANUFACTURED SOLUTION RECOVERY: PASS
+EXACT HIGHER-ORDER TERMINATION: PASS
+TRIANGULAR RECURRENCE STRUCTURE: PASS
+FORMAL MULTIPLIER RECURRENCE: PASS
+SYNTHETIC PROFILES: NOT PHYSICAL TRAJECTORIES
+CANONICAL TRAJECTORY RECONSTRUCTION: OPEN
+ANALYTIC CONVERGENCE: EXTERNAL THEOREM
+GLOBAL EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 5.816
+
+R29DH INDEPENDENT REPRODUCTION: PASS
+ELAPSED: 7 seconds
+PROGRESS: 2/10
+
+========================================
+REPRODUCING R29DI
+========================================
+===== CP098 R29DI =====
+EXACT CANONICAL CROSSING COEFFICIENTS
+SymPy: 1.14.0
+
+STAGE 1: canonical crossing witness
+PASS: initial phi1
+PASS: initial phi2
+PASS: initial chi
+PASS: initial psi
+PASS: initial theta
+PASS: initial H
+PASS: initial A
+PASS: initial B
+PASS: initial g
+v = 2
+W = 1
+C = 31/8
+
+STAGE 2: exact local gradients and Hessians
+PASS: canonical V0
+PASS: canonical D0
+PASS: initial crossing multiplier
+V0 = 1
+D0 = 73/16
+lambda0 = -73/32
+INITIAL CANONICAL VECTOR FIELD:
+Matrix([[2, 0, 0, 0, 0, 1, 0, 0, 0, -73/32, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 11/4, -2, -2]])
+PASS: initial transverse derivative
+
+STAGE 3: canonical multiplier derivative
+Computing gradient of V={g,H}
+Computing gradient of D={B,H}
+PASS: first multiplier recurrence
+PASS: differentiated time-domain multiplier equation
+Vdot0 = -29/16
+Ddot0 = -8621/256
+V1 = -29/16
+D1 = -8621/256
+lambda1_series = 20687/3072
+lambda_dot0 = 20687/3072
+lambda_dot0 numerical = 6.73404947916667
+
+STAGE 4: second-order canonical trajectory
+PASS: first-order phase recurrence
+PASS: second-order phase recurrence
+PHASE COEFFICIENT z1:
+Matrix([[2, 0, 0, 0, 0, 1, 0, 0, 0, -73/32, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 11/4, -2, -2]])
+PHASE COEFFICIENT z2:
+Matrix([[51/8, 1/2, 0, 0, 0, 131/64, 0, 0, 0, -4001/3072, 0, 0, 73/8, -2, -2, 0, 0, 0, 0, 1/2, -73/32, 0, 0, 0, 0, 0, 0, 939/128, -53/8, -51/8]])
+EXACT RATIONAL TRAJECTORY JET: PASS
+
+STAGE 5: independent time-domain reconstruction
+PASS: direct second transverse derivative
+PASS: time-to-crossing first derivative
+PASS: time-to-crossing second derivative
+gdot0 = 1
+gddot0 = -51/8
+INDEPENDENT TIME-DOMAIN JET: PASS
+
+STAGE 6: second-order constraint preservation
+Checking phi1
+PASS: phi1 coefficient order 0
+PASS: phi1 coefficient order 1
+PASS: phi1 coefficient order 2
+Checking phi2
+PASS: phi2 coefficient order 0
+PASS: phi2 coefficient order 1
+PASS: phi2 coefficient order 2
+Checking chi
+PASS: chi coefficient order 0
+PASS: chi coefficient order 1
+PASS: chi coefficient order 2
+Checking psi
+PASS: psi coefficient order 0
+PASS: psi coefficient order 1
+PASS: psi coefficient order 2
+Checking H
+PASS: H coefficient order 0
+PASS: H coefficient order 1
+PASS: H coefficient order 2
+Checking theta
+PASS: theta coefficient order 0
+PASS: theta coefficient order 1
+PASS: theta coefficient order 2
+PASS: g constant coefficient
+PASS: g linear coefficient
+PASS: g quadratic coefficient
+PASS: B+lambda*g constant coefficient
+PASS: B+lambda*g linear coefficient
+PASS: B+lambda*g quadratic coefficient
+g(x) coefficients: [0, 1, 0]
+B(x) coefficients: [0, 73/32, -20687/3072]
+
+STAGE 7: local crossing geometry
+IA(x) coefficients: [-3/2, 2, 73/8]
+IS(x) coefficients: [1, 0, -2]
+IW(x) coefficients: [1, 0, -2]
+PASS: internal crossing direction
+TRANSVERSE CROSSING RATE: 1
+INITIAL MULTIPLIER: -73/32
+FIRST MULTIPLIER COEFFICIENT: 20687/3072
+
+===== R29DI SUMMARY =====
+ORIGINAL CANONICAL HAMILTONIAN: PASS
+EXACT CROSSING WITNESS: PASS
+CANONICAL V0 AND D0: PASS
+LOCAL GRADIENT AND HESSIAN METHOD: PASS
+FIRST CANONICAL MULTIPLIER COEFFICIENT: PASS
+SECOND-ORDER PHASE RECURRENCE: PASS
+EXACT RATIONAL TRAJECTORY JET: PASS
+INDEPENDENT TIME-DOMAIN RECONSTRUCTION: PASS
+SECOND-ORDER CONSTRAINT PRESERVATION: PASS
+INDEPENDENT VARIABLE CONSISTENCY: PASS
+SECOND-ORDER MULTIPLIER RESIDUAL: PASS
+SYNTHETIC V AND D PROFILES: NOT USED
+GAUGE: lambda1=0
+FINITE TRAJECTORY JET: NOT GLOBAL SOLUTION
+ANALYTIC CONVERGENCE: EXTERNAL THEOREM
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 657.848
+
+R29DI INDEPENDENT REPRODUCTION: PASS
+ELAPSED: 660 seconds
+PROGRESS: 3/10
+
+========================================
+REPRODUCING R29DJ
+========================================
+===== CP098 R29DJ =====
+INDEPENDENT NUMERICAL CROSSING RECONSTRUCTION
+SymPy: 1.14.0
+NumPy: 2.5.5
+
+STAGE 1: canonical source reconstruction
+===== CP098 R29DI =====
+EXACT CANONICAL CROSSING COEFFICIENTS
+SymPy: 1.14.0
+
+STAGE 1: canonical crossing witness
+PASS: initial phi1
+PASS: initial phi2
+PASS: initial chi
+PASS: initial psi
+PASS: initial theta
+PASS: initial H
+PASS: initial A
+PASS: initial B
+PASS: initial g
+v = 2
+W = 1
+C = 31/8
+CANONICAL PHASE DIMENSION: 30
+AUGMENTED DIMENSION: 31
+INITIAL MULTIPLIER: -2.28125
+FIRST MULTIPLIER COEFFICIENT: 6.734049479166667
+
+STAGE 2: compile numerical canonical kernels
+Compiling gradient: H
+Compiling gradient: B
+Compiling gradient: g
+Compiling gradient: phi2
+INITIAL CANONICAL VECTOR FIELD: PASS
+INITIAL V AND D REGRESSION: PASS
+INITIAL CONSTRAINT REGRESSION: PASS
+
+STAGE 3: regular-singular evolution
+
+STAGE 4: two-sided numerical reconstruction
+
+CROSSING SIDE: NEGATIVE
+epsilon=1.00000000e-03 evaluations=299
+  maximum constraint residual: 1.482605218144e-07
+  maximum coordinate residual: 2.041893235744e-08
+  maximum multiplier residual: 7.114410807002e-09
+  endpoint multiplier: -2.346585139096e+00
+epsilon=5.00000000e-04 evaluations=329
+  maximum constraint residual: 1.854732013112e-08
+  maximum coordinate residual: 2.556858646682e-09
+  maximum multiplier residual: 9.018419379336e-10
+  endpoint multiplier: -2.346585083084e+00
+epsilon=2.50000000e-04 evaluations=356
+  maximum constraint residual: 2.319336143281e-09
+  maximum coordinate residual: 3.198885357991e-10
+  maximum multiplier residual: 1.135147913167e-10
+  endpoint multiplier: -2.346585088897e+00
+epsilon=1.25000000e-04 evaluations=398
+  maximum constraint residual: 2.899757135799e-10
+  maximum coordinate residual: 4.000354908440e-11
+  maximum multiplier residual: 1.423881845763e-11
+  endpoint multiplier: -2.346585090425e+00
+
+CROSSING SIDE: POSITIVE
+epsilon=1.00000000e-03 evaluations=299
+  maximum constraint residual: 1.482744153903e-07
+  maximum coordinate residual: 1.957170686910e-08
+  maximum multiplier residual: 4.775078930788e-09
+  endpoint multiplier: -2.211767328589e+00
+epsilon=5.00000000e-04 evaluations=329
+  maximum constraint residual: 1.852227106262e-08
+  maximum coordinate residual: 2.447741110170e-09
+  maximum multiplier residual: 6.003372226421e-10
+  endpoint multiplier: -2.211767005509e+00
+epsilon=2.50000000e-04 evaluations=356
+  maximum constraint residual: 2.314531800213e-09
+  maximum coordinate residual: 3.060474080109e-10
+  maximum multiplier residual: 7.525898589218e-11
+  endpoint multiplier: -2.211766976727e+00
+epsilon=1.25000000e-04 evaluations=398
+  maximum constraint residual: 2.892688472111e-10
+  maximum coordinate residual: 3.826080793336e-11
+  maximum multiplier residual: 9.420872448037e-12
+  endpoint multiplier: -2.211766973855e+00
+
+STAGE 5: initialization refinement
+
+SIDE: -1
+epsilon 1.0000e-03 to 5.0000e-04: 5.601118724385e-08
+epsilon 5.0000e-04 to 2.5000e-04: 5.812344383571e-09
+epsilon 2.5000e-04 to 1.2500e-04: 1.527816984037e-09
+ENDPOINT REFINEMENT: PASS
+FINEST CONSTRAINT TOLERANCE: PASS
+
+SIDE: 1
+epsilon 1.0000e-03 to 5.0000e-04: 3.230799583420e-07
+epsilon 5.0000e-04 to 2.5000e-04: 2.878127247641e-08
+epsilon 2.5000e-04 to 1.2500e-04: 2.872582616220e-09
+ENDPOINT REFINEMENT: PASS
+FINEST CONSTRAINT TOLERANCE: PASS
+
+STAGE 6: solver tolerance refinement
+SIDE -1: tolerance difference=1.776356839400e-15
+SOLVER TOLERANCE REFINEMENT: PASS
+SIDE 1: tolerance difference=1.332267629550e-15
+SOLVER TOLERANCE REFINEMENT: PASS
+
+STAGE 7: local Taylor consistency
+
+SIDE: -1
+x=-0.004000 phase error=2.468685503354e-06 multiplier error=3.271397864104e-04
+x=-0.002000 phase error=3.110132353878e-07 multiplier error=8.232197806635e-05
+x=-0.001000 phase error=3.902989198501e-08 multiplier error=2.064830223203e-05
+LOCAL TAYLOR CONSISTENCY: PASS
+
+SIDE: 1
+x=+0.004000 phase error=2.547971814870e-06 multiplier error=3.359086672492e-04
+x=+0.002000 phase error=3.159681685183e-07 multiplier error=8.341795769384e-05
+x=+0.001000 phase error=3.933956782554e-08 multiplier error=2.078529532934e-05
+LOCAL TAYLOR CONSISTENCY: PASS
+
+===== R29DJ SUMMARY =====
+ORIGINAL CANONICAL EXPRESSIONS: PASS
+EXACT INITIAL DATA REGRESSION: PASS
+NEGATIVE-SIDE INTEGRATION: PASS
+POSITIVE-SIDE INTEGRATION: PASS
+INITIALIZATION REFINEMENT: PASS
+SOLVER TOLERANCE REFINEMENT: PASS
+NUMERICAL CONSTRAINT PRESERVATION: PASS
+INDEPENDENT-VARIABLE CONSISTENCY: PASS
+MULTIPLIER RESIDUAL CONTROL: PASS
+LOCAL TAYLOR CONSISTENCY: PASS
+ANALYTIC DOMAIN PRESERVED AT SAMPLED POINTS
+GAUGE: lambda1=0
+INTEGRATION INTERVAL: |x| <= 0.01
+EXACT ZERO: NOT NUMERICALLY INTEGRATED
+NUMERICAL EVIDENCE: NOT EXISTENCE PROOF
+GLOBAL EVOLUTION: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 23.430
+
+R29DJ INDEPENDENT REPRODUCTION: PASS
+ELAPSED: 29 seconds
+PROGRESS: 4/10
+
+========================================
+REPRODUCING R29DK
+========================================
+===== CP098 R29DK =====
+GENERAL PRIMARY GAUGE CROSSING
+SymPy: 1.14.0
+
+STAGE 1: generalized strong preservation
+PASS: general gauge strong residual identity
+GENERALIZED MULTIPLIER EQUATION:
+D + 2*V*lambda2 - 3*g*lambda1 + g*lambda2**2 + g*lambda2_dot
+RESIDUAL PROPAGATION:
+lambda1*(-psi + theta) + lambda2*r
+
+STAGE 2: homogeneous constraint propagation
+PASS: general gauge homogeneous representation
+PASS: zero constraints propagate
+GENERAL PROPAGATION MATRIX:
+Matrix([[-lambda2, 1, -1, 0, 0, 0], [lambda1, 0, 0, -1, 0, 0], [-lambda1, 0, 0, 2, -1, 0], [0, -lambda1, lambda1, lambda2, 0, 1], [0, -lambda1, lambda1, lambda2, 0, 0], [0, 0, 0, lambda1, -lambda1, lambda2]])
+PASS: fixed gauge regression
+
+STAGE 3: analytic crossing linearization
+PASS: arbitrary gauge crossing compatibility
+PASS: nonzero transverse denominator
+PASS: universal multiplier eigenvalue
+PASS: direct gauge derivative at crossing
+INITIAL MULTIPLIER: -D0/(2*V0)
+MULTIPLIER EIGENVALUE: -2
+
+STAGE 4: augmented time-dependent gauge
+PASS: augmented characteristic polynomial
+PASS: augmented nonresonance determinant
+AUGMENTED DIMENSION: 32
+NONRESONANCE: k**31*(k+2)
+POSITIVE-INTEGER RESONANCES: NONE
+PASS: independent-variable consistency
+
+STAGE 5: gauge-dependent recurrence
+PASS: first generalized multiplier coefficient
+FIRST MULTIPLIER COEFFICIENT:
+(-D0**2 + 4*D0*V0*V1 - 4*D1*V0**2 + 12*V0**2*a0)/(12*V0**3)
+PASS: general gauge recurrence order 1
+PASS: general gauge recurrence order 2
+PASS: general gauge recurrence order 3
+PASS: general gauge recurrence order 4
+PASS: general gauge recurrence order 5
+PASS: general gauge recurrence order 6
+
+STAGE 6: canonical witness reconstruction
+===== CP098 R29DI =====
+EXACT CANONICAL CROSSING COEFFICIENTS
+SymPy: 1.14.0
+
+STAGE 1: canonical crossing witness
+PASS: initial phi1
+PASS: initial phi2
+PASS: initial chi
+PASS: initial psi
+PASS: initial theta
+PASS: initial H
+PASS: initial A
+PASS: initial B
+PASS: initial g
+v = 2
+W = 1
+C = 31/8
+
+STAGE 7: exact canonical gauge tangency
+PASS: canonical V0
+PASS: canonical D0
+PASS: primary gauge preserves g at witness
+PASS: primary gauge preserves B at witness
+PASS: arbitrary gauge tangency phi1
+PASS: arbitrary gauge tangency phi2
+PASS: arbitrary gauge tangency chi
+PASS: arbitrary gauge tangency psi
+PASS: arbitrary gauge tangency H
+PASS: arbitrary gauge tangency theta
+PASS: g crossing rate independent of a0
+PASS: initial internal velocity gauge term IA
+PASS: initial internal velocity gauge term IS
+PASS: initial internal velocity gauge term IW
+PRIMARY GAUGE VECTOR:
+Matrix([[0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]])
+GENERAL INITIAL CANONICAL VECTOR:
+Matrix([[2, 0, 0, 0, 0, 1, 0, 0, 2*a0, -73/32, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 11/4, -2, -2]])
+
+STAGE 8: canonical multiplier gauge response
+Computing gauge derivative of V
+Computing gauge derivative of D
+{V,phi1} at witness = 0
+{D,phi1} at witness = -6
+PASS: R29DI multiplier derivative regression
+PASS: general canonical multiplier recurrence
+GENERAL Vdot0 = -29/16
+GENERAL Ddot0 = -6*a0 - 8621/256
+GENERAL lambda1_series = (9216*a0 + 20687)/3072
+MULTIPLIER GAUGE RESPONSE: 3
+PASS: finite gauge compatibility a0=-2
+  first multiplier coefficient: 2255/3072
+PASS: finite gauge compatibility a0=0
+  first multiplier coefficient: 20687/3072
+PASS: finite gauge compatibility a0=1
+  first multiplier coefficient: 29903/3072
+PASS: finite gauge compatibility a0=5/3
+  first multiplier coefficient: 36047/3072
+
+===== R29DK SUMMARY =====
+GENERAL STRONG RESIDUAL IDENTITY: PASS
+GENERAL CONSTRAINT PROPAGATION: PASS
+FIXED GAUGE REGRESSION: PASS
+ARBITRARY ANALYTIC GAUGE EQUILIBRIUM: PASS
+32-DIMENSIONAL NONRESONANCE: PASS
+GENERAL MULTIPLIER RECURRENCE: PASS
+CANONICAL GAUGE TANGENCY: PASS
+INITIAL CROSSING RATE GAUGE INDEPENDENCE: PASS
+INITIAL INTERNAL VELOCITY GAUGE INDEPENDENCE: PASS
+CANONICAL MULTIPLIER GAUGE RESPONSE: PASS
+LOCAL EXISTENCE: EXTERNAL THEOREM APPLICATION
+GAUGE CLASS: PRESCRIBED REAL-ANALYTIC lambda1(tau)
+UNIQUENESS: WITHIN EACH PRESCRIBED GAUGE
+PHYSICAL GAUGE EQUIVALENCE: OPEN
+GLOBAL EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 134.897
+
+R29DK INDEPENDENT REPRODUCTION: PASS
+ELAPSED: 137 seconds
+PROGRESS: 5/10
+
+========================================
+REPRODUCING R29DL
+========================================
+===== CP098 R29DL =====
+EULER-LAGRANGE CROSSING CORRESPONDENCE
+SymPy: 1.14.0
+
+STAGE 1: canonical source reconstruction
+===== CP098 R29DI =====
+EXACT CANONICAL CROSSING COEFFICIENTS
+SymPy: 1.14.0
+
+STAGE 1: canonical crossing witness
+PASS: initial phi1
+PASS: initial phi2
+PASS: initial chi
+PASS: initial psi
+PASS: initial theta
+PASS: initial H
+PASS: initial A
+PASS: initial B
+PASS: initial g
+v = 2
+W = 1
+C = 31/8
+PRIMARY GAUGE: arbitrary finite a
+CROSSING MULTIPLIER: -73/32
+PASS: initial degeneracy
+
+STAGE 2: candidate Lagrangian reconstruction
+PASS: Gram determinant at witness
+INTERNAL PARAMETERS: unit masses and stiffnesses
+WORLDLINE MASS PARAMETER: 1
+CANDIDATE LAGRANGIAN: reconstructed
+
+STAGE 3: inverse Legendre map
+WORLDLINE JERK AT CROSSING:
+Matrix([[2*lambda1, -73/32, 0, 0]])
+INTERNAL VELOCITY AT CROSSING:
+Matrix([[2, 0, 0]])
+Computing L_j
+Computing L_Idot
+PASS: geometric Legendre momentum
+PASS: internal Legendre momentum
+LEGENDRE MAP REGULAR ON TRANSVERSE IMAGE
+NO DIVISION BY A OR g
+
+STAGE 4: canonical vector field
+PASS: canonical u derivative
+PASS: canonical q derivative
+PASS: canonical internal velocity
+CANONICAL GEOMETRIC VELOCITIES: PASS
+
+STAGE 5: Ostrogradsky momentum identities
+Computing L_q
+Computing L_u
+PASS: first Ostrogradsky identity
+PASS: second Ostrogradsky identity
+L_q = Matrix([[0, 0, 0, 0]])
+L_u = Matrix([[-29/8, 0, 0, 0]])
+Pdot = Matrix([[0, 0, 0, 0]])
+p1dot = Matrix([[0, -1, 0, 0]])
+
+STAGE 6: Euler-Lagrange residuals
+Computing L_I
+PASS: worldline Euler-Lagrange residual
+PASS: internal Euler-Lagrange residual
+WORLDLINE RESIDUAL: Matrix([[0, 0, 0, 0]])
+INTERNAL RESIDUAL: Matrix([[0, 0, 0]])
+PASS: Noether contraction
+
+STAGE 7: reverse Legendre identity
+PASS: reverse Legendre Hamiltonian
+LAGRANGIAN AT CROSSING: -21/4
+RECONSTRUCTED HAMILTONIAN: 0
+
+STAGE 8: finite gauge regressions
+PASS: worldline residual gauge=-2
+PASS: internal residual gauge=-2
+PASS: worldline residual gauge=0
+PASS: internal residual gauge=0
+PASS: worldline residual gauge=1
+PASS: internal residual gauge=1
+PASS: worldline residual gauge=5/3
+PASS: internal residual gauge=5/3
+ARBITRARY SYMBOLIC PRIMARY GAUGE: PASS
+
+===== R29DL SUMMARY =====
+ORIGINAL CANONICAL SOURCE: PASS
+INDEPENDENT CANDIDATE ACTION: PASS
+EXACT DEGENERATE WITNESS: PASS
+GEOMETRIC LEGENDRE MOMENTUM: PASS
+INTERNAL LEGENDRE MOMENTUM: PASS
+CANONICAL VELOCITY CORRESPONDENCE: PASS
+FIRST OSTROGRADSKY IDENTITY: PASS
+SECOND OSTROGRADSKY IDENTITY: PASS
+WORLDLINE EULER-LAGRANGE RESIDUAL: PASS
+INTERNAL EULER-LAGRANGE RESIDUAL: PASS
+NOETHER CONTRACTION: PASS
+REVERSE LEGENDRE IDENTITY: PASS
+ARBITRARY FINITE PRIMARY GAUGE: PASS
+DIVISION BY DEGENERACY PARAMETER: NOT REQUIRED
+CORRESPONDENCE SCOPE: EXACT CROSSING WITNESS
+FULL NEIGHBORHOOD CORRESPONDENCE: OPEN
+HISTORICAL ACTION EQUIVALENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 134.818
+
+R29DL INDEPENDENT REPRODUCTION: PASS
+ELAPSED: 136 seconds
+PROGRESS: 6/10
+
+========================================
+REPRODUCING R29DM
+========================================
+===== CP098 R29DM =====
+HIGHER-ORDER DEGENERACY CLASSIFICATION
+SymPy: 1.14.0
+
+STAGE 1: higher-order preservation
+PASS: zero-transversality preservation
+PASS: first differentiated compatibility
+PASS: second transverse derivative
+NECESSARY INITIAL CONDITIONS:
+g = B = V = D = 0
+Ddot + 2*l*Vdot = 0
+
+STAGE 2: second differentiated compatibility
+PASS: second differentiated multiplier equation
+SECOND COMPATIBILITY CONDITION:
+(-3*a(tau) + l(tau)**2)*Derivative(V(tau), tau) + 2*l(tau)*Derivative(V(tau), (tau, 2)) + Derivative(D(tau), (tau, 2)) + 5*Derivative(V(tau), tau)*Derivative(l(tau), tau)
+MULTIPLIER DERIVATIVE COEFFICIENT:
+5*Derivative(V(tau), tau)
+
+STAGE 3: canonical multiplier polynomial
+PASS: canonical compatibility polynomial
+QUADRATIC COEFFICIENT: 2*V2
+LINEAR COEFFICIENT: D2 + 2*V1*a0 + 2*VH
+CONSTANT COEFFICIENT: D1*a0 + DH
+DISCRIMINANT: -8*D1*V2*a0 + D2**2 + 4*D2*V1*a0 + 4*D2*VH - 8*DH*V2 + 4*V1**2*a0**2 + 8*V1*VH*a0 + 4*VH**2
+SECOND TRANSVERSE DERIVATIVE: V1*a0 + V2*l0 + VH
+
+STAGE 4: polynomial branch classification
+PASS: exact root TWO_REAL_ROOTS: -1
+PASS: exact root TWO_REAL_ROOTS: 1
+PASS: branch TWO_REAL_ROOTS
+PASS: exact root DOUBLE_ROOT: 1
+PASS: branch DOUBLE_ROOT
+PASS: branch NO_REAL_ROOT
+PASS: exact root LINEAR_ROOT: 3/2
+PASS: branch LINEAR_ROOT
+PASS: branch INCONSISTENT
+PASS: branch ALL_REAL_VALUES
+ALL POLYNOMIAL BRANCHES VERIFIED
+
+STAGE 5: second-order contact
+PASS: even-order contact symmetry
+PASS: second-order leading derivative
+POSITIVE SECOND DERIVATIVE: LOCAL MINIMUM
+NEGATIVE SECOND DERIVATIVE: LOCAL MAXIMUM
+SECOND-ORDER CONTACT: NO SIGN CHANGE
+
+STAGE 6: general contact-order recurrence
+PASS: contact recurrence order 0
+PASS: first nonzero coefficient order 1
+PASS: contact recurrence order 1
+PASS: first nonzero coefficient order 2
+PASS: contact recurrence order 2
+PASS: first nonzero coefficient order 3
+PASS: contact recurrence order 3
+PASS: first nonzero coefficient order 4
+PASS: contact recurrence order 4
+PASS: first nonzero coefficient order 5
+PASS: contact recurrence order 5
+PASS: first nonzero coefficient order 6
+PASS: contact recurrence order 6
+PASS: first nonzero coefficient order 7
+PASS: contact recurrence order 7
+PASS: first nonzero coefficient order 8
+PASS: contact recurrence order 8
+PASS: first nonzero coefficient order 9
+PASS: contact recurrence order 9
+PASS: first nonzero coefficient order 10
+PASS: contact recurrence order 10
+PASS: first nonzero coefficient order 11
+PASS: contact recurrence order 11
+PASS: first nonzero coefficient order 12
+PASS: contact recurrence order 12
+PASS: first nonzero coefficient order 13
+GENERAL CONTACT RECURRENCE:
+(n+1)*g[n+1] = V[n] + 2*(l*g)[n]
+IF g[0:n+1] = 0:
+g[n+1] = V[n]/(n+1)
+
+STAGE 7: contact parity
+PASS: contact parity order 1
+ORDER 1: CROSSING
+PASS: contact parity order 2
+ORDER 2: CONTACT
+PASS: contact parity order 3
+ORDER 3: CROSSING
+PASS: contact parity order 4
+ORDER 4: CONTACT
+PASS: contact parity order 5
+ORDER 5: CROSSING
+PASS: contact parity order 6
+ORDER 6: CONTACT
+PASS: contact parity order 7
+ORDER 7: CROSSING
+PASS: contact parity order 8
+ORDER 8: CONTACT
+PASS: contact parity order 9
+ORDER 9: CROSSING
+PASS: contact parity order 10
+ORDER 10: CONTACT
+PASS: contact parity order 11
+ORDER 11: CROSSING
+PASS: contact parity order 12
+ORDER 12: CONTACT
+
+STAGE 8: leading-order multiplier compatibility
+PASS: order 2: D coefficient 0
+PASS: order 2: leading D compatibility
+PASS: order 3: D coefficient 0
+PASS: order 3: D coefficient 1
+PASS: order 3: leading D compatibility
+PASS: order 4: D coefficient 0
+PASS: order 4: D coefficient 1
+PASS: order 4: D coefficient 2
+PASS: order 4: leading D compatibility
+PASS: order 5: D coefficient 0
+PASS: order 5: D coefficient 1
+PASS: order 5: D coefficient 2
+PASS: order 5: D coefficient 3
+PASS: order 5: leading D compatibility
+PASS: order 6: D coefficient 0
+PASS: order 6: D coefficient 1
+PASS: order 6: D coefficient 2
+PASS: order 6: D coefficient 3
+PASS: order 6: D coefficient 4
+PASS: order 6: leading D compatibility
+PASS: order 7: D coefficient 0
+PASS: order 7: D coefficient 1
+PASS: order 7: D coefficient 2
+PASS: order 7: D coefficient 3
+PASS: order 7: D coefficient 4
+PASS: order 7: D coefficient 5
+PASS: order 7: leading D compatibility
+PASS: order 8: D coefficient 0
+PASS: order 8: D coefficient 1
+PASS: order 8: D coefficient 2
+PASS: order 8: D coefficient 3
+PASS: order 8: D coefficient 4
+PASS: order 8: D coefficient 5
+PASS: order 8: D coefficient 6
+PASS: order 8: leading D compatibility
+PASS: order 9: D coefficient 0
+PASS: order 9: D coefficient 1
+PASS: order 9: D coefficient 2
+PASS: order 9: D coefficient 3
+PASS: order 9: D coefficient 4
+PASS: order 9: D coefficient 5
+PASS: order 9: D coefficient 6
+PASS: order 9: D coefficient 7
+PASS: order 9: leading D compatibility
+PASS: order 10: D coefficient 0
+PASS: order 10: D coefficient 1
+PASS: order 10: D coefficient 2
+PASS: order 10: D coefficient 3
+PASS: order 10: D coefficient 4
+PASS: order 10: D coefficient 5
+PASS: order 10: D coefficient 6
+PASS: order 10: D coefficient 7
+PASS: order 10: D coefficient 8
+PASS: order 10: leading D compatibility
+PASS: order 11: D coefficient 0
+PASS: order 11: D coefficient 1
+PASS: order 11: D coefficient 2
+PASS: order 11: D coefficient 3
+PASS: order 11: D coefficient 4
+PASS: order 11: D coefficient 5
+PASS: order 11: D coefficient 6
+PASS: order 11: D coefficient 7
+PASS: order 11: D coefficient 8
+PASS: order 11: D coefficient 9
+PASS: order 11: leading D compatibility
+PASS: order 12: D coefficient 0
+PASS: order 12: D coefficient 1
+PASS: order 12: D coefficient 2
+PASS: order 12: D coefficient 3
+PASS: order 12: D coefficient 4
+PASS: order 12: D coefficient 5
+PASS: order 12: D coefficient 6
+PASS: order 12: D coefficient 7
+PASS: order 12: D coefficient 8
+PASS: order 12: D coefficient 9
+PASS: order 12: D coefficient 10
+PASS: order 12: leading D compatibility
+GENERAL LEADING COMPATIBILITY:
+D[m-1] + 2*l0*V[m-1] = 0
+
+===== R29DM SUMMARY =====
+ZERO-TRANSVERSALITY NECESSITY: PASS
+FIRST DIFFERENTIATED COMPATIBILITY: PASS
+SECOND DIFFERENTIATED COMPATIBILITY: PASS
+CANONICAL MULTIPLIER POLYNOMIAL: PASS
+ALL POLYNOMIAL BRANCHES: PASS
+SECOND-ORDER CONTACT CLASSIFICATION: PASS
+GENERAL CONTACT RECURRENCE: PASS
+CONTACT PARITY CLASSIFICATION: PASS
+LEADING MULTIPLIER COMPATIBILITY: PASS
+EXACT REGRESSION ORDERS: 1-12
+DIVISION BY g OR V: NOT REQUIRED
+HIGHER-ORDER CONDITIONS: NECESSARY
+CANONICAL HIGHER-ORDER WITNESS: OPEN
+HIGHER-ORDER ANALYTIC EXISTENCE: OPEN
+PERSISTENT DEGENERACY: NEXT CHECKPOINT
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 2.264
+
+R29DM INDEPENDENT REPRODUCTION: PASS
+ELAPSED: 4 seconds
+PROGRESS: 7/10
+
+========================================
+REPRODUCING R29DN
+========================================
+===== CP098 R29DN =====
+PERSISTENT DEGENERATE SECTORS
+SymPy: 1.14.0
+
+STAGE 1: persistent-sector conditions
+PASS: persistent g requires V=0
+PASS: persistent psi requires B=0
+PASS: persistent B requires D=0
+NECESSARY PERSISTENT CONDITIONS:
+phi1 = phi2 = chi = psi = H = 0
+g = B = V = D = 0
+
+STAGE 2: multiplier tangency system
+PASS: persistent tangency representation
+PASS: tangency determinant
+PASS: adjugate multiplier certificate
+TANGENCY MATRIX:
+Matrix([[V1, V2], [D1, D2]])
+TANGENCY DETERMINANT: -D1*V2 + D2*V1
+UNIQUE MULTIPLIER NUMERATORS:
+Matrix([[-D2*VH + DH*V2], [D1*VH - DH*V1]])
+
+STAGE 3: rank classification
+PASS: exact solution UNIQUE
+PASS: UNIQUE rank = 2 augmented rank = 2
+PASS: exact solution ONE_FREE_MULTIPLIER
+PASS: ONE_FREE_MULTIPLIER rank = 1 augmented rank = 1
+PASS: INCONSISTENT rank = 1 augmented rank = 2
+PASS: exact solution TWO_FREE_MULTIPLIERS
+PASS: TWO_FREE_MULTIPLIERS rank = 0 augmented rank = 0
+PASS: INCONSISTENT rank = 0 augmented rank = 1
+ALL RANK CLASSES VERIFIED
+
+STAGE 4: internal branch conditions
+PASS: degeneracy factorization
+PASS: fixed IA branch derivative
+PASS: fixed IS branch derivative
+PASS: intersection derivative
+BRANCH A: IA=-3/2, IS!=0
+PERSISTENCE REQUIRES pA=0
+BRANCH S: IS=0, IA!=-3/2
+PERSISTENCE REQUIRES pS=0
+INTERSECTION: IA=-3/2, IS=0
+FIRST DERIVATIVE ALONE INSUFFICIENT
+
+STAGE 5: canonical source reconstruction
+===== CP098 R29DI =====
+EXACT CANONICAL CROSSING COEFFICIENTS
+SymPy: 1.14.0
+
+STAGE 1: canonical crossing witness
+PASS: initial phi1
+PASS: initial phi2
+PASS: initial chi
+PASS: initial psi
+PASS: initial theta
+PASS: initial H
+PASS: initial A
+PASS: initial B
+PASS: initial g
+v = 2
+W = 1
+C = 31/8
+
+STAGE 6: Jacobi bracket reductions
+Checking {g,phi1}
+PASS: strong g-phi1 identity
+Checking {g,phi2}
+PASS: strong g-phi2 identity
+Checking {g,chi}
+{g,chi} = -6*IS*(2*IA + 3)*(q0**2*u1**2 + q0**2*u2**2 + q0**2*u3**2 - 2*q0*q1*u0*u1 - 2*q0*q2*u0*u2 - 2*q0*q3*u0*u3 + q1**2*u0**2 - q1**2*u2**2 - q1**2*u3**2 + 2*q1*q2*u1*u2 + 2*q1*q3*u1*u3 + q2**2*u0**2 - q2**2*u1**2 - q2**2*u3**2 + 2*q2*q3*u2*u3 + q3**2*u0**2 - q3**2*u1**2 - q3**2*u2**2)/(u0**2 - u1**2 - u2**2 - u3**2)**(5/2)
+PASS: corrected strong g-chi identity
+PASS: corrected strong Jacobi reduction V1
+PASS: weak Jacobi reduction V1 at crossing
+PASS: weak V1 on fixed IA branch
+PASS: weak V1 on fixed IS branch
+CORRECTED STRONG IDENTITY: V1=-5*g
+WEAK IDENTITY ON g=0: V1=0
+Checking {g,psi}
+{g,psi} = -10*IS*(2*IA + 3)*(q0*u0 - q1*u1 - q2*u2 - q3*u3)*(q0**2*u1**2 + q0**2*u2**2 + q0**2*u3**2 - 2*q0*q1*u0*u1 - 2*q0*q2*u0*u2 - 2*q0*q3*u0*u3 + q1**2*u0**2 - q1**2*u2**2 - q1**2*u3**2 + 2*q1*q2*u1*u2 + 2*q1*q3*u1*u3 + q2**2*u0**2 - q2**2*u1**2 - q2**2*u3**2 + 2*q2*q3*u2*u3 + q3**2*u0**2 - q3**2*u1**2 - q3**2*u2**2)/(u0**2 - u1**2 - u2**2 - u3**2)**(7/2)
+Checking second Jacobi identity at witness
+PASS: direct canonical V1 witness regression
+PASS: direct canonical V2 witness regression
+DIRECT V1 AT WITNESS = 0
+DIRECT V2 AT WITNESS = 2
+Jacobi reduction: {V,phi2}=2*V+{g,psi}
+ON PERSISTENT SECTOR: V1=0, V2={g,psi}
+
+STAGE 7: reduced tangency classification
+PASS: reduced determinant
+REDUCED TANGENCY MATRIX:
+Matrix([[0, V2], [D1, D2]])
+REDUCED DETERMINANT: -D1*V2
+PASS: conditional unique multiplier solution
+CONDITIONAL UNIQUE l: -VH/V2
+CONDITIONAL UNIQUE a: (D2*VH/V2 - DH)/D1
+PASS: zero V2 first-row obstruction
+IF V2=0 AND VH!=0:
+PERSISTENT TANGENCY IMPOSSIBLE
+
+STAGE 8: exact crossing exclusion
+PASS: R29DE crossing V
+PASS: R29DE crossing D
+CROSSING WITNESS V = 1
+CROSSING WITNESS D = 73/16
+R29DE WITNESS EXCLUDED FROM PERSISTENT SECTOR: PASS
+
+STAGE 9: analytic branch separation
+POLYNOMIAL ZERO-PRODUCT REGRESSION: PASS
+ANALYTIC PERSISTENCE REQUIRES A FIXED ZERO FACTOR
+IA IDENTICALLY -3/2 OR IS IDENTICALLY 0
+ANALYTIC IDENTITY THEOREM: EXTERNAL ARGUMENT
+
+===== R29DN SUMMARY =====
+NECESSARY PERSISTENT CONDITIONS: PASS
+MULTIPLIER TANGENCY SYSTEM: PASS
+ALL MULTIPLIER RANK CLASSES: PASS
+INTERNAL BRANCH CONDITIONS: PASS
+STRONG CANONICAL BRACKET REGRESSIONS: PASS
+CORRECTED STRONG JACOBI REDUCTION: PASS
+WEAK DEGENERATE-SECTOR REDUCTION: PASS
+BOTH ALGEBRAIC DEGENERACY BRANCHES: PASS
+DIRECT NESTED BRACKET REGRESSIONS: PASS
+REDUCED TANGENCY CLASSIFICATION: PASS
+TRANSVERSE WITNESS EXCLUSION: PASS
+ANALYTIC BRANCH SEPARATION: CONDITIONAL
+PERSISTENT SECTOR NONEMPTINESS: OPEN
+FULL INVARIANCE: OPEN
+HIGHER TANGENCY CONDITIONS: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 146.331
+
+R29DN INDEPENDENT REPRODUCTION: PASS
+ELAPSED: 148 seconds
+PROGRESS: 8/10
+
+========================================
+REPRODUCING R29DO
+========================================
+===== CP098 R29DO =====
+CONSTRAINT-RANK STRATIFICATION
+SymPy: 1.14.0
+
+STAGE 1: Poisson matrix reconstruction
+PASS: antisymmetry
+PASS: rank-two exterior decomposition
+CONSTRAINT ORDER:
+phi1, phi2, chi, psi, H
+WEAK POISSON MATRIX:
+Matrix([[0, 0, 0, 0, 0], [0, 0, 0, -g, 0], [0, 0, 0, 2*g, 0], [0, g, -2*g, 0, B], [0, 0, 0, -B, 0]])
+
+STAGE 2: exact rank certificates
+ALL THIRD-ORDER MINORS VANISH: 100
+PASS: regular g minor
+PASS: nonzero B minor
+PASS: zero-rank stratum
+RANK 2: (g,B)!=(0,0)
+RANK 0: g=B=0
+OTHER RANKS: EXCLUDED
+
+STAGE 3: kernel certificates
+PASS: regular kernel basis
+PASS: regular kernel independence minor
+REGULAR NULLITY: 3
+PASS: g=0 nonzero-B kernel
+g=0, B!=0: ALGEBRAIC RANK 2
+g=0, B!=0: DYNAMICALLY INCONSISTENT
+DEGENERATE INSTANTANEOUS NULLITY: 5
+ADDITIONAL GAUGE FREEDOM: NOT INFERRED
+
+STAGE 4: canonical source reconstruction
+===== CP098 R29DI =====
+EXACT CANONICAL CROSSING COEFFICIENTS
+SymPy: 1.14.0
+
+STAGE 1: canonical crossing witness
+PASS: initial phi1
+PASS: initial phi2
+PASS: initial chi
+PASS: initial psi
+PASS: initial theta
+PASS: initial H
+PASS: initial A
+PASS: initial B
+PASS: initial g
+v = 2
+W = 1
+C = 31/8
+
+STAGE 5: strong bracket factorization
+Computing {g,psi}
+PASS: strong g-psi factorization
+STRONG IDENTITY:
+{g,psi}=5*d*g/v**2
+PASS: strong g-chi identity
+PASS: strong g-phi1 identity
+PASS: strong g-phi2 identity
+PASS: strong H-phi1 identity
+PASS: strong H-phi2 identity
+PASS: strong Jacobi V1
+STRONG JACOBI IDENTITIES:
+{V,phi1}=-5*g
+{V,phi2}=2*V+5*d*g/v**2
+
+STAGE 6: degeneracy branch restrictions
+PASS: fixed IA V1 vanishes
+PASS: fixed IA V2 vanishes
+PASS: fixed IS V1 vanishes
+PASS: fixed IS V2 vanishes
+ON g=V=0:
+V1=V2=0
+PERSISTENT FIRST-ROW CONDITION:
+{V,H}=0
+
+STAGE 7: D1 Jacobi reduction
+PASS: Jacobi B-chi reduction
+PASS: Jacobi D1 reduction
+PASS: persistent D1 restriction
+INHERITED STRONG IDENTITY:
+{D,phi1}=-6*V
+ON V=0: D1=0
+
+STAGE 8: persistent multiplier rank
+PASS: persistent determinant vanishes
+PASS: persistent multiplier equations
+REDUCED PERSISTENT MATRIX:
+Matrix([[0, 0], [0, D2]])
+PERSISTENT COMPATIBILITY:
+VH=0
+DH+D2*l=0
+PASS: conditional secondary multiplier
+MAXIMUM PERSISTENT TANGENCY RANK: 1
+IF VH!=0: INCONSISTENT
+IF VH=0 AND D2!=0: l=-DH/D2
+IF VH=0 AND D2=0: REQUIRE DH=0
+PRIMARY MULTIPLIER a:
+UNDETERMINED AT THIS TANGENCY ORDER
+
+STAGE 9: higher-order contact consequence
+PASS: higher-order polynomial becomes linear
+REDUCED CONTACT COMPATIBILITY:
+DH + l0*(D2 + 2*VH)
+PASS: persistent limit of contact condition
+PERSISTENT LIMIT: CONSISTENT WITH STAGE 8
+
+STAGE 10: exact crossing rank regression
+PASS: crossing g
+PASS: crossing B
+PASS: crossing V
+PASS: crossing g-psi
+PASS: actual canonical crossing Poisson matrix
+CROSSING POISSON RANK: 0
+CROSSING CONSTRAINT JACOBIAN RANK: 5
+CROSSING RATE: 1
+POISSON RANK LOSS DOES NOT IMPLY LOSS OF CONSTRAINT INDEPENDENCE
+
+===== R29DO SUMMARY =====
+POISSON MATRIX DECOMPOSITION: PASS
+ALL THIRD-ORDER MINORS: PASS
+RANK STRATIFICATION: PASS
+REGULAR KERNEL CERTIFICATES: PASS
+STRONG G-PSI FACTORIZATION: PASS
+STRONG V JACOBI REDUCTIONS: PASS
+BOTH DEGENERACY BRANCHES: PASS
+D1 JACOBI REDUCTION: PASS
+PERSISTENT TANGENCY RANK BOUND: PASS
+HIGHER-ORDER LINEAR COMPATIBILITY: PASS
+EXACT CROSSING RANK REGRESSION: PASS
+PERSISTENT SECTOR NONEMPTINESS: OPEN
+SINGULAR PHYSICAL GAUGE COUNT: OPEN
+GLOBAL DYNAMICS: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 322.528
+
+R29DO INDEPENDENT REPRODUCTION: PASS
+ELAPSED: 325 seconds
+PROGRESS: 9/10
+
+========================================
+REPRODUCING R29DP
+========================================
+===== CP098 R29DP =====
+CONSOLIDATED MATHEMATICAL THEOREM AUDIT
+SymPy: 1.14.0
+
+STAGE 1: general Legendre residual
+PASS: general Gram determinant
+PASS: general Gram inverse
+PASS: general Legendre residual identity
+LEGENDRE RESIDUAL:
+(-W*phi1**2*v**2 + d**2*phi1**2 + 2*d*phi1*phi2*v**2 + phi2**2*v**4)/(4*C*v**3)
+PASS: residual vanishes on primary surface
+PASS: first derivative vanishes: v
+PASS: first derivative vanishes: W
+PASS: first derivative vanishes: C
+PASS: first derivative vanishes: d
+PASS: first derivative vanishes: phi1
+PASS: first derivative vanishes: phi2
+RESIDUAL VANISHES TO SECOND ORDER
+NO DIVISION BY g
+
+STAGE 2: differential compatibility
+PASS: arbitrary first variation of residual
+PASS: Legendre velocity differential cancellation
+FIRST-DERIVATIVE COMPATIBILITY: PASS
+REQUIRES PRIMARY LEGENDRE RELATIONS
+
+STAGE 3: canonical source reconstruction
+===== CP098 R29DI =====
+EXACT CANONICAL CROSSING COEFFICIENTS
+SymPy: 1.14.0
+
+STAGE 1: canonical crossing witness
+PASS: initial phi1
+PASS: initial phi2
+PASS: initial chi
+PASS: initial psi
+PASS: initial theta
+PASS: initial H
+PASS: initial A
+PASS: initial B
+PASS: initial g
+v = 2
+W = 1
+C = 31/8
+
+STAGE 4: nonadapted primary-surface regression
+PASS: nonadapted phi1
+PASS: nonadapted phi2
+NONADAPTED v = sqrt(7)
+NONADAPTED W = 29/7
+NONADAPTED C = 2
+Checking nonadapted Legendre map
+PASS: nonadapted geometric momentum
+PASS: nonadapted internal momentum
+PASS: nonadapted reverse Legendre identity
+
+STAGE 5: nonadapted derivative correspondence
+PASS: canonical jerk derivative
+PASS: canonical internal velocity derivative
+Computing nonadapted L_u
+PASS: worldline u derivative correspondence
+Computing nonadapted L_q
+PASS: worldline q derivative correspondence
+Computing nonadapted L_I
+PASS: internal derivative correspondence
+NONADAPTED FIRST DERIVATIVES: PASS
+
+STAGE 6: off-primary residual
+PASS: off-primary quadratic residual
+OFF-PRIMARY CONSTRAINT VECTOR: Matrix([[4, 6]])
+EXACT NONZERO RESIDUAL: 5*sqrt(7)/2
+OFF-PRIMARY IDENTITY: PASS
+
+STAGE 7: transverse crossing compatibility
+PASS: general transverse multiplier
+PASS: exact witness multiplier
+PASS: universal multiplier eigenvalue
+CROSSING MULTIPLIER: -D0/(2*V0)
+UNIVERSAL EIGENVALUE: -2
+
+STAGE 8: analytic crossing theorem certificates
+PASS: characteristic polynomial dimension 31
+DIMENSION 31: k**30*(k + 2)
+PASS: characteristic polynomial dimension 32
+DIMENSION 32: k**31*(k + 2)
+PASS: general homogeneous propagation
+PASS: zero constraint solution
+POSITIVE-INTEGER RESONANCES: NONE
+CONSTRAINT PROPAGATION: HOMOGENEOUS
+EXISTENCE THEOREM: EXTERNAL ANALYTIC RESULT
+
+STAGE 9: degenerate compatibility hierarchy
+PASS: higher-order linear compatibility
+PASS: persistent compatibility
+HIGHER-ORDER NECESSITY: DH + lambda2*(D2 + 2*VH)
+PERSISTENT NECESSITY: D2*lambda2 + DH
+ADDITIONAL PERSISTENT NECESSITY: VH=0
+PERSISTENT EXISTENCE: NOT ESTABLISHED
+
+STAGE 10: constraint rank theorem
+PASS: rank-two decomposition
+PASS: regular rank lower bound
+PASS: nonzero B rank lower bound
+PASS: degenerate rank-zero certificate
+REGULAR POISSON RANK: 2
+CONSISTENT DEGENERATE POISSON RANK: 0
+SINGULAR GAUGE COUNT: NOT INFERRED
+
+===== R29DP SUMMARY =====
+GENERAL LEGENDRE RESIDUAL: PASS
+GENERAL FIRST VARIATION: PASS
+NONADAPTED LEGENDRE REGRESSION: PASS
+NONADAPTED DERIVATIVE REGRESSION: PASS
+OFF-PRIMARY RESIDUAL REGRESSION: PASS
+TRANSVERSE MULTIPLIER CERTIFICATE: PASS
+ANALYTIC NONRESONANCE CERTIFICATES: PASS
+GENERAL CONSTRAINT PROPAGATION: PASS
+HIGHER-ORDER LINEAR COMPATIBILITY: PASS
+PERSISTENT NECESSARY CONDITIONS: PASS
+CONSTRAINT RANK CERTIFICATES: PASS
+VARIATIONAL CORRESPONDENCE: CONDITIONAL ON LEGENDRE DOMAIN
+TRANSVERSE EXISTENCE: EXTERNAL THEOREM APPLICATION
+HIGHER-ORDER EXISTENCE: OPEN
+PERSISTENT EXISTENCE: OPEN
+HISTORICAL ACTION EQUIVALENCE: OPEN
+PHYSICAL GAUGE EQUIVALENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 154.051
+
+R29DP INDEPENDENT REPRODUCTION: PASS
+ELAPSED: 155 seconds
+PROGRESS: 10/10
+
+===== FINAL SOURCE INTEGRITY =====
+R29DG SOURCE INTEGRITY: PASS
+R29DH SOURCE INTEGRITY: PASS
+R29DI SOURCE INTEGRITY: PASS
+R29DJ SOURCE INTEGRITY: PASS
+R29DK SOURCE INTEGRITY: PASS
+R29DL SOURCE INTEGRITY: PASS
+R29DM SOURCE INTEGRITY: PASS
+R29DN SOURCE INTEGRITY: PASS
+R29DO SOURCE INTEGRITY: PASS
+R29DP SOURCE INTEGRITY: PASS
+
+===== REPRODUCTION SUMMARY =====
+CHECKPOINTS REPRODUCED: 10/10
+BASELINE: 55ca2b8a6a4e0244f0f9371cdfee9c9dcca9340e
+ISOLATED DIRECTORY: /home/d/Research/R29DP_verify_xHgsfXFl
+TOTAL ELAPSED SECONDS: 1603
+INDEPENDENT REPRODUCTION: PASS
+SOURCE INTEGRITY: PASS
+ORIGINAL WORKSPACE PRESERVED: PASS
+GIT COMMIT: NOT YET PERFORMED
+GIT PUSH: NOT YET PERFORMED

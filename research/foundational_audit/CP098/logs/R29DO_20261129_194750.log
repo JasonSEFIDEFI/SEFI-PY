@@ -1,0 +1,134 @@
+===== CP098 R29DO =====
+CONSTRAINT-RANK STRATIFICATION
+SymPy: 1.14.0
+
+STAGE 1: Poisson matrix reconstruction
+PASS: antisymmetry
+PASS: rank-two exterior decomposition
+CONSTRAINT ORDER:
+phi1, phi2, chi, psi, H
+WEAK POISSON MATRIX:
+Matrix([[0, 0, 0, 0, 0], [0, 0, 0, -g, 0], [0, 0, 0, 2*g, 0], [0, g, -2*g, 0, B], [0, 0, 0, -B, 0]])
+
+STAGE 2: exact rank certificates
+ALL THIRD-ORDER MINORS VANISH: 100
+PASS: regular g minor
+PASS: nonzero B minor
+PASS: zero-rank stratum
+RANK 2: (g,B)!=(0,0)
+RANK 0: g=B=0
+OTHER RANKS: EXCLUDED
+
+STAGE 3: kernel certificates
+PASS: regular kernel basis
+PASS: regular kernel independence minor
+REGULAR NULLITY: 3
+PASS: g=0 nonzero-B kernel
+g=0, B!=0: ALGEBRAIC RANK 2
+g=0, B!=0: DYNAMICALLY INCONSISTENT
+DEGENERATE INSTANTANEOUS NULLITY: 5
+ADDITIONAL GAUGE FREEDOM: NOT INFERRED
+
+STAGE 4: canonical source reconstruction
+===== CP098 R29DI =====
+EXACT CANONICAL CROSSING COEFFICIENTS
+SymPy: 1.14.0
+
+STAGE 1: canonical crossing witness
+PASS: initial phi1
+PASS: initial phi2
+PASS: initial chi
+PASS: initial psi
+PASS: initial theta
+PASS: initial H
+PASS: initial A
+PASS: initial B
+PASS: initial g
+v = 2
+W = 1
+C = 31/8
+
+STAGE 5: strong bracket factorization
+Computing {g,psi}
+PASS: strong g-psi factorization
+STRONG IDENTITY:
+{g,psi}=5*d*g/v**2
+PASS: strong g-chi identity
+PASS: strong g-phi1 identity
+PASS: strong g-phi2 identity
+PASS: strong H-phi1 identity
+PASS: strong H-phi2 identity
+PASS: strong Jacobi V1
+STRONG JACOBI IDENTITIES:
+{V,phi1}=-5*g
+{V,phi2}=2*V+5*d*g/v**2
+
+STAGE 6: degeneracy branch restrictions
+PASS: fixed IA V1 vanishes
+PASS: fixed IA V2 vanishes
+PASS: fixed IS V1 vanishes
+PASS: fixed IS V2 vanishes
+ON g=V=0:
+V1=V2=0
+PERSISTENT FIRST-ROW CONDITION:
+{V,H}=0
+
+STAGE 7: D1 Jacobi reduction
+PASS: Jacobi B-chi reduction
+PASS: Jacobi D1 reduction
+PASS: persistent D1 restriction
+INHERITED STRONG IDENTITY:
+{D,phi1}=-6*V
+ON V=0: D1=0
+
+STAGE 8: persistent multiplier rank
+PASS: persistent determinant vanishes
+PASS: persistent multiplier equations
+REDUCED PERSISTENT MATRIX:
+Matrix([[0, 0], [0, D2]])
+PERSISTENT COMPATIBILITY:
+VH=0
+DH+D2*l=0
+PASS: conditional secondary multiplier
+MAXIMUM PERSISTENT TANGENCY RANK: 1
+IF VH!=0: INCONSISTENT
+IF VH=0 AND D2!=0: l=-DH/D2
+IF VH=0 AND D2=0: REQUIRE DH=0
+PRIMARY MULTIPLIER a:
+UNDETERMINED AT THIS TANGENCY ORDER
+
+STAGE 9: higher-order contact consequence
+PASS: higher-order polynomial becomes linear
+REDUCED CONTACT COMPATIBILITY:
+DH + l0*(D2 + 2*VH)
+PASS: persistent limit of contact condition
+PERSISTENT LIMIT: CONSISTENT WITH STAGE 8
+
+STAGE 10: exact crossing rank regression
+PASS: crossing g
+PASS: crossing B
+PASS: crossing V
+PASS: crossing g-psi
+PASS: actual canonical crossing Poisson matrix
+CROSSING POISSON RANK: 0
+CROSSING CONSTRAINT JACOBIAN RANK: 5
+CROSSING RATE: 1
+POISSON RANK LOSS DOES NOT IMPLY LOSS OF CONSTRAINT INDEPENDENCE
+
+===== R29DO SUMMARY =====
+POISSON MATRIX DECOMPOSITION: PASS
+ALL THIRD-ORDER MINORS: PASS
+RANK STRATIFICATION: PASS
+REGULAR KERNEL CERTIFICATES: PASS
+STRONG G-PSI FACTORIZATION: PASS
+STRONG V JACOBI REDUCTIONS: PASS
+BOTH DEGENERACY BRANCHES: PASS
+D1 JACOBI REDUCTION: PASS
+PERSISTENT TANGENCY RANK BOUND: PASS
+HIGHER-ORDER LINEAR COMPATIBILITY: PASS
+EXACT CROSSING RANK REGRESSION: PASS
+PERSISTENT SECTOR NONEMPTINESS: OPEN
+SINGULAR PHYSICAL GAUGE COUNT: OPEN
+GLOBAL DYNAMICS: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 322.919

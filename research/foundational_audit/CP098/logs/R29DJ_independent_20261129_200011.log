@@ -1,0 +1,140 @@
+===== CP098 R29DJ =====
+INDEPENDENT NUMERICAL CROSSING RECONSTRUCTION
+SymPy: 1.14.0
+NumPy: 2.5.5
+
+STAGE 1: canonical source reconstruction
+===== CP098 R29DI =====
+EXACT CANONICAL CROSSING COEFFICIENTS
+SymPy: 1.14.0
+
+STAGE 1: canonical crossing witness
+PASS: initial phi1
+PASS: initial phi2
+PASS: initial chi
+PASS: initial psi
+PASS: initial theta
+PASS: initial H
+PASS: initial A
+PASS: initial B
+PASS: initial g
+v = 2
+W = 1
+C = 31/8
+CANONICAL PHASE DIMENSION: 30
+AUGMENTED DIMENSION: 31
+INITIAL MULTIPLIER: -2.28125
+FIRST MULTIPLIER COEFFICIENT: 6.734049479166667
+
+STAGE 2: compile numerical canonical kernels
+Compiling gradient: H
+Compiling gradient: B
+Compiling gradient: g
+Compiling gradient: phi2
+INITIAL CANONICAL VECTOR FIELD: PASS
+INITIAL V AND D REGRESSION: PASS
+INITIAL CONSTRAINT REGRESSION: PASS
+
+STAGE 3: regular-singular evolution
+
+STAGE 4: two-sided numerical reconstruction
+
+CROSSING SIDE: NEGATIVE
+epsilon=1.00000000e-03 evaluations=299
+  maximum constraint residual: 1.482605218144e-07
+  maximum coordinate residual: 2.041893235744e-08
+  maximum multiplier residual: 7.114410807002e-09
+  endpoint multiplier: -2.346585139096e+00
+epsilon=5.00000000e-04 evaluations=329
+  maximum constraint residual: 1.854732013112e-08
+  maximum coordinate residual: 2.556858646682e-09
+  maximum multiplier residual: 9.018419379336e-10
+  endpoint multiplier: -2.346585083084e+00
+epsilon=2.50000000e-04 evaluations=356
+  maximum constraint residual: 2.319336143281e-09
+  maximum coordinate residual: 3.198885357991e-10
+  maximum multiplier residual: 1.135147913167e-10
+  endpoint multiplier: -2.346585088897e+00
+epsilon=1.25000000e-04 evaluations=398
+  maximum constraint residual: 2.899757135799e-10
+  maximum coordinate residual: 4.000354908440e-11
+  maximum multiplier residual: 1.423881845763e-11
+  endpoint multiplier: -2.346585090425e+00
+
+CROSSING SIDE: POSITIVE
+epsilon=1.00000000e-03 evaluations=299
+  maximum constraint residual: 1.482744153903e-07
+  maximum coordinate residual: 1.957170686910e-08
+  maximum multiplier residual: 4.775078930788e-09
+  endpoint multiplier: -2.211767328589e+00
+epsilon=5.00000000e-04 evaluations=329
+  maximum constraint residual: 1.852227106262e-08
+  maximum coordinate residual: 2.447741110170e-09
+  maximum multiplier residual: 6.003372226421e-10
+  endpoint multiplier: -2.211767005509e+00
+epsilon=2.50000000e-04 evaluations=356
+  maximum constraint residual: 2.314531800213e-09
+  maximum coordinate residual: 3.060474080109e-10
+  maximum multiplier residual: 7.525898589218e-11
+  endpoint multiplier: -2.211766976727e+00
+epsilon=1.25000000e-04 evaluations=398
+  maximum constraint residual: 2.892688472111e-10
+  maximum coordinate residual: 3.826080793336e-11
+  maximum multiplier residual: 9.420872448037e-12
+  endpoint multiplier: -2.211766973855e+00
+
+STAGE 5: initialization refinement
+
+SIDE: -1
+epsilon 1.0000e-03 to 5.0000e-04: 5.601118724385e-08
+epsilon 5.0000e-04 to 2.5000e-04: 5.812344383571e-09
+epsilon 2.5000e-04 to 1.2500e-04: 1.527816984037e-09
+ENDPOINT REFINEMENT: PASS
+FINEST CONSTRAINT TOLERANCE: PASS
+
+SIDE: 1
+epsilon 1.0000e-03 to 5.0000e-04: 3.230799583420e-07
+epsilon 5.0000e-04 to 2.5000e-04: 2.878127247641e-08
+epsilon 2.5000e-04 to 1.2500e-04: 2.872582616220e-09
+ENDPOINT REFINEMENT: PASS
+FINEST CONSTRAINT TOLERANCE: PASS
+
+STAGE 6: solver tolerance refinement
+SIDE -1: tolerance difference=1.776356839400e-15
+SOLVER TOLERANCE REFINEMENT: PASS
+SIDE 1: tolerance difference=1.332267629550e-15
+SOLVER TOLERANCE REFINEMENT: PASS
+
+STAGE 7: local Taylor consistency
+
+SIDE: -1
+x=-0.004000 phase error=2.468685503354e-06 multiplier error=3.271397864104e-04
+x=-0.002000 phase error=3.110132353878e-07 multiplier error=8.232197806635e-05
+x=-0.001000 phase error=3.902989198501e-08 multiplier error=2.064830223203e-05
+LOCAL TAYLOR CONSISTENCY: PASS
+
+SIDE: 1
+x=+0.004000 phase error=2.547971814870e-06 multiplier error=3.359086672492e-04
+x=+0.002000 phase error=3.159681685183e-07 multiplier error=8.341795769384e-05
+x=+0.001000 phase error=3.933956782554e-08 multiplier error=2.078529532934e-05
+LOCAL TAYLOR CONSISTENCY: PASS
+
+===== R29DJ SUMMARY =====
+ORIGINAL CANONICAL EXPRESSIONS: PASS
+EXACT INITIAL DATA REGRESSION: PASS
+NEGATIVE-SIDE INTEGRATION: PASS
+POSITIVE-SIDE INTEGRATION: PASS
+INITIALIZATION REFINEMENT: PASS
+SOLVER TOLERANCE REFINEMENT: PASS
+NUMERICAL CONSTRAINT PRESERVATION: PASS
+INDEPENDENT-VARIABLE CONSISTENCY: PASS
+MULTIPLIER RESIDUAL CONTROL: PASS
+LOCAL TAYLOR CONSISTENCY: PASS
+ANALYTIC DOMAIN PRESERVED AT SAMPLED POINTS
+GAUGE: lambda1=0
+INTEGRATION INTERVAL: |x| <= 0.01
+EXACT ZERO: NOT NUMERICALLY INTEGRATED
+NUMERICAL EVIDENCE: NOT EXISTENCE PROOF
+GLOBAL EVOLUTION: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 23.430

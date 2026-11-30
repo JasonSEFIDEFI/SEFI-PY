@@ -1,0 +1,104 @@
+===== CP098 R29DL =====
+EULER-LAGRANGE CROSSING CORRESPONDENCE
+SymPy: 1.14.0
+
+STAGE 1: canonical source reconstruction
+===== CP098 R29DI =====
+EXACT CANONICAL CROSSING COEFFICIENTS
+SymPy: 1.14.0
+
+STAGE 1: canonical crossing witness
+PASS: initial phi1
+PASS: initial phi2
+PASS: initial chi
+PASS: initial psi
+PASS: initial theta
+PASS: initial H
+PASS: initial A
+PASS: initial B
+PASS: initial g
+v = 2
+W = 1
+C = 31/8
+PRIMARY GAUGE: arbitrary finite a
+CROSSING MULTIPLIER: -73/32
+PASS: initial degeneracy
+
+STAGE 2: candidate Lagrangian reconstruction
+PASS: Gram determinant at witness
+INTERNAL PARAMETERS: unit masses and stiffnesses
+WORLDLINE MASS PARAMETER: 1
+CANDIDATE LAGRANGIAN: reconstructed
+
+STAGE 3: inverse Legendre map
+WORLDLINE JERK AT CROSSING:
+Matrix([[2*lambda1, -73/32, 0, 0]])
+INTERNAL VELOCITY AT CROSSING:
+Matrix([[2, 0, 0]])
+Computing L_j
+Computing L_Idot
+PASS: geometric Legendre momentum
+PASS: internal Legendre momentum
+LEGENDRE MAP REGULAR ON TRANSVERSE IMAGE
+NO DIVISION BY A OR g
+
+STAGE 4: canonical vector field
+PASS: canonical u derivative
+PASS: canonical q derivative
+PASS: canonical internal velocity
+CANONICAL GEOMETRIC VELOCITIES: PASS
+
+STAGE 5: Ostrogradsky momentum identities
+Computing L_q
+Computing L_u
+PASS: first Ostrogradsky identity
+PASS: second Ostrogradsky identity
+L_q = Matrix([[0, 0, 0, 0]])
+L_u = Matrix([[-29/8, 0, 0, 0]])
+Pdot = Matrix([[0, 0, 0, 0]])
+p1dot = Matrix([[0, -1, 0, 0]])
+
+STAGE 6: Euler-Lagrange residuals
+Computing L_I
+PASS: worldline Euler-Lagrange residual
+PASS: internal Euler-Lagrange residual
+WORLDLINE RESIDUAL: Matrix([[0, 0, 0, 0]])
+INTERNAL RESIDUAL: Matrix([[0, 0, 0]])
+PASS: Noether contraction
+
+STAGE 7: reverse Legendre identity
+PASS: reverse Legendre Hamiltonian
+LAGRANGIAN AT CROSSING: -21/4
+RECONSTRUCTED HAMILTONIAN: 0
+
+STAGE 8: finite gauge regressions
+PASS: worldline residual gauge=-2
+PASS: internal residual gauge=-2
+PASS: worldline residual gauge=0
+PASS: internal residual gauge=0
+PASS: worldline residual gauge=1
+PASS: internal residual gauge=1
+PASS: worldline residual gauge=5/3
+PASS: internal residual gauge=5/3
+ARBITRARY SYMBOLIC PRIMARY GAUGE: PASS
+
+===== R29DL SUMMARY =====
+ORIGINAL CANONICAL SOURCE: PASS
+INDEPENDENT CANDIDATE ACTION: PASS
+EXACT DEGENERATE WITNESS: PASS
+GEOMETRIC LEGENDRE MOMENTUM: PASS
+INTERNAL LEGENDRE MOMENTUM: PASS
+CANONICAL VELOCITY CORRESPONDENCE: PASS
+FIRST OSTROGRADSKY IDENTITY: PASS
+SECOND OSTROGRADSKY IDENTITY: PASS
+WORLDLINE EULER-LAGRANGE RESIDUAL: PASS
+INTERNAL EULER-LAGRANGE RESIDUAL: PASS
+NOETHER CONTRACTION: PASS
+REVERSE LEGENDRE IDENTITY: PASS
+ARBITRARY FINITE PRIMARY GAUGE: PASS
+DIVISION BY DEGENERACY PARAMETER: NOT REQUIRED
+CORRESPONDENCE SCOPE: EXACT CROSSING WITNESS
+FULL NEIGHBORHOOD CORRESPONDENCE: OPEN
+HISTORICAL ACTION EQUIVALENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 138.813

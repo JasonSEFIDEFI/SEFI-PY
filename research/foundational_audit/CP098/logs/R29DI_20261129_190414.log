@@ -1,0 +1,120 @@
+===== CP098 R29DI =====
+EXACT CANONICAL CROSSING COEFFICIENTS
+SymPy: 1.14.0
+
+STAGE 1: canonical crossing witness
+PASS: initial phi1
+PASS: initial phi2
+PASS: initial chi
+PASS: initial psi
+PASS: initial theta
+PASS: initial H
+PASS: initial A
+PASS: initial B
+PASS: initial g
+v = 2
+W = 1
+C = 31/8
+
+STAGE 2: exact local gradients and Hessians
+PASS: canonical V0
+PASS: canonical D0
+PASS: initial crossing multiplier
+V0 = 1
+D0 = 73/16
+lambda0 = -73/32
+INITIAL CANONICAL VECTOR FIELD:
+Matrix([[2, 0, 0, 0, 0, 1, 0, 0, 0, -73/32, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 11/4, -2, -2]])
+PASS: initial transverse derivative
+
+STAGE 3: canonical multiplier derivative
+Computing gradient of V={g,H}
+Computing gradient of D={B,H}
+PASS: first multiplier recurrence
+PASS: differentiated time-domain multiplier equation
+Vdot0 = -29/16
+Ddot0 = -8621/256
+V1 = -29/16
+D1 = -8621/256
+lambda1_series = 20687/3072
+lambda_dot0 = 20687/3072
+lambda_dot0 numerical = 6.73404947916667
+
+STAGE 4: second-order canonical trajectory
+PASS: first-order phase recurrence
+PASS: second-order phase recurrence
+PHASE COEFFICIENT z1:
+Matrix([[2, 0, 0, 0, 0, 1, 0, 0, 0, -73/32, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 11/4, -2, -2]])
+PHASE COEFFICIENT z2:
+Matrix([[51/8, 1/2, 0, 0, 0, 131/64, 0, 0, 0, -4001/3072, 0, 0, 73/8, -2, -2, 0, 0, 0, 0, 1/2, -73/32, 0, 0, 0, 0, 0, 0, 939/128, -53/8, -51/8]])
+EXACT RATIONAL TRAJECTORY JET: PASS
+
+STAGE 5: independent time-domain reconstruction
+PASS: direct second transverse derivative
+PASS: time-to-crossing first derivative
+PASS: time-to-crossing second derivative
+gdot0 = 1
+gddot0 = -51/8
+INDEPENDENT TIME-DOMAIN JET: PASS
+
+STAGE 6: second-order constraint preservation
+Checking phi1
+PASS: phi1 coefficient order 0
+PASS: phi1 coefficient order 1
+PASS: phi1 coefficient order 2
+Checking phi2
+PASS: phi2 coefficient order 0
+PASS: phi2 coefficient order 1
+PASS: phi2 coefficient order 2
+Checking chi
+PASS: chi coefficient order 0
+PASS: chi coefficient order 1
+PASS: chi coefficient order 2
+Checking psi
+PASS: psi coefficient order 0
+PASS: psi coefficient order 1
+PASS: psi coefficient order 2
+Checking H
+PASS: H coefficient order 0
+PASS: H coefficient order 1
+PASS: H coefficient order 2
+Checking theta
+PASS: theta coefficient order 0
+PASS: theta coefficient order 1
+PASS: theta coefficient order 2
+PASS: g constant coefficient
+PASS: g linear coefficient
+PASS: g quadratic coefficient
+PASS: B+lambda*g constant coefficient
+PASS: B+lambda*g linear coefficient
+PASS: B+lambda*g quadratic coefficient
+g(x) coefficients: [0, 1, 0]
+B(x) coefficients: [0, 73/32, -20687/3072]
+
+STAGE 7: local crossing geometry
+IA(x) coefficients: [-3/2, 2, 73/8]
+IS(x) coefficients: [1, 0, -2]
+IW(x) coefficients: [1, 0, -2]
+PASS: internal crossing direction
+TRANSVERSE CROSSING RATE: 1
+INITIAL MULTIPLIER: -73/32
+FIRST MULTIPLIER COEFFICIENT: 20687/3072
+
+===== R29DI SUMMARY =====
+ORIGINAL CANONICAL HAMILTONIAN: PASS
+EXACT CROSSING WITNESS: PASS
+CANONICAL V0 AND D0: PASS
+LOCAL GRADIENT AND HESSIAN METHOD: PASS
+FIRST CANONICAL MULTIPLIER COEFFICIENT: PASS
+SECOND-ORDER PHASE RECURRENCE: PASS
+EXACT RATIONAL TRAJECTORY JET: PASS
+INDEPENDENT TIME-DOMAIN RECONSTRUCTION: PASS
+SECOND-ORDER CONSTRAINT PRESERVATION: PASS
+INDEPENDENT VARIABLE CONSISTENCY: PASS
+SECOND-ORDER MULTIPLIER RESIDUAL: PASS
+SYNTHETIC V AND D PROFILES: NOT USED
+GAUGE: lambda1=0
+FINITE TRAJECTORY JET: NOT GLOBAL SOLUTION
+ANALYTIC CONVERGENCE: EXTERNAL THEOREM
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 662.257

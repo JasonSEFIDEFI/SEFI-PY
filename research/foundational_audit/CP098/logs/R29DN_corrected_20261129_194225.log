@@ -1,0 +1,131 @@
+===== CP098 R29DN =====
+PERSISTENT DEGENERATE SECTORS
+SymPy: 1.14.0
+
+STAGE 1: persistent-sector conditions
+PASS: persistent g requires V=0
+PASS: persistent psi requires B=0
+PASS: persistent B requires D=0
+NECESSARY PERSISTENT CONDITIONS:
+phi1 = phi2 = chi = psi = H = 0
+g = B = V = D = 0
+
+STAGE 2: multiplier tangency system
+PASS: persistent tangency representation
+PASS: tangency determinant
+PASS: adjugate multiplier certificate
+TANGENCY MATRIX:
+Matrix([[V1, V2], [D1, D2]])
+TANGENCY DETERMINANT: -D1*V2 + D2*V1
+UNIQUE MULTIPLIER NUMERATORS:
+Matrix([[-D2*VH + DH*V2], [D1*VH - DH*V1]])
+
+STAGE 3: rank classification
+PASS: exact solution UNIQUE
+PASS: UNIQUE rank = 2 augmented rank = 2
+PASS: exact solution ONE_FREE_MULTIPLIER
+PASS: ONE_FREE_MULTIPLIER rank = 1 augmented rank = 1
+PASS: INCONSISTENT rank = 1 augmented rank = 2
+PASS: exact solution TWO_FREE_MULTIPLIERS
+PASS: TWO_FREE_MULTIPLIERS rank = 0 augmented rank = 0
+PASS: INCONSISTENT rank = 0 augmented rank = 1
+ALL RANK CLASSES VERIFIED
+
+STAGE 4: internal branch conditions
+PASS: degeneracy factorization
+PASS: fixed IA branch derivative
+PASS: fixed IS branch derivative
+PASS: intersection derivative
+BRANCH A: IA=-3/2, IS!=0
+PERSISTENCE REQUIRES pA=0
+BRANCH S: IS=0, IA!=-3/2
+PERSISTENCE REQUIRES pS=0
+INTERSECTION: IA=-3/2, IS=0
+FIRST DERIVATIVE ALONE INSUFFICIENT
+
+STAGE 5: canonical source reconstruction
+===== CP098 R29DI =====
+EXACT CANONICAL CROSSING COEFFICIENTS
+SymPy: 1.14.0
+
+STAGE 1: canonical crossing witness
+PASS: initial phi1
+PASS: initial phi2
+PASS: initial chi
+PASS: initial psi
+PASS: initial theta
+PASS: initial H
+PASS: initial A
+PASS: initial B
+PASS: initial g
+v = 2
+W = 1
+C = 31/8
+
+STAGE 6: Jacobi bracket reductions
+Checking {g,phi1}
+PASS: strong g-phi1 identity
+Checking {g,phi2}
+PASS: strong g-phi2 identity
+Checking {g,chi}
+{g,chi} = -6*IS*(2*IA + 3)*(q0**2*u1**2 + q0**2*u2**2 + q0**2*u3**2 - 2*q0*q1*u0*u1 - 2*q0*q2*u0*u2 - 2*q0*q3*u0*u3 + q1**2*u0**2 - q1**2*u2**2 - q1**2*u3**2 + 2*q1*q2*u1*u2 + 2*q1*q3*u1*u3 + q2**2*u0**2 - q2**2*u1**2 - q2**2*u3**2 + 2*q2*q3*u2*u3 + q3**2*u0**2 - q3**2*u1**2 - q3**2*u2**2)/(u0**2 - u1**2 - u2**2 - u3**2)**(5/2)
+PASS: corrected strong g-chi identity
+PASS: corrected strong Jacobi reduction V1
+PASS: weak Jacobi reduction V1 at crossing
+PASS: weak V1 on fixed IA branch
+PASS: weak V1 on fixed IS branch
+CORRECTED STRONG IDENTITY: V1=-5*g
+WEAK IDENTITY ON g=0: V1=0
+Checking {g,psi}
+{g,psi} = -10*IS*(2*IA + 3)*(q0*u0 - q1*u1 - q2*u2 - q3*u3)*(q0**2*u1**2 + q0**2*u2**2 + q0**2*u3**2 - 2*q0*q1*u0*u1 - 2*q0*q2*u0*u2 - 2*q0*q3*u0*u3 + q1**2*u0**2 - q1**2*u2**2 - q1**2*u3**2 + 2*q1*q2*u1*u2 + 2*q1*q3*u1*u3 + q2**2*u0**2 - q2**2*u1**2 - q2**2*u3**2 + 2*q2*q3*u2*u3 + q3**2*u0**2 - q3**2*u1**2 - q3**2*u2**2)/(u0**2 - u1**2 - u2**2 - u3**2)**(7/2)
+Checking second Jacobi identity at witness
+PASS: direct canonical V1 witness regression
+PASS: direct canonical V2 witness regression
+DIRECT V1 AT WITNESS = 0
+DIRECT V2 AT WITNESS = 2
+Jacobi reduction: {V,phi2}=2*V+{g,psi}
+ON PERSISTENT SECTOR: V1=0, V2={g,psi}
+
+STAGE 7: reduced tangency classification
+PASS: reduced determinant
+REDUCED TANGENCY MATRIX:
+Matrix([[0, V2], [D1, D2]])
+REDUCED DETERMINANT: -D1*V2
+PASS: conditional unique multiplier solution
+CONDITIONAL UNIQUE l: -VH/V2
+CONDITIONAL UNIQUE a: (D2*VH/V2 - DH)/D1
+PASS: zero V2 first-row obstruction
+IF V2=0 AND VH!=0:
+PERSISTENT TANGENCY IMPOSSIBLE
+
+STAGE 8: exact crossing exclusion
+PASS: R29DE crossing V
+PASS: R29DE crossing D
+CROSSING WITNESS V = 1
+CROSSING WITNESS D = 73/16
+R29DE WITNESS EXCLUDED FROM PERSISTENT SECTOR: PASS
+
+STAGE 9: analytic branch separation
+POLYNOMIAL ZERO-PRODUCT REGRESSION: PASS
+ANALYTIC PERSISTENCE REQUIRES A FIXED ZERO FACTOR
+IA IDENTICALLY -3/2 OR IS IDENTICALLY 0
+ANALYTIC IDENTITY THEOREM: EXTERNAL ARGUMENT
+
+===== R29DN SUMMARY =====
+NECESSARY PERSISTENT CONDITIONS: PASS
+MULTIPLIER TANGENCY SYSTEM: PASS
+ALL MULTIPLIER RANK CLASSES: PASS
+INTERNAL BRANCH CONDITIONS: PASS
+STRONG CANONICAL BRACKET REGRESSIONS: PASS
+CORRECTED STRONG JACOBI REDUCTION: PASS
+WEAK DEGENERATE-SECTOR REDUCTION: PASS
+BOTH ALGEBRAIC DEGENERACY BRANCHES: PASS
+DIRECT NESTED BRACKET REGRESSIONS: PASS
+REDUCED TANGENCY CLASSIFICATION: PASS
+TRANSVERSE WITNESS EXCLUSION: PASS
+ANALYTIC BRANCH SEPARATION: CONDITIONAL
+PERSISTENT SECTOR NONEMPTINESS: OPEN
+FULL INVARIANCE: OPEN
+HIGHER TANGENCY CONDITIONS: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 152.410
