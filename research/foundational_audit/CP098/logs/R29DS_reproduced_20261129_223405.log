@@ -1,0 +1,123 @@
+===== CP098 R29DS =====
+PERSISTENT BRANCH REDUCTION
+SymPy: 1.14.0
+
+STAGE 1: degeneracy factorization
+PASS: exact degeneracy factorization
+ON THE ADMISSIBLE DOMAIN:
+g=0 iff (3+2*IA)*IS=0
+
+STAGE 2: persistent branch exclusion inputs
+PASS: IA coordinate rate
+PASS: IS coordinate rate
+PASS: IS zero-branch force
+PASS: intersection normal force
+PASS: strict intersection obstruction
+
+ANALYTICAL BRANCH ARGUMENT:
+Assume g=0 on an open interval.
+Assume IA differs from -3/2 at a point.
+Continuity gives a neighborhood with
+3+2*IA nonzero.
+Degeneracy then forces IS=0 there.
+The internal equations exclude this.
+Therefore IA=-3/2 throughout.
+Consequently pA=0 throughout.
+This argument does not require analyticity.
+P2 nonnegativity inherited from R29DR.
+
+STAGE 3: surviving branch normal force
+PASS: fixed IA normal-force factorization
+PASS: persistent branch requires IS>0
+
+STAGE 4: exact reduced internal dynamics
+PASS: reduced IS rate
+PASS: reduced pS rate
+PASS: IS rate multiplier independence
+PASS: pS rate multiplier independence
+PASS: IS rate multiplier independence
+PASS: pS rate multiplier independence
+
+STAGE 5: exact oscillator invariant
+PASS: internal oscillator conservation
+PASS: unrestricted invariant defect
+ES = (IS**2+pS**2)/2
+ESdot = 0 on the fixed IA branch
+
+STAGE 6: proper-time oscillator
+PASS: proper-time IS equation
+PASS: proper-time pS equation
+PASS: proper-time initial IS
+PASS: proper-time initial pS
+PASS: exact solution norm conservation
+d sigma / d tau = v
+IS(sigma) = S0*cos(sigma)+pS0*sin(sigma)
+pS(sigma) = pS0*cos(sigma)-S0*sin(sigma)
+
+STAGE 7: phase rotation certificate
+PASS: rotation orthogonality
+PASS: rotation orthogonality
+PASS: rotation orthogonality
+PASS: rotation orthogonality
+PASS: rotation determinant
+PASS: rotation generator
+PASS: rotation generator
+PASS: rotation generator
+PASS: rotation generator
+PASS: half-period sign reversal
+PASS: half-period sign reversal
+PASS: half-period sign reversal
+PASS: half-period sign reversal
+PASS: every nonzero oscillator reverses sign
+after proper-time increment pi
+
+STAGE 8: positive-branch duration obstruction
+PASS: half-period IS sign reversal
+PASS: full-period recurrence
+Persistent branch requires IS>0.
+A nonzero harmonic oscillator cannot
+remain positive for a proper-time
+interval longer than pi.
+Every connected positivity interval
+has length pi in normalized units.
+An admissible persistent trajectory
+must lie inside such an interval.
+Local persistent existence is not excluded.
+
+STAGE 9: exact regression
+PASS: case 1: energy at 0
+PASS: case 1: energy at pi/6
+PASS: case 1: energy at pi/2
+PASS: case 1: energy at pi
+PASS: case 1: energy at 2*pi
+PASS: case 2: energy at 0
+PASS: case 2: energy at pi/6
+PASS: case 2: energy at pi/2
+PASS: case 2: energy at pi
+PASS: case 2: energy at 2*pi
+PASS: case 3: energy at 0
+PASS: case 3: energy at pi/6
+PASS: case 3: energy at pi/2
+PASS: case 3: energy at pi
+PASS: case 3: energy at 2*pi
+PASS: case 4: energy at 0
+PASS: case 4: energy at pi/6
+PASS: case 4: energy at pi/2
+PASS: case 4: energy at pi
+PASS: case 4: energy at 2*pi
+
+===== R29DS SUMMARY =====
+DEGENERACY FACTORIZATION: PASS
+BRANCH EXCLUSION INPUTS: PASS
+CONTINUOUS BRANCH REDUCTION: ANALYTICAL ARGUMENT
+FIXED IA NORMAL FORCE: PASS
+REDUCED INTERNAL DYNAMICS: PASS
+EXACT OSCILLATOR INVARIANT: PASS
+PROPER-TIME SOLUTION: PASS
+PHASE ROTATION CERTIFICATE: PASS
+HALF-PERIOD SIGN REVERSAL: PASS
+POSITIVE-BRANCH DURATION OBSTRUCTION: PASS
+EXACT REGRESSIONS: PASS
+LOCAL PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 139.295

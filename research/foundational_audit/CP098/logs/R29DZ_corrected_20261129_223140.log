@@ -1,0 +1,151 @@
+===== CP098 R29DZ =====
+STRICT INTERNAL DYNAMICAL OBSTRUCTIONS
+SymPy: 1.14.0
+
+STAGE 1: canonical reconstruction
+PASS: fixed IA coupling (0.000s)
+PASS: fixed IA degeneracy (0.000s)
+PASS: proper-time internal equation 0 (0.000s)
+PASS: proper-time internal equation 1 (0.000s)
+PASS: proper-time internal equation 2 (0.000s)
+PASS: proper-time internal equation 3 (0.119s)
+ISprime=pS
+pSprime=-IS
+IWprime=pW
+pWprime=-IW-F
+
+STAGE 2: positive-sector reduction
+PASS: geometric forcing reconstruction (0.006s)
+PASS: normal-force curvature gap (0.000s)
+Inherited R29DY result: N>0.
+Consequently F>0 and K*IS>3/4.
+Persistent existence is not assumed proven.
+
+STAGE 3: exact internal derivation
+PASS: Wronskian evolution (0.016s)
+PASS: relative amplitude derivative (0.072s)
+PASS: weighted amplitude derivative (0.063s)
+PASS: relative amplitude second derivative (0.108s)
+Jprime=-IS*F<0
+Rprime=J/IS**2
+(IS**2*Rprime)'=-IS*F<0
+
+STAGE 4: stationary point classification
+PASS: stationary Wronskian (0.000s)
+PASS: stationary amplitude derivative (0.000s)
+PASS: stationary amplitude curvature (0.014s)
+At every stationary point:
+R''=-F/IS<0.
+Every stationary point is a strict maximum.
+Because J is strictly decreasing,
+it has at most one zero.
+Therefore R has at most one
+stationary point on a connected interval.
+
+STAGE 5: proportional-motion obstruction
+PASS: proportional Wronskian (0.000s)
+PASS: proportional amplitude (0.000s)
+PASS: proportional Wronskian derivative (0.026s)
+Exact proportional motion would
+require J=0 throughout an interval.
+But Jprime=-IS*F<0.
+Exact proportional motion excluded.
+
+STAGE 6: relative phase evolution
+PASS: S phase rate (0.050s)
+PASS: W phase rate (0.080s)
+PASS: relative phase rate (0.143s)
+thetaSprime=-1
+thetaWprime=-1-IW*F/(IW**2+pW**2)
+Relative phase strictly decreases.
+Constant relative phase excluded.
+
+STAGE 7: exact phase-amplitude relation
+PASS: relative slope difference (0.037s)
+PASS: amplitude-phase sign factor (0.036s)
+PASS: phase alignment at stationary point (0.000s)
+sign(delta)=sign(J)=sign(Rprime).
+At most one phase-alignment point.
+If alignment occurs, the relative
+amplitude reaches its strict maximum.
+
+STAGE 8: energy balance
+PASS: S oscillator energy conservation (0.000s)
+PASS: W oscillator energy balance (0.012s)
+PASS: total internal oscillator balance (0.008s)
+PASS: W momentum strict decrease (0.001s)
+ESprime=0
+EWprime=-F*pW
+pWprime=-IW-F<0
+EW is not globally monotonic.
+
+STAGE 9: W amplitude turning points
+PASS: W amplitude derivative (0.000s)
+PASS: W amplitude concavity (0.000s)
+IW''=-IW-F<0.
+IW is strictly concave.
+IW has at most one stationary point.
+Any such point is a strict maximum.
+PASS: energy derivative at W turning point (0.000s)
+PASS: energy second derivative at turning point (0.010s)
+At pW=0, EWprime=0.
+EW''=F*(IW+F)>0.
+Thus an IW maximum coincides
+with a strict EW minimum,
+assuming differentiable forcing.
+
+STAGE 10: strict recurrence obstruction
+PASS: recurrence Wronskian certificate (0.000s)
+PASS: recurrence momentum certificate (0.000s)
+PASS: strict Wronskian negativity
+PASS: strict momentum negativity
+Both J and pW strictly decrease.
+No complete internal state can
+repeat at two distinct proper times
+within the positive persistent sector.
+Periodic trajectories confined
+to this sector are excluded.
+No global recurrence claim is made
+for trajectories leaving this sector.
+
+STAGE 11: strengthened duration bounds
+thetaWprime<-1.
+For any two interior times,
+elapsed proper time is strictly
+less than the initial remaining
+positive W phase interval.
+A strict improvement of the
+supremal duration bound is not
+claimed without endpoint control.
+
+STAGE 12: exact algebraic regressions
+CASE 1: J = 0 Jprime = -1/2 Rprime = 0 delta_prime = -9/40 pWprime = -5/2
+Stationary R curvature: -1/2
+CASE 2: J = 1/2 Jprime = -3/2 Rprime = 1/8 delta_prime = -3/4 pWprime = -7/4
+Stationary EW curvature: 21/16
+CASE 3: J = -5 Jprime = -6/5 Rprime = -5/9 delta_prime = -4/25 pWprime = -12/5
+Regression points test reduced
+algebraic identities only.
+Full canonical admissibility
+is not asserted.
+
+===== R29DZ SUMMARY =====
+CANONICAL INTERNAL EQUATIONS: PASS
+STRICT POSITIVE-SECTOR REDUCTION: PASS
+EXACT WRONSKIAN EVOLUTION: PASS
+RELATIVE AMPLITUDE EVOLUTION: PASS
+STATIONARY POINT CLASSIFICATION: PASS
+PROPORTIONAL MOTION EXCLUSION: ANALYTICAL ARGUMENT
+RELATIVE PHASE MONOTONICITY: PASS
+PHASE-AMPLITUDE RELATION: PASS
+INTERNAL ENERGY BALANCE: PASS
+W AMPLITUDE CONCAVITY: PASS
+INTERNAL ENERGY TURNING POINT: PASS
+POSITIVE-SECTOR RECURRENCE EXCLUSION: ANALYTICAL ARGUMENT
+STRICT INTERIOR DURATION BOUND: ANALYTICAL ARGUMENT
+EXACT ALGEBRAIC REGRESSIONS: PASS
+FULL CANONICAL MULTIPLIER COMPATIBILITY: OPEN
+PERSISTENT EXISTENCE: OPEN
+GLOBAL DYNAMICS: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 15.871

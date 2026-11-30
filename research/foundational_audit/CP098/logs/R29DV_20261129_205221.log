@@ -1,0 +1,75 @@
+===== CP098 R29DV =====
+CANONICAL GEOMETRIC PRESERVATION
+SymPy: 1.14.0
+
+STAGE 1: canonical reconstruction
+PASS: fixed IA coupling (0.000s)
+PASS: normalized normal-force reconstruction (46.726s)
+PASS: primary phi1 reconstruction (0.000s)
+PASS: primary phi2 reconstruction (0.000s)
+
+STAGE 2: primary transformations
+PASS: phi1 action on u[0] (0.000s)
+PASS: phi1 action on q[0] (0.000s)
+PASS: phi1 action on P[0] (0.000s)
+PASS: phi2 action on u[0] (0.000s)
+PASS: phi2 action on q[0] (0.000s)
+PASS: phi2 action on P[0] (0.000s)
+PASS: phi1 action on u[1] (0.000s)
+PASS: phi1 action on q[1] (0.000s)
+PASS: phi1 action on P[1] (0.000s)
+PASS: phi2 action on u[1] (0.000s)
+PASS: phi2 action on q[1] (0.000s)
+PASS: phi2 action on P[1] (0.000s)
+PASS: phi1 action on u[2] (0.000s)
+PASS: phi1 action on q[2] (0.000s)
+PASS: phi1 action on P[2] (0.000s)
+PASS: phi2 action on u[2] (0.000s)
+PASS: phi2 action on q[2] (0.000s)
+PASS: phi2 action on P[2] (0.000s)
+PASS: phi1 action on u[3] (0.000s)
+PASS: phi1 action on q[3] (0.000s)
+PASS: phi1 action on P[3] (0.000s)
+PASS: phi2 action on u[3] (0.000s)
+PASS: phi2 action on q[3] (0.000s)
+PASS: phi2 action on P[3] (0.000s)
+Primary phi1 shifts q along u.
+Primary phi2 scales q and P oppositely.
+
+STAGE 3: exact primary weights
+PASS: v weight under phi1 (0.000s)
+PASS: v weight under phi2 (0.000s)
+PASS: W weight under phi1 (0.199s)
+PASS: W weight under phi2 (0.211s)
+PASS: P2 weight under phi1 (0.000s)
+PASS: P2 weight under phi2 (0.000s)
+PASS: K invariance under phi1 (0.168s)
+PASS: K weight under phi2 (0.212s)
+PASS: N invariance under phi1 (0.000s)
+PASS: N weight under phi2 (0.034s)
+PASS: KN invariance under phi1 (0.159s)
+PASS: KN invariance under phi2 (0.455s)
+IMPORTANT DISTINCTION:
+Finite reparameterization invariance
+does not imply invariance under
+each individual primary generator.
+K has phi2 weight +2.
+N has phi2 weight -2.
+KN is invariant under both.
+
+STAGE 4: normal-force primary brackets
+PASS: normal-force phi1 bracket (0.441s)
+PASS: normal-force phi2 bracket (18.198s)
+{Qn,phi1} = 0
+{Qn,phi2} = -4*K*IS
+PASS: phi2 coefficient is nonzero
+throughout the positive persistent branch.
+
+STAGE 5: canonical geometric rates
+PASS: K Hamiltonian chain rule (1094.018s)
+PASS: N Hamiltonian chain rule (203.455s)
+PASS: canonical v rate (0.042s)
+PASS: internal IS Hamiltonian rate (0.000s)
+PASS: internal IW Hamiltonian rate (0.000s)
+
+STAGE 6: normalized normal-force rate

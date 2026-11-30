@@ -1,0 +1,80 @@
+===== CP098 R29DR =====
+CANONICAL POSITIVITY AND BRANCH EXCLUSION
+SymPy: 1.14.0
+
+STAGE 1: canonical metric and constraint
+PASS: timelike norm
+PASS: canonical primary constraint
+
+STAGE 2: eliminate temporal momentum
+PASS: primary constraint elimination
+PASS: reduced momentum norm
+
+STAGE 3: exact sum-of-squares certificate
+PASS: Lagrange identity
+PASS: canonical positivity certificate
+EXACT IDENTITY:
+u0**2 * P2 = s*|P_spatial|**2
+             + |u_spatial x P_spatial|**2
+ON phi1=0 AND s>0:
+P2 >= 0
+P2 = 0 iff P = 0
+
+STAGE 4: exact rational regressions
+PASS: case 1: primary constraint
+PASS: case 1: positivity certificate
+CASE 1: P2 = 1
+PASS: case 2: primary constraint
+PASS: case 2: positivity certificate
+CASE 2: P2 = 92/9
+PASS: case 3: primary constraint
+PASS: case 3: positivity certificate
+CASE 3: P2 = 249/25
+PASS: case 4: primary constraint
+PASS: case 4: positivity certificate
+CASE 4: P2 = 0
+
+STAGE 5: canonical intersection force
+PASS: intersection IA normal force
+PASS: intersection IS normal force
+
+STAGE 6: strict positivity
+PASS: intersection force strictly positive
+PASS: lower bound pAdot >= 3*v/2
+
+STAGE 7: persistent IS branch
+PASS: IS coordinate evolution
+PASS: IA coordinate evolution
+PASS: IS branch normal force
+PASS: unique IA root
+PERSISTENCE IMPLICATIONS:
+IS=0 throughout an interval
+=> pS=0
+=> IA=-3/2
+=> pA=0
+=> pAdot=0 required
+BUT pAdot >= 3*v/2 > 0
+CONTRADICTION
+
+STAGE 8: surviving fixed IA branch
+PASS: fixed IA normal force
+PASS: fixed IA normal-force factorization
+PASS: surviving branch requires IS > 0
+NECESSARY FIXED IA CONDITIONS:
+IA = -3/2
+pA = 0
+IS = 3*v**4/(4*W)
+     + 28*v**4*P2/(961*IW)
+
+===== R29DR SUMMARY =====
+CANONICAL METRIC: PASS
+PRIMARY CONSTRAINT REDUCTION: PASS
+SUM-OF-SQUARES CERTIFICATE: PASS
+CANONICAL P2 NONNEGATIVITY: PASS
+EXACT RATIONAL REGRESSIONS: PASS
+INTERSECTION FORCE POSITIVITY: PASS
+PERSISTENT IS BRANCH EXCLUSION: PASS
+FIXED IA NECESSARY CONDITIONS: PASS
+FIXED IA PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 17.142

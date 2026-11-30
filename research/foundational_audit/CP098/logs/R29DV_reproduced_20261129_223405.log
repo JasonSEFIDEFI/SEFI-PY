@@ -1,0 +1,151 @@
+===== CP098 R29DV =====
+CANONICAL GEOMETRIC PRESERVATION
+SymPy: 1.14.0
+
+STAGE 1: canonical reconstruction
+PASS: fixed IA coupling (0.000s)
+PASS: normalized normal-force reconstruction (40.359s)
+PASS: primary phi1 reconstruction (0.000s)
+PASS: primary phi2 reconstruction (0.000s)
+
+STAGE 2: primary transformations
+PASS: phi1 action on u[0] (0.000s)
+PASS: phi1 action on q[0] (0.000s)
+PASS: phi1 action on P[0] (0.000s)
+PASS: phi2 action on u[0] (0.000s)
+PASS: phi2 action on q[0] (0.000s)
+PASS: phi2 action on P[0] (0.000s)
+PASS: phi1 action on u[1] (0.000s)
+PASS: phi1 action on q[1] (0.002s)
+PASS: phi1 action on P[1] (0.000s)
+PASS: phi2 action on u[1] (0.000s)
+PASS: phi2 action on q[1] (0.000s)
+PASS: phi2 action on P[1] (0.000s)
+PASS: phi1 action on u[2] (0.000s)
+PASS: phi1 action on q[2] (0.000s)
+PASS: phi1 action on P[2] (0.000s)
+PASS: phi2 action on u[2] (0.000s)
+PASS: phi2 action on q[2] (0.000s)
+PASS: phi2 action on P[2] (0.000s)
+PASS: phi1 action on u[3] (0.000s)
+PASS: phi1 action on q[3] (0.000s)
+PASS: phi1 action on P[3] (0.000s)
+PASS: phi2 action on u[3] (0.000s)
+PASS: phi2 action on q[3] (0.000s)
+PASS: phi2 action on P[3] (0.000s)
+Primary phi1 shifts q along u.
+Primary phi2 scales q and P oppositely.
+
+STAGE 3: exact primary weights
+PASS: v weight under phi1 (0.000s)
+PASS: v weight under phi2 (0.000s)
+PASS: W weight under phi1 (0.187s)
+PASS: W weight under phi2 (0.208s)
+PASS: P2 weight under phi1 (0.000s)
+PASS: P2 weight under phi2 (0.000s)
+PASS: K invariance under phi1 (0.164s)
+PASS: K weight under phi2 (0.208s)
+PASS: N invariance under phi1 (0.000s)
+PASS: N weight under phi2 (0.034s)
+PASS: KN invariance under phi1 (0.189s)
+PASS: KN invariance under phi2 (0.452s)
+IMPORTANT DISTINCTION:
+Finite reparameterization invariance
+does not imply invariance under
+each individual primary generator.
+K has phi2 weight +2.
+N has phi2 weight -2.
+KN is invariant under both.
+
+STAGE 4: normal-force primary brackets
+PASS: normal-force phi1 bracket (0.419s)
+PASS: normal-force phi2 bracket (17.630s)
+{Qn,phi1} = 0
+{Qn,phi2} = -4*K*IS
+PASS: phi2 coefficient is nonzero
+throughout the positive persistent branch.
+
+STAGE 5: compact canonical geometric rates
+PASS: abstract exact K chain rule (0.000s)
+PASS: abstract exact N chain rule (0.000s)
+PASS: canonical v rate (0.037s)
+PASS: internal IS Hamiltonian rate (0.000s)
+PASS: internal IW Hamiltonian rate (0.000s)
+Canonical geometric rates constructed
+using the exact derivation property.
+
+STAGE 6: compact normal-force chain rule
+PASS: exact abstract normal-force chain rule (0.012s)
+Canonical QH constructed by chain rule.
+Direct canonical comparison follows
+in the exact regression stage.
+
+STAGE 7: total Hamiltonian preservation
+PASS: total normal-force rate (0.000s)
+PASS: primary lambda1 independence (0.000s)
+PASS: primary lambda2 coefficient (0.000s)
+Qn_dot = {Qn,H} - 4*lambda2*K*IS
+lambda2_Q = {Qn,H}/(4*K*IS)
+Unique multiplier on K>0, IS>0.
+
+STAGE 8: abstract reduced multiplier
+PASS: unique normal-force multiplier (0.000s)
+PASS: normal-force elimination (0.000s)
+REDUCED MULTIPLIER:
+14*nh/(961*s*w) - ps/(2*s) - pw/(2*w) + 3*pw/(8*k*s*w) - 3*kh/(8*k**2*s)
+PASS: reduced multiplier preservation (0.114s)
+Abstract kh,nh are proper-time
+Hamiltonian rates.
+The abstract multiplier is lambda2/v.
+
+STAGE 9: exact canonical regressions
+PASS: case 1: primary phi1 (0.000s)
+PASS: case 1: primary phi2 (0.000s)
+PASS: case 1: normal-force constraint (0.000s)
+PASS: case 1: direct K chain rule (0.000s)
+PASS: case 1: direct N chain rule (0.000s)
+PASS: case 1: direct canonical QH chain rule (0.000s)
+PASS: case 1: direct phi1 bracket (0.000s)
+PASS: case 1: direct phi2 bracket (0.000s)
+PASS: case 1: direct multiplier preservation (0.000s)
+CASE 1: K = 1/16 N = 0 QH = -1/12 lambda2_Q = -1/36
+PASS: case 2: primary phi1 (0.000s)
+PASS: case 2: primary phi2 (0.000s)
+PASS: case 2: normal-force constraint (0.000s)
+PASS: case 2: direct K chain rule (0.000s)
+PASS: case 2: direct N chain rule (0.000s)
+PASS: case 2: direct canonical QH chain rule (0.000s)
+PASS: case 2: direct phi1 bracket (0.000s)
+PASS: case 2: direct phi2 bracket (0.000s)
+PASS: case 2: direct multiplier preservation (0.000s)
+CASE 2: K = 1/4 N = 16 QH = -8837/14415 lambda2_Q = -8837/49965
+PASS: case 3: primary phi1 (0.000s)
+PASS: case 3: primary phi2 (0.000s)
+PASS: case 3: normal-force constraint (0.000s)
+PASS: case 3: direct K chain rule (0.000s)
+PASS: case 3: direct N chain rule (0.000s)
+PASS: case 3: direct canonical QH chain rule (0.000s)
+PASS: case 3: direct phi1 bracket (0.000s)
+PASS: case 3: direct phi2 bracket (0.000s)
+PASS: case 3: direct multiplier preservation (0.000s)
+CASE 3: K = 9/16 N = 64 QH = -22479/19220 lambda2_Q = -7493/46100
+Regression points satisfy primary
+and normal-force constraints.
+Full secondary admissibility
+is not asserted.
+
+===== R29DV SUMMARY =====
+CANONICAL RECONSTRUCTION: PASS
+PRIMARY TRANSFORMATIONS: PASS
+EXACT PRIMARY WEIGHTS: PASS
+GEOMETRIC PRODUCT INVARIANCE: PASS
+NORMAL-FORCE PRIMARY BRACKETS: PASS
+GEOMETRIC CHAIN-RULE CERTIFICATES: PASS
+NORMAL-FORCE STRUCTURAL CHAIN RULE: PASS
+TOTAL HAMILTONIAN PRESERVATION: PASS
+UNIQUE NORMAL-FORCE MULTIPLIER: PASS
+EXACT CANONICAL REGRESSIONS: PASS
+COMPATIBILITY WITH D PRESERVATION: OPEN
+LOCAL PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 194.996

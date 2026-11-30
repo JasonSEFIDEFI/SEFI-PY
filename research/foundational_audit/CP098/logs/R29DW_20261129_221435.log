@@ -1,0 +1,145 @@
+===== CP098 R29DW =====
+PERSISTENT ZERO-MOMENTUM OBSTRUCTION
+SymPy: 1.14.0
+
+STAGE 1: canonical reconstruction
+PASS: canonical Hamiltonian (0.000s)
+PASS: fixed IA degeneracy (0.000s)
+PASS: fixed IA coupling (0.001s)
+PASS: positive internal energy decomposition (0.000s)
+M >= 17/8 on the fixed IA branch
+
+STAGE 2: zero-momentum boundary
+PASS: zero P canonical rate[0] (0.000s)
+PASS: zero P canonical rate[1] (0.000s)
+PASS: zero P canonical rate[2] (0.000s)
+PASS: zero P canonical rate[3] (0.000s)
+If P vanishes on an interval,
+then Pdot=0 implies p1=0.
+
+STAGE 3: secondary momentum preservation
+PASS: zero p1 canonical rate[0] (0.055s)
+PASS: zero p1 canonical rate[1] (0.000s)
+PASS: zero p1 canonical rate[2] (0.000s)
+PASS: zero p1 canonical rate[3] (0.000s)
+If p1 vanishes on an interval,
+then p0=M*eta*u/v is necessary.
+
+STAGE 4: worldline momentum conservation
+PASS: worldline momentum conservation[0] (0.000s)
+PASS: worldline momentum conservation[1] (0.000s)
+PASS: worldline momentum conservation[2] (0.000s)
+PASS: worldline momentum conservation[3] (0.000s)
+PASS: worldline tangent evolution[0] (0.000s)
+PASS: worldline tangent evolution[1] (0.000s)
+PASS: worldline tangent evolution[2] (0.000s)
+PASS: worldline tangent evolution[3] (0.000s)
+PASS: worldline acceleration evolution[0] (0.000s)
+PASS: worldline acceleration evolution[1] (0.000s)
+PASS: worldline acceleration evolution[2] (0.000s)
+PASS: worldline acceleration evolution[3] (0.000s)
+p0dot=0
+Xdot=u
+udot=q
+
+STAGE 5: normalized tangent geometry
+PASS: unit timelike tangent (0.064s)
+PASS: speed evolution (0.037s)
+PASS: normalized proper-time tangent derivative[0] (0.083s)
+PASS: normalized proper-time tangent derivative[1] (0.070s)
+PASS: normalized proper-time tangent derivative[2] (0.070s)
+PASS: normalized proper-time tangent derivative[3] (0.071s)
+PASS: tangent orthogonality (0.332s)
+PASS: curvature norm (0.970s)
+T=u/v
+T.T*eta*T=-1
+T.T*eta*Tprime=0
+Tprime.T*eta*Tprime=K=W/v**4
+
+STAGE 6: conserved momentum norm
+PASS: required momentum norm (0.106s)
+p0.T*eta*p0=-M**2
+Conserved p0 implies Mdot=0
+because M is strictly positive.
+
+STAGE 7: exact internal energy check
+PASS: zero forcing internal rates[0] (0.000s)
+PASS: zero forcing internal rates[1] (0.000s)
+PASS: zero forcing internal rates[2] (0.000s)
+PASS: zero forcing internal rates[3] (0.000s)
+PASS: internal M conservation (0.000s)
+Independent internal check: Mprime=0
+
+STAGE 8: curvature obstruction
+PASS: metric invertibility (0.000s)
+PASS: momentum derivative norm (8.387s)
+ANALYTICAL OBSTRUCTION:
+Persistent P=0 requires p0'=0.
+But p0'=M*eta*Tprime.
+Its metric norm is M**2*K>0.
+Contradiction.
+No admissible interval with P=0
+exists on the fixed IA branch.
+
+STAGE 9: equality-bound consequence
+PASS: equality-bound normal force (0.000s)
+PASS: zero N normal force (0.000s)
+On Qn=0:
+K*IS=3/4 iff N=0.
+Canonical positivity gives
+N=0 iff P=0.
+Persistent equality on an interval
+is therefore impossible.
+Instantaneous equality is NOT excluded.
+
+STAGE 10: strengthened interval consequences
+PASS: Wronskian forcing identity (0.000s)
+ANALYTICAL CONSEQUENCES:
+Every nontrivial persistent interval
+contains a point with P2>0.
+By continuity, the positive-forcing
+set is open and dense in that interval.
+The Wronskian strictly decreases
+between any two distinct times.
+The curvature inequality is strict
+on an open dense subset.
+Pointwise strictness everywhere
+has not been established.
+
+STAGE 11: multiplier compatibility
+PASS: division-free compatibility (0.041s)
+PASS: zero D2 compatibility (0.000s)
+Necessary compatibility:
+4*K*IS*DH + D2*QH = 0
+D2=0 remains included.
+Full canonical compatibility
+classification remains open.
+
+STAGE 12: exact nonadapted regression
+PASS: regression speed (0.000s)
+PASS: regression W (0.000s)
+PASS: regression conserved momentum norm (0.000s)
+PASS: regression nonzero derivative norm (0.000s)
+K = 29/343
+M = 5869/1800
+Required momentum derivative norm = 998909669/1111320000
+Regression verifies the obstruction
+identity, not a full trajectory.
+
+===== R29DW SUMMARY =====
+CANONICAL RECONSTRUCTION: PASS
+ZERO P BOUNDARY EVOLUTION: PASS
+SECONDARY MOMENTUM PRESERVATION: PASS
+WORLDLINE MOMENTUM CONSERVATION: PASS
+NORMALIZED TANGENT GEOMETRY: PASS
+CONSERVED MOMENTUM NORM: PASS
+INTERNAL ENERGY CONSERVATION: PASS
+PERSISTENT ZERO P OBSTRUCTION: ANALYTICAL ARGUMENT
+PERSISTENT EQUALITY EXCLUSION: ANALYTICAL ARGUMENT
+STRICT INTERVAL WRONSKIAN MONOTONICITY: ANALYTICAL ARGUMENT
+DIVISION-FREE MULTIPLIER COMPATIBILITY: PASS
+EXACT NONADAPTED REGRESSION: PASS
+INSTANTANEOUS EQUALITY: OPEN
+FULL PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 29.873

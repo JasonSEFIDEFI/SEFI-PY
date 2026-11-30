@@ -1,0 +1,113 @@
+===== CP098 R29DX =====
+INSTANTANEOUS ZERO-MOMENTUM CLASSIFICATION
+SymPy: 1.14.0
+
+STAGE 1: exact canonical momentum equations
+PASS: fixed-branch P evolution[0] (0.000s)
+PASS: fixed-branch P evolution[1] (0.000s)
+PASS: fixed-branch P evolution[2] (0.000s)
+PASS: fixed-branch P evolution[3] (0.000s)
+PASS: fixed-branch p1 evolution[0] (0.293s)
+PASS: fixed-branch p1 evolution[1] (0.130s)
+PASS: fixed-branch p1 evolution[2] (0.129s)
+PASS: fixed-branch p1 evolution[3] (0.128s)
+Pdot = -p1-l*P+P2*R
+p1dot = -p0+M*eta*T-a*P+P2*S
+
+STAGE 2: abstract derivative hierarchy
+PASS: first derivative at P=0[0] (0.000s)
+PASS: first derivative at P=0[1] (0.000s)
+PASS: first derivative at P=0[2] (0.000s)
+PASS: first derivative at P=0[3] (0.000s)
+At P=0: Pdot=-p1
+
+STAGE 3: second derivative classification
+PASS: second derivative at P=Pdot=0[0] (0.000s)
+PASS: second derivative at P=Pdot=0[1] (0.000s)
+PASS: second derivative at P=Pdot=0[2] (0.003s)
+PASS: second derivative at P=Pdot=0[3] (0.000s)
+At P=Pdot=0:
+Pddot=p0-M*eta*T
+
+STAGE 4: third derivative classification
+PASS: third derivative at triple zero[0] (0.000s)
+PASS: third derivative at triple zero[1] (0.000s)
+PASS: third derivative at triple zero[2] (0.000s)
+PASS: third derivative at triple zero[3] (0.000s)
+P'''=-Mdot*eta*T-M*eta*Tdot
+
+STAGE 5: instantaneous energy rate
+PASS: zero P internal evolution[0] (0.000s)
+PASS: zero P internal evolution[1] (0.000s)
+PASS: zero P internal evolution[2] (0.000s)
+PASS: zero P internal evolution[3] (0.000s)
+PASS: instantaneous Mdot at P=0 (0.000s)
+Mdot=0 at P=0
+No interval of zero momentum assumed.
+
+STAGE 6: nonzero third derivative
+PASS: third derivative metric norm (6.844s)
+At P=Pdot=Pddot=0:
+P'''=-M*v*eta*Tprime
+P'''.T*eta*P'''=M**2*v**2*K>0
+The third derivative cannot vanish.
+
+STAGE 7: primary constraint derivatives
+PASS: phi1 leading jet order 1 (0.000s)
+PASS: phi2 leading jet order 1 (0.000s)
+PASS: phi1 leading jet order 2 (0.000s)
+PASS: phi2 leading jet order 2 (0.000s)
+PASS: phi1 leading jet order 3 (0.000s)
+PASS: phi2 leading jet order 3 (0.000s)
+First nonzero momentum derivative
+must annihilate both u and q.
+
+STAGE 8: triple-zero primary obstruction
+PASS: third derivative annihilates u (0.269s)
+PASS: third derivative q contraction (0.295s)
+q.T*P'''=-M*W/v != 0
+But phi2=0 requires q.T*P'''=0
+if P=Pdot=Pddot=0.
+CONTRADICTION.
+A persistent trajectory cannot have
+a momentum zero of order three or higher.
+
+STAGE 9: first and second order zeros
+PASS: leading momentum norm order 1 (0.016s)
+Momentum zero order 1 implies squared-norm order 2
+PASS: leading momentum norm order 2 (0.018s)
+Momentum zero order 2 implies squared-norm order 4
+By primary orthogonality and
+the R29DR positivity theorem,
+a nonzero leading jet has positive norm.
+
+STAGE 10: curvature-gap asymptotics
+Order 1 momentum zero: curvature gap and forcing order 2
+Order 2 momentum zero: curvature gap and forcing order 4
+K*IS-3/4 and F have positive
+leading coefficients at allowed zeros.
+
+STAGE 11: exact nonadapted regression
+PASS: regression third derivative norm (0.000s)
+PASS: regression q contraction (0.000s)
+Third derivative norm: 998909669/158760000
+q contraction: -170201*sqrt(7)/88200
+Regression is an obstruction check,
+not a persistent trajectory witness.
+
+===== R29DX SUMMARY =====
+CANONICAL MOMENTUM EQUATIONS: PASS
+FIRST DERIVATIVE CLASSIFICATION: PASS
+SECOND DERIVATIVE CLASSIFICATION: PASS
+THIRD DERIVATIVE CLASSIFICATION: PASS
+INSTANTANEOUS ENERGY RATE: PASS
+NONZERO THIRD DERIVATIVE: PASS
+PRIMARY CONSTRAINT JET IDENTITIES: PASS
+TRIPLE-ZERO EXCLUSION: ANALYTICAL ARGUMENT
+ISOLATED ZERO CLASSIFICATION: ANALYTICAL ARGUMENT
+CURVATURE GAP ASYMPTOTICS: PASS
+EXACT NONADAPTED REGRESSION: PASS
+ACTUAL ZERO-MOMENTUM WITNESS: OPEN
+FULL PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 27.284

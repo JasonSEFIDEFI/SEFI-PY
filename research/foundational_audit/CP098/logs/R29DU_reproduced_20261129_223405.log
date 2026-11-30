@@ -1,0 +1,112 @@
+===== CP098 R29DU =====
+GEOMETRIC-INTERNAL FORCING ELIMINATION
+SymPy: 1.14.0
+
+STAGE 1: canonical normal-force reconstruction
+PASS: canonical fixed IA normal force
+PASS: canonical internal forcing
+
+STAGE 2: invariant geometric variables
+PASS: geometric product identity
+PASS: normal force in invariant variables
+PASS: forcing in invariant variables
+PASS: K reparameterization invariance
+PASS: N reparameterization invariance
+K = W/v**4
+N = v**4*P2
+K > 0
+N >= 0
+
+STAGE 3: abstract exact elimination
+PASS: normal-force momentum elimination
+PASS: eliminated internal forcing
+PASS: normal-force residual identity
+ON Q=0:
+N = 961*IW/(28*K)*(K*IS-3/4)
+F = 31/(14*IW)*(K*IS-3/4)
+
+STAGE 4: geometric positivity bound
+PASS: positive excess identity
+PASS: zero momentum threshold
+PASS: zero forcing threshold
+NECESSARY GEOMETRIC BOUND:
+K*IS >= 3/4
+K >= 3/(4*IS)
+Equality iff P2=0
+Strict inequality iff P2>0
+
+STAGE 5: curvature reconstruction
+PASS: geometric reconstruction
+PASS: geometric reconstruction factorization
+K = 3/(4*IS)
+    -14*IW*(IW''+IW)/(31*IS)
+
+STAGE 6: momentum reconstruction
+PASS: momentum from internal acceleration
+PASS: combined reconstruction consistency
+N = -31*IW**2*(IW''+IW)/(2*K)
+P2 = N/v**4
+These are necessary reconstruction
+relations, not sufficient conditions
+for a canonical trajectory.
+
+STAGE 7: internal Wronskian reduction
+PASS: eliminated Wronskian derivative
+PASS: Wronskian geometric relation
+J' = -31*IS/(14*IW)*(K*IS-3/4)
+
+STAGE 8: oscillator energy bound
+PASS: amplitude-bound algebra
+PASS: amplitude-bound positivity parameterization
+From R29DS:
+amplitude = sqrt(IS**2+pS**2)
+amplitude is constant
+0 < IS <= amplitude
+Therefore:
+K >= 3/(4*IS) >= 3/(4*amplitude)
+
+STAGE 9: conditional endpoint obstruction
+PASS: K lower bound diverges as IS -> 0+
+If a persistent branch approaches
+an IS zero, K cannot remain bounded.
+This does not establish that a
+canonical trajectory reaches that zero.
+
+STAGE 10: exact algebraic regressions
+PASS: case 1: normal force
+PASS: case 1: forcing agreement
+PASS: case 1: geometric reconstruction
+PASS: case 1: momentum reconstruction
+CASE 1: K = 3/4 N = 0 F = 0 IW'' = -1
+PASS: case 2: normal force
+PASS: case 2: forcing agreement
+PASS: case 2: geometric reconstruction
+PASS: case 2: momentum reconstruction
+CASE 2: K = 1 N = 961/112 F = 31/56 IW'' = -87/56
+PASS: case 3: normal force
+PASS: case 3: forcing agreement
+PASS: case 3: geometric reconstruction
+PASS: case 3: momentum reconstruction
+CASE 3: K = 2 N = 43245/896 F = 279/70 IW'' = -733/140
+PASS: case 4: normal force
+PASS: case 4: forcing agreement
+PASS: case 4: geometric reconstruction
+PASS: case 4: momentum reconstruction
+CASE 4: K = 5/2 N = 8649/140 F = 2511/112 IW'' = -7757/336
+
+===== R29DU SUMMARY =====
+CANONICAL NORMAL FORCE: PASS
+CANONICAL INTERNAL FORCING: PASS
+GEOMETRIC INVARIANCE: PASS
+EXACT FORCING ELIMINATION: PASS
+GEOMETRIC POSITIVITY BOUND: PASS
+CURVATURE RECONSTRUCTION: PASS
+MOMENTUM RECONSTRUCTION: PASS
+WRONSKIAN REDUCTION: PASS
+OSCILLATOR AMPLITUDE BOUND: PASS
+CONDITIONAL ENDPOINT OBSTRUCTION: PASS
+EXACT ALGEBRAIC REGRESSIONS: PASS
+LOCAL PERSISTENT EXISTENCE: OPEN
+FULL GEOMETRIC PRESERVATION: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 54.358

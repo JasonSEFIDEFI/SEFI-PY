@@ -1,0 +1,127 @@
+===== CP098 R29DY =====
+ZERO-MOMENTUM JET COMPATIBILITY
+SymPy: 1.14.0
+
+STAGE 1: canonical boundary constraints
+PASS: chi at zero momentum (0.000s)
+PASS: psi at zero momentum (0.000s)
+PASS: Hamiltonian at zero momentum (0.000s)
+PASS: B at zero momentum (0.000s)
+On the full boundary constraint surface:
+u.T*p1 = q.T*p1 = 0
+u.T*p0 = -v*M
+q.T*p0 = d*M/v
+
+STAGE 2: transverse momentum decomposition
+PASS: longitudinal residual u contraction (0.293s)
+PASS: longitudinal residual q contraction (0.236s)
+Define L=p0-M*eta*T.
+The boundary constraints imply:
+u.T*L=q.T*L=0.
+
+STAGE 3: first-order zero jet
+PASS: first momentum derivative[0] (0.000s)
+PASS: first momentum derivative[1] (0.000s)
+PASS: first momentum derivative[2] (0.000s)
+PASS: first momentum derivative[3] (0.000s)
+PASS: boundary p1 derivative[0] (0.025s)
+PASS: boundary p1 derivative[1] (0.000s)
+PASS: boundary p1 derivative[2] (0.000s)
+PASS: boundary p1 derivative[3] (0.000s)
+At P=0:
+Pdot=-p1
+p1dot=-L
+PASS: first-order jet u contraction (0.458s)
+PASS: first-order jet q contraction (0.373s)
+Pddot=L+lambda2*p1
+
+STAGE 4: canonical acceleration at P=0
+PASS: boundary acceleration derivative[0] (0.000s)
+PASS: boundary acceleration derivative[1] (0.000s)
+PASS: boundary acceleration derivative[2] (0.000s)
+PASS: boundary acceleration derivative[3] (0.000s)
+qdot=lambda1*u+lambda2*q
+at a zero-momentum point.
+
+STAGE 5: second-order zero jet
+PASS: second-order leading jet[0] (0.000s)
+PASS: second-order leading jet[1] (0.000s)
+PASS: second-order leading jet[2] (0.000s)
+PASS: second-order leading jet[3] (0.000s)
+If P=p1=0, then Pddot=L.
+A second-order zero requires L!=0.
+
+STAGE 6: exact third derivative
+PASS: second-order zero third derivative[0] (0.000s)
+PASS: second-order zero third derivative[1] (0.000s)
+PASS: second-order zero third derivative[2] (0.000s)
+PASS: second-order zero third derivative[3] (0.000s)
+At P=Pdot=0:
+P'''=-M*v*eta*Tprime-lambda2*L
+
+STAGE 7: third-order primary compatibility
+PASS: phi1 third-order Leibniz identity (0.000s)
+PASS: phi2 third-order Leibniz identity (0.000s)
+PASS: phi1 third-order boundary residual (1.779s)
+PASS: phi2 third-order boundary residual (4.209s)
+On u.T*L=q.T*L=0:
+phi2'''=-M*W/v
+
+STAGE 8: second-order zero obstruction
+Persistent phi2=0 requires phi2'''=0.
+Canonical evolution instead requires
+phi2'''=-M*W/v<0.
+CONTRADICTION.
+Second-order momentum zeros excluded.
+Together with R29DX, all zeros
+must be first order, if they exist.
+
+STAGE 9: first-order third derivative
+PASS: first-order zero third derivative[0] (0.010s)
+PASS: first-order zero third derivative[1] (0.011s)
+PASS: first-order zero third derivative[2] (0.012s)
+PASS: first-order zero third derivative[3] (0.010s)
+First-order case retains quadratic
+momentum feedback in the third jet.
+
+STAGE 10: first-order compatibility reduction
+PASS: fixed-branch q evolution[0] (0.000s)
+PASS: fixed-branch q evolution[1] (0.000s)
+PASS: fixed-branch q evolution[2] (0.000s)
+PASS: fixed-branch q evolution[3] (0.000s)
+PASS: R contraction with q (0.268s)
+PASS: first-order phi2 third-order reduction (50.635s)
+On the boundary constraints:
+phi2'''=-M*W/v
+         -v*W*p1sq/(2*C)
+
+STAGE 11: first-order positivity obstruction
+C=31*IW/8>0.
+p1sq>=0 by timelike orthogonality.
+M,W,v are positive.
+Therefore phi2'''<0.
+First-order zeros are also excluded.
+
+STAGE 12: strict geometric consequences
+CONDITIONAL THEOREM:
+Any sufficiently smooth admissible
+persistent trajectory has P!=0
+at every interior point.
+Consequently P2>0, N>0, F>0.
+K*IS>3/4 everywhere.
+Jprime<0 everywhere.
+Persistent existence remains open.
+
+===== R29DY SUMMARY =====
+CANONICAL BOUNDARY CONSTRAINTS: PASS
+TRANSVERSE MOMENTUM DECOMPOSITION: PASS
+FIRST-ORDER JET: PASS
+SECOND-ORDER JET: PASS
+EXACT THIRD DERIVATIVE: PASS
+PRIMARY COMPATIBILITY REDUCTION: PASS
+SECOND-ORDER ZERO EXCLUSION: ANALYTICAL ARGUMENT
+FIRST-ORDER ZERO EXCLUSION: ANALYTICAL ARGUMENT
+POINTWISE STRICT POSITIVITY: ANALYTICAL ARGUMENT
+FULL PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 77.232

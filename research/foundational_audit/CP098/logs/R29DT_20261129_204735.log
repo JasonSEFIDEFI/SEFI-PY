@@ -1,0 +1,140 @@
+===== CP098 R29DT =====
+INTERNAL COMPARISON AND MONOTONICITY
+SymPy: 1.14.0
+
+STAGE 1: canonical branch reconstruction
+PASS: fixed IA coupling
+PASS: IS rate
+PASS: IW rate
+PASS: pS rate
+PASS: pW rate
+PASS: primary multiplier independence
+PASS: primary multiplier independence
+PASS: primary multiplier independence
+PASS: primary multiplier independence
+PASS: primary multiplier independence
+PASS: primary multiplier independence
+PASS: primary multiplier independence
+PASS: primary multiplier independence
+
+STAGE 2: normalized proper-time system
+PASS: proper-time rate 0
+PASS: proper-time rate 1
+PASS: proper-time rate 2
+PASS: proper-time rate 3
+IS' = pS
+pS' = -IS
+IW' = pW
+pW' = -IW-F
+F = 2*W*P2/(31*IW**2)
+
+STAGE 3: positivity and strict concavity
+PASS: F >= 0
+PASS: IW'' <= -IW < 0
+PASS: pW strictly decreases
+PASS: strict forcing when P2 > 0
+
+STAGE 4: internal energy identities
+PASS: IS oscillator energy conservation
+PASS: IW oscillator energy balance
+PASS: total internal oscillator energy balance
+ES' = 0
+EW' = -F*pW
+EW is not globally monotonic
+Its sign of change depends on pW
+
+STAGE 5: internal Wronskian identity
+PASS: internal Wronskian derivative
+J = IS*pW-IW*pS
+J' = -IS*F <= 0
+Strict decrease wherever P2 > 0
+
+STAGE 6: internal coordinate ratio
+PASS: ratio first derivative
+PASS: weighted ratio derivative
+PASS: weighted ratio monotonicity
+R = IW/IS
+R' = J/IS**2
+(IS**2*R')' = -IS*F <= 0
+Since J is nonincreasing,
+R cannot change from decreasing
+to increasing on the positive branch.
+
+STAGE 7: phase-angle monotonicity
+PASS: IW phase-angle rate
+PASS: IS phase-angle rate
+thetaW = atan2(pW,IW)
+thetaW' = -1-IW*F/(IW**2+pW**2)
+thetaW' <= -1
+thetaS' = -1
+ANALYTICAL CONSEQUENCE:
+While IW > 0, thetaW lies in
+(-pi/2,pi/2).
+The remaining positive proper-time
+duration cannot exceed
+thetaW(initial)+pi/2.
+
+STAGE 8: harmonic comparison kernel
+PASS: comparison kernel equation
+PASS: comparison kernel diagonal value
+PASS: comparison kernel diagonal derivative
+PASS: homogeneous comparison equation
+PASS: homogeneous initial coordinate
+PASS: homogeneous initial momentum
+PASS: Duhamel forced oscillator equation
+PASS: Duhamel initial coordinate
+PASS: Duhamel initial momentum
+EXACT COMPARISON REPRESENTATION:
+IW(t) = IW0*cos(t)+pW0*sin(t)
+        - integral_0^t sin(t-r)*F(r) dr
+For 0 <= t <= pi, the kernel
+is nonnegative throughout integration.
+Therefore IW(t) <= homogeneous(t).
+
+STAGE 9: positive duration bound
+PASS: phase representation
+PASS: first positive comparison zero
+PASS: comparison zero derivative
+T_W = pi/2 + atan2(pW0,IW0)
+0 < T_W < pi
+An admissible positive IW solution
+cannot extend through T_W.
+Similarly, from R29DS:
+T_S = pi/2 + atan2(pS0,IS0)
+Combined forward duration bound:
+T <= min(T_S,T_W)
+This is an upper bound,
+not an existence guarantee.
+
+STAGE 10: exact manufactured regressions
+PASS: constant-forcing exact equation
+PASS: constant-forcing initial coordinate
+PASS: constant-forcing initial momentum
+PASS: constant-forcing comparison defect
+FORCING: 0 TIME: 0 COMPARISON GAP: 0
+FORCING: 0 TIME: pi/6 COMPARISON GAP: 0
+FORCING: 0 TIME: pi/4 COMPARISON GAP: 0
+FORCING: 0 TIME: pi/2 COMPARISON GAP: 0
+FORCING: 1/2 TIME: 0 COMPARISON GAP: 0
+FORCING: 1/2 TIME: pi/6 COMPARISON GAP: 1/2 - sqrt(3)/4
+FORCING: 1/2 TIME: pi/4 COMPARISON GAP: 1/2 - sqrt(2)/4
+FORCING: 1/2 TIME: pi/2 COMPARISON GAP: 1/2
+FORCING: 2 TIME: 0 COMPARISON GAP: 0
+FORCING: 2 TIME: pi/6 COMPARISON GAP: 2 - sqrt(3)
+FORCING: 2 TIME: pi/4 COMPARISON GAP: 2 - sqrt(2)
+FORCING: 2 TIME: pi/2 COMPARISON GAP: 2
+
+===== R29DT SUMMARY =====
+CANONICAL INTERNAL DYNAMICS: PASS
+PROPER-TIME REDUCTION: PASS
+STRICT IW CONCAVITY: PASS
+INTERNAL ENERGY BALANCE: PASS
+WRONSKIAN MONOTONICITY: PASS
+INTERNAL RATIO IDENTITY: PASS
+PHASE-ANGLE MONOTONICITY: PASS
+DUHAMEL COMPARISON IDENTITY: PASS
+FORWARD DURATION BOUND: ANALYTICAL ARGUMENT
+EXACT MANUFACTURED REGRESSIONS: PASS
+LOCAL PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 16.614
