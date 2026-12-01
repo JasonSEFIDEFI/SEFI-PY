@@ -1,0 +1,177 @@
+===== CP098 R29ES =====
+UNIFIED GRAM COMPATIBILITY CLASSIFICATION
+SymPy: 1.14.0
+
+STAGE 1: verified source reconstruction
+PASS: EP source integrity
+PASS: ER source integrity
+PASS: regularized field reconstructed
+
+STAGE 2: structural chart equivalence
+PASS: regularized d versus open compatibility (0.050s)
+PASS: unified Gram compatibility identity (0.044s)
+R7 = gamma^2*C7
+On gamma>0, Gram realizability is equivalent to EP compatibility.
+
+STAGE 3: reflection-fixed reduction
+PASS: symmetric b reconstruction (0.000s)
+PASS: symmetric Gram compatibility (0.000s)
+PASS: symmetric final compatibility (0.000s)
+PASS: symmetric even velocity _K (0.000s)
+PASS: symmetric even velocity _N (0.000s)
+PASS: symmetric even velocity gamma (0.000s)
+PASS: symmetric even velocity _IW (0.000s)
+At reflection-fixed states:
+b_star = 0
+R7 = gamma*d_star
+Creg = 0
+For gamma>0, Gram compatibility requires d_star=0.
+
+STAGE 4: compact higher derivative
+PASS: symmetric odd acceleration alpha (0.000s)
+PASS: symmetric odd acceleration _pS (0.000s)
+PASS: symmetric odd acceleration _pW (0.000s)
+Compact derivative terms: 16
+Compact derivative operation count: 4606
+PASS: reflection-reduced higher compatibility constructed
+
+STAGE 5: exact ER boundary regression
+PASS: ER boundary reconstructed d (0.000s)
+PASS: ER boundary higher derivative (0.000s)
+PASS: independent ER boundary regression
+
+STAGE 6: exact algebraic arithmetic
+PASS: seven EP algebraic records reconstructed
+
+STAGE 7: exact higher preservation
+
+Exact EP candidate
+K = 1/2
+N = 4
+IW = 1/2
+gamma approximate = 0.222403055629588
+Minimal polynomial: gamma**2 + 43984571707*gamma/4518698880 - 152618571751828103/68923677867048960
+d_star = 0: exact
+R7 = 0: exact
+Creg = 0: symmetry
+Creg' remainder: 6381262926302752613785577039/1013109811982833997428531200 - 59560645656554959937*gamma/8302549853684722950
+Creg' approximate: 4.70321826178715
+EXCLUDED: exact higher compatibility obstruction
+
+Exact EP candidate
+K = 1/2
+N = 16
+IW = 1/2
+gamma approximate = 0.521843201487320
+Minimal polynomial: gamma**2 + 80096063945*gamma/9441602048 - 8121069981118775527/1728152166063931392
+d_star = 0: exact
+R7 = 0: exact
+Creg = 0: symmetry
+Creg' remainder: 157547423561454708781*gamma/9538593181533730050 + 19537860363013868241669502391/1551915578551344343283302400
+Creg' approximate: 21.2087133642214
+EXCLUDED: exact higher compatibility obstruction
+
+Exact EP candidate
+K = 1/2
+N = 16
+IW = 1
+gamma approximate = 0.222382284382088
+Minimal polynomial: gamma**2 + 102501779405*gamma/16118599296 - 359844120260947613/245856866113093632
+d_star = 0: exact
+R7 = 0: exact
+Creg = 0: symmetry
+Creg' remainder: 147233968529433447497160917969/58498747421443987559319502848 - 20160073757141184090787*gamma/7670461955456868732288
+Creg' approximate: 1.93239234612182
+EXCLUDED: exact higher compatibility obstruction
+
+Exact EP candidate
+K = 1
+N = 4
+IW = 1/2
+gamma approximate = 0.572778129150430
+Minimal polynomial: gamma**2 + 589491801395*gamma/64474397184 - 21891120668472773405/3933709857809498112
+d_star = 0: exact
+R7 = 0: exact
+Creg = 0: symmetry
+Creg' remainder: 9941684109434897617393110675611/935979958743103800949112045568 - 112404888471164475454357*gamma/30681847821827474929152
+Creg' approximate: 8.52327593559500
+EXCLUDED: exact higher compatibility obstruction
+
+Exact EP candidate
+K = 1
+N = 16
+IW = 1
+gamma approximate = 0.0901934325538133
+Minimal polynomial: gamma**2 + 1045495055575*gamma/169948836864 - 11675164410301588709/20737825992767176704
+d_star = 0: exact
+R7 = 0: exact
+Creg = 0: symmetry
+Creg' remainder: 14788584664123667993673918686597/4022565179605084537790319820800 - 67576761778348910000051*gamma/65930756070761142105600
+Creg' approximate: 3.58396130062753
+EXCLUDED: exact higher compatibility obstruction
+
+Exact EP candidate
+K = 3
+N = 1
+IW = 1/2
+gamma approximate = 0.0681673360455373
+Minimal polynomial: gamma**2 + 105565286825*gamma/4945782656 - 110112666708131967/75437983285706752
+d_star = 0: exact
+R7 = 0: exact
+Creg = 0: symmetry
+Creg' remainder: 65036616075769862616382596939/2302725756070878233808732160 - 29511041193327713933879*gamma/905812743914457530880
+Creg' approximate: 26.0224517499433
+EXCLUDED: exact higher compatibility obstruction
+
+Exact EP candidate
+K = 3
+N = 4
+IW = 1
+gamma approximate = 0.122396837471323
+Minimal polynomial: gamma**2 + 168085826005*gamma/12454067968 - 633296532474730535/379923598166720512
+d_star = 0: exact
+R7 = 0: exact
+Creg = 0: symmetry
+Creg' remainder: 205144701240651277324641657635/26042251518474920117264973824 - 21749285481877937102389*gamma/1707353646974634230272
+Creg' approximate: 6.31821595553246
+EXCLUDED: exact higher compatibility obstruction
+
+STAGE 8: continuous symmetric structure
+Symmetric d_star numerator degree: 2
+Symmetric denominator: 58163441238016*_IW**4*_K**4*_N**2*(2883*_IW + 112*_K*_N)
+PASS: symmetric compatibility regular at gamma=0
+The symmetric open-chart locus is determined by d_star=0.
+At gamma=0, PSD instead requires d_star>=0.
+Rank-two boundary requires d_star>0.
+
+STAGE 9: classification audit
+candidates: 7
+gram_compatible: 7
+higher_exclusions: 7
+higher_survivors: 0
+Surviving records: []
+PASS: complete EP candidate audit
+
+STAGE 10: interpretation stop-gate
+Open-chart compatibility and regularized Gram compatibility are structurally equivalent.
+Exact exclusions apply only to the tested algebraic states.
+The continuous positive parameter domain remains unclassified.
+No persistent canonical trajectory has been established.
+
+===== R29ES SUMMARY =====
+SOURCE INTEGRITY: PASS
+STRUCTURAL CHART EQUIVALENCE: PASS
+REFLECTION-FIXED REDUCTION: PASS
+COMPACT HIGHER DERIVATIVE: PASS
+ER BOUNDARY REGRESSION: PASS
+EXACT ALGEBRAIC ARITHMETIC: PASS
+EP CANDIDATES: 7
+GRAM COMPATIBLE: 7
+HIGHER EXCLUSIONS: 7
+HIGHER SURVIVORS: 0
+SYMMETRIC STRUCTURE: PASS
+CONTINUOUS DOMAIN CLASSIFICATION: OPEN
+GLOBAL OBSTRUCTION: OPEN
+PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 203.168

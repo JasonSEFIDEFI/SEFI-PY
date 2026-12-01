@@ -1,0 +1,102 @@
+===== CP098 R29EU =====
+CONTINUOUS HIGHER COMPATIBILITY EXISTENCE
+SymPy: 1.14.0
+
+STAGE 1: ET source reconstruction
+ET source SHA256: c94a9a5212fea389a0e365cae059f9e33f017eeeb6467226778321192d2f5636
+PASS: inherited ES source verification
+PASS: ET polynomial reconstruction
+PASS: strict coefficient signs
+
+STAGE 2: exact connecting parameter line
+PASS: restricted quadratic reconstruction (0.128s)
+K = IW = 1/4
+N interval: [4,16]
+Constant coefficient degree: 5
+
+STAGE 3: exact interval positivity
+Interval numerator roots: 0 denominator roots: 0
+Interval numerator roots: 0 denominator roots: 0
+Interval numerator roots: 0 denominator roots: 0
+Interval numerator roots: 0 denominator roots: 0
+PASS: quadratic signs on full interval
+PASS: denominator positivity
+Interval numerator roots: 0 denominator roots: 0
+Full interval constant positivity: True
+Certified intervals: [(4, 16)]
+
+STAGE 4: exact endpoint signs
+N = 4 gamma = 1.46372302822038 higher sign = -1
+N = 16 gamma = 1.55987987075857 higher sign = 1
+PASS: exact ET endpoint regression
+N = 4 gamma = 1.46372302822038 higher sign = -1
+N = 16 gamma = 1.55987987075857 higher sign = 1
+Certified sign-change brackets: [(4, 16)]
+THEOREM: at least one positive higher-compatible algebraic state exists.
+
+STAGE 5: exact restricted resultant
+Restricted resultant degree: 33
+Resultant denominator: 75557863725914323419136
+PASS: resultant regression N=4 (0.000s)
+PASS: resultant regression N=16 (0.000s)
+PASS: exact resultant construction
+
+STAGE 6: resultant root isolation
+Factor degree: 1 multiplicity: 2 interval roots: 0
+Factor degree: 1 multiplicity: 4 interval roots: 0
+Factor degree: 1 multiplicity: 14 interval roots: 0
+Factor degree: 2 multiplicity: 1 interval roots: 0
+Factor degree: 11 multiplicity: 1 interval roots: 2
+Exact isolating interval: (18234376/3754435, 18329515/3774024)
+Approximate N: 4.85675634283191
+Exact isolating interval: (6775546/1333183, 7580409/1491551)
+Approximate N: 5.08223252171708
+Resultant roots isolated: 2
+
+STAGE 7: exact algebraic reconstruction
+
+Investigating resultant root
+Minimal factor degree: 11
+N interval: (18234376/3754435, 18329515/3774024)
+PASS: gamma strictly positive
+PASS: P=0 exactly
+PASS: higher derivative=0 exactly
+Approximate N: 4.85675634283191
+Approximate gamma: 1.66283731115998
+Exact algebraic state reconstruction complete.
+
+Investigating resultant root
+Minimal factor degree: 11
+N interval: (6775546/1333183, 7580409/1491551)
+Excluded: gamma is not positive
+
+STAGE 8: classification audit
+resultant_roots: 2
+admissible: 1
+nonpositive_gamma: 1
+singular_linear_remainder: 0
+unresolved: 0
+PASS: continuous existence and algebraic reconstruction agree.
+
+STAGE 9: interpretation stop-gate
+This test concerns reflection-fixed rank-two scalar states.
+An admissible reconstructed state satisfies Gram realizability, final compatibility, and its first differentiated condition.
+Reversing symmetry also forces the second differentiated condition to vanish at these states.
+The third differentiated condition remains to be investigated.
+No persistent trajectory or physical validation is established.
+
+===== R29EU SUMMARY =====
+SOURCE RECONSTRUCTION: PASS
+QUADRATIC SIGN REGRESSION: PASS
+EXACT INTERVAL ROOT COUNTING: PASS
+ENDPOINT SIGN REGRESSION: PASS
+CONTINUOUS EXISTENCE: True
+RESTRICTED RESULTANT: PASS
+RESULTANT ROOTS: 2
+ADMISSIBLE STATES: 1
+UNRESOLVED: 0
+HIGHER PRESERVATION: OPEN
+PERSISTENT EXISTENCE: OPEN
+GLOBAL CLASSIFICATION: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 244.125

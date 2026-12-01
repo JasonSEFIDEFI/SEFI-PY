@@ -1,0 +1,465 @@
+===== CP098 R29EN =====
+EXACT CENTRAL WITNESSES AND THIRD-ORDER PRESERVATION
+SymPy: 1.14.0
+
+STAGE 1: verified EM reconstruction
+PASS: corrected EM source integrity
+PASS: verified compatibility field reconstructed
+
+STAGE 2: reflection-fixed derivative structure
+PASS: central P vanishes (0.000s)
+PASS: even-coordinate velocity _K (0.000s)
+PASS: even-coordinate velocity _N (0.000s)
+PASS: even-coordinate velocity _IW (0.000s)
+PASS: even-coordinate gradient _K (0.000s)
+PASS: even-coordinate gradient _N (0.000s)
+PASS: even-coordinate gradient _IW (0.000s)
+PASS: central first derivative certificate (0.605s)
+PASS: central compatibility reconstructed
+
+STAGE 3: acceleration and jerk
+PASS: odd-coordinate acceleration alpha (0.000s)
+PASS: odd-coordinate acceleration _pS (0.000s)
+PASS: odd-coordinate acceleration _pW (0.000s)
+PASS: jerk reconstruction alpha
+PASS: jerk reconstruction _pS
+PASS: jerk reconstruction _pW
+PASS: reflection-compatible dynamical jet
+
+STAGE 4: second derivative parity
+PASS: central second derivative vanishes (0.000s)
+
+STAGE 5: compact third derivative
+Third derivative terms: 33
+Third derivative operation count: 1919
+PASS: third-order central expression constructed
+
+STAGE 6: independent rational jet regression
+PASS: independent acceleration _K (0.000s)
+PASS: independent jerk _K (0.000s)
+PASS: independent acceleration _N (0.000s)
+PASS: independent jerk _N (0.000s)
+PASS: independent acceleration alpha (0.000s)
+PASS: independent jerk alpha (0.000s)
+PASS: independent acceleration _IW (0.000s)
+PASS: independent jerk _IW (0.000s)
+PASS: independent acceleration _pS (0.000s)
+PASS: independent jerk _pS (0.000s)
+PASS: independent acceleration _pW (0.000s)
+PASS: independent jerk _pW (0.000s)
+PASS: independent first Taylor derivative (0.000s)
+PASS: independent second Taylor derivative (0.000s)
+PASS: independent third Taylor derivative (0.000s)
+PASS: independent Taylor-jet regression
+
+STAGE 7: exact algebraic witness construction
+K = 1/2 IW = 1/2 positive roots = 1
+
+Exact algebraic witness
+K = 1/2
+IW = 1/2
+N = 961*CRootOf(1117288660992*x**5 - 29673914368*x**4 + 956164096*x**3 + 84718080*x**2 + 292248*x - 2187, 2)
+N approximate = 3.45616368965983
+Minimal polynomial: _N**5 - 15540331*_N**4/608874 + 431170713917*_N**3/545551104 + 48950265525555*_N**2/727401472 + 10385654162919057*_N/46553694208 - 597509021209003929/372429553664
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 13986337897938560*_N**4/5737835973 + 229531526675920*_N**3/5970693 + 6661983625933*_N**2/4142 + 287919428780643*_N/33136 - 15954203494713861/1060352
+Third derivative approximate: 36131852020.7047
+EXCLUDED: third derivative nonzero
+K = 1/2 IW = 1 positive roots = 1
+
+Exact algebraic witness
+K = 1/2
+IW = 1
+N = 961*CRootOf(2304784384*x**5 - 80512768*x**4 + 1280000*x**3 + 1609152*x**2 + 39960*x - 675, 0)
+N approximate = 11.0720021495793
+Minimal polynomial: _N**5 - 43176769*_N**4/1286152 + 577200625*_N**3/1125383 + 1312617944199*_N**2/2118368 + 4260190732017795*_N/288098048 - 553249093712040675/2304784384
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 690330644672256*_N**4/3030072401 + 71282502510128*_N**3/3153041 + 138828908932*_N**2/193 + 33535360067127*_N/3281 + 1867096258515000/3281
+Third derivative approximate: 804521162479.181
+EXCLUDED: third derivative nonzero
+K = 1/2 IW = 2 positive roots = 1
+
+Exact algebraic witness
+K = 1/2
+IW = 2
+N = 961*CRootOf(19114704*x**5 + 1371188*x**4 - 761270*x**3 + 219126*x**2 + 26208*x - 1323, 2)
+N approximate = 37.6659160491512
+Minimal polynomial: _N**5 + 47061131*_N**4/682668 - 351524415835*_N**3/9557352 + 32412521933801*_N**2/3185784 + 22175166973466*_N/18963 - 819628286980801/14448
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: -69550306810544*_N**4/3216623643 + 43629246562784*_N**3/3347163 + 4554294866372*_N**2/1161 - 237586222372454*_N/387 + 6125334719779492/129
+Third derivative approximate: 30577722360283.7
+EXCLUDED: third derivative nonzero
+K = 1 IW = 1/2 positive roots = 3
+
+Exact algebraic witness
+K = 1
+IW = 1/2
+N = 961*CRootOf(71788448972800*x**5 - 13661465739264*x**4 - 106724556800*x**3 + 1833689088*x**2 + 6325776*x - 19683, 2)
+N approximate = 1.98338950242556
+Minimal polynomial: _N**5 - 1788639147*_N**4/9780400 - 120315392359*_N**3/87632384 + 28379705207337*_N**2/1251891200 + 337199853453711201*_N/4486778060800 - 16132743572643106083/71788448972800
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 1322063190956807936*_N**4/11520924475 + 231084825112288*_N**3/479539 + 379698226195751*_N**2/24950 + 23802296859173277*_N/399200 - 3820186448947216053/51097600
+Third derivative approximate: 108899235754.454
+EXCLUDED: third derivative nonzero
+
+Exact algebraic witness
+K = 1
+IW = 1/2
+N = 961*CRootOf(71788448972800*x**5 - 13661465739264*x**4 - 106724556800*x**3 + 1833689088*x**2 + 6325776*x - 19683, 3)
+N approximate = 9.37667093151089
+Minimal polynomial: _N**5 - 1788639147*_N**4/9780400 - 120315392359*_N**3/87632384 + 28379705207337*_N**2/1251891200 + 337199853453711201*_N/4486778060800 - 16132743572643106083/71788448972800
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 1322063190956807936*_N**4/11520924475 + 231084825112288*_N**3/479539 + 379698226195751*_N**2/24950 + 23802296859173277*_N/399200 - 3820186448947216053/51097600
+Third derivative approximate: 3106700445965.79
+EXCLUDED: third derivative nonzero
+
+Exact algebraic witness
+K = 1
+IW = 1/2
+N = 961*CRootOf(71788448972800*x**5 - 13661465739264*x**4 - 106724556800*x**3 + 1833689088*x**2 + 6325776*x - 19683, 4)
+N approximate = 189.483476046446
+Minimal polynomial: _N**5 - 1788639147*_N**4/9780400 - 120315392359*_N**3/87632384 + 28379705207337*_N**2/1251891200 + 337199853453711201*_N/4486778060800 - 16132743572643106083/71788448972800
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 1322063190956807936*_N**4/11520924475 + 231084825112288*_N**3/479539 + 379698226195751*_N**2/24950 + 23802296859173277*_N/399200 - 3820186448947216053/51097600
+Third derivative approximate: 1.51763976211094e+17
+EXCLUDED: third derivative nonzero
+K = 1 IW = 1 positive roots = 3
+
+Exact algebraic witness
+K = 1
+IW = 1
+N = 961*CRootOf(598836510720*x**5 - 219556872192*x**4 - 7794165760*x**3 + 118494720*x**2 + 3568968*x - 25947, 0)
+N approximate = 6.31282498635020
+Minimal polynomial: _N**5 - 38327563*_N**4/108780 - 702937085629*_N**3/58480128 + 123363011659*_N**2/702464 + 42276955834912929*_N/8317173760 - 2362988351365649283/66537390080
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 41829407613952*_N**4/3306801 + 10772013084112*_N**3/10323 + 18632068570*_N**2 - 180604166644593*_N/592 + 6351369505366683/2368
+Third derivative approximate: 1781413649435.18
+EXCLUDED: third derivative nonzero
+
+Exact algebraic witness
+K = 1
+IW = 1
+N = 961*CRootOf(598836510720*x**5 - 219556872192*x**4 - 7794165760*x**3 + 118494720*x**2 + 3568968*x - 25947, 1)
+N approximate = 18.8590006473972
+Minimal polynomial: _N**5 - 38327563*_N**4/108780 - 702937085629*_N**3/58480128 + 123363011659*_N**2/702464 + 42276955834912929*_N/8317173760 - 2362988351365649283/66537390080
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 41829407613952*_N**4/3306801 + 10772013084112*_N**3/10323 + 18632068570*_N**2 - 180604166644593*_N/592 + 6351369505366683/2368
+Third derivative approximate: 12154762446066.4
+EXCLUDED: third derivative nonzero
+
+Exact algebraic witness
+K = 1
+IW = 1
+N = 961*CRootOf(598836510720*x**5 - 219556872192*x**4 - 7794165760*x**3 + 118494720*x**2 + 3568968*x - 25947, 2)
+N approximate = 382.477465949347
+Minimal polynomial: _N**5 - 38327563*_N**4/108780 - 702937085629*_N**3/58480128 + 123363011659*_N**2/702464 + 42276955834912929*_N/8317173760 - 2362988351365649283/66537390080
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 41829407613952*_N**4/3306801 + 10772013084112*_N**3/10323 + 18632068570*_N**2 - 180604166644593*_N/592 + 6351369505366683/2368
+Third derivative approximate: 3.31703127926810e+17
+EXCLUDED: third derivative nonzero
+K = 1 IW = 2 positive roots = 3
+
+Exact algebraic witness
+K = 1
+IW = 2
+N = 961*CRootOf(5168730112*x**5 - 3262307328*x**4 - 782088128*x**3 + 21433824*x**2 + 2516004*x - 59643, 2)
+N approximate = 22.4850242914206
+Minimal polynomial: _N**5 - 437371281*_N**4/721084 - 11285543907167*_N**3/80761408 + 594456178059567*_N**2/161522816 + 536469315441426441*_N/1292182528 - 48885089920395914043/5168730112
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 910624502041856*_N**4/3397633759 + 4543495598167264*_N**3/3535519 + 786206220754012*_N**2/3679 - 122624874192785883*_N/7358 + 4557473218550265111/14716
+Third derivative approximate: 57690142035401.3
+EXCLUDED: third derivative nonzero
+
+Exact algebraic witness
+K = 1
+IW = 2
+N = 961*CRootOf(5168730112*x**5 - 3262307328*x**4 - 782088128*x**3 + 21433824*x**2 + 2516004*x - 59643, 3)
+N approximate = 49.1372873437679
+Minimal polynomial: _N**5 - 437371281*_N**4/721084 - 11285543907167*_N**3/80761408 + 594456178059567*_N**2/161522816 + 536469315441426441*_N/1292182528 - 48885089920395914043/5168730112
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 910624502041856*_N**4/3397633759 + 4543495598167264*_N**3/3535519 + 786206220754012*_N**2/3679 - 122624874192785883*_N/7358 + 4557473218550265111/14716
+Third derivative approximate: 160799828843054.
+EXCLUDED: third derivative nonzero
+
+Exact algebraic witness
+K = 1
+IW = 2
+N = 961*CRootOf(5168730112*x**5 - 3262307328*x**4 - 782088128*x**3 + 21433824*x**2 + 2516004*x - 59643, 4)
+N approximate = 779.010398768101
+Minimal polynomial: _N**5 - 437371281*_N**4/721084 - 11285543907167*_N**3/80761408 + 594456178059567*_N**2/161522816 + 536469315441426441*_N/1292182528 - 48885089920395914043/5168730112
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 910624502041856*_N**4/3397633759 + 4543495598167264*_N**3/3535519 + 786206220754012*_N**2/3679 - 122624874192785883*_N/7358 + 4557473218550265111/14716
+Third derivative approximate: 8.23245912944227e+17
+EXCLUDED: third derivative nonzero
+K = 3 IW = 1/2 positive roots = 3
+
+Exact algebraic witness
+K = 3
+IW = 1/2
+N = 961*CRootOf(215929296257024*x**5 - 150076298100736*x**4 - 626477334528*x**3 + 1485496320*x**2 + 4551696*x - 5329, 2)
+N approximate = 0.974029046990416
+Minimal polynomial: _N**5 - 19648868353*_N**4/29418032 - 17656401808491*_N**3/6589639168 + 146438107365*_N**2/23984128 + 242631295222253121*_N/13495581016064 - 4367799141320688529/215929296257024
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 2621070999542824093440*_N**4/34653278483 + 15444285894958142880*_N**3/36059603 + 620998802412327*_N**2/478 - 730342221089726997*_N/1200736 + 80969506006016011491/153694208
+Third derivative approximate: 1630797815112.06
+EXCLUDED: third derivative nonzero
+
+Exact algebraic witness
+K = 3
+IW = 1/2
+N = 961*CRootOf(215929296257024*x**5 - 150076298100736*x**4 - 626477334528*x**3 + 1485496320*x**2 + 4551696*x - 5329, 3)
+N approximate = 2.37028660157257
+Minimal polynomial: _N**5 - 19648868353*_N**4/29418032 - 17656401808491*_N**3/6589639168 + 146438107365*_N**2/23984128 + 242631295222253121*_N/13495581016064 - 4367799141320688529/215929296257024
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 2621070999542824093440*_N**4/34653278483 + 15444285894958142880*_N**3/36059603 + 620998802412327*_N**2/478 - 730342221089726997*_N/1200736 + 80969506006016011491/153694208
+Third derivative approximate: 14475201987477.0
+EXCLUDED: third derivative nonzero
+
+Exact algebraic witness
+K = 3
+IW = 1/2
+N = 961*CRootOf(215929296257024*x**5 - 150076298100736*x**4 - 626477334528*x**3 + 1485496320*x**2 + 4551696*x - 5329, 4)
+N approximate = 671.893476724947
+Minimal polynomial: _N**5 - 19648868353*_N**4/29418032 - 17656401808491*_N**3/6589639168 + 146438107365*_N**2/23984128 + 242631295222253121*_N/13495581016064 - 4367799141320688529/215929296257024
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 2621070999542824093440*_N**4/34653278483 + 15444285894958142880*_N**3/36059603 + 620998802412327*_N**2/478 - 730342221089726997*_N/1200736 + 80969506006016011491/153694208
+Third derivative approximate: 1.55452360246867e+22
+EXCLUDED: third derivative nonzero
+K = 3 IW = 1 positive roots = 3
+
+Exact algebraic witness
+K = 3
+IW = 1
+N = 961*CRootOf(1814132948992*x**5 - 2502896779264*x**4 - 50213468160*x**3 + 90932736*x**2 + 2592840*x - 7225, 2)
+N approximate = 3.00653380678993
+Minimal polynomial: _N**5 - 2621551301*_N**4/1977248 - 22643160316695*_N**3/885807104 + 157623316256643*_N**2/3543228416 + 276426249689815305*_N/226766618624 - 5921814373436287225/1814132948992
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 10899155002198692096*_N**4/1164559981 + 862156737876172788*_N**3/1211821 + 14053876277962329*_N**2/1261 - 7453963732932326907*_N/80704 + 107198524843506973575/645632
+Third derivative approximate: 9190215397849.44
+EXCLUDED: third derivative nonzero
+
+Exact algebraic witness
+K = 3
+IW = 1
+N = 961*CRootOf(1814132948992*x**5 - 2502896779264*x**4 - 50213468160*x**3 + 90932736*x**2 + 2592840*x - 7225, 3)
+N approximate = 4.90986677716554
+Minimal polynomial: _N**5 - 2621551301*_N**4/1977248 - 22643160316695*_N**3/885807104 + 157623316256643*_N**2/3543228416 + 276426249689815305*_N/226766618624 - 5921814373436287225/1814132948992
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 10899155002198692096*_N**4/1164559981 + 862156737876172788*_N**3/1211821 + 14053876277962329*_N**2/1261 - 7453963732932326907*_N/80704 + 107198524843506973575/645632
+Third derivative approximate: 70870980530206.8
+EXCLUDED: third derivative nonzero
+
+Exact algebraic witness
+K = 3
+IW = 1
+N = 961*CRootOf(1814132948992*x**5 - 2502896779264*x**4 - 50213468160*x**3 + 90932736*x**2 + 2592840*x - 7225, 4)
+N approximate = 1344.84110465749
+Minimal polynomial: _N**5 - 2621551301*_N**4/1977248 - 22643160316695*_N**3/885807104 + 157623316256643*_N**2/3543228416 + 276426249689815305*_N/226766618624 - 5921814373436287225/1814132948992
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 10899155002198692096*_N**4/1164559981 + 862156737876172788*_N**3/1211821 + 14053876277962329*_N**2/1261 - 7453963732932326907*_N/80704 + 107198524843506973575/645632
+Third derivative approximate: 3.23641218817871e+22
+EXCLUDED: third derivative nonzero
+K = 3 IW = 2 positive roots = 3
+
+Exact algebraic witness
+K = 3
+IW = 2
+N = 961*CRootOf(16056922112*x**5 - 43140299776*x**4 - 5310300480*x**3 + 39484128*x**2 + 1849764*x - 17689, 2)
+N approximate = 11.1085858328159
+Minimal polynomial: _N**5 - 5783737177*_N**4/2240084 - 76627718899845*_N**3/250889408 + 1095072154408599*_N**2/501778816 + 56344540606464783*_N/573461504 - 295885811600069161/327692288
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 10068304510358131968*_N**4/10554921509 + 10793031956909104032*_N**3/10983269 + 1318341136078897308*_N**2/11429 - 69576733724249706561*_N/22858 + 818753980425080207193/45716
+Third derivative approximate: -307574268476434.
+EXCLUDED: third derivative nonzero
+
+Exact algebraic witness
+K = 3
+IW = 2
+N = 961*CRootOf(16056922112*x**5 - 43140299776*x**4 - 5310300480*x**3 + 39484128*x**2 + 1849764*x - 17689, 3)
+N approximate = 12.9442870817390
+Minimal polynomial: _N**5 - 5783737177*_N**4/2240084 - 76627718899845*_N**3/250889408 + 1095072154408599*_N**2/501778816 + 56344540606464783*_N/573461504 - 295885811600069161/327692288
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 10068304510358131968*_N**4/10554921509 + 10793031956909104032*_N**3/10983269 + 1318341136078897308*_N**2/11429 - 69576733724249706561*_N/22858 + 818753980425080207193/45716
+Third derivative approximate: -5533374783928.96
+EXCLUDED: third derivative nonzero
+
+Exact algebraic witness
+K = 3
+IW = 2
+N = 961*CRootOf(16056922112*x**5 - 43140299776*x**4 - 5310300480*x**3 + 39484128*x**2 + 1849764*x - 17689, 4)
+N approximate = 2694.95507841599
+Minimal polynomial: _N**5 - 5783737177*_N**4/2240084 - 76627718899845*_N**3/250889408 + 1095072154408599*_N**2/501778816 + 56344540606464783*_N/573461504 - 295885811600069161/327692288
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 10068304510358131968*_N**4/10554921509 + 10793031956909104032*_N**3/10983269 + 1318341136078897308*_N**2/11429 - 69576733724249706561*_N/22858 + 818753980425080207193/45716
+Third derivative approximate: 7.03795959832954e+22
+EXCLUDED: third derivative nonzero
+K = 8 IW = 1/2 positive roots = 3
+
+Exact algebraic witness
+K = 8
+IW = 1/2
+N = 961*CRootOf(18883589389273792512*x**5 - 35703630512477175808*x**4 - 91060510291656704*x**3 + 42818792325120*x**2 + 131854428288*x - 63950067, 2)
+N approximate = 0.490798221138233
+Minimal polynomial: _N**5 - 1141242314479*_N**4/628096896 - 5012529702488249*_N**3/1125549637632 + 1150519834382755*_N**2/571707752448 + 32539774344254125443*_N/5464001559396352 - 1941306809908053765321/699392199602733056
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 2497916311582864853811200*_N**4/92484163503 + 18022581789126407852800*_N**3/96237423 + 7760526701546270341*_N**2/22254 - 436613271014463777903*_N/949504 + 140821328212025748506757/972292096
+Third derivative approximate: 26858475349377.6
+EXCLUDED: third derivative nonzero
+
+Exact algebraic witness
+K = 8
+IW = 1/2
+N = 961*CRootOf(18883589389273792512*x**5 - 35703630512477175808*x**4 - 91060510291656704*x**3 + 42818792325120*x**2 + 131854428288*x - 63950067, 3)
+N approximate = 0.861602540232148
+Minimal polynomial: _N**5 - 1141242314479*_N**4/628096896 - 5012529702488249*_N**3/1125549637632 + 1150519834382755*_N**2/571707752448 + 32539774344254125443*_N/5464001559396352 - 1941306809908053765321/699392199602733056
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 2497916311582864853811200*_N**4/92484163503 + 18022581789126407852800*_N**3/96237423 + 7760526701546270341*_N**2/22254 - 436613271014463777903*_N/949504 + 140821328212025748506757/972292096
+Third derivative approximate: 142187541233406.
+EXCLUDED: third derivative nonzero
+
+Exact algebraic witness
+K = 8
+IW = 1/2
+N = 961*CRootOf(18883589389273792512*x**5 - 35703630512477175808*x**4 - 91060510291656704*x**3 + 42818792325120*x**2 + 131854428288*x - 63950067, 4)
+N approximate = 1819.43156603220
+Minimal polynomial: _N**5 - 1141242314479*_N**4/628096896 - 5012529702488249*_N**3/1125549637632 + 1150519834382755*_N**2/571707752448 + 32539774344254125443*_N/5464001559396352 - 1941306809908053765321/699392199602733056
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 2497916311582864853811200*_N**4/92484163503 + 18022581789126407852800*_N**3/96237423 + 7760526701546270341*_N**2/22254 - 436613271014463777903*_N/949504 + 140821328212025748506757/972292096
+Third derivative approximate: 2.97102976268882e+26
+EXCLUDED: third derivative nonzero
+K = 8 IW = 1 positive roots = 3
+
+Exact algebraic witness
+K = 8
+IW = 1
+N = 961*CRootOf(159002592695812096*x**5 - 599805544798093312*x**4 - 8819333335613440*x**3 + 3405106249728*x**2 + 75040879680*x - 86994675, 2)
+N approximate = 1.41946015840734
+Minimal polynomial: _N**5 - 306758033671*_N**4/84618688 - 3883762140960245*_N**3/75818344448 + 23056368490827219*_N**2/1213093511168 + 1000026464386882126545*_N/2484415510872064 - 71303296446701514234675/159002592695812096
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 85784166970474112974848*_N**4/24919367143 + 6480978683886589840384*_N**3/25930663 + 102899499690398187652*_N**2/26983 - 5376649506713016633249*_N/431728 + 2053542245529092761234575/221044736
+Third derivative approximate: 24986474625146.7
+EXCLUDED: third derivative nonzero
+
+Exact algebraic witness
+K = 8
+IW = 1
+N = 961*CRootOf(159002592695812096*x**5 - 599805544798093312*x**4 - 8819333335613440*x**3 + 3405106249728*x**2 + 75040879680*x - 86994675, 3)
+N approximate = 1.80785865008448
+Minimal polynomial: _N**5 - 306758033671*_N**4/84618688 - 3883762140960245*_N**3/75818344448 + 23056368490827219*_N**2/1213093511168 + 1000026464386882126545*_N/2484415510872064 - 71303296446701514234675/159002592695812096
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 85784166970474112974848*_N**4/24919367143 + 6480978683886589840384*_N**3/25930663 + 102899499690398187652*_N**2/26983 - 5376649506713016633249*_N/431728 + 2053542245529092761234575/221044736
+Third derivative approximate: 752886841527160.
+EXCLUDED: third derivative nonzero
+
+Exact algebraic witness
+K = 8
+IW = 1
+N = 961*CRootOf(159002592695812096*x**5 - 599805544798093312*x**4 - 8819333335613440*x**3 + 3405106249728*x**2 + 75040879680*x - 86994675, 4)
+N approximate = 3639.25481146507
+Minimal polynomial: _N**5 - 306758033671*_N**4/84618688 - 3883762140960245*_N**3/75818344448 + 23056368490827219*_N**2/1213093511168 + 1000026464386882126545*_N/2484415510872064 - 71303296446701514234675/159002592695812096
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 85784166970474112974848*_N**4/24919367143 + 6480978683886589840384*_N**3/25930663 + 102899499690398187652*_N**2/26983 - 5376649506713016633249*_N/431728 + 2053542245529092761234575/221044736
+Third derivative approximate: 6.15934430750692e+26
+EXCLUDED: third derivative nonzero
+K = 8 IW = 2 positive roots = 1
+
+Exact algebraic witness
+K = 8
+IW = 2
+N = 961*CRootOf(1418113912406016*x**5 - 10609823536119808*x**4 - 1014011459010560*x**3 + 3168481787904*x**2 + 53105359392*x - 214562547, 2)
+N approximate = 7280.52424599191
+Minimal polynomial: _N**5 - 86818766749*_N**4/12075168 - 893078686367885*_N**3/1352418816 + 57211085000534287*_N**2/28851601408 + 471802969432500343707*_N/14772019920896 - 58620510949282534220049/472704637468672
+P = 0: exact
+First derivative = 0: exact
+Second derivative = 0: symmetry
+Third derivative remainder: 3002374495902686707712*_N**4/7112035221 + 2549765105424417660928*_N**3/7400661 + 91403758472832512384*_N**2/2567 - 941022180577085287089*_N/2567 + 586041011902378486422171/657152
+Third derivative approximate: 1.32094442423521e+27
+EXCLUDED: third derivative nonzero
+
+STAGE 8: exact classification audit
+parameter_lines: 12
+positive_algebraic_roots: 28
+third_derivative_exclusions: 28
+third_derivative_survivors: 0
+zero_polynomials: 0
+PASS: exact positive compatibility witnesses
+Surviving records: []
+
+STAGE 9: interpretation stop-gate
+Exact algebraic witnesses satisfy P=0 and first differentiated compatibility.
+Second differentiated compatibility vanishes at reflection-fixed states.
+Third derivative exclusions are exact minimal-polynomial certificates.
+The tested parameter lines do not exhaust the continuous admissible domain.
+
+===== R29EN SUMMARY =====
+EM SOURCE INTEGRITY: PASS
+REFLECTION-FIXED STRUCTURE: PASS
+FIRST DERIVATIVE CERTIFICATE: PASS
+DYNAMICAL JET RECONSTRUCTION: PASS
+SECOND DERIVATIVE PARITY: PASS
+THIRD DERIVATIVE CONSTRUCTION: PASS
+INDEPENDENT TAYLOR REGRESSION: PASS
+EXACT ALGEBRAIC WITNESSES: ESTABLISHED
+PARAMETER LINES: 12
+POSITIVE ALGEBRAIC ROOTS: 28
+THIRD DERIVATIVE EXCLUSIONS: 28
+THIRD DERIVATIVE SURVIVORS: 0
+ZERO POLYNOMIALS: 0
+GLOBAL OBSTRUCTION: OPEN
+PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 108.207

@@ -1,0 +1,103 @@
+===== CP098 R29EW =====
+LOCAL GEOMETRIC OBSTRUCTION THEOREM
+SymPy: 1.14.0
+
+STAGE 1: verified EV reconstruction
+PASS: EV source integrity
+PASS: EV obstruction reproduced
+
+STAGE 2: exact admissibility
+PASS: N strictly positive
+PASS: gamma strictly positive
+PASS: initial determinant zero
+PASS: initial Schur off-diagonal zero
+PASS: initial Schur second diagonal zero
+PASS: initial rank-two PSD geometry
+
+STAGE 3: exact compatibility order
+PASS: compatibility order 0 zero
+PASS: compatibility order 1 zero
+PASS: compatibility order 2 zero
+PASS: third derivative strictly positive
+PASS: third derivative coefficient regression
+
+STAGE 4: general propagation lemma
+PASS: propagation lemma order 0
+PASS: propagation lemma order 1
+PASS: propagation lemma order 2
+PASS: propagation lemma order 3
+PASS: propagation lemma order 4
+PASS: propagation lemma order 5
+PASS: propagation lemma order 6
+PASS: propagation lemma order 7
+PASS: propagation lemma order 8
+General derivative identity:
+R^(m+1)(0) = -gamma(0)*C^(m)(0)
+E^(m+1)(0) = -N(0)*C^(m)(0)
+The arbitrary-order result follows by coefficient induction.
+
+STAGE 5: exact fourth-order coefficients
+PASS: Gram coefficient 0 zero
+PASS: Gram coefficient 1 zero
+PASS: Gram coefficient 2 zero
+PASS: Gram coefficient 3 zero
+PASS: energy coefficient 1 zero
+PASS: energy coefficient 2 zero
+PASS: energy coefficient 3 zero
+PASS: Gram fourth-order coefficient
+PASS: energy fourth-order coefficient
+PASS: Gram fourth-order coefficient negative
+PASS: energy fourth-order coefficient negative
+PASS: energy-Gram coefficient ratio
+
+STAGE 6: Schur complement obstruction
+PASS: Schur quadratic completion
+PASS: exact negative-direction identity
+PASS: Schur leading coefficient
+PASS: Schur leading coefficient negative
+For sufficiently small nonzero t:
+gamma(t) > 0
+R(t) < 0
+d(t)-b(t)^2/gamma(t) < 0
+The reconstructed Gram matrix is not positive semidefinite.
+
+STAGE 7: reversing symmetry
+PASS: exact trajectory jet parity
+PASS: determinant and energy even
+PASS: Schur off-diagonal odd
+
+STAGE 8: approximate coefficient report
+N = 4.85675634283191
+gamma = 1.66283731115845
+C third derivative = 1218.92207004506
+Gram t^4 coefficient = -84.4528790606230
+Energy t^4 coefficient = -246.666978962318
+Schur t^4 coefficient = -50.7884195852108
+Approximate values are descriptive; all signs were certified exactly.
+
+STAGE 9: theorem and scope
+For an analytic reconstructed trajectory with initial R=0, positive gamma and N, and first nonvanishing compatibility derivative of order m, the first nonvanishing Gram and energy derivatives occur at order m+1.
+For odd m and positive compatibility derivative, the Gram determinant becomes negative in both time directions.
+For even m, the leading determinant term changes sign across the initial state.
+For the EU algebraic state, m=3 and the derivative is positive.
+Hence no persistent PSD canonical trajectory can pass through this specific state.
+The reconstructed rational field is locally analytic on the positive regular domain established in ER.
+The theorem does not classify all possible initial states.
+Persistent existence elsewhere remains open.
+
+===== R29EW SUMMARY =====
+SOURCE INTEGRITY: PASS
+EV INDEPENDENT RECONSTRUCTION: PASS
+EXACT INITIAL ADMISSIBILITY: PASS
+COMPATIBILITY ORDER: 3
+GENERAL PROPAGATION LEMMA: VERIFIED
+FOURTH-ORDER GRAM COEFFICIENT: NEGATIVE
+FOURTH-ORDER ENERGY COEFFICIENT: NEGATIVE
+SCHUR COMPLEMENT OBSTRUCTION: PASS
+REVERSING SYMMETRY: PASS
+TWO-SIDED LOCAL OBSTRUCTION: ESTABLISHED
+EU STATE PERSISTENT EXISTENCE: EXCLUDED
+GENERAL PERSISTENT EXISTENCE: OPEN
+GLOBAL CLASSIFICATION: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 253.602

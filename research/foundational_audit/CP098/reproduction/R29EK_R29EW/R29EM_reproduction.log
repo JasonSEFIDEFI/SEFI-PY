@@ -1,0 +1,114 @@
+===== CP098 R29EM =====
+GLOBAL CUBIC STRUCTURE AND SYMMETRIC RESULTANT
+SymPy: 1.14.0
+
+STAGE 1: verified EL reconstruction
+PASS: EL source integrity
+PASS: six-variable compatibility reconstructed
+
+STAGE 2: global cubic coefficient bounds
+PASS: global leading coefficient (0.000s)
+PASS: strict lower-bound certificate (0.009s)
+PASS: strict upper-bound certificate (0.000s)
+Leading coefficient: (2883*_IW + 56*_K*_N)/(2883*_IW + 112*_K*_N)
+Lower-bound gap: 2883*_IW/(2*(2883*_IW + 112*_K*_N))
+Upper-bound gap: 56*_K*_N/(2883*_IW + 112*_K*_N)
+For K,N,IW > 0:
+1/2 < leading coefficient < 1
+Cubic degree cannot drop.
+At least one real root exists.
+No identically zero cubic is possible.
+
+STAGE 3: differentiated degree bounds
+PASS: derivative denominators independent of alpha
+PASS: directional contribution 1
+PASS: directional contribution 2
+PASS: directional contribution 3
+PASS: directional contribution 4
+PASS: directional contribution 5
+PASS: directional contribution 6
+P degree: 3
+Q degree: 4
+Differentiated degree bound: <= 4
+Common denominator: 1906624*_K**2*_IW*_N*(2883*_IW + 112*_K*_N)
+PASS: derivative denominator nonzero
+
+STAGE 4: symmetric polynomial reduction
+PASS: symmetric cubic reconstruction (0.130s)
+PASS: symmetric quartic reconstruction (0.755s)
+P_s = alpha*(A*alpha^2+B)
+Q_s = U*alpha^4+V*alpha^2+W
+PASS: symmetric degree and parity structure
+
+STAGE 5: universal resultant identity
+PASS: universal symmetric resultant (0.043s)
+Exact resultant:
+W*(U*B^2-V*A*B+W*A^2)^2
+Central branch compatibility: W=0
+Noncentral branch compatibility:
+B<0 and U*B^2-V*A*B+W*A^2=0
+
+STAGE 6: exact branch decomposition
+PASS: central branch derivative (0.502s)
+PASS: noncentral branch certificate (3.858s)
+PASS: branch decomposition
+Central factor operation count: 318
+Noncentral factor operation count: 667
+Central factor:
+(2883*_IW + 112*_K*_N)*(629474524401255168*_IW**11*_K**4 + 12227045912754176*_IW**10*_K**5*_N + 5350533457410668928*_IW**9*_K**4 + 708158839951412064*_IW**9*_K**2 - 302182706129496064*_IW**8*_K**5*_N - 243667557832743936*_IW**8*_K**4*_N + 68777133259242240*_IW**8*_K**3*_N - 12621466748649472*_IW**7*_K**6*_N**2 - 6310733374324736*_IW**7*_K**5*_N**2 + 2137506465497088*_IW**7*_K**4*_N**2 + 11369883596997671472*_IW**7*_K**4 + 3009675069793501272*_IW**7*_K**2 + 199169673736334643*_IW**7 + 20759688183808*_IW**6*_K**5*_N**3 - 2704600017567744*_IW**6*_K**5*_N**2 - 1505127517849480576*_IW**6*_K**5*_N - 1035587120789161728*_IW**6*_K**4*_N + 63864480883582080*_IW**6*_K**3*_N - 137063001280918464*_IW**6*_K**2*_N + 34818423712491384*_IW**6*_K*_N - 105069442236416*_IW**5*_K**6*_N**3 + 9240716726689792*_IW**5*_K**6*_N**2 + 46541658635644928*_IW**5*_K**5*_N**2 - 15764110183041024*_IW**5*_K**4*_N**2 - 14199150092230656*_IW**5*_K**3*_N**2 + 2404694773684224*_IW**5*_K**2*_N**2 + 3053580664995840*_IW**4*_K**7*_N**3 + 3460724753661952*_IW**4*_K**6*_N**3 - 808145004298240*_IW**4*_K**5*_N**3 - 11494550074662912*_IW**4*_K**5*_N**2 - 482662750273536*_IW**4*_K**4*_N**3 + 81741272223744*_IW**4*_K**3*_N**3 - 1521337509881856*_IW**4*_K**3*_N**2 - 10714677772288*_IW**3*_K**6*_N**4 + 600396812779520*_IW**3*_K**6*_N**3 - 5357338886144*_IW**3*_K**5*_N**4 - 89082763078637568*_IW**3*_K**5*_N**2 + 1360936894464*_IW**3*_K**4*_N**4 - 177304683773952*_IW**3*_K**4*_N**3 - 11790365701584384*_IW**3*_K**3*_N**2 + 40672042156032*_IW**2*_K**7*_N**4 + 2813656469889024*_IW**2*_K**6*_N**3 + 8811708416*_IW**2*_K**5*_N**5 - 6888007139328*_IW**2*_K**5*_N**4 - 1259602024310784*_IW**2*_K**4*_N**3 + 236406245031936*_K**7*_N**4*_IW - 89196068864*_K**6*_N**5*_IW - 44485046108160*_K**5*_N**4*_IW - 518452150272*_K**6*_N**5)
+
+STAGE 7: exact symmetric slice regression
+Completed 12 symmetric slices
+Completed 24 symmetric slices
+Completed 36 symmetric slices
+Completed 48 symmetric slices
+
+STAGE 8: classification audit
+slices: 48
+central_roots: 48
+central_exclusions: 48
+central_survivors: 0
+noncentral_roots: 28
+noncentral_exclusions: 28
+noncentral_survivors: 0
+positive_central_residuals: 41
+negative_central_residuals: 7
+positive_noncentral_residuals: 14
+negative_noncentral_residuals: 0
+PASS: EL symmetric subset reproduced
+Surviving records: []
+
+STAGE 9: central factor sign investigation
+Central numerator terms: 63
+Positive coefficients: 29
+Negative coefficients: 34
+Central denominator: 1
+Mixed coefficients: no direct coefficient-sign certificate.
+Both central residual signs occur in the positive parameter domain.
+By continuity, central first-order compatibility zeros exist between opposite-sign parameter points.
+Higher preservation is then required.
+
+STAGE 10: interpretation stop-gate
+The cubic degree is globally fixed on the positive domain.
+The symmetric resultant is known in exact factored form.
+The symmetric slice exclusions do not establish global nonexistence.
+Common-root loci require higher preservation and realizability analysis.
+
+===== R29EM SUMMARY =====
+EL SOURCE INTEGRITY: PASS
+GLOBAL CUBIC DEGREE: ESTABLISHED
+STRICT LEADING COEFFICIENT BOUNDS: PASS
+REAL ROOT EXISTENCE: ESTABLISHED
+DIFFERENTIATED DEGREE BOUND: PASS
+DERIVATIVE DENOMINATOR CONTROL: PASS
+SYMMETRIC POLYNOMIAL REDUCTION: PASS
+UNIVERSAL RESULTANT IDENTITY: PASS
+EXACT BRANCH DECOMPOSITION: PASS
+SYMMETRIC SLICES: 48
+CENTRAL SURVIVORS: 0
+NONCENTRAL SURVIVORS: 0
+EL SYMMETRIC REGRESSION: PASS
+GLOBAL OBSTRUCTION: OPEN
+PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 77.025

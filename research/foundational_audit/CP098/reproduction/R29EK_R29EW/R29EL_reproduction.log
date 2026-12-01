@@ -1,0 +1,117 @@
+===== CP098 R29EL =====
+RANK-ONE CUBIC COMPATIBILITY CLASSIFICATION
+SymPy: 1.14.0
+
+STAGE 1: verified EK reconstruction
+PASS: EK source integrity
+PASS: rank-one scalar field reconstructed
+
+STAGE 2: six-variable reconstruction
+PASS: six-variable rate _K
+PASS: six-variable rate _N
+PASS: six-variable rate alpha
+PASS: six-variable rate _IW
+PASS: six-variable rate _pS
+PASS: six-variable rate _pW
+PASS: normal-force reconstruction (0.017s)
+PASS: geometric reconstruction (0.085s)
+PASS: IS reconstruction tangency (0.075s)
+PASS: beta reconstruction defect (1.646s)
+PASS: exact six-variable field
+
+STAGE 3: conservation defect
+PASS: six-variable conservation defect (7.700s)
+PASS: compact conservation defect (2.924s)
+E6' = -2*N*beta_star*H
+H=0 implies E6'=0.
+
+STAGE 4: cubic polynomial structure
+Compatibility degree: 3
+Coefficient alpha^3: 15252992*_IW**3*_K**2*_N*(2883*_IW + 56*_K*_N)
+Coefficient alpha^2: -3813248*_IW**2*_K**2*_N*(3844*_IW**2*_K*_pS - 8649*_IW*_pW - 224*_K*_N*_pW)
+Coefficient alpha^1: 4*(42600176688*_IW**7*_K**2 + 827474816*_IW**6*_K**3*_N + 42600176688*_IW**5*_K**2*_pS**2 + 42600176688*_IW**5*_K**2*_pW**2 + 181050750924*_IW**5*_K**2 + 23962599387*_IW**5 + 827474816*_IW**4*_K**3*_pS**2*_N + 827474816*_IW**4*_K**3*_pW**2*_N - 7476826016*_IW**4*_K**3*_N - 5496796992*_IW**4*_K**2*_N + 2327272920*_IW**4*_K*_N - 533854720*_IW**3*_K**4*_N**2 - 213541888*_IW**3*_K**3*_N**2 + 72328704*_IW**3*_K**2*_N**2 + 702464*_IW**2*_K**3*_N**3 - 183035904*_IW**2*_K**3*_N**2 - 2748398496*_IW**2*_K**2*_pW**2*_N - 7110656*_K**4*_N**3*_IW - 106770944*_K**3*_N**2*_pW**2*_IW - 354632064*_K**3*_N**2*_IW - 13776896*_K**4*_N**3)
+Coefficient alpha^0: -_IW*(56800235584*_IW**6*_K**3*_pS - 127800530064*_IW**5*_K**2*_pW - 3309899264*_IW**4*_K**3*_N*_pW + 56800235584*_IW**4*_K**3*_pS**3 + 56800235584*_IW**4*_K**3*_pW**2*_pS + 241401001232*_IW**4*_K**3*_pS + 31950132516*_IW**4*_K*_pS + 7329062656*_IW**3*_K**4*_N*_pS + 2482424448*_IW**3*_K**2*_N*_pS - 127800530064*_IW**3*_K**2*_pS**2*_pW - 127800530064*_IW**3*_K**2*_pW**3 - 543152252772*_IW**3*_K**2*_pW - 71887798161*_IW**3*_pW + 48219136*_IW**2*_K**3*_N**2*_pS - 3309899264*_IW**2*_K**3*_pS**2*_N*_pW - 3309899264*_IW**2*_K**3*_pW**3*_N + 13416913088*_IW**2*_K**3*_N*_pW - 7447273344*_IW**2*_K*_N*_pW + 1281251328*_K**4*_N**2*_IW*_pW - 253150464*_K**2*_N**2*_IW*_pW - 2809856*_K**3*_N**3*_pW)
+PASS: polynomial reconstruction (0.431s)
+Denominator: 15252992*_IW**3*_K**2*_N*(2883*_IW + 112*_K*_N)
+PASS: denominator nonzero on positive domain
+
+STAGE 5: reversing symmetry
+PASS: compatibility odd parity (0.024s)
+PASS: reconstructed beta even parity (0.000s)
+PASS: reconstructed E even parity (0.000s)
+PASS: reduced reversing symmetry _K (0.008s)
+PASS: reduced reversing symmetry _N (0.008s)
+PASS: reduced reversing symmetry alpha (0.000s)
+PASS: reduced reversing symmetry _IW (0.000s)
+PASS: reduced reversing symmetry _pS (0.000s)
+PASS: reduced reversing symmetry _pW (0.000s)
+PASS: six-variable reversibility
+
+STAGE 6: symmetric cubic reduction
+PASS: symmetric cubic odd parity (0.000s)
+Symmetric cubic coefficient: 3813248*_IW**3*_K**2*_N*(2883*_IW + 56*_K*_N)
+Symmetric linear coefficient: 42600176688*_IW**7*_K**2 + 827474816*_IW**6*_K**3*_N + 181050750924*_IW**5*_K**2 + 23962599387*_IW**5 - 7476826016*_IW**4*_K**3*_N - 5496796992*_IW**4*_K**2*_N + 2327272920*_IW**4*_K*_N - 533854720*_IW**3*_K**4*_N**2 - 213541888*_IW**3*_K**3*_N**2 + 72328704*_IW**3*_K**2*_N**2 + 702464*_IW**2*_K**3*_N**3 - 183035904*_IW**2*_K**3*_N**2 - 7110656*_K**4*_N**3*_IW - 354632064*_K**3*_N**2*_IW - 13776896*_K**4*_N**3
+PASS: symmetric cubic factorization (0.115s)
+Symmetric compatibility factors into alpha and a quadratic.
+
+STAGE 7: differentiated compatibility
+PASS: compatibility quotient rule (18.896s)
+Necessary conditions: P=0, Pdot=0
+Pdot operation count: 1363
+PASS: symmetric derivative even parity (0.044s)
+PASS: differentiated parity
+
+STAGE 8: exact rational slices
+Completed 20 slices; surviving roots: 0
+Completed 40 slices; surviving roots: 0
+Completed 60 slices; surviving roots: 0
+Completed 80 slices; surviving roots: 0
+Completed 100 slices; surviving roots: 0
+Completed 120 slices; surviving roots: 0
+Completed 140 slices; surviving roots: 0
+Completed 160 slices; surviving roots: 0
+Completed 180 slices; surviving roots: 0
+Completed 200 slices; surviving roots: 0
+Completed 220 slices; surviving roots: 0
+Completed 240 slices; surviving roots: 0
+
+STAGE 9: classification audit
+slices: 240
+real_roots: 344
+first_derivative_exclusions: 344
+surviving_roots: 0
+coprime_slices: 240
+zero_compatibility_polynomials: 0
+
+Surviving compatibility records:
+All tested real compatibility roots fail first differentiated compatibility.
+
+STAGE 10: EK exact regression
+PASS: EK compatibility residual (0.000s)
+
+STAGE 11: interpretation stop-gate
+The six-variable field is an exact reconstruction with compatibility defect H.
+A persistent rank-one trajectory must preserve H=0.
+Finite rational slices do not exhaust the continuous parameter domain.
+
+===== R29EL SUMMARY =====
+EK SOURCE INTEGRITY: PASS
+SIX-VARIABLE RECONSTRUCTION: PASS
+NORMAL-FORCE TANGENCY: PASS
+GEOMETRIC COMPATIBILITY DEFECT: PASS
+CONSERVATION DEFECT IDENTITY: PASS
+CUBIC POLYNOMIAL STRUCTURE: PASS
+POSITIVE-DOMAIN DENOMINATOR: PASS
+REVERSING SYMMETRY: PASS
+SYMMETRIC CUBIC FACTORIZATION: PASS
+DIFFERENTIATED COMPATIBILITY: PASS
+RATIONAL SLICES: 240
+REAL ROOTS: 344
+FIRST DERIVATIVE EXCLUSIONS: 344
+SURVIVING ROOTS: 0
+ZERO COMPATIBILITY POLYNOMIALS: 0
+EK REGRESSION: PASS
+GLOBAL OBSTRUCTION: OPEN
+PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 449.330

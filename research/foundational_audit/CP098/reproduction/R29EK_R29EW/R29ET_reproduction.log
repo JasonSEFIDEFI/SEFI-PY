@@ -1,0 +1,285 @@
+===== CP098 R29ET =====
+CONTINUOUS SYMMETRIC COMPATIBILITY
+SymPy: 1.14.0
+
+STAGE 1: verified ES reconstruction
+PASS: ES source integrity
+PASS: symmetric field reconstructed
+
+STAGE 2: exact compatibility polynomial
+Compatibility degree: 2
+Compatibility denominator: 58163441238016*_IW**4*_K**4*_N**2*(2883*_IW + 112*_K*_N)
+PASS: quadratic reconstruction (0.136s)
+A = -43622580928512*_IW**4*_K**4*_N**2*(961*_IW + 56*_K*_N)
+B = -7626496*_K**2*_IW*_N*(42600176688*_IW**7*_K**2 + 1654949632*_IW**6*_K**3*_N + 181050750924*_IW**5*_K**2 + 23962599387*_IW**5 + 9781934432*_IW**4*_K**3*_N + 8245195488*_IW**4*_K**2*_N + 2792727504*_IW**4*_K*_N + 320312832*_IW**3*_K**4*_N**2 + 427083776*_IW**3*_K**3*_N**2 + 108493056*_IW**3*_K**2*_N**2 + 1404928*_IW**2*_K**3*_N**3 + 91517952*_IW**2*_K**3*_N**2 + 3555328*_K**4*_N**3*_IW + 354632064*_K**3*_N**2*_IW + 20665344*_K**4*_N**3)
+C = -629474524401255168*_IW**11*_K**4 - 12227045912754176*_IW**10*_K**5*_N - 5350533457410668928*_IW**9*_K**4 - 708158839951412064*_IW**9*_K**2 + 302182706129496064*_IW**8*_K**5*_N + 243667557832743936*_IW**8*_K**4*_N - 68777133259242240*_IW**8*_K**3*_N + 12621466748649472*_IW**7*_K**6*_N**2 + 6310733374324736*_IW**7*_K**5*_N**2 - 2137506465497088*_IW**7*_K**4*_N**2 - 11369883596997671472*_IW**7*_K**4 - 3009675069793501272*_IW**7*_K**2 - 199169673736334643*_IW**7 - 20759688183808*_IW**6*_K**5*_N**3 + 2704600017567744*_IW**6*_K**5*_N**2 + 1505127517849480576*_IW**6*_K**5*_N + 1035587120789161728*_IW**6*_K**4*_N - 63864480883582080*_IW**6*_K**3*_N + 137063001280918464*_IW**6*_K**2*_N - 34818423712491384*_IW**6*_K*_N + 105069442236416*_IW**5*_K**6*_N**3 - 9240716726689792*_IW**5*_K**6*_N**2 - 46541658635644928*_IW**5*_K**5*_N**2 + 15764110183041024*_IW**5*_K**4*_N**2 + 14199150092230656*_IW**5*_K**3*_N**2 - 2404694773684224*_IW**5*_K**2*_N**2 - 3053580664995840*_IW**4*_K**7*_N**3 - 3460724753661952*_IW**4*_K**6*_N**3 + 808145004298240*_IW**4*_K**5*_N**3 + 11494550074662912*_IW**4*_K**5*_N**2 + 482662750273536*_IW**4*_K**4*_N**3 - 81741272223744*_IW**4*_K**3*_N**3 + 1521337509881856*_IW**4*_K**3*_N**2 + 10714677772288*_IW**3*_K**6*_N**4 - 600396812779520*_IW**3*_K**6*_N**3 + 5357338886144*_IW**3*_K**5*_N**4 + 89082763078637568*_IW**3*_K**5*_N**2 - 1360936894464*_IW**3*_K**4*_N**4 + 177304683773952*_IW**3*_K**4*_N**3 + 11790365701584384*_IW**3*_K**3*_N**2 - 40672042156032*_IW**2*_K**7*_N**4 - 2813656469889024*_IW**2*_K**6*_N**3 - 8811708416*_IW**2*_K**5*_N**5 + 6888007139328*_IW**2*_K**5*_N**4 + 1259602024310784*_IW**2*_K**4*_N**3 - 236406245031936*_K**7*_N**4*_IW + 89196068864*_K**6*_N**5*_IW + 44485046108160*_K**5*_N**4*_IW + 518452150272*_K**6*_N**5
+
+STAGE 3: coefficient sign audit
+P denominator numerator terms: 2 positive: 2 negative: 0
+P denominator denominator terms: 1 positive: 1 negative: 0
+P denominator STRICT SIGN CERTIFICATE: 1
+A numerator terms: 2 positive: 0 negative: 2
+A denominator terms: 1 positive: 1 negative: 0
+A STRICT SIGN CERTIFICATE: -1
+B numerator terms: 15 positive: 0 negative: 15
+B denominator terms: 1 positive: 1 negative: 0
+B STRICT SIGN CERTIFICATE: -1
+C numerator terms: 49 positive: 25 negative: 24
+C denominator terms: 1 positive: 1 negative: 0
+C : SIGN UNRESOLVED
+Quadratic is strictly monotone for gamma>0.
+A positive root exists iff the constant coefficient has the opposite sign.
+When it exists, that positive root is unique.
+
+STAGE 4: higher derivative polynomial
+Processed derivative term 1 of 16
+Processed derivative term 2 of 16
+Processed derivative term 3 of 16
+Processed derivative term 4 of 16
+Processed derivative term 5 of 16
+Processed derivative term 6 of 16
+Processed derivative term 7 of 16
+Processed derivative term 8 of 16
+Processed derivative term 9 of 16
+Processed derivative term 10 of 16
+Processed derivative term 11 of 16
+Processed derivative term 12 of 16
+Processed derivative term 13 of 16
+Processed derivative term 14 of 16
+Processed derivative term 15 of 16
+Processed derivative term 16 of 16
+Assembled polynomial term 1
+Assembled polynomial term 2
+Assembled polynomial term 3
+Assembled polynomial term 4
+Assembled polynomial term 5
+Assembled polynomial term 6
+Assembled polynomial term 7
+Assembled polynomial term 8
+Assembled polynomial term 9
+Assembled polynomial term 10
+Assembled polynomial term 11
+Assembled polynomial term 12
+Assembled polynomial term 13
+Assembled polynomial term 14
+Assembled polynomial term 15
+Assembled polynomial term 16
+Higher derivative degree: 3
+Higher derivative denominator: 221791625973982035968*_IW**7*_K**6*_N**3*(2883*_IW + 112*_K*_N)**3
+Q denominator numerator terms: 4 positive: 4 negative: 0
+Q denominator denominator terms: 1 positive: 1 negative: 0
+Q denominator STRICT SIGN CERTIFICATE: 1
+PASS: positive denominator normalization
+
+STAGE 5: exact polynomial reduction
+PASS: pseudo-division reconstruction (8.649s)
+Pseudo-division exponent: 2
+Reduced higher derivative degree: 1
+U operation count: 512
+V operation count: 1219
+Reduced linear coefficient U numerator terms: 114 positive: 35 negative: 79
+Reduced linear coefficient U denominator terms: 1 positive: 1 negative: 0
+Reduced linear coefficient U : SIGN UNRESOLVED
+Reduced constant coefficient V numerator terms: 253 positive: 153 negative: 100
+Reduced constant coefficient V denominator terms: 1 positive: 1 negative: 0
+Reduced constant coefficient V : SIGN UNRESOLVED
+No global sign certificate from the direct remainder.
+
+STAGE 6: resultant structure
+PASS: generic resultant identity (0.000s)
+Unexpanded resultant operation count: 3857
+A simultaneous root requires the resultant to vanish.
+Global resultant expansion deferred until coefficient structure is reviewed.
+
+STAGE 7: exact regression and expanded slices
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 1/4 4 1/4 gamma = 1.46372302822 higher sign = -1
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 1/4 16 1/4 gamma = 1.55987987076 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 1/4 16 1/2 gamma = 0.775919752911 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 1/4 64 1/4 gamma = 1.54443260926 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 1/4 64 1/2 gamma = 1.03249101704 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 1/4 64 1 gamma = 0.434523149768 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+Completed 25 of 125 slices
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 1/2 4 1/4 gamma = 1.33684642504 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 1/2 4 1/2 gamma = 0.222403055630 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 1/2 16 1/4 gamma = 0.385871102085 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 1/2 16 1/2 gamma = 0.521843201487 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 1/2 16 1 gamma = 0.222382284382 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 1/2 64 1/4 gamma = 0.627726769358 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 1/2 64 1/2 gamma = 0.290514935414 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 1/2 64 1 gamma = 0.192776470576 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 1/2 64 2 gamma = 0.148877849819 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+Completed 50 of 125 slices
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 1 1 1/4 gamma = 1.34333351679 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 1 4 1/4 gamma = 0.252272409708 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 1 4 1/2 gamma = 0.572778129150 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 1 16 1 gamma = 0.0901934325538 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+Completed 75 of 125 slices
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 3 1 1/4 gamma = 0.685983739203 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 3 1 1/2 gamma = 0.0681673360455 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 3 4 1 gamma = 0.122396837471 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+Completed 100 of 125 slices
+PASS: slice pseudo-division (0.000s)
+Positive gamma candidate: 8 1/4 1/4 gamma = 1.91908490680 higher sign = 1
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+PASS: slice pseudo-division (0.000s)
+Completed 125 of 125 slices
+
+STAGE 8: classification audit
+slices: 125
+degree_drops: 0
+zero_polynomials: 0
+positive_roots: 23
+positive_higher: 22
+negative_higher: 1
+higher_survivors: 0
+noncoprime_pairs: 0
+Higher survivors: []
+Negative higher records: [(1/4, 4, 1/4, -1453842985087/216897546240 + sqrt(12256163263854966717214)/13556096640)]
+Global direct sign certificate: False
+Mixed higher signs observed.
+A connecting admissible path must be established before inferring a continuous zero.
+
+STAGE 9: interpretation stop-gate
+The investigation concerns reflection-fixed states.
+A global certificate, if obtained, applies only to the symmetric open rank-two locus.
+Finite parameter slices do not establish continuous-domain exclusion.
+Persistent nonsymmetric trajectories remain a separate problem.
+
+===== R29ET SUMMARY =====
+SOURCE INTEGRITY: PASS
+EXACT QUADRATIC STRUCTURE: PASS
+COEFFICIENT SIGN AUDIT: COMPLETE
+HIGHER DERIVATIVE POLYNOMIAL: PASS
+EXACT PSEUDO-DIVISION: PASS
+GENERIC RESULTANT IDENTITY: PASS
+PARAMETER SLICES: 125
+POSITIVE ROOTS: 23
+POSITIVE HIGHER: 22
+NEGATIVE HIGHER: 1
+HIGHER SURVIVORS: 0
+GLOBAL SIGN CERTIFICATE: False
+GENERAL PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 359.772

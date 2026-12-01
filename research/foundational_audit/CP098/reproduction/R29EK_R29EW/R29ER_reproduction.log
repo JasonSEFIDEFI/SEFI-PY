@@ -1,0 +1,114 @@
+===== CP098 R29ER =====
+BOUNDARY-REGULAR HIGHER COMPATIBILITY
+SymPy: 1.14.0
+
+STAGE 1: verified EQ reconstruction
+PASS: EQ source integrity
+PASS: regularized scalar field reconstructed
+
+STAGE 2: eight-variable reconstruction
+PASS: normal-force elimination (0.015s)
+PASS: geometric elimination (0.000s)
+PASS: first compatibility elimination (0.000s)
+PASS: IS tangency (0.084s)
+PASS: beta tangency (3.005s)
+PASS: reconstructed b and its directional derivative independent of d
+
+STAGE 3: exact d reconstruction
+PASS: d coefficient (0.000s)
+PASS: affine d compatibility (18.864s)
+PASS: exact d elimination (4.296s)
+b compatibility defect = d_star - d
+d_star operation count: 2227
+
+STAGE 4: seven-variable regular field
+PASS: boundary-regular rate _K
+PASS: boundary-regular rate _N
+PASS: boundary-regular rate alpha
+PASS: boundary-regular rate gamma
+PASS: boundary-regular rate _IW
+PASS: boundary-regular rate _pS
+PASS: boundary-regular rate _pW
+PASS: boundary-regular reconstruction beta
+PASS: boundary-regular reconstruction b
+PASS: boundary-regular reconstruction d
+PASS: b reconstruction tangency (18.768s)
+PASS: seven-variable reconstruction without division by gamma
+
+STAGE 5: final compatibility defects
+Creg = d_canonical - direction(d_star)
+Creg operation count: 25642
+R7 = gamma*d_star - b_star^2
+Persistent PSD rank <= 2 requires R7=0, gamma>=0, d_star>=0.
+Persistent scalar compatibility requires Creg=0.
+
+STAGE 6: structural propagation identities
+PASS: abstract reconstructed determinant identity (0.083s)
+PASS: canonical energy d gradient (0.000s)
+R7' = (6*alpha+4*lambda)*R7 - gamma*Creg
+E7' = -N*Creg
+The energy identity follows from canonical conservation and exact tangency of IS, beta and b.
+Unlike the open-chart energy defect, the coefficient N never vanishes on the admissible domain.
+
+STAGE 7: reversing symmetry
+PASS: beta reconstruction even (0.000s)
+PASS: b reconstruction odd (0.037s)
+PASS: d reconstruction even (0.000s)
+PASS: regular field reversibility _K (0.009s)
+PASS: regular field reversibility _N (0.005s)
+PASS: regular field reversibility alpha (0.000s)
+PASS: regular field reversibility gamma (0.025s)
+PASS: regular field reversibility _IW (0.000s)
+PASS: regular field reversibility _pS (0.000s)
+PASS: regular field reversibility _pW (0.000s)
+Creg is odd by reversing symmetry.
+
+STAGE 8: exact EQ boundary regression
+PASS: boundary b reconstruction (0.000s)
+EQ original d = 1/2
+Higher compatibility d_star = 633296532474730535/1311236619269832704
+EQ original higher defect = -22321777160185817/1311236619269832704
+Original EQ witness excluded by differentiated b compatibility.
+PASS: reconstructed boundary determinant (0.000s)
+PASS: symmetric final compatibility (0.000s)
+Reconstructed boundary state has exact rank two.
+
+STAGE 9: direct rational chain-rule regressions
+PASS: determinant propagation case 1 (0.000s)
+PASS: energy propagation case 1 (0.000s)
+PASS: determinant propagation case 2 (0.000s)
+PASS: energy propagation case 2 (0.000s)
+PASS: determinant propagation case 3 (0.000s)
+PASS: energy propagation case 3 (0.000s)
+PASS: exact rational propagation regressions
+
+STAGE 10: higher boundary preservation
+Boundary Creg = 0
+Boundary Creg' = 151975168122528419766344445/27519918812828314396786688
+Reconstructed rank-two boundary candidate excluded by higher preservation.
+
+STAGE 11: interpretation stop-gate
+All reconstructed coordinates are regular at gamma=0 on the positive domain.
+The reconstructed field still requires Gram realizability and final compatibility.
+The rational boundary regression does not exhaust the continuous boundary locus.
+EP algebraic candidates require separate higher-order investigation.
+
+===== R29ER SUMMARY =====
+EQ SOURCE INTEGRITY: PASS
+EIGHT-VARIABLE RECONSTRUCTION: PASS
+AFFINE D COMPATIBILITY: PASS
+EXACT D ELIMINATION: PASS
+SEVEN-VARIABLE REGULAR FIELD: PASS
+BOUNDARY DENOMINATOR CONTROL: PASS
+B RECONSTRUCTION TANGENCY: PASS
+FINAL COMPATIBILITY: CONSTRUCTED
+GRAM REALIZABILITY CONDITION: CONSTRUCTED
+STRUCTURAL PROPAGATION IDENTITIES: PASS
+REVERSING SYMMETRY: PASS
+EXACT BOUNDARY REGRESSION: PASS
+RATIONAL PROPAGATION REGRESSIONS: PASS
+HIGHER BOUNDARY TEST: COMPLETE
+GLOBAL OBSTRUCTION: OPEN
+PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 238.764

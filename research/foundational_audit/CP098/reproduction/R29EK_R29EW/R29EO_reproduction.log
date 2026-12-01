@@ -1,0 +1,143 @@
+===== CP098 R29EO =====
+EXACT RANK-TWO GRAM REDUCTION
+SymPy: 1.14.0
+
+STAGE 1: verified source reconstruction
+PASS: EE source integrity
+PASS: EJ source integrity
+PASS: EN source integrity
+PASS: canonical scalar field reconstructed
+
+STAGE 2: rank-two Gram parametrization
+PASS: rank-two determinant (0.000s)
+PASS: strict principal minor (0.017s)
+PASS: positive semidefinite quadratic form (0.090s)
+PASS: exact rank two
+PSD follows from N > 0 and gamma > 0.
+
+STAGE 3: exact scalar embedding
+PASS: Gram embedding (0,0) (0.002s)
+PASS: Gram embedding (0,1) (0.000s)
+PASS: Gram embedding (0,2) (0.000s)
+PASS: Gram embedding (1,0) (0.004s)
+PASS: Gram embedding (1,1) (0.000s)
+PASS: Gram embedding (1,2) (0.000s)
+PASS: Gram embedding (2,0) (0.000s)
+PASS: Gram embedding (2,1) (0.000s)
+PASS: Gram embedding (2,2) (0.000s)
+PASS: Delta reconstruction (0.014s)
+PASS: J reconstruction (0.020s)
+PASS: alpha inverse (0.000s)
+PASS: beta inverse (0.000s)
+PASS: gamma inverse (0.022s)
+PASS: zeta inverse (0.026s)
+
+STAGE 4: exact coordinate evolution
+PASS: EJ Delta evolution regression (0.093s)
+PASS: EJ J evolution regression (0.237s)
+PASS: rank-two Schur minor identity (0.034s)
+PASS: independent EJ quotient-rule evolution (0.000s)
+PASS: alpha evolution (0.076s)
+PASS: beta evolution (0.079s)
+PASS: gamma evolution (0.064s)
+PASS: zeta evolution (0.000s)
+alpha' = -(1922*_IW**2*_IS*_K - 1922*_IW**2*_IS*alpha**2 + 1922*_IW**2*_IS*beta + 1922*_IW**2*_IS*gamma + 961*_IW**2*_pS*alpha + 56*_IW*_N*alpha**2 + 28*_N*_pW*alpha)/(1922*_IS*_IW**2)
+beta'  = (1922*_IW**2*_IS*alpha*beta - 1922*_IW**2*_IS*gamma*zeta - 32*_IS*_K*_N*alpha - 961*_IW**2*_pS*beta - 56*_IW*_N*alpha*beta - 28*_N*_pW*beta)/(1922*_IS*_IW**2)
+gamma' = gamma*(3844*_IW**2*_IS*alpha - 1922*_IW**2*_IS*zeta - 961*_IW**2*_pS - 56*_IW*_N*alpha - 28*_N*_pW)/(961*_IS*_IW**2)
+zeta'  = -alpha*zeta + beta + zeta**2
+
+STAGE 5: ten-variable reduced field
+PASS: reduced evolution _K (0.000s)
+PASS: reduced evolution _N (0.049s)
+PASS: reduced evolution _IS (0.000s)
+PASS: reduced evolution _IW (0.000s)
+PASS: reduced evolution _pS (0.000s)
+PASS: reduced evolution _pW (0.000s)
+PASS: embedding tangency _R (0.082s)
+PASS: embedding tangency _Z (0.102s)
+PASS: embedding tangency _Y (0.082s)
+PASS: embedding tangency _L (0.149s)
+PASS: rank-two scalar tangency
+
+STAGE 6: canonical conservation defect
+PASS: rank-two conservation defect (0.394s)
+E2' = -N*alpha*D2/C
+D2=0 implies canonical E conservation.
+
+STAGE 7: geometric reconstruction
+PASS: rank-two beta reconstruction (0.069s)
+PASS: rank-two D factorization (0.078s)
+PASS: normal-force reconstruction (0.027s)
+PASS: normal-force tangency (0.083s)
+PASS: geometric and normal-force reconstruction
+
+STAGE 8: rank-two compatibility defect
+Compatibility operation count: 284
+Compatibility numerator degree in zeta: 1
+PASS: compatibility zeta coefficient (0.000s)
+PASS: compatibility affine structure (0.000s)
+PASS: exact zeta reconstruction (0.000s)
+PASS: compatibility factorization (0.410s)
+H2 = 2*gamma*(zeta_star-zeta)
+H2=0 uniquely determines zeta for gamma>0.
+
+STAGE 9: rank-one limiting regression
+PASS: rank-one alpha limit (0.069s)
+PASS: rank-one beta limit (0.068s)
+PASS: rank-one Gram limit (0.000s)
+PASS: rank-one matrix limit (0,0) (0.000s)
+PASS: rank-one matrix limit (0,1) (0.000s)
+PASS: rank-one matrix limit (0,2) (0.000s)
+PASS: rank-one matrix limit (1,0) (0.000s)
+PASS: rank-one matrix limit (1,1) (0.000s)
+PASS: rank-one matrix limit (1,2) (0.000s)
+PASS: rank-one matrix limit (2,0) (0.000s)
+PASS: rank-one matrix limit (2,1) (0.000s)
+PASS: rank-one matrix limit (2,2) (0.000s)
+PASS: gamma boundary rate (0.000s)
+Rank-one limit is regular for bounded zeta.
+
+STAGE 10: exact rational witness
+PASS: rational witness Gram determinant (0.000s)
+PASS: rational witness normal force (0.000s)
+PASS: rational witness geometric preservation (0.000s)
+PASS: rational witness first compatibility (0.000s)
+PASS: rational witness canonical conservation (0.000s)
+alpha = 1/2
+beta = -334014335/91517952
+gamma = 1/3
+zeta = 35595708639/85965862912
+Gram matrix:
+Matrix([[4, 2, -334014335/22879488], [2, 7/3, -13594702793/2014824912], [-334014335/22879488, -13594702793/2014824912, 889757236452753697457863/16627791568960748519424]])
+PASS: instantaneous rank-two compatibility
+
+STAGE 11: interpretation stop-gate
+The rank-two chart assumes Delta > 0.
+Rank-two PSD geometry is built into the exact Gram representation.
+First compatibility uniquely determines zeta in this chart.
+Preservation of the reconstructed zeta remains to be tested.
+The Delta=0 rank-two boundary is not covered by this chart.
+No persistent trajectory has been constructed by this test.
+
+===== R29EO SUMMARY =====
+SOURCE INTEGRITY: PASS
+RANK-TWO GRAM PARAMETRIZATION: PASS
+POSITIVE SEMIDEFINITE REPRESENTATION: PASS
+EXACT SCALAR EMBEDDING: PASS
+INVERSE COORDINATE MAP: PASS
+COORDINATE EVOLUTION: PASS
+REDUCED VECTOR FIELD: PASS
+EMBEDDING TANGENCY: PASS
+CONSERVATION DEFECT: PASS
+NORMAL-FORCE TANGENCY: PASS
+GEOMETRIC RECONSTRUCTION: PASS
+AFFINE COMPATIBILITY STRUCTURE: PASS
+EXACT ZETA ELIMINATION: PASS
+RANK-ONE LIMIT REGRESSION: PASS
+EXACT RATIONAL WITNESS: PASS
+HIGHER COMPATIBILITY: OPEN
+RANK-TWO BOUNDARY: OPEN
+GLOBAL OBSTRUCTION: OPEN
+PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 20.128

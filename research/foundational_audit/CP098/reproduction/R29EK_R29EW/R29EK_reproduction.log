@@ -1,0 +1,99 @@
+===== CP098 R29EK =====
+EXACT RANK-ONE DYNAMICAL REDUCTION
+SymPy: 1.14.0
+
+STAGE 1: verified source reconstruction
+PASS: EE source integrity
+PASS: canonical scalar system reconstructed
+
+STAGE 2: rank-one Gram parametrization
+PASS: rank-one determinant (0.000s)
+PASS: first transverse minor (0.000s)
+PASS: second transverse minor (0.000s)
+PASS: off-diagonal minor (0.000s)
+PASS: exact rank one
+PASS: positive semidefinite quadratic form (0.049s)
+PSD follows from N > 0.
+
+STAGE 3: exact scalar embedding
+PASS: transverse momentum norm (0.000s)
+PASS: Gram embedding (0,0) (0.000s)
+PASS: Gram embedding (0,1) (0.000s)
+PASS: Gram embedding (0,2) (0.000s)
+PASS: Gram embedding (1,0) (0.000s)
+PASS: Gram embedding (1,1) (0.000s)
+PASS: Gram embedding (1,2) (0.000s)
+PASS: Gram embedding (2,0) (0.000s)
+PASS: Gram embedding (2,1) (0.000s)
+PASS: Gram embedding (2,2) (0.000s)
+
+STAGE 4: ratio evolution
+PASS: N evolution (0.059s)
+PASS: alpha evolution (0.090s)
+PASS: beta evolution (0.080s)
+alpha' = -_K + alpha**2 + alpha*(-_pS/(2*_IS) - 28*_N*alpha/(961*_IS*_IW) - 14*_N*_pW/(961*_IS*_IW**2)) - beta
+beta'  = alpha*beta + beta*(-_pS/(2*_IS) - 28*_N*alpha/(961*_IS*_IW) - 14*_N*_pW/(961*_IS*_IW**2)) - 16*_K*_N*alpha/(961*_IW**2)
+
+STAGE 5: eight-variable reduced field
+PASS: reduced evolution _K (0.000s)
+PASS: reduced evolution _N (0.029s)
+PASS: reduced evolution _IS (0.000s)
+PASS: reduced evolution _IW (0.000s)
+PASS: reduced evolution _pS (0.000s)
+PASS: reduced evolution _pW (0.000s)
+PASS: embedding tangency _R (0.074s)
+PASS: embedding tangency _Z (0.048s)
+PASS: embedding tangency _Y (0.070s)
+PASS: embedding tangency _L (0.101s)
+
+STAGE 6: rank-one conservation defect
+PASS: rank-one conservation identity (0.342s)
+E1' = -N*alpha*D1/C
+On D1=0, canonical E is conserved.
+
+STAGE 7: normal-force preservation
+PASS: normal-force elimination (0.036s)
+PASS: normal-force tangency (0.070s)
+PASS: reduced normal-force surface invariant
+
+STAGE 8: first geometric elimination
+PASS: rank-one beta reconstruction (0.065s)
+PASS: rank-one D factorization (0.073s)
+Rank-one compatibility operation count: 244
+Necessary condition:
+beta' - beta_star' = 0
+Compatibility numerator degree in alpha: 3
+
+STAGE 9: exact rational regression
+PASS: rational witness normal force (0.000s)
+PASS: rational witness D (0.000s)
+PASS: rational witness E conservation (0.000s)
+alpha = 1/2
+beta = -106253781/30505984
+E = 10071754207161987065/223580268118933504
+Higher compatibility residual = 5840304373/42982931456
+Witness excluded by beta reconstruction tangency.
+
+STAGE 10: interpretation stop-gate
+Rank-one geometry has been reduced without dividing by Delta.
+The rank-one embedding is conditional on preservation of D=0.
+The beta reconstruction compatibility condition remains to be classified.
+No persistent trajectory has been constructed by this test.
+
+===== R29EK SUMMARY =====
+SOURCE INTEGRITY: PASS
+RANK-ONE GRAM PARAMETRIZATION: PASS
+POSITIVE SEMIDEFINITE REPRESENTATION: PASS
+EXACT SCALAR EMBEDDING: PASS
+RATIO EVOLUTION: PASS
+REDUCED VECTOR FIELD: PASS
+EMBEDDING TANGENCY: PASS
+CONSERVATION DEFECT IDENTITY: PASS
+NORMAL-FORCE TANGENCY: PASS
+FIRST GEOMETRIC ELIMINATION: PASS
+EXACT RATIONAL REGRESSION: PASS
+HIGHER COMPATIBILITY: OPEN
+GLOBAL OBSTRUCTION: OPEN
+PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 15.687

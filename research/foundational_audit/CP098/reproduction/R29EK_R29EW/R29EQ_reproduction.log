@@ -1,0 +1,152 @@
+===== CP098 R29EQ =====
+REGULARIZED RANK-TWO BOUNDARY DYNAMICS
+SymPy: 1.14.0
+
+STAGE 1: verified source reconstruction
+PASS: EO source integrity
+PASS: EP source integrity
+PASS: verified rank-two field reconstructed
+
+STAGE 2: regularized Gram coordinates
+PASS: regularized Gram determinant (0.017s)
+PASS: invertible Schur congruence (0.000s)
+PASS: Schur congruence (0,0) (0.000s)
+PASS: Schur congruence (0,1) (0.000s)
+PASS: Schur congruence (0,2) (0.000s)
+PASS: Schur congruence (1,0) (0.000s)
+PASS: Schur congruence (1,1) (0.012s)
+PASS: Schur congruence (1,2) (0.015s)
+PASS: Schur congruence (2,0) (0.000s)
+PASS: Schur congruence (2,1) (0.010s)
+PASS: Schur congruence (2,2) (0.013s)
+PASS: open-chart regression (0,0) (0.000s)
+PASS: open-chart regression (0,1) (0.000s)
+PASS: open-chart regression (0,2) (0.000s)
+PASS: open-chart regression (1,0) (0.000s)
+PASS: open-chart regression (1,1) (0.000s)
+PASS: open-chart regression (1,2) (0.000s)
+PASS: open-chart regression (2,0) (0.000s)
+PASS: open-chart regression (2,1) (0.000s)
+PASS: open-chart regression (2,2) (0.000s)
+PSD iff gamma >= 0, d >= 0, and gamma*d-b^2 >= 0.
+Rank <= 2 iff gamma*d-b^2 = 0.
+
+STAGE 3: regularized vector field
+PASS: regularized alpha evolution (0.077s)
+PASS: regularized beta evolution (0.075s)
+PASS: regularized gamma evolution (0.059s)
+PASS: regularized b evolution (0.067s)
+PASS: regularized d evolution (0.065s)
+PASS: boundary-regular rate _K
+PASS: boundary-regular rate _N
+PASS: boundary-regular rate alpha
+PASS: boundary-regular rate beta
+PASS: boundary-regular rate gamma
+PASS: boundary-regular rate b_regular
+PASS: boundary-regular rate d_regular
+PASS: boundary-regular rate _IS
+PASS: boundary-regular rate _IW
+PASS: boundary-regular rate _pS
+PASS: boundary-regular rate _pW
+PASS: regularized field constructed
+
+STAGE 4: exact determinant propagation
+PASS: Schur determinant propagation (0.125s)
+R' = (6*alpha+4*lambda)*R
+R=0 is invariant under the regularized scalar field.
+PASS: Schur block congruence (0,0) (0.034s)
+PASS: Schur block congruence (0,1) (0.045s)
+PASS: Schur block congruence (1,0) (0.040s)
+PASS: Schur block congruence (1,1) (0.033s)
+PSD and Schur-block rank propagate by invertible congruence.
+
+STAGE 5: canonical embedding audit
+PASS: canonical embedding tangency _R (0.075s)
+PASS: canonical embedding tangency _Z (0.095s)
+PASS: canonical embedding tangency _Y (0.076s)
+PASS: canonical embedding tangency _L (0.146s)
+PASS: regularized conservation defect (0.456s)
+PASS: normal-force tangency (0.052s)
+PASS: canonical scalar correspondence
+
+STAGE 6: rank stratification
+PASS: boundary Gram entry (0,0) (0.000s)
+PASS: boundary Gram entry (0,1) (0.000s)
+PASS: boundary Gram entry (0,2) (0.000s)
+PASS: boundary Gram entry (1,0) (0.000s)
+PASS: boundary Gram entry (1,1) (0.000s)
+PASS: boundary Gram entry (1,2) (0.000s)
+PASS: boundary Gram entry (2,0) (0.000s)
+PASS: boundary Gram entry (2,1) (0.000s)
+PASS: boundary Gram entry (2,2) (0.000s)
+PASS: boundary strict minor (0.013s)
+At gamma=0, PSD requires b=0.
+At gamma=b=0, d>0 gives rank two.
+At gamma=b=d=0, full Gram rank is one.
+
+STAGE 7: quadratic boundary contact
+PASS: boundary gamma velocity (0.000s)
+PASS: boundary b velocity (0.000s)
+PASS: boundary d velocity (0.000s)
+PASS: exact quadratic contact coefficient (0.000s)
+PASS: rank-one boundary gamma acceleration (0.000s)
+At rank-two boundary:
+gamma' = 0
+b' = -d
+gamma'' = 2*d > 0
+For smooth local trajectories with d0>0:
+gamma(t) = d0*t^2 + O(t^3)
+b(t) = -d0*t + O(t^2)
+Thus zeta=b/gamma has leading behavior -1/t.
+The zeta divergence is a coordinate singularity, not necessarily rank loss.
+
+STAGE 8: first compatibility at the boundary
+PASS: regularized compatibility regression (0.000s)
+PASS: regularized b coefficient (0.000s)
+PASS: regularized d independence (0.000s)
+PASS: regularized compatibility factorization (0.281s)
+PASS: open-chart compatibility reconstruction (0.000s)
+Boundary compatibility operation count: 244
+Hreg = 2*(b_star-b)
+At gamma=b=0, persistent compatibility requires b_star=0.
+
+STAGE 9: exact boundary witness
+PASS: boundary witness determinant (0.000s)
+PASS: boundary witness Schur relation (0.000s)
+PASS: boundary witness normal force (0.000s)
+PASS: boundary witness geometric condition (0.000s)
+PASS: boundary witness first compatibility (0.000s)
+PASS: boundary witness gamma velocity (0.000s)
+PASS: boundary witness gamma acceleration (0.000s)
+PASS: boundary witness b velocity (0.000s)
+Boundary witness Gram matrix:
+Matrix([[4, 0, -102440533/7626496], [0, 0, 0], [-102440533/7626496, 0, 10959370331228217/232653764952064]])
+PASS: exact instantaneous rank-two boundary candidate
+
+STAGE 10: interpretation stop-gate
+The regularized scalar field extends through gamma=0.
+Rank-two boundary contact is quadratic when d>0.
+The regularized field does not by itself establish persistent D=0.
+The boundary witness requires higher compatibility testing.
+EP's seven algebraic open-chart candidates remain under investigation.
+
+===== R29EQ SUMMARY =====
+SOURCE INTEGRITY: PASS
+REGULARIZED GRAM REPRESENTATION: PASS
+SCHUR CONGRUENCE: PASS
+OPEN-CHART REGRESSION: PASS
+REGULARIZED VECTOR FIELD: PASS
+BOUNDARY DENOMINATOR CONTROL: PASS
+DETERMINANT PROPAGATION: PASS
+PSD PROPAGATION: ESTABLISHED
+CANONICAL EMBEDDING: PASS
+CONSERVATION DEFECT: PASS
+RANK STRATIFICATION: PASS
+QUADRATIC BOUNDARY CONTACT: PASS
+REGULARIZED COMPATIBILITY: PASS
+EXACT BOUNDARY WITNESS: PASS
+HIGHER PRESERVATION: OPEN
+GLOBAL OBSTRUCTION: OPEN
+PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 24.663

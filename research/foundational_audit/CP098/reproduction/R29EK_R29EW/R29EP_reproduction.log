@@ -1,0 +1,208 @@
+===== CP098 R29EP =====
+SEVEN-VARIABLE RANK-TWO REDUCTION
+SymPy: 1.14.0
+
+STAGE 1: verified EO reconstruction
+PASS: corrected EO source integrity
+PASS: rank-two field reconstructed
+
+STAGE 2: sequential elimination
+PASS: seven-variable rate _K
+PASS: seven-variable rate _N
+PASS: seven-variable rate alpha
+PASS: seven-variable rate gamma
+PASS: seven-variable rate _IW
+PASS: seven-variable rate _pS
+PASS: seven-variable rate _pW
+PASS: normal-force reconstruction (0.020s)
+PASS: geometric reconstruction (0.099s)
+PASS: first compatibility reconstruction (0.000s)
+PASS: exact seven-variable reconstruction
+
+STAGE 3: dependent-coordinate tangency
+PASS: IS reconstruction tangency (0.081s)
+PASS: beta reconstruction tangency (2.200s)
+PASS: first two dependent coordinates are tangent to the reconstructed field
+Remaining compatibility operation count: 12203
+C7 = zeta_canonical - direction(Z7)
+Persistent rank-two trajectories require C7=0.
+
+STAGE 4: conservation chain rule
+PASS: canonical conservation on reconstruction (278.783s)
+PASS: canonical zeta gradient (0.000s)
+PASS: reconstructed energy gradient _K (28.973s)
+PASS: reconstructed energy gradient _N (43.914s)
+PASS: reconstructed energy gradient alpha (7.041s)
+PASS: reconstructed energy gradient gamma (32.021s)
+PASS: reconstructed energy gradient _IW (51.307s)
+PASS: reconstructed energy gradient _pS (4.246s)
+PASS: reconstructed energy gradient _pW (6.189s)
+PASS: reconstructed energy chain rule
+E7' = -2*N*gamma*Z7*C7
+C7=0 implies reconstructed canonical conservation.
+
+STAGE 5: exact Gram reconstruction
+PASS: reconstructed Gram entry 0,0 (0.000s)
+PASS: reconstructed Gram entry 0,1 (0.000s)
+PASS: reconstructed Gram entry 0,2 (0.114s)
+PASS: reconstructed Gram entry 1,0 (0.000s)
+PASS: reconstructed Gram entry 1,1 (0.000s)
+PASS: reconstructed Gram entry 1,2 (1.159s)
+PASS: reconstructed Gram entry 2,0 (0.083s)
+PASS: reconstructed Gram entry 2,1 (0.655s)
+PASS: reconstructed Gram entry 2,2 (13.435s)
+PASS: strict reconstructed principal minor (0.014s)
+PASS: rank two and PSD retained
+
+STAGE 6: reversing symmetry
+PASS: beta reconstruction even (0.000s)
+PASS: zeta reconstruction odd (0.036s)
+PASS: seven-variable reversibility _K (0.010s)
+PASS: seven-variable reversibility _N (0.004s)
+PASS: seven-variable reversibility alpha (0.000s)
+PASS: seven-variable reversibility gamma (0.022s)
+PASS: seven-variable reversibility _IW (0.000s)
+PASS: seven-variable reversibility _pS (0.000s)
+PASS: seven-variable reversibility _pW (0.000s)
+C7 is even by reversing symmetry: both zeta_canonical and direction(Z7) are even.
+
+STAGE 7: exact EO witness regression
+PASS: EO beta witness (0.000s)
+PASS: EO zeta witness (0.000s)
+PASS: EO witness conservation defect (0.000s)
+EO witness C7 = -151969631760064336552775/22170388758614331359232
+EO witness E7' = 1803155578035790293275805515641075/238237075091098183588285092200448
+EO witness excluded by higher compatibility.
+
+STAGE 8: exact symmetric reduction
+PASS: symmetric zeta reconstruction (0.000s)
+PASS: symmetric even velocity _K (0.000s)
+PASS: symmetric even velocity _N (0.000s)
+PASS: symmetric even velocity gamma (0.000s)
+PASS: symmetric even velocity _IW (0.000s)
+Symmetric compatibility degree in gamma: 2
+Symmetric numerator operation count: 447
+Symmetric denominator: 58163441238016*_IW**4*_K**4*_N**2*gamma*(2883*_IW + 112*_K*_N)
+PASS: exact symmetric compatibility polynomial
+
+STAGE 9: exact algebraic compatibility roots
+
+Exact symmetric candidate
+K = 1/2
+N = 4
+IW = 1/2
+gamma = -43984571707/9037397760 + sqrt(33054618058970956186)/1129674720
+gamma approximate = 0.222403055629588
+Minimal polynomial: gamma**2 + 43984571707*gamma/4518698880 - 152618571751828103/68923677867048960
+C7=0: exact
+Rank-two chart: admissible
+Higher preservation: open
+
+Exact symmetric candidate
+K = 1/2
+N = 16
+IW = 1/2
+gamma = -80096063945/18883204096 + sqrt(284450164415122370394)/3540600768
+gamma approximate = 0.521843201487320
+Minimal polynomial: gamma**2 + 80096063945*gamma/9441602048 - 8121069981118775527/1728152166063931392
+C7=0: exact
+Rank-two chart: admissible
+Higher preservation: open
+
+Exact symmetric candidate
+K = 1/2
+N = 16
+IW = 1
+gamma = -102501779405/32237198592 + sqrt(187932435586473558034)/4029649824
+gamma approximate = 0.222382284382088
+Minimal polynomial: gamma**2 + 102501779405*gamma/16118599296 - 359844120260947613/245856866113093632
+C7=0: exact
+Rank-two chart: admissible
+Higher preservation: open
+Completed 12 slices
+
+Exact symmetric candidate
+K = 1
+N = 4
+IW = 1/2
+gamma = -589491801395/128948794368 + sqrt(429721045876520055790)/4029649824
+gamma approximate = 0.572778129150430
+Minimal polynomial: gamma**2 + 589491801395*gamma/64474397184 - 21891120668472773405/3933709857809498112
+C7=0: exact
+Rank-two chart: admissible
+Higher preservation: open
+
+Exact symmetric candidate
+K = 1
+N = 16
+IW = 1
+gamma = -1045495055575/339897673728 + sqrt(282739807656631467109)/5310901152
+gamma approximate = 0.0901934325538133
+Minimal polynomial: gamma**2 + 1045495055575*gamma/169948836864 - 11675164410301588709/20737825992767176704
+C7=0: exact
+Rank-two chart: admissible
+Higher preservation: open
+Completed 24 slices
+
+Exact symmetric candidate
+K = 3
+N = 1
+IW = 1/2
+gamma = -105565286825/9891565312 + sqrt(44089241840488147429)/618222832
+gamma approximate = 0.0681673360455373
+Minimal polynomial: gamma**2 + 105565286825*gamma/4945782656 - 110112666708131967/75437983285706752
+C7=0: exact
+Rank-two chart: admissible
+Higher preservation: open
+
+Exact symmetric candidate
+K = 3
+N = 4
+IW = 1
+gamma = -168085826005/24908135936 + 3*sqrt(3177844850403034855)/778379248
+gamma approximate = 0.122396837471323
+Minimal polynomial: gamma**2 + 168085826005*gamma/12454067968 - 633296532474730535/379923598166720512
+C7=0: exact
+Rank-two chart: admissible
+Higher preservation: open
+Completed 36 slices
+Completed 48 slices
+
+STAGE 10: classification audit
+slices: 48
+positive_roots: 7
+zero_polynomials: 0
+singular_roots: 0
+PASS: exact root classification
+
+STAGE 11: interpretation stop-gate
+The seven-variable reconstruction assumes gamma>0.
+Normal-force and first geometric compatibility are eliminated exactly.
+Remaining compatibility C7 must vanish along a persistent trajectory.
+Canonical energy conservation alone does not imply C7=0 where Z7=0.
+Symmetric algebraic roots are instantaneous candidates only.
+No global obstruction or persistent trajectory is established.
+
+===== R29EP SUMMARY =====
+EO SOURCE INTEGRITY: PASS
+SEVEN-VARIABLE RECONSTRUCTION: PASS
+NORMAL-FORCE ELIMINATION: PASS
+GEOMETRIC ELIMINATION: PASS
+IS RECONSTRUCTION TANGENCY: PASS
+BETA RECONSTRUCTION TANGENCY: PASS
+ZETA COMPATIBILITY DEFECT: CONSTRUCTED
+CONSERVATION CHAIN RULE: PASS
+GRAM RECONSTRUCTION: PASS
+REVERSING SYMMETRY: PASS
+EO WITNESS REGRESSION: PASS
+SYMMETRIC COMPATIBILITY: CONSTRUCTED
+PARAMETER SLICES: 48
+POSITIVE ROOTS: 7
+ZERO POLYNOMIALS: 0
+SINGULAR ROOTS: 0
+HIGHER PRESERVATION: OPEN
+RANK-TWO BOUNDARY: OPEN
+GLOBAL OBSTRUCTION: OPEN
+PERSISTENT EXISTENCE: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 536.186
