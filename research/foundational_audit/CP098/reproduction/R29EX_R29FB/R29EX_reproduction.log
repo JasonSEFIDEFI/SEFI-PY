@@ -1,0 +1,131 @@
+===== CP098 R29EX =====
+FULL CANONICAL GRAM RECONSTRUCTION
+SymPy: 1.14.0
+
+STAGE 1: verified research baseline
+PASS: R29ER source integrity
+PASS: R29EW source integrity
+
+STAGE 2: canonical Gram construction
+PASS: full Gram matrix symmetric
+Full canonical Gram matrix:
+⎡-1    0    0  0   -T  ⎤
+⎢                      ⎥
+⎢                 -K⋅r ⎥
+⎢0     K    0  0  ─────⎥
+⎢                  2⋅c ⎥
+⎢                      ⎥
+⎢0     0    N  r    y  ⎥
+⎢                      ⎥
+⎢0     0    r  z    h  ⎥
+⎢                      ⎥
+⎢    -K⋅r              ⎥
+⎢-T  ─────  y  h    e  ⎥
+⎣     2⋅c              ⎦
+
+STAGE 3: longitudinal-normal decomposition
+PASS: normal Gram Schur complement
+PASS: exact block congruence
+PASS: congruence transformation invertible
+Full Gram matrix is congruent to diag(-1,K,normal).
+
+STAGE 4: regularized Gram embedding
+PASS: regularized normal Gram embedding
+PASS: regularized Schur congruence
+PASS: normal determinant factorization
+PASS: full determinant factorization
+det(G3) = N^3*(gamma*d-b^2)
+det(G5) = -K*N^3*(gamma*d-b^2)
+
+STAGE 5: complete inertia decomposition
+PASS: full inertia congruence
+PASS: full congruence invertible
+rank(G5) = 3 + rank(Schur)
+Minkowski realizability requires Schur PSD and rank(Schur)<=1.
+Equivalent scalar conditions:
+gamma >= 0
+d >= 0
+gamma*d-b^2 = 0
+
+STAGE 6: constructive open-chart lift
+PASS: explicit open-chart Minkowski lift
+PASS: open-chart four-vector independence
+Open-chart rank: 4
+Open-chart inertia: (3 positive,1 negative,1 zero)
+
+STAGE 7: constructive boundary lift
+PASS: explicit boundary Minkowski lift
+PASS: boundary four-vector independence
+Boundary rank: 4
+No division by gamma required.
+
+STAGE 8: constructive rank-one lift
+PASS: explicit rank-one Minkowski lift
+PASS: rank-one normal Gram rank
+PASS: rank-one full Gram rank
+Rank-one full inertia: (2 positive,1 negative,2 zero)
+
+STAGE 9: exact rational inertia regressions
+PASS: rank-one admissible: exact inertia
+PASS: rank-one admissible: realizability equivalence
+  Inertia: (2, 1, 2)
+PASS: open-chart rank-two admissible: exact inertia
+PASS: open-chart rank-two admissible: realizability equivalence
+  Inertia: (3, 1, 1)
+PASS: boundary rank-two admissible: exact inertia
+PASS: boundary rank-two admissible: realizability equivalence
+  Inertia: (3, 1, 1)
+PASS: positive determinant rank obstruction: exact inertia
+PASS: positive determinant rank obstruction: realizability equivalence
+  Inertia: (4, 1, 0)
+PASS: negative determinant obstruction: exact inertia
+PASS: negative determinant obstruction: realizability equivalence
+  Inertia: (3, 2, 0)
+PASS: negative diagonal obstruction: exact inertia
+PASS: negative diagonal obstruction: realizability equivalence
+  Inertia: (2, 2, 1)
+PASS: negative semidefinite obstruction: exact inertia
+PASS: negative semidefinite obstruction: realizability equivalence
+  Inertia: (2, 3, 0)
+PASS: zero diagonal nonzero cross term: exact inertia
+PASS: zero diagonal nonzero cross term: realizability equivalence
+  Inertia: (3, 2, 0)
+
+STAGE 10: canonical covector recovery
+PASS: primary phi1
+PASS: primary phi2
+PASS: secondary chi
+PASS: secondary psi at A=0
+PASS: Hamiltonian longitudinal contraction
+PASS: B longitudinal contraction
+PASS: momentum norm recovery
+PASS: mixed momentum invariant recovery
+
+STAGE 11: theorem and interpretation
+For K,N,c>0, the specified canonical Gram matrix is realizable in real four-dimensional Minkowski space iff
+gamma >= 0, d >= 0, gamma*d-b^2 = 0.
+Necessity follows from exact congruence and Minkowski inertia bounds.
+Sufficiency follows from the explicit open-chart, boundary, and rank-one lifts.
+This theorem establishes pointwise algebraic reconstruction.
+It does not establish that the reconstructed vectors satisfy their canonical differential equations.
+Trajectory reconstruction requires a separate moving-frame theorem.
+The existence of a persistent compatible scalar trajectory remains open.
+
+===== R29EX SUMMARY =====
+SOURCE INTEGRITY: PASS
+FULL CANONICAL GRAM: PASS
+LONGITUDINAL-NORMAL DECOMPOSITION: PASS
+REGULARIZED GRAM EMBEDDING: PASS
+DETERMINANT FACTORIZATION: PASS
+INERTIA CONGRUENCE: PASS
+OPEN-CHART LIFT: PASS
+BOUNDARY LIFT: PASS
+RANK-ONE LIFT: PASS
+EXACT INERTIA REGRESSIONS: PASS
+CANONICAL COVECTOR RECOVERY: PASS
+POINTWISE RECONSTRUCTION: ESTABLISHED
+TRAJECTORY RECONSTRUCTION: OPEN
+PERSISTENT EXISTENCE: OPEN
+GLOBAL CLASSIFICATION: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 3.082

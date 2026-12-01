@@ -1,0 +1,306 @@
+===== CP098 R29FB =====
+CONDITIONAL CANONICAL RECONSTRUCTION
+SymPy: 1.14.0
+
+STAGE 1: predecessor integrity
+PASS: R29EX source integrity
+PASS: R29EY source integrity
+PASS: R29EZ source integrity
+PASS: R29FA source integrity
+PASS: R29FA_CONTINUATION source integrity
+FA verification records reused; expensive FA execution not repeated.
+
+STAGE 2: canonical definitions
+===== CP098 R29EZ =====
+ORIGINAL HAMILTONIAN RECONSTRUCTION
+SymPy: 1.14.0
+
+STAGE 1: source integrity
+PASS: R27U source integrity
+PASS: R29EX source integrity
+PASS: R29EY source integrity
+
+STAGE 2: unrestricted canonical Hamiltonian
+Canonical dimension: 30
+Primary constraints: phi1, phi2
+Unrestricted Hamiltonian constructed.
+
+STAGE 3: differentiate before restriction
+PASS: translation equation
+PASS: first worldline equation
+PASS: translation momentum conservation
+All canonical derivatives obtained before imposing the sector.
+
+STAGE 4: adapted-frame restriction
+PASS: proper-time gauge
+PASS: longitudinal orthogonality
+PASS: restricted curvature invariant
+PASS: restricted coupling coefficient
+PASS: restricted internal energy
+PASS: persistent sector A=0
+PASS: restricted Hamiltonian
+
+STAGE 5: proper-time multiplier
+PASS: longitudinal gauge derivative
+PASS: unique proper-time multiplier
+
+STAGE 6: original geometric equations
+PASS: original U equation matches EY
+PASS: original Q equation matches EY
+PASS: original V equation matches EY
+PASS: original L equation matches EY
+PASS: original Z equation matches EY
+All five canonical vector equations match the reconstructed moving frame.
+
+STAGE 7: original internal equations
+PASS: IA remains constant at pA=0
+PASS: IS derivative
+PASS: IW derivative
+PASS: pS derivative
+PASS: pW derivative
+PASS: pA derivative equals Q compatibility
+pA'=Qcompat
+PASS: persistent internal-sector condition
+
+STAGE 8: preservation of Q compatibility
+PASS: exact Q derivative decomposition
+PASS: unique Q-preserving multiplier
+
+STAGE 9: Lorentz covariance audit
+PASS: rational boost: metric preservation
+PASS: rational boost: canonical pairing
+PASS: rational boost: vector norm
+PASS: rational boost: covector norm
+PASS: rational boost: simultaneous contraction
+PASS: rational boost: reconstructed Q equation
+PASS: rational boost: reconstructed L equation
+PASS: spatial rotation: metric preservation
+PASS: spatial rotation: canonical pairing
+PASS: spatial rotation: vector norm
+PASS: spatial rotation: covector norm
+PASS: spatial rotation: simultaneous contraction
+PASS: spatial rotation: reconstructed Q equation
+PASS: spatial rotation: reconstructed L equation
+
+STAGE 10: exact Hamiltonian constraint
+PASS: H=0 longitudinal reconstruction
+PASS: primary phi1
+PASS: primary phi2
+PASS: secondary chi
+PASS: secondary psi
+
+STAGE 11: reconstruction scope
+The original Hamiltonian vector field was differentiated before restriction.
+Its geometric equations agree with the EY moving-frame system in an adapted Lorentz frame.
+The internal equations agree with the persistent-sector scalar field.
+The conditions a=K and Qcompat=0 preserve the proper-time gauge and the restricted internal sector.
+The Q-preserving lambda multiplier was independently recovered.
+Complete trajectory reconstruction still requires the final constraint and sufficiency audit.
+
+===== R29EZ SUMMARY =====
+SOURCE INTEGRITY: PASS
+UNRESTRICTED HAMILTONIAN: CONSTRUCTED
+DIFFERENTIATION BEFORE RESTRICTION: PASS
+PROPER-TIME MULTIPLIER: PASS
+CANONICAL GEOMETRIC EQUATIONS: PASS
+CANONICAL INTERNAL EQUATIONS: PASS
+Q COMPATIBILITY: PASS
+Q-PRESERVING MULTIPLIER: PASS
+LORENTZ COVARIANCE REGRESSIONS: PASS
+PRIMARY CONSTRAINT RECOVERY: PASS
+SECONDARY CONSTRAINT RECOVERY: PASS
+HAMILTONIAN CONSTRAINT RECOVERY: PASS
+FULL SUFFICIENCY AUDIT: OPEN
+PERSISTENT EXISTENCE: OPEN
+GLOBAL CLASSIFICATION: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 18.232
+R29EZ: PASS
+
+STAGE 3: general canonical covariance
+PASS: general canonical pairing invariance
+PASS: general canonical transformation upper block
+PASS: general canonical transformation lower block
+General covariance argument:
+H(Tz)=H(z)
+gradH(Tz)=T^(-T)*gradH(z)
+J*T^(-T)=T*J
+X_H(Tz)=T*X_H(z)
+
+STAGE 4: Hamiltonian scalar structure
+PASS: Hamiltonian scalar representation
+PASS: total Hamiltonian representation
+Hamiltonian covariance:
+Metric contractions are Lorentz invariant.
+Canonical pairings are Lorentz invariant.
+Internal quantities are Lorentz scalars.
+External multipliers are Lorentz scalars.
+
+STAGE 5: reduced scalar field
+PASS: longitudinal energy rate
+PASS: coupling coefficient rate
+PASS: unique internal compatibility multiplier
+PASS: Q compatibility preserved
+
+STAGE 6: full moving-frame reconstruction
+PASS: complete Gram evolution defect
+PASS: Gram compatibility when D=0
+PASS: moving-frame generator trace
+
+STAGE 7: Gram realizability
+PASS: full Gram determinant factorization
+PASS: exact Gram congruence
+Realizability conditions:
+gamma >= 0
+d >= 0
+gamma*d-b**2 = 0
+
+STAGE 8: constructive initial frame
+PASS: constructive open-chart frame
+PASS: constructive boundary frame
+
+STAGE 9: canonical constraint recovery
+PASS: proper-time normalization
+PASS: longitudinal orthogonality
+PASS: primary phi1 recovery
+PASS: primary phi2 recovery
+PASS: secondary chi recovery
+PASS: secondary psi recovery
+PASS: Hamiltonian constraint recovery
+PASS: B constraint recovery
+PASS: theta constraint recovery
+
+STAGE 10: internal reconstruction
+PASS: internal compatibility elimination
+PASS: eliminated internal coordinate evolution
+PASS: persistent internal acceleration
+PASS: complete compatibility tangency
+
+STAGE 11: necessity and sufficiency argument
+
+THEOREM CANDIDATE
+
+Let I be an interval and let the reduced
+scalar variables be a C1 solution of the
+audited reduced differential equations.
+
+Assume throughout I:
+
+    K > 0
+    N > 0
+    w > 0
+    sigma > 0
+    Qcompat = 0
+    D = 0
+
+Assume that at one initial time the full
+Gram matrix is realizable in R^(1,3).
+
+NECESSITY
+
+Every canonical trajectory in the stated
+proper-time persistent internal sector
+satisfies the reduced scalar equations,
+the Gram realizability conditions and
+both compatibility conditions.
+
+This uses the canonical correspondence
+established in EZ and the preservation
+identities established in FA.
+
+SUFFICIENCY
+
+Choose an initial frame F0 satisfying
+
+    F0.T*eta*F0 = G0.
+
+Solve the linear matrix differential
+equation
+
+    F' = F*Fmatrix.
+
+The reconstructed Gram matrix
+
+    Ghat = F.T*eta*F
+
+satisfies
+
+    Ghat' = Fmatrix.T*Ghat
+            +Ghat*Fmatrix.
+
+Because D=0 throughout I, the prescribed
+Gram matrix satisfies the same equation.
+
+Uniqueness of solutions to the linear
+matrix equation gives
+
+    Ghat = G
+
+throughout the common interval.
+
+Recover the canonical variables:
+
+    u = U
+    q = Q
+    P = eta*V
+    p1 = eta*L
+    p0 = eta*Z
+
+Integrate X'=U from an arbitrary initial X.
+
+Recover internal variables:
+
+    IA = -3/2
+    pA = 0
+    IS = sigma
+    IW = w
+    pS = ps
+    pW = pw
+
+Set a=K and lambda=lambda_required.
+
+At each point, a Lorentz transformation
+takes the reconstructed orthogonal
+timelike-spacelike frame to the adapted
+frame used in EZ.
+
+The scalar Hamiltonian construction
+and canonical covariance extend the
+adapted-frame equations to the full
+reconstructed frame.
+
+All audited canonical equations and
+constraints therefore follow, subject
+to the predecessor lemmas and the
+stated interval assumptions.
+
+The reconstruction is unique up to
+initial frame choice and translation,
+with fixed scalar trajectory and
+specified initial canonical frame.
+
+This is a conditional theorem.
+It does not prove that any trajectory
+satisfying all interval assumptions
+actually exists.
+
+
+===== R29FB SUMMARY =====
+PREDECESSOR SOURCE INTEGRITY: PASS
+CANONICAL COVARIANCE ALGEBRA: PASS
+HAMILTONIAN SCALAR STRUCTURE: PASS
+REDUCED SCALAR COMPATIBILITY: PASS
+GRAM EVOLUTION IDENTITY: PASS
+GRAM CONGRUENCE: PASS
+OPEN FRAME RECONSTRUCTION: PASS
+BOUNDARY FRAME RECONSTRUCTION: PASS
+CANONICAL CONSTRAINT RECOVERY: PASS
+INTERNAL RECONSTRUCTION: PASS
+CONDITIONAL THEOREM ARGUMENT: PROVIDED
+FULL PROOF REVIEW: REQUIRED
+CLEAN FA REPRODUCTION: PENDING
+PERSISTENT EXISTENCE: OPEN
+GLOBAL CLASSIFICATION: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 21.73
+R29FB ALGEBRAIC AUDIT: PASS

@@ -1,0 +1,224 @@
+===== CP098 R29EY =====
+EXACT MOVING-FRAME DYNAMICS
+SymPy: 1.14.0
+
+STAGE 1: predecessor provenance
+PASS: R29EC source available
+R29EC SHA256: c58eea2267a8c6b95844ced10317c3c5a48c173234b8e5d04a532e3493b70511
+PASS: R29EJ source available
+R29EJ SHA256: 015fefe9135f5c8592ed3d3a1d57142d096ef3a64fb8e34bdb52a25e0b68134b
+PASS: R29ER source available
+R29ER SHA256: 0315f3908f8b460764dbfc907fb9ff19e7e76d9229d8e3cb502fd11249d393df
+PASS: R29EW source available
+R29EW SHA256: d362eb81fc74961416496dbf74e7e3459a4e226d528b1fb3724f8f7d4d376217
+PASS: R29EX source available
+R29EX SHA256: 760c1e483385d98cce4c7acca0ccc66036d4778ee978113c8db4b37743d3f5fa
+
+STAGE 2: symbolic canonical variables
+Canonical Gram matrix:
+⎡-1    0    0  0   -T  ⎤
+⎢                      ⎥
+⎢                 -K⋅r ⎥
+⎢0     K    0  0  ─────⎥
+⎢                  2⋅c ⎥
+⎢                      ⎥
+⎢0     0    N  r    y  ⎥
+⎢                      ⎥
+⎢0     0    r  z    h  ⎥
+⎢                      ⎥
+⎢    -K⋅r              ⎥
+⎢-T  ─────  y  h    e  ⎥
+⎣     2⋅c              ⎦
+
+STAGE 3: moving-frame generator
+Moving-frame generator:
+⎡0   K    0   T   0⎤
+⎢                  ⎥
+⎢         N        ⎥
+⎢1   λ   ───  0   0⎥
+⎢        2⋅c       ⎥
+⎢                  ⎥
+⎢   -K             ⎥
+⎢0  ───  -λ   -K  0⎥
+⎢   2⋅c            ⎥
+⎢                  ⎥
+⎢0   0   -1   0   0⎥
+⎢                  ⎥
+⎣0   0    0   -1  0⎦
+PASS: constant canonical translation momentum
+PASS: moving-frame generator traceless
+
+STAGE 4: independent Gram differentiation
+PASS: Gram derivative symmetric
+Frame-derived Gram derivative:
+⎡                                                                              ↪
+⎢  0              0                          0                        0        ↪
+⎢                                                                              ↪
+⎢                                                                              ↪
+⎢                                                                              ↪
+⎢  0            2⋅K⋅λ                        0                        0        ↪
+⎢                                                                              ↪
+⎢                                                                              ↪
+⎢                                                                              ↪
+⎢                                                                              ↪
+⎢  0              0                    -2⋅(N⋅λ + r)           -K⋅N - λ⋅r - y - ↪
+⎢                                                                              ↪
+⎢                                                                              ↪
+⎢                                                                              ↪
+⎢                                                                              ↪
+⎢  0              0                 -K⋅N - λ⋅r - y - z           -2⋅(K⋅r + h)  ↪
+⎢                                                                              ↪
+⎢                               ⎛           2        2    ⎞                    ↪
+⎢-K⋅r   -K⋅(2⋅T⋅c + λ⋅r + y)   -⎝K⋅N⋅r + 4⋅c ⋅h + 4⋅c ⋅λ⋅y⎠             2      ↪
+⎢─────  ─────────────────────  ─────────────────────────────    -K⋅y - T  - e  ↪
+⎢ 2⋅c            2⋅c                          2                                ↪
+⎣                                          4⋅c                                 ↪
+
+↪                 -K⋅r             ⎤
+↪                 ─────            ⎥
+↪                  2⋅c             ⎥
+↪                                  ⎥
+↪         -K⋅(2⋅T⋅c + λ⋅r + y)     ⎥
+↪         ─────────────────────    ⎥
+↪                  2⋅c             ⎥
+↪                                  ⎥
+↪      ⎛           2        2    ⎞ ⎥
+↪     -⎝K⋅N⋅r + 4⋅c ⋅h + 4⋅c ⋅λ⋅y⎠ ⎥
+↪  z  ─────────────────────────────⎥
+↪                    2             ⎥
+↪                 4⋅c              ⎥
+↪                                  ⎥
+↪                     2            ⎥
+↪             -K⋅y - T  - e        ⎥
+↪                                  ⎥
+↪                                  ⎥
+↪                                  ⎥
+↪                   0              ⎥
+↪                                  ⎥
+↪                                  ⎦
+Scalar-derived Gram derivative:
+⎡                                                                              ↪
+⎢  0                     0                                  0                  ↪
+⎢                                                                              ↪
+⎢                                                                              ↪
+⎢                                                                              ↪
+⎢  0                   2⋅K⋅λ                                0                  ↪
+⎢                                                                              ↪
+⎢                                                                              ↪
+⎢                                                                              ↪
+⎢                                                                              ↪
+⎢  0                     0                            -2⋅(N⋅λ + r)           - ↪
+⎢                                                                              ↪
+⎢                                                                              ↪
+⎢                                                                              ↪
+⎢                                                                              ↪
+⎢  0                     0                         -K⋅N - λ⋅r - y - z          ↪
+⎢                                                                              ↪
+⎢                                              ⎛           2        2    ⎞     ↪
+⎢-K⋅r   K⋅(K⋅N⋅w - λ⋅r⋅w + pw⋅r + w⋅y + w⋅z)  -⎝K⋅N⋅r + 4⋅c ⋅h + 4⋅c ⋅λ⋅y⎠     ↪
+⎢─────  ────────────────────────────────────  ─────────────────────────────    ↪
+⎢ 2⋅c                  2⋅c⋅w                                 2                 ↪
+⎣                                                         4⋅c                  ↪
+
+↪                                   -K⋅r                 ⎤
+↪        0                          ─────                ⎥
+↪                                    2⋅c                 ⎥
+↪                                                        ⎥
+↪                    K⋅(K⋅N⋅w - λ⋅r⋅w + pw⋅r + w⋅y + w⋅z)⎥
+↪        0           ────────────────────────────────────⎥
+↪                                   2⋅c⋅w                ⎥
+↪                                                        ⎥
+↪                        ⎛           2        2    ⎞     ⎥
+↪                       -⎝K⋅N⋅r + 4⋅c ⋅h + 4⋅c ⋅λ⋅y⎠     ⎥
+↪ K⋅N - λ⋅r - y - z     ─────────────────────────────    ⎥
+↪                                      2                 ⎥
+↪                                   4⋅c                  ⎥
+↪                                                        ⎥
+↪                                       2                ⎥
+↪   -2⋅(K⋅r + h)                -K⋅y - T  - e            ⎥
+↪                                                        ⎥
+↪                                                        ⎥
+↪          2                                             ⎥
+↪  -K⋅y - T  - e                      0                  ⎥
+↪                                                        ⎥
+↪                                                        ⎦
+
+STAGE 5: component-by-component audit
+PASS: U.U
+PASS: U.Q
+PASS: U.V
+PASS: U.L
+PASS: U.Z
+PASS: Q.Q
+PASS: Q.V
+PASS: Q.L
+CONDITIONAL: Q.Z
+K⋅(K⋅N⋅w + 2⋅T⋅c⋅w + pw⋅r + 2⋅w⋅y + w⋅z)
+────────────────────────────────────────
+                 2⋅c⋅w                  
+PASS: V.V
+PASS: V.L
+PASS: V.Z
+PASS: L.L
+PASS: L.Z
+PASS: Z.Z
+PASS: only Q.Z compatibility remains
+PASS: Q.Z defect equals canonical D
+PASS: complete Gram defect decomposition
+PASS: full Gram evolution on D=0
+
+STAGE 6: internal energy derivative
+PASS: derived longitudinal energy rate
+PASS: derived coupling coefficient rate
+PASS: compatibility target matches EC reduction
+
+STAGE 7: determinant propagation
+PASS: division-free determinant propagation
+PASS: full determinant constant on frame flow
+PASS: scalar determinant defect identity
+PASS: scalar determinant preservation on D=0
+
+STAGE 8: normal Gram propagation
+PASS: normal Gram defect matches EJ
+PASS: normal Gram congruence on D=0
+PASS: normal determinant propagation
+
+STAGE 9: explicit vector regression
+PASS: exact canonical Gram witness
+PASS: direct vector derivative regression
+PASS: four-dimensional Gram rank
+PASS: rank-deficient determinant identity
+
+STAGE 10: finite frame transport regression
+PASS: nilpotent regression generator
+PASS: exact fundamental matrix equation
+PASS: transport matrix invertible
+PASS: finite Gram congruence
+PASS: finite Gram evolution
+PASS: finite transport rank preservation
+
+STAGE 11: conditional reconstruction principle
+For a compatible scalar trajectory with D=0, the full Gram matrix satisfies the moving-frame equation.
+Given an initial Minkowski lift F0, the linear frame equation F'=F*A has a unique local solution for continuous coefficients.
+Its Gram matrix obeys the same linear matrix differential equation as the prescribed scalar Gram matrix.
+ODE uniqueness therefore supplies a conditional Gram trajectory lift.
+This does not yet independently verify every original Hamiltonian equation or constraint.
+
+===== R29EY SUMMARY =====
+PREDECESSOR PROVENANCE: RECORDED
+MOVING-FRAME GENERATOR: PASS
+GRAM DERIVATIVE: PASS
+COMPONENTWISE AUDIT: PASS
+CANONICAL DEFECT DECOMPOSITION: PASS
+INTERNAL ENERGY DERIVATIVE: PASS
+FULL DETERMINANT PROPAGATION: PASS
+NORMAL GRAM PROPAGATION: PASS
+DIRECT VECTOR REGRESSION: PASS
+FINITE TRANSPORT REGRESSION: PASS
+CONDITIONAL GRAM TRAJECTORY LIFT: ESTABLISHED
+FULL HAMILTONIAN RECONSTRUCTION: OPEN
+PERSISTENT EXISTENCE: OPEN
+GLOBAL CLASSIFICATION: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 8.672
+R29EY: PASS

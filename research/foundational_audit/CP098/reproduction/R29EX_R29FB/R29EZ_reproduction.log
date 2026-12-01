@@ -1,0 +1,105 @@
+===== CP098 R29EZ =====
+ORIGINAL HAMILTONIAN RECONSTRUCTION
+SymPy: 1.14.0
+
+STAGE 1: source integrity
+PASS: R27U source integrity
+PASS: R29EX source integrity
+PASS: R29EY source integrity
+
+STAGE 2: unrestricted canonical Hamiltonian
+Canonical dimension: 30
+Primary constraints: phi1, phi2
+Unrestricted Hamiltonian constructed.
+
+STAGE 3: differentiate before restriction
+PASS: translation equation
+PASS: first worldline equation
+PASS: translation momentum conservation
+All canonical derivatives obtained before imposing the sector.
+
+STAGE 4: adapted-frame restriction
+PASS: proper-time gauge
+PASS: longitudinal orthogonality
+PASS: restricted curvature invariant
+PASS: restricted coupling coefficient
+PASS: restricted internal energy
+PASS: persistent sector A=0
+PASS: restricted Hamiltonian
+
+STAGE 5: proper-time multiplier
+PASS: longitudinal gauge derivative
+PASS: unique proper-time multiplier
+
+STAGE 6: original geometric equations
+PASS: original U equation matches EY
+PASS: original Q equation matches EY
+PASS: original V equation matches EY
+PASS: original L equation matches EY
+PASS: original Z equation matches EY
+All five canonical vector equations match the reconstructed moving frame.
+
+STAGE 7: original internal equations
+PASS: IA remains constant at pA=0
+PASS: IS derivative
+PASS: IW derivative
+PASS: pS derivative
+PASS: pW derivative
+PASS: pA derivative equals Q compatibility
+pA'=Qcompat
+PASS: persistent internal-sector condition
+
+STAGE 8: preservation of Q compatibility
+PASS: exact Q derivative decomposition
+PASS: unique Q-preserving multiplier
+
+STAGE 9: Lorentz covariance audit
+PASS: rational boost: metric preservation
+PASS: rational boost: canonical pairing
+PASS: rational boost: vector norm
+PASS: rational boost: covector norm
+PASS: rational boost: simultaneous contraction
+PASS: rational boost: reconstructed Q equation
+PASS: rational boost: reconstructed L equation
+PASS: spatial rotation: metric preservation
+PASS: spatial rotation: canonical pairing
+PASS: spatial rotation: vector norm
+PASS: spatial rotation: covector norm
+PASS: spatial rotation: simultaneous contraction
+PASS: spatial rotation: reconstructed Q equation
+PASS: spatial rotation: reconstructed L equation
+
+STAGE 10: exact Hamiltonian constraint
+PASS: H=0 longitudinal reconstruction
+PASS: primary phi1
+PASS: primary phi2
+PASS: secondary chi
+PASS: secondary psi
+
+STAGE 11: reconstruction scope
+The original Hamiltonian vector field was differentiated before restriction.
+Its geometric equations agree with the EY moving-frame system in an adapted Lorentz frame.
+The internal equations agree with the persistent-sector scalar field.
+The conditions a=K and Qcompat=0 preserve the proper-time gauge and the restricted internal sector.
+The Q-preserving lambda multiplier was independently recovered.
+Complete trajectory reconstruction still requires the final constraint and sufficiency audit.
+
+===== R29EZ SUMMARY =====
+SOURCE INTEGRITY: PASS
+UNRESTRICTED HAMILTONIAN: CONSTRUCTED
+DIFFERENTIATION BEFORE RESTRICTION: PASS
+PROPER-TIME MULTIPLIER: PASS
+CANONICAL GEOMETRIC EQUATIONS: PASS
+CANONICAL INTERNAL EQUATIONS: PASS
+Q COMPATIBILITY: PASS
+Q-PRESERVING MULTIPLIER: PASS
+LORENTZ COVARIANCE REGRESSIONS: PASS
+PRIMARY CONSTRAINT RECOVERY: PASS
+SECONDARY CONSTRAINT RECOVERY: PASS
+HAMILTONIAN CONSTRAINT RECOVERY: PASS
+FULL SUFFICIENCY AUDIT: OPEN
+PERSISTENT EXISTENCE: OPEN
+GLOBAL CLASSIFICATION: OPEN
+PHYSICAL VALIDATION: NOT CLAIMED
+ELAPSED SECONDS: 17.922
+R29EZ: PASS

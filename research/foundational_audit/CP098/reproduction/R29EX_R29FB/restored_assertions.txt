@@ -1,0 +1,22 @@
+15 canonical coordinate-momentum pairs
+30 distinct canonical symbols
+canonical coordinate bracket
+canonical internal bracket
+primary bracket identity
+theta equals 2*psi-H
+{phi1,H}=phi2-chi
+{phi2,H}=-psi
+{chi,H}=theta
+{psi,phi1}=chi-phi2
+{psi,phi2}=psi+g
+{chi,phi1}=-phi1
+{chi,phi2}=0
+total Hamiltonian phi1 evolution
+total Hamiltonian phi2 evolution
+total Hamiltonian chi evolution
+total Hamiltonian psi evolution
+restricted B longitudinal identity
+pA evolution equals Qcompat
+IA evolution vanishes
+g first derivative vanishes
+g second derivative compatibility

@@ -1,0 +1,16 @@
+The previous reproduction classified EX as FAIL
+despite exit code 0 and successful mathematical checks.
+
+Cause:
+The harness required a closing marker not emitted
+by the EX implementation.
+
+Correction:
+Use checkpoint-specific substantive acceptance markers.
+Require successful process exit and all required markers.
+Do not modify mathematical source files.
+
+Previous report:
+/home/d/Research/reproduction/CP098_R29EX_R29FB_20261201_040540
+
+Original failed harness report preserved.
