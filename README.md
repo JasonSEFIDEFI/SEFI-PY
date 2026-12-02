@@ -1,4 +1,71 @@
-# SEFI-PY — SEFI Research Program
+# SEFI-PY | Scientific Engineering and Field Integration
+
+**Jason Duran Dutton · Mathematical physics · Reproducible scientific computing**
+
+## Current mathematical frontier — December 2, 2026
+
+Can geometry, distinguishable entities and interactions emerge from a minimally constrained mathematical structure? The current investigation tests a specific constrained worldline Hamiltonian, rather than assuming the answer.
+
+| Result | Status |
+| --- | --- |
+| Conditional canonical reconstruction and Lorentz covariance | Published computational milestone; formal proof review remains |
+| Higher-order compatibility obstruction | Exact local development certificate |
+| Reflection-fixed elimination | 25 rational slices excluded; 20 positive-N candidates require negative gamma |
+| Continuous recovered branch | gamma = −K, inadmissible for K > 0; completeness open |
+
+[Published December 1 milestone](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/0f573a96e0842ef78ec21064ded28ec2c9f3242f/research/foundational_audit/CP098/CHECKPOINT_R29FB_2026-12-01.md) · [Foundational audit](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/research/emergent-consciousness-math/research/foundational_audit/CP098)
+
+### Geometry and compatibility
+
+$$
+S=\begin{pmatrix}\gamma&b\\b&d\end{pmatrix},\qquad R=\gamma d-b^2.
+$$
+
+Realizability requires gamma and d nonnegative and R = 0. The reduced compatibility defect C controls geometry and energy:
+
+$$
+R'=(6\alpha+4\lambda)R-\gamma C,\qquad E'=-NC.
+$$
+
+The local development audit through R29FQ recovered and independently checked the branch
+
+$$
+\gamma=-K,\qquad F(K,N,w)=0,
+$$
+
+$$
+\begin{aligned}
+F={}&12544K^2N^2-1906624K^3Nw+645792KNw\\
+&+14776336K^2w^4+62799428K^2w^2+8311689w^2.
+\end{aligned}
+$$
+
+The exact decomposition of each restricted generator is
+
+$$
+P_i=(\gamma+K)Q_i+FR_i.
+$$
+
+This certifies branch containment, not exhaustion of all solutions. The development evidence through FQ is awaiting consolidated publication and isolated reproduction. FR is in progress: separate gamma = 0 from gamma > 0 with d = 0, retaining exceptional coefficients through division-free elimination.
+
+### Where we have been and where we are going
+
+Early geometric hypotheses led to classical field simulations, stability analysis, exact constrained Hamiltonian reduction, Gram realizability and higher-order obstruction certificates. The next objective is a complete admissible-state classification and a rigorous persistent-existence or nonexistence result. The stabilization upper bound remains open. The current model assumes a Minkowski background; emergence of spacetime itself and physical particle identification are not established.
+
+## Research videos and interactive experiments
+
+[![Narrated photonics abstract](https://raw.githubusercontent.com/JasonSEFIDEFI/SEFI-Manuscripts/main/media/video-abstracts/photonics_poster.png)](https://youtu.be/ICITJzIhq30)
+
+- [Photonic quantum error correction](https://youtu.be/ICITJzIhq30)
+- [Single Entity Field Interpretation](https://youtu.be/OifuoTEW7PI)
+- [Unified geometric field research](https://youtu.be/j3l01r9OOj8)
+- [Graphical abstract archive](https://github.com/JasonSEFIDEFI/SEFI-Manuscripts/tree/main/media/video-abstracts)
+- [Interactive photonics workbench](https://sefi-photonics-workbench.jasondurandutton.chatgpt.site/)
+
+These videos describe research proposals and models, not experimental confirmations. Matched photonic controls have not established a curvature advantage.
+
+## Earlier results, software and reproducibility
+
 
 **SEFI Research — Scientific Engineering and Field Integration**
 
@@ -59,7 +126,7 @@ The proof employs an exact rational common quadratic Lyapunov certificate, verif
 - [Exact theorem and certificate](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/research/emergent-consciousness-math/research/emergent_consciousness/math/README.md)
 - [Verification scripts](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/research/emergent-consciousness-math/research/emergent_consciousness/math)
 
-**Open checkpoint:** Exact characterization of the full admissible boundary-metric family.
+**Earlier research question:** Exact characterization of the full admissible boundary-metric family; see the current frontier above.
 
 ## Repository navigation
 
@@ -88,7 +155,7 @@ A verified property of a selected mathematical model does not establish that the
 
 The wider program includes manuscripts submitted for scholarly evaluation. **Submission, peer review, acceptance, and publication are different stages.** This README makes no claim of journal acceptance or experimental confirmation. The suitability and novelty of the exact stability result remain subjects for literature review.
 
-Jason Duran Dutton is pursuing Information Technology studies at American InterContinental University, with the stated objective of continuing through an MSIT. An intended degree is not represented as awarded. His professional background includes industrial electrical maintenance, controls, troubleshooting, and safety-regulated technical work.
+Jason Duran Dutton is pursuing Information Technology studies at American InterContinental University, with the goal of graduate study in physics and a doctorate by publication. An intended degree is not represented as awarded. His professional background includes industrial electrical maintenance, controls, troubleshooting, and safety-regulated technical work.
 
 ## Related repositories
 
