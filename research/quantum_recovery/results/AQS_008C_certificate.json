@@ -1,0 +1,13 @@
+{
+  "checkpoint": "AQS-008C",
+  "previous_certificate_sha256": "bc0567d3affc1e83103605bee375eba4242d71a89f504c968a2ad5e8c6470677",
+  "channels_audited": 2560,
+  "exact_real_basis_verified": true,
+  "independent_normalization_constraints": 2,
+  "extreme_point_rank_bound": 1,
+  "max_reversal_symmetry_error": 6.237289866329941e-16,
+  "max_real_basis_imaginary_error": 5.467002951442514e-16,
+  "max_trace_error": 8.881784197001252e-16,
+  "scope": "rectangular four-label saddle geometry",
+  "novelty_established": false
+}

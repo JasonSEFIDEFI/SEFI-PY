@@ -1,0 +1,15 @@
+{
+  "checkpoint": "AQS-008F",
+  "previous_certificate_sha256": "654b03511c045c275be0cefc990a3ce1085666a1e469d8531a4fcd3bae4f914b",
+  "momentum_outcomes": 64,
+  "recovery_kraus_count": 2,
+  "gram_error": 3.769502622074225e-16,
+  "noise_tp_error": 0.0,
+  "recovery_tp_error": 2.220446049250313e-16,
+  "matrix_unit_error": 1.1118783964624298e-16,
+  "bell_fidelity": 0.2578125,
+  "exact_expected_fidelity": "33/128",
+  "strict_unitary_upper_bound": "6599/25600",
+  "hardware_validation": false,
+  "novelty_established": false
+}

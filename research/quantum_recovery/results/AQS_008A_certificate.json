@@ -1,0 +1,1877 @@
+{
+  "checkpoint": "AQS-008A",
+  "previous_certificate_sha256": "277b9ba4997cb63338be4fbf2d0c71bcf84b971a0c5ba46ffdfa274560cdb82f",
+  "source_commit": "cfb09bd14cdd97e31185a3328c46174ccb279b31",
+  "geometry": "prescribed two-mode saddle encoder",
+  "dimensionless_units": true,
+  "design_labels": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0
+    ]
+  ],
+  "J0": 0.1,
+  "alpha": 0.25,
+  "beta": 0.15,
+  "saddle_displacements": [
+    0.0,
+    0.24999999999999992,
+    -0.14999999999999997,
+    0.09999999999999995
+  ],
+  "companion_displacements": [
+    -0.282842712474619,
+    -0.5328427124746189,
+    -0.4328427124746189,
+    -0.6828427124746189
+  ],
+  "weyl_configurations": 256,
+  "rotation_configurations": 257,
+  "max_weyl_error": 8.918059424960677e-16,
+  "max_rotation_error": 4.444914624916e-16,
+  "max_cycle_imaginary_part": 8.326672684688674e-17,
+  "max_magnitude_bound_error": 2.220446049250313e-16,
+  "fixed_rotation_phase_recovery_optimal": true,
+  "fixed_rotation_nonunitary_advantage": false,
+  "half_rotation_optimal_fidelity": 0.9205398002535198,
+  "fock_convergence": [
+    {
+      "cutoff": 8,
+      "max_state_error": 0.000273352821550008,
+      "max_gram_error": 1.86315645737163e-10
+    },
+    {
+      "cutoff": 16,
+      "max_state_error": 1.1748147630632112e-09,
+      "max_gram_error": 5.551115123125783e-15
+    },
+    {
+      "cutoff": 24,
+      "max_state_error": 6.9484899571370355e-15,
+      "max_gram_error": 1.2878587085651816e-14
+    },
+    {
+      "cutoff": 32,
+      "max_state_error": 6.94848996051243e-15,
+      "max_gram_error": 1.2878587085651816e-14
+    }
+  ],
+  "scope": "known fixed common disturbances; vacuum auxiliary",
+  "random_disturbance_mixture_tested": false,
+  "hardware_validation": false,
+  "novelty_established": false,
+  "records": [
+    {
+      "theta": 0.0,
+      "identity_fidelity": 1.0,
+      "exact_optimal_fidelity": 1.0,
+      "phase_corrected_fidelity": 1.0,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.02454369260617026,
+      "identity_fidelity": 0.9999838934488987,
+      "exact_optimal_fidelity": 0.9999871999265426,
+      "phase_corrected_fidelity": 0.9999871999265426,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.04908738521234052,
+      "identity_fidelity": 0.9999355919395074,
+      "exact_optimal_fidelity": 0.9999488089993,
+      "phase_corrected_fidelity": 0.9999488089993,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.07363107781851078,
+      "identity_fidelity": 0.999855149867398,
+      "exact_optimal_fidelity": 0.9998848550878938,
+      "phase_corrected_fidelity": 0.9998848550878936,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.09817477042468103,
+      "identity_fidelity": 0.9997426577714201,
+      "exact_optimal_fidelity": 0.9997953846091543,
+      "phase_corrected_fidelity": 0.9997953846091543,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.1227184630308513,
+      "identity_fidelity": 0.9995982421534448,
+      "exact_optimal_fidelity": 0.9996804624783777,
+      "phase_corrected_fidelity": 0.9996804624783776,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.14726215563702155,
+      "identity_fidelity": 0.999422065226804,
+      "exact_optimal_fidelity": 0.9995401720412067,
+      "phase_corrected_fidelity": 0.9995401720412067,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.1718058482431918,
+      "identity_fidelity": 0.9992143245942162,
+      "exact_optimal_fidelity": 0.9993746149862688,
+      "phase_corrected_fidelity": 0.9993746149862688,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.19634954084936207,
+      "identity_fidelity": 0.9989752528562146,
+      "exact_optimal_fidelity": 0.9991839112387229,
+      "phase_corrected_fidelity": 0.9991839112387229,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.22089323345553233,
+      "identity_fidelity": 0.9987051171513044,
+      "exact_optimal_fidelity": 0.998968198834917,
+      "phase_corrected_fidelity": 0.998968198834917,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.2454369260617026,
+      "identity_fidelity": 0.998404218629289,
+      "exact_optimal_fidelity": 0.998727633778381,
+      "phase_corrected_fidelity": 0.998727633778381,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.2699806186678728,
+      "identity_fidelity": 0.9980728918594095,
+      "exact_optimal_fidelity": 0.998462389877419,
+      "phase_corrected_fidelity": 0.998462389877419,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.2945243112740431,
+      "identity_fidelity": 0.9977115041751341,
+      "exact_optimal_fidelity": 0.9981726585645954,
+      "phase_corrected_fidelity": 0.9981726585645954,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.3190680038802134,
+      "identity_fidelity": 0.9973204549576281,
+      "exact_optimal_fidelity": 0.9978586486984415,
+      "phase_corrected_fidelity": 0.9978586486984415,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.3436116964863836,
+      "identity_fidelity": 0.9969001748601085,
+      "exact_optimal_fidelity": 0.9975205863477427,
+      "phase_corrected_fidelity": 0.9975205863477428,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.36815538909255385,
+      "identity_fidelity": 0.9964511249754618,
+      "exact_optimal_fidelity": 0.9971587145587886,
+      "phase_corrected_fidelity": 0.9971587145587886,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.39269908169872414,
+      "identity_fidelity": 0.9959737959496586,
+      "exact_optimal_fidelity": 0.9967732931060087,
+      "phase_corrected_fidelity": 0.9967732931060087,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.4172427743048944,
+      "identity_fidelity": 0.9954687070436505,
+      "exact_optimal_fidelity": 0.996364598226434,
+      "phase_corrected_fidelity": 0.996364598226434,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.44178646691106466,
+      "identity_fidelity": 0.994936405146567,
+      "exact_optimal_fidelity": 0.9959329223384537,
+      "phase_corrected_fidelity": 0.9959329223384537,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.4663301595172349,
+      "identity_fidelity": 0.994377463743159,
+      "exact_optimal_fidelity": 0.9954785737453666,
+      "phase_corrected_fidelity": 0.9954785737453669,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.4908738521234052,
+      "identity_fidelity": 0.9937924818385466,
+      "exact_optimal_fidelity": 0.9950018763242444,
+      "phase_corrected_fidelity": 0.9950018763242444,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.5154175447295755,
+      "identity_fidelity": 0.9931820828434229,
+      "exact_optimal_fidelity": 0.9945031692006435,
+      "phase_corrected_fidelity": 0.9945031692006435,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.5399612373357456,
+      "identity_fidelity": 0.9925469134229632,
+      "exact_optimal_fidelity": 0.9939828064097371,
+      "phase_corrected_fidelity": 0.9939828064097371,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.5645049299419159,
+      "identity_fidelity": 0.991887642312749,
+      "exact_optimal_fidelity": 0.9934411565444397,
+      "phase_corrected_fidelity": 0.9934411565444397,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.5890486225480862,
+      "identity_fidelity": 0.9912049591050858,
+      "exact_optimal_fidelity": 0.9928786023911279,
+      "phase_corrected_fidelity": 0.9928786023911279,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.6135923151542565,
+      "identity_fidelity": 0.990499573009137,
+      "exact_optimal_fidelity": 0.9922955405535714,
+      "phase_corrected_fidelity": 0.9922955405535714,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.6381360077604268,
+      "identity_fidelity": 0.9897722115883264,
+      "exact_optimal_fidelity": 0.9916923810657032,
+      "phase_corrected_fidelity": 0.9916923810657032,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.662679700366597,
+      "identity_fidelity": 0.9890236194784867,
+      "exact_optimal_fidelity": 0.9910695469938721,
+      "phase_corrected_fidelity": 0.9910695469938721,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.6872233929727672,
+      "identity_fidelity": 0.9882545570902348,
+      "exact_optimal_fidelity": 0.9904274740292291,
+      "phase_corrected_fidelity": 0.9904274740292291,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.7117670855789375,
+      "identity_fidelity": 0.9874657992990501,
+      "exact_optimal_fidelity": 0.9897666100709139,
+      "phase_corrected_fidelity": 0.9897666100709139,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.7363107781851077,
+      "identity_fidelity": 0.9866581341265122,
+      "exact_optimal_fidelity": 0.9890874148007074,
+      "phase_corrected_fidelity": 0.9890874148007074,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.760854470791278,
+      "identity_fidelity": 0.9858323614161248,
+      "exact_optimal_fidelity": 0.9883903592498313,
+      "phase_corrected_fidelity": 0.9883903592498313,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.7853981633974483,
+      "identity_fidelity": 0.9849892915071101,
+      "exact_optimal_fidelity": 0.9876759253585726,
+      "phase_corrected_fidelity": 0.9876759253585726,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.8099418560036186,
+      "identity_fidelity": 0.9841297439095011,
+      "exact_optimal_fidelity": 0.9869446055294185,
+      "phase_corrected_fidelity": 0.9869446055294185,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.8344855486097889,
+      "identity_fidelity": 0.9832545459838007,
+      "exact_optimal_fidelity": 0.9861969021743859,
+      "phase_corrected_fidelity": 0.9861969021743859,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.859029241215959,
+      "identity_fidelity": 0.9823645316283931,
+      "exact_optimal_fidelity": 0.9854333272572295,
+      "phase_corrected_fidelity": 0.9854333272572295,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.8835729338221293,
+      "identity_fidelity": 0.9814605399778158,
+      "exact_optimal_fidelity": 0.9846544018312109,
+      "phase_corrected_fidelity": 0.9846544018312109,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.9081166264282996,
+      "identity_fidelity": 0.9805434141149012,
+      "exact_optimal_fidelity": 0.9838606555731082,
+      "phase_corrected_fidelity": 0.9838606555731082,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.9326603190344698,
+      "identity_fidelity": 0.9796139997996973,
+      "exact_optimal_fidelity": 0.9830526263141366,
+      "phase_corrected_fidelity": 0.9830526263141366,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.9572040116406401,
+      "identity_fidelity": 0.9786731442179667,
+      "exact_optimal_fidelity": 0.9822308595684497,
+      "phase_corrected_fidelity": 0.9822308595684497,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 0.9817477042468103,
+      "identity_fidelity": 0.9777216947519431,
+      "exact_optimal_fidelity": 0.9813959080598776,
+      "phase_corrected_fidelity": 0.9813959080598775,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.0062913968529805,
+      "identity_fidelity": 0.976760497775905,
+      "exact_optimal_fidelity": 0.9805483312475509,
+      "phase_corrected_fidelity": 0.9805483312475509,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.030835089459151,
+      "identity_fidelity": 0.9757903974789932,
+      "exact_optimal_fidelity": 0.9796886948510499,
+      "phase_corrected_fidelity": 0.9796886948510499,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.055378782065321,
+      "identity_fidelity": 0.9748122347175667,
+      "exact_optimal_fidelity": 0.9788175703757032,
+      "phase_corrected_fidelity": 0.9788175703757032,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.0799224746714913,
+      "identity_fidelity": 0.9738268458992505,
+      "exact_optimal_fidelity": 0.977935534638648,
+      "phase_corrected_fidelity": 0.977935534638648,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.1044661672776617,
+      "identity_fidelity": 0.9728350619006907,
+      "exact_optimal_fidelity": 0.977043169296252,
+      "phase_corrected_fidelity": 0.977043169296252,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.1290098598838318,
+      "identity_fidelity": 0.97183770702088,
+      "exact_optimal_fidelity": 0.9761410603734763,
+      "phase_corrected_fidelity": 0.9761410603734763,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.1535535524900022,
+      "identity_fidelity": 0.9708355979717804,
+      "exact_optimal_fidelity": 0.9752297977957469,
+      "phase_corrected_fidelity": 0.9752297977957469,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.1780972450961724,
+      "identity_fidelity": 0.969829542907807,
+      "exact_optimal_fidelity": 0.974309974923882,
+      "phase_corrected_fidelity": 0.9743099749238819,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.2026409377023426,
+      "identity_fidelity": 0.9688203404955991,
+      "exact_optimal_fidelity": 0.9733821880926046,
+      "phase_corrected_fidelity": 0.9733821880926046,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.227184630308513,
+      "identity_fidelity": 0.9678087790253502,
+      "exact_optimal_fidelity": 0.9724470361531492,
+      "phase_corrected_fidelity": 0.9724470361531492,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.2517283229146832,
+      "identity_fidelity": 0.9667956355648166,
+      "exact_optimal_fidelity": 0.9715051200204567,
+      "phase_corrected_fidelity": 0.9715051200204567,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.2762720155208536,
+      "identity_fidelity": 0.9657816751569789,
+      "exact_optimal_fidelity": 0.9705570422254213,
+      "phase_corrected_fidelity": 0.9705570422254214,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.3008157081270237,
+      "identity_fidelity": 0.964767650062182,
+      "exact_optimal_fidelity": 0.9696034064726413,
+      "phase_corrected_fidelity": 0.9696034064726413,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.325359400733194,
+      "identity_fidelity": 0.9637542990454369,
+      "exact_optimal_fidelity": 0.9686448172040987,
+      "phase_corrected_fidelity": 0.9686448172040987,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.3499030933393643,
+      "identity_fidelity": 0.9627423467094162,
+      "exact_optimal_fidelity": 0.967681879169171,
+      "phase_corrected_fidelity": 0.967681879169171,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.3744467859455345,
+      "identity_fidelity": 0.9617325028735504,
+      "exact_optimal_fidelity": 0.966715197001358,
+      "phase_corrected_fidelity": 0.9667151970013581,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.3989904785517047,
+      "identity_fidelity": 0.9607254619994767,
+      "exact_optimal_fidelity": 0.9657453748020788,
+      "phase_corrected_fidelity": 0.9657453748020788,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.423534171157875,
+      "identity_fidelity": 0.9597219026629783,
+      "exact_optimal_fidelity": 0.964773015731877,
+      "phase_corrected_fidelity": 0.964773015731877,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.4480778637640452,
+      "identity_fidelity": 0.9587224870724067,
+      "exact_optimal_fidelity": 0.9637987216093438,
+      "phase_corrected_fidelity": 0.963798721609344,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.4726215563702154,
+      "identity_fidelity": 0.9577278606334689,
+      "exact_optimal_fidelity": 0.9628230925180474,
+      "phase_corrected_fidelity": 0.9628230925180474,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.4971652489763858,
+      "identity_fidelity": 0.9567386515601326,
+      "exact_optimal_fidelity": 0.9618467264217333,
+      "phase_corrected_fidelity": 0.9618467264217333,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.521708941582556,
+      "identity_fidelity": 0.955755470531289,
+      "exact_optimal_fidelity": 0.9608702187880374,
+      "phase_corrected_fidelity": 0.9608702187880372,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.5462526341887264,
+      "identity_fidelity": 0.9547789103927093,
+      "exact_optimal_fidelity": 0.9598941622209269,
+      "phase_corrected_fidelity": 0.9598941622209269,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.5707963267948966,
+      "identity_fidelity": 0.9538095459037172,
+      "exact_optimal_fidelity": 0.9589191461020674,
+      "phase_corrected_fidelity": 0.9589191461020674,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.5953400194010667,
+      "identity_fidelity": 0.9528479335279076,
+      "exact_optimal_fidelity": 0.9579457562412836,
+      "phase_corrected_fidelity": 0.9579457562412836,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.6198837120072371,
+      "identity_fidelity": 0.9518946112671447,
+      "exact_optimal_fidelity": 0.9569745745362646,
+      "phase_corrected_fidelity": 0.9569745745362644,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.6444274046134073,
+      "identity_fidelity": 0.9509500985379845,
+      "exact_optimal_fidelity": 0.9560061786416392,
+      "phase_corrected_fidelity": 0.9560061786416392,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.6689710972195777,
+      "identity_fidelity": 0.9500148960895864,
+      "exact_optimal_fidelity": 0.955041141647526,
+      "phase_corrected_fidelity": 0.955041141647526,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.6935147898257479,
+      "identity_fidelity": 0.9490894859620982,
+      "exact_optimal_fidelity": 0.95408003176764,
+      "phase_corrected_fidelity": 0.9540800317676401,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.718058482431918,
+      "identity_fidelity": 0.94817433148443,
+      "exact_optimal_fidelity": 0.9531234120370169,
+      "phase_corrected_fidelity": 0.9531234120370169,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.7426021750380885,
+      "identity_fidelity": 0.9472698773102657,
+      "exact_optimal_fidelity": 0.9521718400193973,
+      "phase_corrected_fidelity": 0.9521718400193973,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.7671458676442586,
+      "identity_fidelity": 0.9463765494910998,
+      "exact_optimal_fidelity": 0.9512258675242897,
+      "phase_corrected_fidelity": 0.9512258675242897,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.7916895602504288,
+      "identity_fidelity": 0.9454947555850328,
+      "exact_optimal_fidelity": 0.950286040333715,
+      "phase_corrected_fidelity": 0.950286040333715,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.8162332528565992,
+      "identity_fidelity": 0.9446248848000101,
+      "exact_optimal_fidelity": 0.9493528979386123,
+      "phase_corrected_fidelity": 0.9493528979386123,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.8407769454627694,
+      "identity_fidelity": 0.9437673081701401,
+      "exact_optimal_fidelity": 0.9484269732848738,
+      "phase_corrected_fidelity": 0.9484269732848737,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.8653206380689396,
+      "identity_fidelity": 0.9429223787636949,
+      "exact_optimal_fidelity": 0.9475087925289515,
+      "phase_corrected_fidelity": 0.9475087925289515,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.88986433067511,
+      "identity_fidelity": 0.9420904319213563,
+      "exact_optimal_fidelity": 0.9465988748029672,
+      "phase_corrected_fidelity": 0.9465988748029672,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.9144080232812801,
+      "identity_fidelity": 0.941271785523244,
+      "exact_optimal_fidelity": 0.9456977319892397,
+      "phase_corrected_fidelity": 0.9456977319892397,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.9389517158874505,
+      "identity_fidelity": 0.9404667402832319,
+      "exact_optimal_fidelity": 0.9448058685041245,
+      "phase_corrected_fidelity": 0.9448058685041246,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.9634954084936207,
+      "identity_fidelity": 0.939675580069051,
+      "exact_optimal_fidelity": 0.9439237810910555,
+      "phase_corrected_fidelity": 0.9439237810910555,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 1.9880391010997909,
+      "identity_fidelity": 0.9388985722466405,
+      "exact_optimal_fidelity": 0.9430519586226491,
+      "phase_corrected_fidelity": 0.9430519586226491,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.012582793705961,
+      "identity_fidelity": 0.9381359680472192,
+      "exact_optimal_fidelity": 0.9421908819117375,
+      "phase_corrected_fidelity": 0.9421908819117377,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.0371264863121317,
+      "identity_fidelity": 0.9373880029555204,
+      "exact_optimal_fidelity": 0.9413410235311688,
+      "phase_corrected_fidelity": 0.9413410235311688,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.061670178918302,
+      "identity_fidelity": 0.9366548971176452,
+      "exact_optimal_fidelity": 0.9405028476422068,
+      "phase_corrected_fidelity": 0.9405028476422068,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.086213871524472,
+      "identity_fidelity": 0.9359368557669758,
+      "exact_optimal_fidelity": 0.9396768098313597,
+      "phase_corrected_fidelity": 0.9396768098313597,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.110757564130642,
+      "identity_fidelity": 0.9352340696666017,
+      "exact_optimal_fidelity": 0.9388633569554401,
+      "phase_corrected_fidelity": 0.9388633569554401,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.1353012567368124,
+      "identity_fidelity": 0.9345467155667089,
+      "exact_optimal_fidelity": 0.9380629269946681,
+      "phase_corrected_fidelity": 0.9380629269946681,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.1598449493429825,
+      "identity_fidelity": 0.9338749566754004,
+      "exact_optimal_fidelity": 0.9372759489136108,
+      "phase_corrected_fidelity": 0.9372759489136107,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.184388641949153,
+      "identity_fidelity": 0.9332189431414153,
+      "exact_optimal_fidelity": 0.9365028425297404,
+      "phase_corrected_fidelity": 0.9365028425297404,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.2089323345553233,
+      "identity_fidelity": 0.932578812547239,
+      "exact_optimal_fidelity": 0.9357440183894017,
+      "phase_corrected_fidelity": 0.9357440183894017,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.2334760271614935,
+      "identity_fidelity": 0.9319546904111075,
+      "exact_optimal_fidelity": 0.9349998776509578,
+      "phase_corrected_fidelity": 0.9349998776509578,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.2580197197676637,
+      "identity_fidelity": 0.9313466906964265,
+      "exact_optimal_fidelity": 0.9342708119748859,
+      "phase_corrected_fidelity": 0.9342708119748859,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.282563412373834,
+      "identity_fidelity": 0.9307549163271507,
+      "exact_optimal_fidelity": 0.9335572034205908,
+      "phase_corrected_fidelity": 0.9335572034205908,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.3071071049800045,
+      "identity_fidelity": 0.9301794597076865,
+      "exact_optimal_fidelity": 0.9328594243496975,
+      "phase_corrected_fidelity": 0.9328594243496975,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.3316507975861747,
+      "identity_fidelity": 0.9296204032459128,
+      "exact_optimal_fidelity": 0.9321778373355847,
+      "phase_corrected_fidelity": 0.9321778373355847,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.356194490192345,
+      "identity_fidelity": 0.9290778198779304,
+      "exact_optimal_fidelity": 0.9315127950789125,
+      "phase_corrected_fidelity": 0.9315127950789126,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.380738182798515,
+      "identity_fidelity": 0.9285517735931923,
+      "exact_optimal_fidelity": 0.9308646403289103,
+      "phase_corrected_fidelity": 0.9308646403289103,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.405281875404685,
+      "identity_fidelity": 0.9280423199586791,
+      "exact_optimal_fidelity": 0.9302337058101684,
+      "phase_corrected_fidelity": 0.9302337058101684,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.429825568010856,
+      "identity_fidelity": 0.9275495066408335,
+      "exact_optimal_fidelity": 0.9296203141547017,
+      "phase_corrected_fidelity": 0.9296203141547017,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.454369260617026,
+      "identity_fidelity": 0.927073373923981,
+      "exact_optimal_fidelity": 0.9290247778390333,
+      "phase_corrected_fidelity": 0.9290247778390331,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.478912953223196,
+      "identity_fidelity": 0.9266139552240138,
+      "exact_optimal_fidelity": 0.9284473991260618,
+      "phase_corrected_fidelity": 0.9284473991260618,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.5034566458293663,
+      "identity_fidelity": 0.926171277596132,
+      "exact_optimal_fidelity": 0.9278884700114696,
+      "phase_corrected_fidelity": 0.9278884700114696,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.5280003384355365,
+      "identity_fidelity": 0.9257453622354899,
+      "exact_optimal_fidelity": 0.9273482721744375,
+      "phase_corrected_fidelity": 0.9273482721744375,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.552544031041707,
+      "identity_fidelity": 0.9253362249696093,
+      "exact_optimal_fidelity": 0.9268270769324284,
+      "phase_corrected_fidelity": 0.9268270769324283,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.5770877236478773,
+      "identity_fidelity": 0.9249438767414808,
+      "exact_optimal_fidelity": 0.9263251451998136,
+      "phase_corrected_fidelity": 0.9263251451998136,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.6016314162540475,
+      "identity_fidelity": 0.9245683240822897,
+      "exact_optimal_fidelity": 0.9258427274501128,
+      "phase_corrected_fidelity": 0.9258427274501129,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.6261751088602177,
+      "identity_fidelity": 0.9242095695727592,
+      "exact_optimal_fidelity": 0.9253800636816296,
+      "phase_corrected_fidelity": 0.9253800636816296,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.650718801466388,
+      "identity_fidelity": 0.9238676122921281,
+      "exact_optimal_fidelity": 0.9249373833862632,
+      "phase_corrected_fidelity": 0.9249373833862632,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.675262494072558,
+      "identity_fidelity": 0.9235424482538288,
+      "exact_optimal_fidelity": 0.9245149055212893,
+      "phase_corrected_fidelity": 0.9245149055212893,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.6998061866787286,
+      "identity_fidelity": 0.9232340708269631,
+      "exact_optimal_fidelity": 0.924112838483906,
+      "phase_corrected_fidelity": 0.9241128384839061,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.724349879284899,
+      "identity_fidelity": 0.9229424711427185,
+      "exact_optimal_fidelity": 0.9237313800883458,
+      "phase_corrected_fidelity": 0.9237313800883458,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.748893571891069,
+      "identity_fidelity": 0.9226676384849068,
+      "exact_optimal_fidelity": 0.9233707175453649,
+      "phase_corrected_fidelity": 0.9233707175453649,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.773437264497239,
+      "identity_fidelity": 0.9224095606638427,
+      "exact_optimal_fidelity": 0.9230310274439293,
+      "phase_corrected_fidelity": 0.9230310274439295,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.7979809571034093,
+      "identity_fidelity": 0.9221682243728269,
+      "exact_optimal_fidelity": 0.9227124757349177,
+      "phase_corrected_fidelity": 0.9227124757349178,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.82252464970958,
+      "identity_fidelity": 0.921943615526537,
+      "exact_optimal_fidelity": 0.9224152177166804,
+      "phase_corrected_fidelity": 0.9224152177166804,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.84706834231575,
+      "identity_fidelity": 0.921735719580668,
+      "exact_optimal_fidelity": 0.9221393980222923,
+      "phase_corrected_fidelity": 0.9221393980222923,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.8716120349219203,
+      "identity_fidelity": 0.9215445218322105,
+      "exact_optimal_fidelity": 0.921885150608353,
+      "phase_corrected_fidelity": 0.921885150608353,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.8961557275280905,
+      "identity_fidelity": 0.9213700076997907,
+      "exact_optimal_fidelity": 0.9216525987451916,
+      "phase_corrected_fidelity": 0.9216525987451916,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.9206994201342606,
+      "identity_fidelity": 0.9212121629835452,
+      "exact_optimal_fidelity": 0.9214418550083483,
+      "phase_corrected_fidelity": 0.9214418550083483,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.945243112740431,
+      "identity_fidelity": 0.9210709741040377,
+      "exact_optimal_fidelity": 0.9212530212712087,
+      "phase_corrected_fidelity": 0.9212530212712087,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.9697868053466014,
+      "identity_fidelity": 0.9209464283197722,
+      "exact_optimal_fidelity": 0.9210861886986802,
+      "phase_corrected_fidelity": 0.9210861886986801,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 2.9943304979527716,
+      "identity_fidelity": 0.9208385139229007,
+      "exact_optimal_fidelity": 0.9209414377418124,
+      "phase_corrected_fidelity": 0.9209414377418124,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.018874190558942,
+      "identity_fidelity": 0.9207472204127569,
+      "exact_optimal_fidelity": 0.9208188381332632,
+      "phase_corrected_fidelity": 0.9208188381332632,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.043417883165112,
+      "identity_fidelity": 0.9206725386469022,
+      "exact_optimal_fidelity": 0.9207184488835374,
+      "phase_corrected_fidelity": 0.9207184488835374,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.067961575771282,
+      "identity_fidelity": 0.9206144609694027,
+      "exact_optimal_fidelity": 0.9206403182779226,
+      "phase_corrected_fidelity": 0.9206403182779226,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.0925052683774528,
+      "identity_fidelity": 0.9205729813161039,
+      "exact_optimal_fidelity": 0.9205844838740633,
+      "phase_corrected_fidelity": 0.9205844838740633,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.117048960983623,
+      "identity_fidelity": 0.92054809529671,
+      "exact_optimal_fidelity": 0.9205509725001272,
+      "phase_corrected_fidelity": 0.9205509725001273,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.141592653589793,
+      "identity_fidelity": 0.9205398002535198,
+      "exact_optimal_fidelity": 0.9205398002535198,
+      "phase_corrected_fidelity": 0.9205398002535198,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.1661363461959633,
+      "identity_fidelity": 0.92054809529671,
+      "exact_optimal_fidelity": 0.9205509725001272,
+      "phase_corrected_fidelity": 0.9205509725001273,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.1906800388021335,
+      "identity_fidelity": 0.9205729813161039,
+      "exact_optimal_fidelity": 0.9205844838740633,
+      "phase_corrected_fidelity": 0.9205844838740633,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.215223731408304,
+      "identity_fidelity": 0.9206144609694027,
+      "exact_optimal_fidelity": 0.9206403182779226,
+      "phase_corrected_fidelity": 0.9206403182779226,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.2397674240144743,
+      "identity_fidelity": 0.9206725386469022,
+      "exact_optimal_fidelity": 0.9207184488835374,
+      "phase_corrected_fidelity": 0.9207184488835374,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.2643111166206444,
+      "identity_fidelity": 0.9207472204127569,
+      "exact_optimal_fidelity": 0.9208188381332632,
+      "phase_corrected_fidelity": 0.9208188381332632,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.2888548092268146,
+      "identity_fidelity": 0.9208385139229007,
+      "exact_optimal_fidelity": 0.9209414377418124,
+      "phase_corrected_fidelity": 0.9209414377418124,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.313398501832985,
+      "identity_fidelity": 0.9209464283197724,
+      "exact_optimal_fidelity": 0.9210861886986802,
+      "phase_corrected_fidelity": 0.9210861886986802,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.3379421944391554,
+      "identity_fidelity": 0.9210709741040377,
+      "exact_optimal_fidelity": 0.9212530212712087,
+      "phase_corrected_fidelity": 0.9212530212712087,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.3624858870453256,
+      "identity_fidelity": 0.9212121629835452,
+      "exact_optimal_fidelity": 0.9214418550083483,
+      "phase_corrected_fidelity": 0.9214418550083483,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.3870295796514958,
+      "identity_fidelity": 0.9213700076997906,
+      "exact_optimal_fidelity": 0.9216525987451916,
+      "phase_corrected_fidelity": 0.9216525987451916,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.411573272257666,
+      "identity_fidelity": 0.9215445218322105,
+      "exact_optimal_fidelity": 0.921885150608353,
+      "phase_corrected_fidelity": 0.921885150608353,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.436116964863836,
+      "identity_fidelity": 0.9217357195806679,
+      "exact_optimal_fidelity": 0.9221393980222923,
+      "phase_corrected_fidelity": 0.9221393980222923,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.4606606574700063,
+      "identity_fidelity": 0.9219436155265368,
+      "exact_optimal_fidelity": 0.9224152177166804,
+      "phase_corrected_fidelity": 0.9224152177166804,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.485204350076177,
+      "identity_fidelity": 0.9221682243728269,
+      "exact_optimal_fidelity": 0.9227124757349177,
+      "phase_corrected_fidelity": 0.9227124757349178,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.509748042682347,
+      "identity_fidelity": 0.9224095606638427,
+      "exact_optimal_fidelity": 0.9230310274439293,
+      "phase_corrected_fidelity": 0.9230310274439293,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.5342917352885173,
+      "identity_fidelity": 0.922667638484907,
+      "exact_optimal_fidelity": 0.9233707175453649,
+      "phase_corrected_fidelity": 0.9233707175453649,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.5588354278946874,
+      "identity_fidelity": 0.9229424711427185,
+      "exact_optimal_fidelity": 0.9237313800883458,
+      "phase_corrected_fidelity": 0.9237313800883458,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.5833791205008576,
+      "identity_fidelity": 0.923234070826963,
+      "exact_optimal_fidelity": 0.9241128384839059,
+      "phase_corrected_fidelity": 0.924112838483906,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.6079228131070282,
+      "identity_fidelity": 0.9235424482538288,
+      "exact_optimal_fidelity": 0.9245149055212892,
+      "phase_corrected_fidelity": 0.9245149055212893,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.6324665057131984,
+      "identity_fidelity": 0.9238676122921281,
+      "exact_optimal_fidelity": 0.9249373833862632,
+      "phase_corrected_fidelity": 0.9249373833862632,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.6570101983193686,
+      "identity_fidelity": 0.924209569572759,
+      "exact_optimal_fidelity": 0.9253800636816296,
+      "phase_corrected_fidelity": 0.9253800636816296,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.6815538909255388,
+      "identity_fidelity": 0.9245683240822897,
+      "exact_optimal_fidelity": 0.9258427274501126,
+      "phase_corrected_fidelity": 0.9258427274501126,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.706097583531709,
+      "identity_fidelity": 0.9249438767414808,
+      "exact_optimal_fidelity": 0.9263251451998135,
+      "phase_corrected_fidelity": 0.9263251451998135,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.730641276137879,
+      "identity_fidelity": 0.9253362249696093,
+      "exact_optimal_fidelity": 0.9268270769324283,
+      "phase_corrected_fidelity": 0.9268270769324283,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.7551849687440497,
+      "identity_fidelity": 0.9257453622354899,
+      "exact_optimal_fidelity": 0.9273482721744375,
+      "phase_corrected_fidelity": 0.9273482721744375,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.77972866135022,
+      "identity_fidelity": 0.926171277596132,
+      "exact_optimal_fidelity": 0.9278884700114696,
+      "phase_corrected_fidelity": 0.9278884700114696,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.80427235395639,
+      "identity_fidelity": 0.9266139552240138,
+      "exact_optimal_fidelity": 0.9284473991260617,
+      "phase_corrected_fidelity": 0.9284473991260618,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.8288160465625602,
+      "identity_fidelity": 0.9270733739239813,
+      "exact_optimal_fidelity": 0.9290247778390335,
+      "phase_corrected_fidelity": 0.9290247778390335,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.8533597391687304,
+      "identity_fidelity": 0.9275495066408335,
+      "exact_optimal_fidelity": 0.9296203141547017,
+      "phase_corrected_fidelity": 0.9296203141547017,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.877903431774901,
+      "identity_fidelity": 0.9280423199586791,
+      "exact_optimal_fidelity": 0.9302337058101684,
+      "phase_corrected_fidelity": 0.9302337058101684,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.902447124381071,
+      "identity_fidelity": 0.9285517735931923,
+      "exact_optimal_fidelity": 0.9308646403289103,
+      "phase_corrected_fidelity": 0.9308646403289103,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.9269908169872414,
+      "identity_fidelity": 0.9290778198779304,
+      "exact_optimal_fidelity": 0.9315127950789125,
+      "phase_corrected_fidelity": 0.9315127950789124,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.9515345095934116,
+      "identity_fidelity": 0.9296204032459126,
+      "exact_optimal_fidelity": 0.9321778373355845,
+      "phase_corrected_fidelity": 0.9321778373355847,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 3.9760782021995817,
+      "identity_fidelity": 0.9301794597076865,
+      "exact_optimal_fidelity": 0.9328594243496975,
+      "phase_corrected_fidelity": 0.9328594243496975,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.000621894805752,
+      "identity_fidelity": 0.9307549163271507,
+      "exact_optimal_fidelity": 0.9335572034205908,
+      "phase_corrected_fidelity": 0.9335572034205909,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.025165587411922,
+      "identity_fidelity": 0.9313466906964265,
+      "exact_optimal_fidelity": 0.9342708119748859,
+      "phase_corrected_fidelity": 0.9342708119748859,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.049709280018092,
+      "identity_fidelity": 0.9319546904111073,
+      "exact_optimal_fidelity": 0.9349998776509578,
+      "phase_corrected_fidelity": 0.9349998776509578,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.074252972624263,
+      "identity_fidelity": 0.932578812547239,
+      "exact_optimal_fidelity": 0.9357440183894017,
+      "phase_corrected_fidelity": 0.9357440183894017,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.0987966652304335,
+      "identity_fidelity": 0.9332189431414153,
+      "exact_optimal_fidelity": 0.9365028425297404,
+      "phase_corrected_fidelity": 0.9365028425297401,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.123340357836604,
+      "identity_fidelity": 0.9338749566754005,
+      "exact_optimal_fidelity": 0.9372759489136109,
+      "phase_corrected_fidelity": 0.9372759489136109,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.147884050442774,
+      "identity_fidelity": 0.9345467155667089,
+      "exact_optimal_fidelity": 0.9380629269946681,
+      "phase_corrected_fidelity": 0.9380629269946681,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.172427743048944,
+      "identity_fidelity": 0.9352340696666015,
+      "exact_optimal_fidelity": 0.9388633569554399,
+      "phase_corrected_fidelity": 0.9388633569554399,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.196971435655114,
+      "identity_fidelity": 0.9359368557669758,
+      "exact_optimal_fidelity": 0.9396768098313597,
+      "phase_corrected_fidelity": 0.9396768098313597,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.221515128261284,
+      "identity_fidelity": 0.9366548971176452,
+      "exact_optimal_fidelity": 0.9405028476422068,
+      "phase_corrected_fidelity": 0.9405028476422068,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.246058820867455,
+      "identity_fidelity": 0.9373880029555204,
+      "exact_optimal_fidelity": 0.9413410235311688,
+      "phase_corrected_fidelity": 0.9413410235311688,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.270602513473625,
+      "identity_fidelity": 0.9381359680472192,
+      "exact_optimal_fidelity": 0.9421908819117375,
+      "phase_corrected_fidelity": 0.9421908819117376,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.295146206079795,
+      "identity_fidelity": 0.9388985722466404,
+      "exact_optimal_fidelity": 0.943051958622649,
+      "phase_corrected_fidelity": 0.9430519586226489,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.319689898685965,
+      "identity_fidelity": 0.9396755800690508,
+      "exact_optimal_fidelity": 0.9439237810910555,
+      "phase_corrected_fidelity": 0.9439237810910552,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.344233591292136,
+      "identity_fidelity": 0.9404667402832321,
+      "exact_optimal_fidelity": 0.9448058685041247,
+      "phase_corrected_fidelity": 0.9448058685041246,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.368777283898306,
+      "identity_fidelity": 0.941271785523244,
+      "exact_optimal_fidelity": 0.9456977319892397,
+      "phase_corrected_fidelity": 0.9456977319892397,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.3933209765044765,
+      "identity_fidelity": 0.9420904319213563,
+      "exact_optimal_fidelity": 0.9465988748029672,
+      "phase_corrected_fidelity": 0.9465988748029672,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.417864669110647,
+      "identity_fidelity": 0.9429223787636949,
+      "exact_optimal_fidelity": 0.9475087925289514,
+      "phase_corrected_fidelity": 0.9475087925289516,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.442408361716817,
+      "identity_fidelity": 0.9437673081701401,
+      "exact_optimal_fidelity": 0.9484269732848738,
+      "phase_corrected_fidelity": 0.9484269732848737,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.466952054322987,
+      "identity_fidelity": 0.9446248848000101,
+      "exact_optimal_fidelity": 0.9493528979386123,
+      "phase_corrected_fidelity": 0.9493528979386122,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.491495746929157,
+      "identity_fidelity": 0.9454947555850328,
+      "exact_optimal_fidelity": 0.950286040333715,
+      "phase_corrected_fidelity": 0.9502860403337149,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.516039439535327,
+      "identity_fidelity": 0.9463765494910998,
+      "exact_optimal_fidelity": 0.9512258675242897,
+      "phase_corrected_fidelity": 0.9512258675242897,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.540583132141498,
+      "identity_fidelity": 0.9472698773102658,
+      "exact_optimal_fidelity": 0.9521718400193973,
+      "phase_corrected_fidelity": 0.9521718400193973,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.565126824747668,
+      "identity_fidelity": 0.94817433148443,
+      "exact_optimal_fidelity": 0.9531234120370169,
+      "phase_corrected_fidelity": 0.9531234120370169,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.589670517353839,
+      "identity_fidelity": 0.9490894859620982,
+      "exact_optimal_fidelity": 0.9540800317676399,
+      "phase_corrected_fidelity": 0.95408003176764,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.614214209960009,
+      "identity_fidelity": 0.9500148960895864,
+      "exact_optimal_fidelity": 0.9550411416475262,
+      "phase_corrected_fidelity": 0.9550411416475261,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.638757902566179,
+      "identity_fidelity": 0.9509500985379845,
+      "exact_optimal_fidelity": 0.9560061786416392,
+      "phase_corrected_fidelity": 0.9560061786416392,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.663301595172349,
+      "identity_fidelity": 0.9518946112671447,
+      "exact_optimal_fidelity": 0.9569745745362646,
+      "phase_corrected_fidelity": 0.9569745745362644,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.6878452877785195,
+      "identity_fidelity": 0.9528479335279076,
+      "exact_optimal_fidelity": 0.9579457562412836,
+      "phase_corrected_fidelity": 0.9579457562412836,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.71238898038469,
+      "identity_fidelity": 0.9538095459037172,
+      "exact_optimal_fidelity": 0.9589191461020673,
+      "phase_corrected_fidelity": 0.9589191461020674,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.73693267299086,
+      "identity_fidelity": 0.9547789103927092,
+      "exact_optimal_fidelity": 0.9598941622209268,
+      "phase_corrected_fidelity": 0.9598941622209267,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.76147636559703,
+      "identity_fidelity": 0.955755470531289,
+      "exact_optimal_fidelity": 0.9608702187880374,
+      "phase_corrected_fidelity": 0.9608702187880371,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.7860200582032,
+      "identity_fidelity": 0.9567386515601326,
+      "exact_optimal_fidelity": 0.9618467264217332,
+      "phase_corrected_fidelity": 0.9618467264217332,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.81056375080937,
+      "identity_fidelity": 0.9577278606334689,
+      "exact_optimal_fidelity": 0.9628230925180474,
+      "phase_corrected_fidelity": 0.9628230925180474,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.8351074434155406,
+      "identity_fidelity": 0.9587224870724066,
+      "exact_optimal_fidelity": 0.9637987216093438,
+      "phase_corrected_fidelity": 0.9637987216093438,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.859651136021712,
+      "identity_fidelity": 0.9597219026629783,
+      "exact_optimal_fidelity": 0.964773015731877,
+      "phase_corrected_fidelity": 0.964773015731877,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.884194828627882,
+      "identity_fidelity": 0.9607254619994767,
+      "exact_optimal_fidelity": 0.9657453748020788,
+      "phase_corrected_fidelity": 0.9657453748020788,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.908738521234052,
+      "identity_fidelity": 0.9617325028735504,
+      "exact_optimal_fidelity": 0.966715197001358,
+      "phase_corrected_fidelity": 0.9667151970013581,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.933282213840222,
+      "identity_fidelity": 0.9627423467094162,
+      "exact_optimal_fidelity": 0.967681879169171,
+      "phase_corrected_fidelity": 0.967681879169171,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.957825906446392,
+      "identity_fidelity": 0.9637542990454369,
+      "exact_optimal_fidelity": 0.9686448172040987,
+      "phase_corrected_fidelity": 0.9686448172040987,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 4.9823695990525625,
+      "identity_fidelity": 0.964767650062182,
+      "exact_optimal_fidelity": 0.9696034064726413,
+      "phase_corrected_fidelity": 0.9696034064726413,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.006913291658733,
+      "identity_fidelity": 0.9657816751569789,
+      "exact_optimal_fidelity": 0.9705570422254213,
+      "phase_corrected_fidelity": 0.9705570422254214,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.031456984264903,
+      "identity_fidelity": 0.9667956355648166,
+      "exact_optimal_fidelity": 0.9715051200204567,
+      "phase_corrected_fidelity": 0.9715051200204567,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.056000676871073,
+      "identity_fidelity": 0.9678087790253502,
+      "exact_optimal_fidelity": 0.9724470361531492,
+      "phase_corrected_fidelity": 0.9724470361531492,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.080544369477243,
+      "identity_fidelity": 0.9688203404955991,
+      "exact_optimal_fidelity": 0.9733821880926046,
+      "phase_corrected_fidelity": 0.9733821880926046,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.105088062083414,
+      "identity_fidelity": 0.969829542907807,
+      "exact_optimal_fidelity": 0.974309974923882,
+      "phase_corrected_fidelity": 0.9743099749238819,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.129631754689584,
+      "identity_fidelity": 0.9708355979717807,
+      "exact_optimal_fidelity": 0.9752297977957469,
+      "phase_corrected_fidelity": 0.9752297977957469,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.154175447295755,
+      "identity_fidelity": 0.9718377070208801,
+      "exact_optimal_fidelity": 0.9761410603734763,
+      "phase_corrected_fidelity": 0.9761410603734763,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.178719139901925,
+      "identity_fidelity": 0.9728350619006907,
+      "exact_optimal_fidelity": 0.977043169296252,
+      "phase_corrected_fidelity": 0.977043169296252,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.203262832508095,
+      "identity_fidelity": 0.9738268458992506,
+      "exact_optimal_fidelity": 0.977935534638648,
+      "phase_corrected_fidelity": 0.977935534638648,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.227806525114265,
+      "identity_fidelity": 0.9748122347175667,
+      "exact_optimal_fidelity": 0.9788175703757032,
+      "phase_corrected_fidelity": 0.9788175703757032,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.252350217720435,
+      "identity_fidelity": 0.9757903974789932,
+      "exact_optimal_fidelity": 0.9796886948510499,
+      "phase_corrected_fidelity": 0.9796886948510499,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.2768939103266055,
+      "identity_fidelity": 0.976760497775905,
+      "exact_optimal_fidelity": 0.9805483312475509,
+      "phase_corrected_fidelity": 0.9805483312475509,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.301437602932776,
+      "identity_fidelity": 0.9777216947519431,
+      "exact_optimal_fidelity": 0.9813959080598776,
+      "phase_corrected_fidelity": 0.9813959080598775,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.325981295538946,
+      "identity_fidelity": 0.9786731442179667,
+      "exact_optimal_fidelity": 0.9822308595684497,
+      "phase_corrected_fidelity": 0.9822308595684497,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.350524988145116,
+      "identity_fidelity": 0.9796139997996973,
+      "exact_optimal_fidelity": 0.9830526263141366,
+      "phase_corrected_fidelity": 0.9830526263141366,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.375068680751287,
+      "identity_fidelity": 0.9805434141149012,
+      "exact_optimal_fidelity": 0.9838606555731082,
+      "phase_corrected_fidelity": 0.9838606555731082,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.399612373357457,
+      "identity_fidelity": 0.9814605399778158,
+      "exact_optimal_fidelity": 0.9846544018312109,
+      "phase_corrected_fidelity": 0.9846544018312109,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.424156065963627,
+      "identity_fidelity": 0.9823645316283931,
+      "exact_optimal_fidelity": 0.9854333272572295,
+      "phase_corrected_fidelity": 0.9854333272572295,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.448699758569798,
+      "identity_fidelity": 0.9832545459838007,
+      "exact_optimal_fidelity": 0.9861969021743859,
+      "phase_corrected_fidelity": 0.9861969021743859,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.473243451175968,
+      "identity_fidelity": 0.9841297439095009,
+      "exact_optimal_fidelity": 0.9869446055294184,
+      "phase_corrected_fidelity": 0.9869446055294184,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.497787143782138,
+      "identity_fidelity": 0.9849892915071101,
+      "exact_optimal_fidelity": 0.9876759253585726,
+      "phase_corrected_fidelity": 0.9876759253585727,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.522330836388308,
+      "identity_fidelity": 0.9858323614161248,
+      "exact_optimal_fidelity": 0.9883903592498313,
+      "phase_corrected_fidelity": 0.9883903592498313,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.546874528994478,
+      "identity_fidelity": 0.9866581341265122,
+      "exact_optimal_fidelity": 0.9890874148007074,
+      "phase_corrected_fidelity": 0.9890874148007074,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.5714182216006485,
+      "identity_fidelity": 0.9874657992990501,
+      "exact_optimal_fidelity": 0.9897666100709139,
+      "phase_corrected_fidelity": 0.9897666100709139,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.595961914206819,
+      "identity_fidelity": 0.9882545570902348,
+      "exact_optimal_fidelity": 0.9904274740292291,
+      "phase_corrected_fidelity": 0.9904274740292291,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.620505606812989,
+      "identity_fidelity": 0.9890236194784866,
+      "exact_optimal_fidelity": 0.991069546993872,
+      "phase_corrected_fidelity": 0.991069546993872,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.64504929941916,
+      "identity_fidelity": 0.9897722115883264,
+      "exact_optimal_fidelity": 0.9916923810657032,
+      "phase_corrected_fidelity": 0.9916923810657032,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.66959299202533,
+      "identity_fidelity": 0.990499573009137,
+      "exact_optimal_fidelity": 0.9922955405535714,
+      "phase_corrected_fidelity": 0.9922955405535714,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.6941366846315,
+      "identity_fidelity": 0.9912049591050858,
+      "exact_optimal_fidelity": 0.9928786023911279,
+      "phase_corrected_fidelity": 0.9928786023911279,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.71868037723767,
+      "identity_fidelity": 0.991887642312749,
+      "exact_optimal_fidelity": 0.9934411565444397,
+      "phase_corrected_fidelity": 0.9934411565444397,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.743224069843841,
+      "identity_fidelity": 0.9925469134229632,
+      "exact_optimal_fidelity": 0.9939828064097371,
+      "phase_corrected_fidelity": 0.9939828064097371,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.767767762450011,
+      "identity_fidelity": 0.9931820828434228,
+      "exact_optimal_fidelity": 0.9945031692006434,
+      "phase_corrected_fidelity": 0.9945031692006434,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.792311455056181,
+      "identity_fidelity": 0.9937924818385466,
+      "exact_optimal_fidelity": 0.9950018763242444,
+      "phase_corrected_fidelity": 0.9950018763242444,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.816855147662351,
+      "identity_fidelity": 0.994377463743159,
+      "exact_optimal_fidelity": 0.9954785737453666,
+      "phase_corrected_fidelity": 0.9954785737453666,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.841398840268521,
+      "identity_fidelity": 0.994936405146567,
+      "exact_optimal_fidelity": 0.9959329223384537,
+      "phase_corrected_fidelity": 0.9959329223384537,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.8659425328746915,
+      "identity_fidelity": 0.9954687070436505,
+      "exact_optimal_fidelity": 0.996364598226434,
+      "phase_corrected_fidelity": 0.996364598226434,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.890486225480862,
+      "identity_fidelity": 0.9959737959496586,
+      "exact_optimal_fidelity": 0.9967732931060087,
+      "phase_corrected_fidelity": 0.9967732931060087,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.915029918087033,
+      "identity_fidelity": 0.9964511249754618,
+      "exact_optimal_fidelity": 0.9971587145587886,
+      "phase_corrected_fidelity": 0.9971587145587886,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.939573610693203,
+      "identity_fidelity": 0.9969001748601085,
+      "exact_optimal_fidelity": 0.9975205863477427,
+      "phase_corrected_fidelity": 0.9975205863477428,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.964117303299373,
+      "identity_fidelity": 0.9973204549576281,
+      "exact_optimal_fidelity": 0.9978586486984415,
+      "phase_corrected_fidelity": 0.9978586486984415,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 5.988660995905543,
+      "identity_fidelity": 0.9977115041751341,
+      "exact_optimal_fidelity": 0.9981726585645954,
+      "phase_corrected_fidelity": 0.9981726585645954,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 6.013204688511713,
+      "identity_fidelity": 0.9980728918594095,
+      "exact_optimal_fidelity": 0.998462389877419,
+      "phase_corrected_fidelity": 0.998462389877419,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 6.037748381117884,
+      "identity_fidelity": 0.998404218629289,
+      "exact_optimal_fidelity": 0.998727633778381,
+      "phase_corrected_fidelity": 0.998727633778381,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 6.062292073724054,
+      "identity_fidelity": 0.9987051171513044,
+      "exact_optimal_fidelity": 0.998968198834917,
+      "phase_corrected_fidelity": 0.998968198834917,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 6.086835766330224,
+      "identity_fidelity": 0.9989752528562146,
+      "exact_optimal_fidelity": 0.9991839112387229,
+      "phase_corrected_fidelity": 0.9991839112387229,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 6.111379458936394,
+      "identity_fidelity": 0.9992143245942161,
+      "exact_optimal_fidelity": 0.9993746149862688,
+      "phase_corrected_fidelity": 0.9993746149862688,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 6.135923151542564,
+      "identity_fidelity": 0.999422065226804,
+      "exact_optimal_fidelity": 0.9995401720412067,
+      "phase_corrected_fidelity": 0.9995401720412067,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 6.160466844148735,
+      "identity_fidelity": 0.9995982421534448,
+      "exact_optimal_fidelity": 0.9996804624783777,
+      "phase_corrected_fidelity": 0.9996804624783776,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 6.1850105367549055,
+      "identity_fidelity": 0.9997426577714201,
+      "exact_optimal_fidelity": 0.9997953846091543,
+      "phase_corrected_fidelity": 0.9997953846091543,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 6.209554229361076,
+      "identity_fidelity": 0.999855149867398,
+      "exact_optimal_fidelity": 0.9998848550878938,
+      "phase_corrected_fidelity": 0.9998848550878936,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 6.234097921967246,
+      "identity_fidelity": 0.9999355919395074,
+      "exact_optimal_fidelity": 0.9999488089993,
+      "phase_corrected_fidelity": 0.9999488089993,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 6.258641614573416,
+      "identity_fidelity": 0.9999838934488987,
+      "exact_optimal_fidelity": 0.9999871999265426,
+      "phase_corrected_fidelity": 0.9999871999265426,
+      "nonunitary_advantage": 0.0
+    },
+    {
+      "theta": 6.283185307179586,
+      "identity_fidelity": 1.0,
+      "exact_optimal_fidelity": 1.0,
+      "phase_corrected_fidelity": 1.0,
+      "nonunitary_advantage": 0.0
+    }
+  ],
+  "runtime_seconds": 0.06040979699901072
+}
