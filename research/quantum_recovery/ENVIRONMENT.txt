@@ -1,0 +1,6 @@
+Python: 3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+Platform: Linux-7.0.0-48-generic-x86_64-with-glibc2.43
+NumPy: 2.5.5
+SciPy: 1.18.1
+SymPy: 1.14.0
+Matplotlib: 3.11.2

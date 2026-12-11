@@ -1,0 +1,4175 @@
+{
+  "checkpoint": "AQS-003",
+  "symbolic_identities_verified": true,
+  "channel_configurations": 693,
+  "random_cptp_tests": 22176,
+  "max_formula_error": 3.3306690738754696e-16,
+  "max_bell_error": 6.661338147750939e-16,
+  "max_completeness_error": 4.440892098500626e-16,
+  "max_bound_violation": 0.0,
+  "optimal_fidelity": "(1 + abs(z))/2",
+  "recovery_scope": "decoded logical qubit alone",
+  "novelty_established": false,
+  "physical_hardware_validated": false,
+  "records": [
+    {
+      "magnitude": 0.0,
+      "phase": -3.141592653589793,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": 0.0,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.0,
+      "phase": 3.141592653589793,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.5
+    },
+    {
+      "magnitude": 0.05,
+      "phase": -3.141592653589793,
+      "original_fidelity": 0.475,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.4754803679899192,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.47690301168721794,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.47921325969243644,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.4823223304703363,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.48611074417450995,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.49043291419087276,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.49512274194959677,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.5048772580504033,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.5095670858091272,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.5138892558254902,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.5176776695296637,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.5207867403075637,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.5230969883127824,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.5245196320100809,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": 0.0,
+      "original_fidelity": 0.525,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.5245196320100809,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.5230969883127824,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.5207867403075637,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.5176776695296637,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.5138892558254902,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.5095670858091272,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.5048772580504033,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.4951227419495967,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.4904329141908727,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.48611074417450995,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.4823223304703363,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.47921325969243644,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.4769030116872178,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.4754803679899192,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.05,
+      "phase": 3.141592653589793,
+      "original_fidelity": 0.475,
+      "optimal_fidelity": 0.525
+    },
+    {
+      "magnitude": 0.1,
+      "phase": -3.141592653589793,
+      "original_fidelity": 0.45,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.4509607359798385,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.4538060233744356,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.4584265193848728,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.4646446609406726,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.47222148834902,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.4808658283817455,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.49024548389919365,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.5097545161008064,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.5191341716182546,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.5277785116509801,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.5353553390593275,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.5415734806151273,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.5461939766255643,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.5490392640201616,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": 0.0,
+      "original_fidelity": 0.55,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.5490392640201616,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.5461939766255643,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.5415734806151273,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.5353553390593275,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.5277785116509801,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.5191341716182545,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.5097545161008065,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.4902454838991936,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.4808658283817455,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.47222148834902,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.4646446609406726,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.4584265193848728,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.45380602337443565,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.4509607359798385,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.1,
+      "phase": 3.141592653589793,
+      "original_fidelity": 0.45,
+      "optimal_fidelity": 0.55
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": -3.141592653589793,
+      "original_fidelity": 0.425,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.4264411039697578,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.43070903506165353,
+      "optimal_fidelity": 0.5750000000000001
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.4376397790773092,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.4469669914110089,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.4583322325235299,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.4712987425726182,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.48536822584879036,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.49999999999999994,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.5146317741512095,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.5287012574273817,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.5416677674764702,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.553033008588991,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.5623602209226908,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.5692909649383464,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.5735588960302422,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": 0.0,
+      "original_fidelity": 0.575,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.5735588960302422,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.5692909649383464,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.5623602209226908,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.553033008588991,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.5416677674764702,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.5287012574273817,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.5146317741512096,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.49999999999999994,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.48536822584879036,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.47129874257261817,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.4583322325235299,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.4469669914110089,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.4376397790773092,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.4307090350616534,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.4264411039697578,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.15000000000000002,
+      "phase": 3.141592653589793,
+      "original_fidelity": 0.425,
+      "optimal_fidelity": 0.575
+    },
+    {
+      "magnitude": 0.2,
+      "phase": -3.141592653589793,
+      "original_fidelity": 0.4,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.40192147195967715,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.4076120467488714,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.4168530387697455,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.42928932188134533,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.4444429766980398,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.46173165676349104,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.48049096779838724,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.5195090322016129,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.538268343236509,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.5555570233019602,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.570710678118655,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.5831469612302547,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.5923879532511288,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.5980785280403232,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": 0.0,
+      "original_fidelity": 0.6000000000000001,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.5980785280403232,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.5923879532511288,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.5831469612302547,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.570710678118655,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.5555570233019602,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.5382683432365091,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.5195090322016129,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.4804909677983872,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.46173165676349104,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.4444429766980398,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.42928932188134533,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.4168530387697455,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.4076120467488713,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.40192147195967715,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.2,
+      "phase": 3.141592653589793,
+      "original_fidelity": 0.4,
+      "optimal_fidelity": 0.6
+    },
+    {
+      "magnitude": 0.25,
+      "phase": -3.141592653589793,
+      "original_fidelity": 0.37499999999999994,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.3774018399495961,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.3845150584360891,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.39606629846218183,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.41161165235168146,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.43055372087254973,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.45216457095436374,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.4756137097479839,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.524386290252016,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.5478354290456362,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.5694462791274504,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.5883883476483185,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.6039337015378181,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.615484941563911,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.6225981600504039,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": 0.0,
+      "original_fidelity": 0.6250000000000001,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.6225981600504039,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.615484941563911,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.6039337015378181,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.5883883476483185,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.5694462791274504,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.5478354290456363,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.5243862902520162,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.4756137097479839,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.45216457095436374,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.43055372087254973,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.41161165235168146,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.39606629846218183,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.384515058436089,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.3774018399495961,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.25,
+      "phase": 3.141592653589793,
+      "original_fidelity": 0.37499999999999994,
+      "optimal_fidelity": 0.625
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": -3.141592653589793,
+      "original_fidelity": 0.35,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.3528822079395155,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.361418070123307,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.37527955815461816,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.3939339828220178,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.4166644650470597,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.44259748514523656,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.4707364516975807,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.5292635483024193,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.5574025148547637,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.5833355349529403,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.6060660171779823,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.6247204418453819,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.638581929876693,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.6471177920604846,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": 0.0,
+      "original_fidelity": 0.6500000000000001,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.6471177920604846,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.638581929876693,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.6247204418453819,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.6060660171779823,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.5833355349529403,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.5574025148547636,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.5292635483024194,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.47073645169758077,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.44259748514523656,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.4166644650470597,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.3939339828220178,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.37527955815461816,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.3614180701233069,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.3528822079395155,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.30000000000000004,
+      "phase": 3.141592653589793,
+      "original_fidelity": 0.35,
+      "optimal_fidelity": 0.65
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": -3.141592653589793,
+      "original_fidelity": 0.3249999999999999,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.32836257592943463,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.3383210818105247,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.3544928178470546,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.3762563132923542,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.4027752092215697,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.43303039933610926,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.46585919364717754,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.5341408063528226,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.5669696006638907,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.5972247907784306,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.6237436867076461,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.6455071821529456,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.6616789181894753,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.6716374240705655,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": 0.0,
+      "original_fidelity": 0.675,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.6716374240705655,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.6616789181894753,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.6455071821529456,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.6237436867076461,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.5972247907784306,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.5669696006638907,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.5341408063528226,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.4658591936471776,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.4330303993361092,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.4027752092215697,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.3762563132923542,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.3544928178470546,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.3383210818105248,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.32836257592943463,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.35000000000000003,
+      "phase": 3.141592653589793,
+      "original_fidelity": 0.3249999999999999,
+      "optimal_fidelity": 0.675
+    },
+    {
+      "magnitude": 0.4,
+      "phase": -3.141592653589793,
+      "original_fidelity": 0.3000000000000001,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.3038429439193539,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.31522409349774266,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.33370607753949083,
+      "optimal_fidelity": 0.7000000000000001
+    },
+    {
+      "magnitude": 0.4,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.35857864376269055,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.3888859533960796,
+      "optimal_fidelity": 0.7000000000000001
+    },
+    {
+      "magnitude": 0.4,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.42346331352698213,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.46098193559677436,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.5390180644032256,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.576536686473018,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.6111140466039204,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.6414213562373097,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.6662939224605091,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.6847759065022573,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.6961570560806462,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": 0.0,
+      "original_fidelity": 0.7000000000000001,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.6961570560806462,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.6847759065022573,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.6662939224605091,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.6414213562373097,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.6111140466039204,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.5765366864730181,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.5390180644032257,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.46098193559677436,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.4234633135269821,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.3888859533960796,
+      "optimal_fidelity": 0.7000000000000001
+    },
+    {
+      "magnitude": 0.4,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.35857864376269055,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.33370607753949083,
+      "optimal_fidelity": 0.7000000000000001
+    },
+    {
+      "magnitude": 0.4,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.3152240934977427,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.3038429439193539,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.4,
+      "phase": 3.141592653589793,
+      "original_fidelity": 0.3000000000000001,
+      "optimal_fidelity": 0.7
+    },
+    {
+      "magnitude": 0.45,
+      "phase": -3.141592653589793,
+      "original_fidelity": 0.275,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.27932331190927323,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.2921271051849605,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.3129193372319274,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.3409009742330268,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.37499669757058957,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.4138962277178548,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.4561046775463712,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.49999999999999994,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.5438953224536289,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.5861037722821452,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.6250033024294104,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.6590990257669733,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.6870806627680727,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.7078728948150395,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.7206766880907268,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": 0.0,
+      "original_fidelity": 0.7249999999999999,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.7206766880907268,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.7078728948150395,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.6870806627680727,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.6590990257669733,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.6250033024294104,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.5861037722821453,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.5438953224536289,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.49999999999999994,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.45610467754637113,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.4138962277178547,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.37499669757058957,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.3409009742330268,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.3129193372319274,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.29212710518496054,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.27932331190927323,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.45,
+      "phase": 3.141592653589793,
+      "original_fidelity": 0.275,
+      "optimal_fidelity": 0.725
+    },
+    {
+      "magnitude": 0.5,
+      "phase": -3.141592653589793,
+      "original_fidelity": 0.25,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.25480367989919245,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.2690301168721783,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.2921325969243637,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.32322330470336313,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.36110744174509946,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.4043291419087275,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.4512274194959679,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.4999999999999999,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.548772580504032,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.5956708580912724,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.6388925582549004,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.6767766952966368,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.7078674030756362,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.7309698831278216,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.7451963201008077,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": 0.0,
+      "original_fidelity": 0.7499999999999999,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.7451963201008077,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.7309698831278216,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.7078674030756362,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.6767766952966368,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.6388925582549004,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.5956708580912723,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.5487725805040321,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.4999999999999999,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.45122741949596795,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.40432914190872743,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.36110744174509946,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.32322330470336313,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.2921325969243637,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.26903011687217837,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.25480367989919245,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.5,
+      "phase": 3.141592653589793,
+      "original_fidelity": 0.25,
+      "optimal_fidelity": 0.75
+    },
+    {
+      "magnitude": 0.55,
+      "phase": -3.141592653589793,
+      "original_fidelity": 0.22499999999999998,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.2302840478891117,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.2459331285593962,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.27134585661680005,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.3055456351736995,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.3472181859196094,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.39476205609960036,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.44635016144556466,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.4999999999999999,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.5536498385544353,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.6052379439003996,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.6527818140803907,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.6944543648263007,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.7286541433832001,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.7540668714406038,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.7697159521108884,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": 0.0,
+      "original_fidelity": 0.775,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.7697159521108884,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.7540668714406038,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.7286541433832001,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.6944543648263007,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.6527818140803907,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.6052379439003999,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.5536498385544354,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.4999999999999999,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.44635016144556455,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.3947620560996002,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.3472181859196094,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.3055456351736995,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.27134585661680005,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.24593312855939617,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.2302840478891117,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.55,
+      "phase": 3.141592653589793,
+      "original_fidelity": 0.22499999999999998,
+      "optimal_fidelity": 0.775
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": -3.141592653589793,
+      "original_fidelity": 0.19999999999999993,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.20576441587903083,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.22283614024661394,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.2505591163092364,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.28786796564403566,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.3333289300941194,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.385194970290473,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.4414729033951615,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.5585270966048383,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.6148050297095268,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.6666710699058805,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.7121320343559643,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.7494408836907634,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.7771638597533859,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.7942355841209693,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": 0.0,
+      "original_fidelity": 0.7999999999999999,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.7942355841209693,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.7771638597533859,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.7494408836907634,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.7121320343559643,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.6666710699058805,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.6148050297095269,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.5585270966048386,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.4414729033951615,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.3851949702904729,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.3333289300941194,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.28786796564403566,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.2505591163092364,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.222836140246614,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.20576441587903083,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.6000000000000001,
+      "phase": 3.141592653589793,
+      "original_fidelity": 0.19999999999999993,
+      "optimal_fidelity": 0.8
+    },
+    {
+      "magnitude": 0.65,
+      "phase": -3.141592653589793,
+      "original_fidelity": 0.17500000000000004,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.18124478386895018,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.1997391519338319,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.22977237600167288,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.2701902961143721,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.3194396742686294,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.3756278844813458,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.43659564534475825,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.5634043546552416,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.6243721155186542,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.6805603257313706,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.729809703885628,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.7702276239983271,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.800260848066168,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.8187552161310498,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": 0.0,
+      "original_fidelity": 0.825,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.8187552161310498,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.800260848066168,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.7702276239983271,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.729809703885628,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.6805603257313706,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.6243721155186541,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.5634043546552416,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.4365956453447583,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.37562788448134576,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.3194396742686294,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.2701902961143721,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.22977237600167288,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.19973915193383188,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.18124478386895018,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.65,
+      "phase": 3.141592653589793,
+      "original_fidelity": 0.17500000000000004,
+      "optimal_fidelity": 0.825
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": -3.141592653589793,
+      "original_fidelity": 0.1499999999999999,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.15672515185886934,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.1766421636210496,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.2089856356941091,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.2525126265847084,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.3055504184431393,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.3660607986722186,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.431718387294355,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.49999999999999994,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.5682816127056448,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.6339392013277814,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.6944495815568605,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.7474873734152916,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.791014364305891,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.8233578363789505,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.8432748481411307,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": 0.0,
+      "original_fidelity": 0.8500000000000001,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.8432748481411307,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.8233578363789505,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.791014364305891,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.7474873734152916,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.6944495815568605,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.6339392013277816,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.568281612705645,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.49999999999999994,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.4317183872943551,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.3660607986722184,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.3055504184431393,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.2525126265847084,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.2089856356941091,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.17664216362104967,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.15672515185886934,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.7000000000000001,
+      "phase": 3.141592653589793,
+      "original_fidelity": 0.1499999999999999,
+      "optimal_fidelity": 0.8500000000000001
+    },
+    {
+      "magnitude": 0.75,
+      "phase": -3.141592653589793,
+      "original_fidelity": 0.12500000000000003,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.13220551984878864,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.1535451753082675,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.18819889538654555,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.2348349570550447,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.29166116261764924,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.3564937128630913,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.4268411292439519,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.5731588707560482,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.6435062871369087,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.7083388373823508,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.7651650429449555,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.8118011046134547,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.8464548246917325,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.8677944801512114,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": 0.0,
+      "original_fidelity": 0.875,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.8677944801512114,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.8464548246917325,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.8118011046134547,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.7651650429449555,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.7083388373823508,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.6435062871369087,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.5731588707560482,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.4268411292439519,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.35649371286309117,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.29166116261764924,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.2348349570550447,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.18819889538654555,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.15354517530826756,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.13220551984878864,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.75,
+      "phase": 3.141592653589793,
+      "original_fidelity": 0.12500000000000003,
+      "optimal_fidelity": 0.875
+    },
+    {
+      "magnitude": 0.8,
+      "phase": -3.141592653589793,
+      "original_fidelity": 0.09999999999999996,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.10768588783870783,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.1304481869954853,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.16741215507898183,
+      "optimal_fidelity": 0.9000000000000001
+    },
+    {
+      "magnitude": 0.8,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.217157287525381,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.27777190679215913,
+      "optimal_fidelity": 0.9000000000000001
+    },
+    {
+      "magnitude": 0.8,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.3469266270539641,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.4219638711935486,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.5780361288064512,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.6530733729460358,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.7222280932078408,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.7828427124746188,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.8325878449210179,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.8695518130045149,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.8923141121612923,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": 0.0,
+      "original_fidelity": 0.8999999999999999,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.8923141121612923,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.8695518130045149,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.8325878449210179,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.7828427124746188,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.7222280932078408,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.6530733729460361,
+      "optimal_fidelity": 0.8999999999999999
+    },
+    {
+      "magnitude": 0.8,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.5780361288064514,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.4219638711935486,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.346926627053964,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.27777190679215913,
+      "optimal_fidelity": 0.9000000000000001
+    },
+    {
+      "magnitude": 0.8,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.217157287525381,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.16741215507898183,
+      "optimal_fidelity": 0.9000000000000001
+    },
+    {
+      "magnitude": 0.8,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.13044818699548538,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.10768588783870783,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8,
+      "phase": 3.141592653589793,
+      "original_fidelity": 0.09999999999999996,
+      "optimal_fidelity": 0.9
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": -3.141592653589793,
+      "original_fidelity": 0.07499999999999996,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.08316625582862705,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.1073511986827031,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.14662541477141822,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.19947961799571728,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.26388265096666913,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.3373595412448368,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.4170866131431455,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.5829133868568546,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.6626404587551632,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.736117349033331,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.8005203820042829,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.8533745852285819,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.8926488013172971,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.916833744171373,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": 0.0,
+      "original_fidelity": 0.925,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.916833744171373,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.8926488013172971,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.8533745852285819,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.8005203820042829,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.736117349033331,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.6626404587551633,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.5829133868568547,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.4170866131431455,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.3373595412448367,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.26388265096666913,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.19947961799571728,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.14662541477141822,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.10735119868270318,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.08316625582862705,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.8500000000000001,
+      "phase": 3.141592653589793,
+      "original_fidelity": 0.07499999999999996,
+      "optimal_fidelity": 0.925
+    },
+    {
+      "magnitude": 0.9,
+      "phase": -3.141592653589793,
+      "original_fidelity": 0.050000000000000044,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.058646623818546385,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.08425421036992102,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.12583867446385466,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.18180194846605363,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.24999339514117916,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.32779245543570956,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.4122093550927423,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.5877906449072577,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.6722075445642903,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.7500066048588208,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.8181980515339462,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.8741613255361453,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.9157457896300788,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.9413533761814535,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": 0.0,
+      "original_fidelity": 0.9499999999999998,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.9413533761814535,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.9157457896300788,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.8741613255361453,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.8181980515339462,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.7500066048588208,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.6722075445642905,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.5877906449072579,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.4122093550927422,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.32779245543570945,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.24999339514117916,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.18180194846605363,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.12583867446385466,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.0842542103699211,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.058646623818546385,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9,
+      "phase": 3.141592653589793,
+      "original_fidelity": 0.050000000000000044,
+      "optimal_fidelity": 0.95
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": -3.141592653589793,
+      "original_fidelity": 0.024999999999999915,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.034126991808465484,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.061157222057138735,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.10505193415629091,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.16412427893638992,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.23610413931568908,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.3182253696265824,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.407332097042339,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.5926679029576609,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.6817746303734177,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.763895860684311,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.8358757210636101,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.8949480658437092,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.9388427779428613,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.9658730081915347,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": 0.0,
+      "original_fidelity": 0.9750000000000002,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.9658730081915347,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.9388427779428613,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.8949480658437092,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.8358757210636101,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.763895860684311,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.6817746303734179,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.5926679029576611,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.5,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.407332097042339,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.31822536962658227,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.23610413931568908,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.16412427893638992,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.10505193415629091,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.06115722205713882,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.034126991808465484,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 0.9500000000000001,
+      "phase": 3.141592653589793,
+      "original_fidelity": 0.024999999999999915,
+      "optimal_fidelity": 0.9750000000000001
+    },
+    {
+      "magnitude": 1.0,
+      "phase": -3.141592653589793,
+      "original_fidelity": 3.749399456654644e-33,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": -2.945243112740431,
+      "original_fidelity": 0.009607359798384809,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": -2.748893571891069,
+      "original_fidelity": 0.038060233744356645,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": -2.552544031041707,
+      "original_fidelity": 0.08426519384872735,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": -2.356194490192345,
+      "original_fidelity": 0.14644660940672624,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": -2.1598449493429825,
+      "original_fidelity": 0.22221488349019905,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": -1.9634954084936207,
+      "original_fidelity": 0.3086582838174551,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": -1.7671458676442586,
+      "original_fidelity": 0.40245483899193585,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": -1.5707963267948966,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": -1.3744467859455345,
+      "original_fidelity": 0.5975451610080642,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": -1.1780972450961724,
+      "original_fidelity": 0.6913417161825449,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": -0.9817477042468106,
+      "original_fidelity": 0.7777851165098012,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": -0.7853981633974483,
+      "original_fidelity": 0.8535533905932737,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": -0.589048622548086,
+      "original_fidelity": 0.9157348061512728,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": -0.39269908169872414,
+      "original_fidelity": 0.9619397662556434,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": -0.1963495408493623,
+      "original_fidelity": 0.9903926402016153,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": 0.0,
+      "original_fidelity": 1.0,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": 0.1963495408493623,
+      "original_fidelity": 0.9903926402016153,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": 0.39269908169872414,
+      "original_fidelity": 0.9619397662556434,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": 0.589048622548086,
+      "original_fidelity": 0.9157348061512728,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": 0.7853981633974483,
+      "original_fidelity": 0.8535533905932737,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": 0.9817477042468106,
+      "original_fidelity": 0.7777851165098012,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": 1.178097245096172,
+      "original_fidelity": 0.691341716182545,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": 1.3744467859455343,
+      "original_fidelity": 0.5975451610080642,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": 1.5707963267948966,
+      "original_fidelity": 0.5000000000000001,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": 1.7671458676442588,
+      "original_fidelity": 0.40245483899193585,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": 1.9634954084936211,
+      "original_fidelity": 0.3086582838174549,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": 2.1598449493429825,
+      "original_fidelity": 0.22221488349019905,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": 2.356194490192345,
+      "original_fidelity": 0.14644660940672624,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": 2.552544031041707,
+      "original_fidelity": 0.08426519384872735,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": 2.7488935718910685,
+      "original_fidelity": 0.038060233744356735,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": 2.945243112740431,
+      "original_fidelity": 0.009607359798384809,
+      "optimal_fidelity": 1.0
+    },
+    {
+      "magnitude": 1.0,
+      "phase": 3.141592653589793,
+      "original_fidelity": 3.749399456654644e-33,
+      "optimal_fidelity": 1.0
+    }
+  ],
+  "runtime_seconds": 1.0536299979999058
+}
