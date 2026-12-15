@@ -1,3 +1,5 @@
+> **Start here — SEFI research programme:** [Purpose, research map, evidence and publication status](https://github.com/JasonSEFIDEFI/Research/blob/main/RESEARCH_PROGRAMME.md). This repository is one part of the wider independent programme; its specific claims and limitations are documented below.
+
 # SEFI-PY | Scientific Engineering and Field Integration
 
 **Jason Duran Dutton · Mathematical physics · Reproducible scientific computing**
