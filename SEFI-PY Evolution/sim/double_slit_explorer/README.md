@@ -81,7 +81,7 @@ Tailwind v4 is configured through the Vite plugin and the `@theme` block in `src
 - [Feynman Lectures, Volume III, Chapter 1](https://www.feynmanlectures.caltech.edu/III_01.html): quantum interference and the double-slit experiment.
 - [Englert, Physical Review Letters 77, 2154 (1996)](https://doi.org/10.1103/PhysRevLett.77.2154): distinguishability and visibility bound.
 - [David Tong's quantum field theory lectures](https://www.damtp.cam.ac.uk/user/tong/qft.htm): established field-theory context.
-- [Project manuscripts](https://github.com/JasonSEFIDEFI/PhD): the proposed research interpretations.
+- [Project manuscripts](https://github.com/JasonSEFIDEFI/Research): the proposed research interpretations.
 - [SEFI-PY](https://github.com/JasonSEFIDEFI/SEFI-PY): separate computational research.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) before changing scientific claims. The included license permits educational evaluation; it does not declare the owner's research public domain or grant a broad commercial license.
