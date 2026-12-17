@@ -1,3 +1,64 @@
+# Geometry-Dependent Quantum Recovery
+
+Jason Duran Dutton
+
+Scientific Engineering and Field Integration (SEFI)
+
+## Current research status — AQS-M03
+
+The mathematical construction and portable verification
+package are complete for the prescribed channel model.
+
+### Principal results
+
+- Four-dimensional reversal-conjugation symmetry
+  provides a sufficient condition for optimal
+  diagonal unitary recovery.
+- A constructed 64-outcome stochastic momentum
+  distribution realizes an asymmetric channel.
+- Optimal logical CPTP entanglement fidelity: 9/32.
+- Every logical unitary achieves fidelity strictly
+  below 1799/6400.
+- Certified recovery advantage exceeds 1/6400.
+- The optimal recovery uses two Kraus operators.
+
+### Reproduction
+
+See [portable verification](portable/README.md)
+and [AQS-M03](MILESTONE_AQS_M03.md).
+
+Using Python 3.12 and the recorded dependencies:
+
+    cd portable
+    bash run_all.sh
+
+The portable package passed isolated-directory
+verification using the existing scientific environment.
+
+### Academic review
+
+- [Central research programme](https://github.com/JasonSEFIDEFI/Research)
+- [Mathematical results catalogue](https://github.com/JasonSEFIDEFI/Research/blob/main/THEOREM_CATALOGUE.md)
+- [Technical research summary](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md)
+- [Geometry-aware QEC perspective](https://github.com/JasonSEFIDEFI/Research/tree/main/Geometric-QEC)
+
+The December technical and perspective manuscripts
+remain private for faculty consultation.
+
+The mathematical recovery separation does not establish
+hardware advantage, practical high-fidelity memory,
+fault tolerance, or superiority over conventional encoders.
+Independent proof review and literature positioning remain open.
+
+## Historical AQS-M01 record
+
+The original milestone documentation follows.
+Its pending reproduction and oscillator-connection
+statements describe the earlier research state and
+are superseded by the completed AQS-M03 package.
+
+---
+
 # Residual-State Quantum Recovery
 
 Author: Jason Duran Dutton
