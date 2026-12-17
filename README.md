@@ -8,6 +8,8 @@ The objective is to understand what constrained mathematical models actually per
 
 ## Choose an investigation
 
+[Mathematical results catalogue](https://github.com/JasonSEFIDEFI/Research/blob/main/THEOREM_CATALOGUE.md) · [Current quantum recovery documentation](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/research/aqs-quantum-recovery/research/quantum_recovery)
+
 | Research track | Question | Start here |
 |---|---|---|
 | Quantum recovery | When can a logical unitary attain optimal recovery? | [Frozen model, figures and checks](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/f437656f92f06d8948e1241a0b41bb075361ceab/research/quantum_recovery) · [Reproduction instructions](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md) |
