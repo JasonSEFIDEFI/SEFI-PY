@@ -1,0 +1,14 @@
+{
+  "scope": "global optimum over every logical unitary for CP012 channel",
+  "F_CPTP_exact": "17/32",
+  "F_CPTP_numeric": 0.53125,
+  "unitary_lower_numeric": 0.5288859413428559,
+  "unitary_upper_numeric": 0.5289162007307046,
+  "gap_lower_numeric": 0.0023337992692954303,
+  "gap_upper_numeric": 0.0023640586571441035,
+  "unitary_bracket_width": 3.0259387848619035e-05,
+  "interval_grid": 256,
+  "taylor_remainder_upper": 3.3738328640619616e-05,
+  "fidelity_target_met": true,
+  "gap_target_met": true
+}

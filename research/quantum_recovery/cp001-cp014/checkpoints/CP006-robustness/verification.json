@@ -1,0 +1,28 @@
+{
+  "scope": "valid Schur channels; common timing shift with exact matched inverse",
+  "baseline_gap": 0.006286900006531482,
+  "loss_coefficients": {
+    "TV": 1.676776695296637,
+    "force": 9.25124216951923,
+    "kick": 2.2769073827589525,
+    "cross": 3.7445954083668345,
+    "timing_sin_squared": 4.994779601765429
+  },
+  "one_at_a_time_sufficient_thresholds": {
+    "probability_total_variation": 0.0037493961027525325,
+    "force_label_absolute": 0.0006795736065850063,
+    "kick_index_absolute": 0.002761157548232629,
+    "matched_timing_radians": 0.07097105429011666
+  },
+  "simultaneous_budgets": {
+    "TV": 0.00037493961027525326,
+    "force": 6.795736065850064e-05,
+    "kick": 0.00027611575482326293,
+    "timing": 0.02243877886332327
+  },
+  "worst_case_guaranteed_gap_at_simultaneous_budgets": 0.0037720697399639233,
+  "sample_count": 64,
+  "min_sampled_witness_gap": 0.006254961268650827,
+  "direct_oscillator_error_at_worst_sample": 2.0206059048177903e-14,
+  "note": "Numerical unitary searches are candidate values; analytical guarantee uses the CP004 proof, not the searches."
+}

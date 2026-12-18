@@ -1,0 +1,21 @@
+{
+  "scope": "independent forward/inverse pulse durations; fixed ideal recovery, no phase recalibration",
+  "baseline_gap": 0.006286900006531482,
+  "loss_coefficients": {
+    "inverse_time_sin_squared": 4.994779601765429,
+    "mismatch_sin_squared": 2.3030776503073436,
+    "deterministic_phase": 1.4330490161558127
+  },
+  "sufficient_timing_thresholds_rad": {
+    "forward_only": 0.10238781365435651,
+    "inverse_only": 0.05848655576688444,
+    "matched": 0.07097105428978481,
+    "simultaneous_box": 0.04161784256345633
+  },
+  "tested_simultaneous_box_rad": 0.033294274050765064,
+  "box_guaranteed_gap": 0.0022802966051497426,
+  "sample_count": 68,
+  "min_sampled_witness_gap": 0.006287463392580683,
+  "max_direct_oscillator_error": 2.1760371282653068e-14,
+  "note": "Timing thresholds are sufficient, not failure points. Numerical optimizer provides attained unitary values only."
+}

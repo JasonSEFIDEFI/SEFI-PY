@@ -1,0 +1,14 @@
+{
+  "scope": "fixed 8x8 kick grid and correlation family",
+  "t_exact": "50*sqrt(2)/191 + 206/191",
+  "t_numeric": 1.4487470058568312,
+  "support": 12,
+  "primal_exact": "50*sqrt(2)/191 + 206/191",
+  "dual_exact": "50*sqrt(2)/191 + 206/191",
+  "F_CPTP_exact": "25*sqrt(2)/764 + 147/382",
+  "F_CPTP_numeric": 0.4310933757321039,
+  "strict_gap_lower_exact": "sqrt(2)/6112 + 103/152800",
+  "strict_gap_lower_numeric": 0.0009054668786605195,
+  "exact_reconstruction": true,
+  "exact_primal_dual_certificate": true
+}

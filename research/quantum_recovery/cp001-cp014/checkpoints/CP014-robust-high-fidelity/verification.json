@@ -1,0 +1,18 @@
+{
+  "scope": "CP012 channel; ideal matched control and independent Gaussian momentum broadening",
+  "continuous_sigma_range": [
+    0,
+    0.05
+  ],
+  "variance_subintervals": 20,
+  "interval_grid": 128,
+  "certified_CPTP_lower_over_range": 0.5249287036250246,
+  "certified_gap_lower_over_range": 0.0018804363122550862,
+  "direct_cutoff64_errors": [
+    2.2426505097428162e-14,
+    2.242650513181067e-14
+  ],
+  "maximum_broadening_tested": 0.05,
+  "all_final_cycle_targets_met": true,
+  "note": "Interval phase bounds certify all sigma values in the specified range. Oscillator/quadrature errors are numerical discrepancies."
+}

@@ -1,0 +1,16 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "support": 12,
+  "cutoff": 64,
+  "max_channel_error": 2.042810365310288e-14,
+  "cross_solver_error": 3.197442310920451e-14,
+  "cptp_witness": 0.4310933757321046,
+  "unitary_witness": 0.42480647572557173,
+  "numerical_unitary_candidate": 0.42480647572557173,
+  "analytical_gap": 0.006286900006531482,
+  "observed_witness_gap": 0.0062869000065328695,
+  "computed_perturbation_gap_lower": 0.0062869000064906255,
+  "note": "Finite-cutoff errors are computed discrepancies, not rigorous truncation bounds."
+}

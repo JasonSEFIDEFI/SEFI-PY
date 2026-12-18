@@ -1,0 +1,21 @@
+{
+  "scope": "canonical 64-kick Fourier weights",
+  "minimum_score": "-6*sqrt(2)/7 - 4/7",
+  "minimizing_kick": [
+    7,
+    3
+  ],
+  "maximum_t_exact": "-1/2 + 3*sqrt(2)/4",
+  "maximum_t_numeric": 0.5606601717798213,
+  "zero_probability_kicks": [
+    [
+      7,
+      3
+    ]
+  ],
+  "CPTP_fidelity_exact": "3*sqrt(2)/32 + 3/16",
+  "CPTP_fidelity_numeric": 0.3200825214724777,
+  "strict_gap_lower_bound_exact": "-1/3200 + 3*sqrt(2)/6400",
+  "strict_gap_lower_bound_numeric": 0.0003504126073623883,
+  "exact_reconstruction": true
+}

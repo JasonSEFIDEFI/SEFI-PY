@@ -1,5 +1,26 @@
 # Geometry-Dependent Quantum Recovery
 
+## Latest research release — CP001–CP014
+
+The complete reproducible research package is available
+in [CP001–CP014](cp001-cp014/README.md).
+
+The latest construction establishes an optimal CPTP
+fidelity of 53.125%, a certified advantage exceeding
+0.0023337 over all logical unitaries, and robust
+higher-fidelity recovery under finite Gaussian
+momentum broadening.
+
+Independent reproduction and research collaboration
+are welcomed.
+
+The results are theoretical and do not establish
+practical fault-tolerant quantum error correction.
+
+---
+
+# Geometry-Dependent Quantum Recovery
+
 Jason Duran Dutton
 
 Scientific Engineering and Field Integration (SEFI)

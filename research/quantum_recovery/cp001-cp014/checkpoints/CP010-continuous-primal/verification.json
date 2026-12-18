@@ -1,0 +1,11 @@
+{
+  "scope": "Exact feasible construction on the continuous momentum torus",
+  "support_size": 12,
+  "t_lower_bound": 1.661023065544355,
+  "minimum_probability": 0.012508398908670853,
+  "optimal_CPTP_fidelity": 0.45762788319304437,
+  "optimal_unitary_fidelity": 0.450419802086127,
+  "exact_recovery_gap": 0.007208081106917402,
+  "exact_channel_reconstruction": true,
+  "exact_recovery_certificate": true
+}

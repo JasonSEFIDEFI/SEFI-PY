@@ -1,0 +1,13 @@
+{
+  "scope": "exact unitary optimum for valid G(t)",
+  "minimum_squared_distance_exact": "-4*sqrt(sqrt(2)/2 + 1)/(sqrt(2)/2 + 2) + 2",
+  "minimum_squared_distance_numeric": 0.06943268886689566,
+  "t": "50*sqrt(2)/191 + 206/191",
+  "CPTP_fidelity": 0.4310933757321039,
+  "unitary_optimum": 0.4248064757255724,
+  "exact_gap": "(50*sqrt(2)/191 + 206/191)*(-4*sqrt(sqrt(2)/2 + 1)/(sqrt(2)/2 + 2) + 2)/16",
+  "gap_numeric": 0.006286900006531501,
+  "original_t_exact_gap": 0.0010848857635452447,
+  "ratio_to_original_certified_lower_bound": 40.23616004180161,
+  "exact_witness_verified": true
+}

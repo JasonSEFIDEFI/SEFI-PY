@@ -1,0 +1,13 @@
+{
+  "scope": "four-level register, same force labels, new rational rank-two recovery and continuous kick law",
+  "t_exact": "9/4",
+  "F_CPTP_exact": "17/32",
+  "F_CPTP_numeric": 0.53125,
+  "support_size": 13,
+  "minimum_weight_numeric": 0.0020958157442236155,
+  "row_projector_determinant_exact": "-4064256/17850625",
+  "unimodular_vector_excluded": true,
+  "strict_unitary_advantage": true,
+  "exact_channel_reconstruction": true,
+  "exact_primal_dual_recovery": true
+}

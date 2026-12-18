@@ -1,0 +1,18 @@
+{
+  "scope": "all momentum probability laws on the continuous torus; fixed labels and G(t) family",
+  "grid_for_interval_enclosure": 1024,
+  "primal_t_numeric": 1.661023065544355,
+  "dual_upper_numeric": 1.6613864524671418,
+  "certified_rational_bracket": [
+    "1661023/1000000",
+    "1661387/1000000"
+  ],
+  "bracket_width": 0.000364,
+  "max_CPTP_interval": [
+    0.457627875,
+    0.457673375
+  ],
+  "q_grid_lower": -0.0002592856908449903,
+  "continuum_taylor_remainder_upper": 0.00010410214371852596,
+  "strict_width_target_met": true
+}

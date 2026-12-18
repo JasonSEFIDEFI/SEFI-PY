@@ -1,0 +1,20 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "min_probability": 0.008657767090268656,
+  "max_probability": 0.022129940987439943,
+  "weights_sum": 1.0,
+  "fourier_max_error": 3.3306690738754696e-16,
+  "primal_value": 0.28125,
+  "dual_value": 0.28125,
+  "kraus_trace_fidelity": 0.28124999999999994,
+  "unitary_candidate_fidelity": 0.28016511423645474,
+  "unitary_candidate_phases": [
+    -0.7853981865941032,
+    -0.3926990822541967,
+    0.3926990912335192
+  ],
+  "unitary_certified_upper": 0.28109375,
+  "certified_gap_lower": 0.00015625
+}

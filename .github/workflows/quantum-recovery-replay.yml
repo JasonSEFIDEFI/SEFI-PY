@@ -1,0 +1,41 @@
+name: Quantum Recovery Reproduction
+
+on:
+  push:
+    branches:
+      - research/aqs-quantum-recovery
+    paths:
+      - 'research/quantum_recovery/cp001-cp014/**'
+      - '.github/workflows/quantum-recovery-replay.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    defaults:
+      run:
+        working-directory: research/quantum_recovery/cp001-cp014
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install scientific dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Reproduce all checkpoints
+        run: bash run_all.sh "$RUNNER_TEMP/qec-replay"
+
+      - name: Preserve independent results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: quantum-recovery-results
+          path: ${{ runner.temp }}/qec-replay
