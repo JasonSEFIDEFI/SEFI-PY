@@ -10,7 +10,7 @@ The objective is to understand what constrained mathematical models actually per
 
 | Research track | Question | Start here |
 |---|---|---|
-| Quantum recovery | When can a logical unitary attain optimal recovery? | [Frozen model, figures and checks](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/f437656f92f06d8948e1241a0b41bb075361ceab/research/quantum_recovery) · [Reproduction instructions](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md) |
+| Quantum recovery | When can a logical unitary attain optimal recovery? | [CP001–CP014 frozen model and certificates](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/997957cc7fcb11343eeec53a5ceb7ec433ad4892/research/quantum_recovery/cp001-cp014) · [Successful replay](https://github.com/JasonSEFIDEFI/SEFI-PY/actions/runs/50299009797) · [Reproduction instructions](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md) |
 | Worldline foundations | Which trajectories can be compatible and geometrically realizable? | [Frozen December 1 checkpoint](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/0f573a96e0842ef78ec21064ded28ec2c9f3242f/research/foundational_audit/CP098/CHECKPOINT_R29FB_2026-12-01.md) · [Research branch](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/research/emergent-consciousness-math/research/foundational_audit/CP098) |
 | Stability of switched systems | What uncertainty is compatible with stability for a specific model? | [Exact threshold certificate](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/0f573a96e0842ef78ec21064ded28ec2c9f3242f/research/emergent_consciousness/math/README.md) |
 | Localized fields | Which structures survive finite-domain tests, and where do obstructions arise? | [Vortex studies](research/2026-10-19/) · [Vortex Research Console](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/main/SEFI-PY%20Evolution/sim/vortex_console) |
@@ -18,9 +18,9 @@ The objective is to understand what constrained mathematical models actually per
 
 ## Quantum recovery
 
-<p align="center"><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/Research/54994877645af3b1de3e001b54b78e431ac64ea3/assets/geometry-aware-qec/qec-displacement-surfaces.webp" alt="Conditional force labels on the prescribed displacement surfaces" width="800"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/Research/e376cfd99aaa4295a2fe6d11fd6ed31c892846d6/assets/geometry-aware-qec/cp014-neon-graphical-abstract.webp" alt="Prescribed geometry, CP012 channel and CP014 mathematical certificates" width="800"></p>
 
-*Model-based mathematical surfaces from the newest perspective; the saddle describes prescribed displacements, not a newly established physical field.*
+*Model-based graphical abstract, not measured hardware data or a new physical field.*
 
 
 <p align="center"><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/SEFI-PY/f437656f92f06d8948e1241a0b41bb075361ceab/research/quantum_recovery/figures/manuscript/FIG02_residual_channel.png" alt="Residual quantum channel in conditional oscillator dynamics" width="800"></p>
@@ -28,7 +28,11 @@ The objective is to understand what constrained mathematical models actually per
 
 *Conditional oscillator dynamics generates a specific residual channel. The separate quantum-recovery branch holds the exact certificates and numerical convergence checks.*
 
-For a constructed four-dimensional example, general recovery achieves entanglement fidelity 9/32; every logical unitary is strictly below 1799/6400. The gap exceeds 1/6400. The result is model-specific, not a high-fidelity memory or hardware advantage. [Verification guide](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md).
+The December 18 CP001–CP014 release extends the original 9/32 baseline to a different constructed four-level channel with exact optimal general-recovery fidelity **17/32 = 0.53125**. CP013 certifies a gap **greater than 0.0023337** over every logical unitary; CP014 guarantees fixed-recovery fidelity **greater than 0.5249** and gap **greater than 0.00188** throughout 0 ≤ σ ≤ 0.05 for the specified independent Gaussian momentum broadening and ideal matched control. The 13 checkpoint directories plus the consolidated audit passed a separate GitHub-hosted Linux replay. These are model-specific mathematical results, not hardware advantage, fault tolerance, or a high-fidelity memory.
+
+<p align="center"><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/Research/e376cfd99aaa4295a2fe6d11fd6ed31c892846d6/assets/geometry-aware-qec/cp014-neon-certificates.webp" alt="Exact general recovery fidelity, global unitary enclosure, and certified broadening advantage" width="800"></p>
+
+[Verification guide](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md) · [Frozen CP014 evidence](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/997957cc7fcb11343eeec53a5ceb7ec433ad4892/research/quantum_recovery/cp001-cp014) · [Successful replay](https://github.com/JasonSEFIDEFI/SEFI-PY/actions/runs/50299009797) · [Public SEFI-to-QEC perspective](https://github.com/JasonSEFIDEFI/Research/blob/main/Geometric-QEC/README.md).
 
 <p align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/4/45/Wigner_function_of_simple_harmonic_oscillator.png" alt="Wigner functions of harmonic oscillator number states n=0,1,2,5,10,20" width="780"></p>
 
