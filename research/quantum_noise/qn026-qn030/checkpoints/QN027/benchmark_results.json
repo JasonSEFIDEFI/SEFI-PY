@@ -1,0 +1,10 @@
+{
+  "mixed_8": 1.089551766985096,
+  "mixed_16": 1.617599876015447,
+  "strong_relaxation": 1.0531448479741812,
+  "weak_mixed": 0.8656493910821155,
+  "relaxation_only": 0.7553904079832137,
+  "dephasing_only": 0.8341479040682316,
+  "commuting_control": 0.20632645499426872,
+  "uncertainty_control": 1.044378341990523
+}

@@ -1,0 +1,15 @@
+{
+  "checkpoint": "QN030",
+  "status": "PASS",
+  "cases_audited": {
+    "QN026": 9,
+    "QN027": 8,
+    "QN028": 9,
+    "QN029": 9
+  },
+  "total_cases": 35,
+  "optimizer_rerun": false,
+  "independent_transfer_powering": true,
+  "unrestricted_joint_recovery_claim": false,
+  "physical_validation_claim": false
+}

@@ -1,0 +1,11 @@
+{
+  "correlated_8": 0.3639173679985106,
+  "correlated_16": 0.36454701598268,
+  "strong_8": 0.13535632600542158,
+  "weak_8": 0.38903766800649464,
+  "independent_8": 0.5560912889195606,
+  "short_kraus_check": 0.03939115803223103,
+  "excessive_uncertainty_control": 0.3705760519951582,
+  "commuting_control": 0.054371112026274204,
+  "unitary_control": 0.0654340599430725
+}

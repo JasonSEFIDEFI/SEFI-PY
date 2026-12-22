@@ -1,0 +1,11 @@
+{
+  "grover_moderate": 0.4745618209708482,
+  "bv_moderate": 0.1704209860181436,
+  "dj_uniform_functions": 0.6145600649761036,
+  "dj_balanced_classes": 0.8450113630387932,
+  "ghz_moderate": 0.03699141298420727,
+  "grover_weak": 0.4661583029665053,
+  "bv_weak": 0.18802374799270183,
+  "grover_noiseless": 0.02274972607847303,
+  "bv_noiseless": 0.06847031798679382
+}
