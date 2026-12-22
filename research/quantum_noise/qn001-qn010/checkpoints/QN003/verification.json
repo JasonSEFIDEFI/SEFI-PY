@@ -1,0 +1,29 @@
+{
+  "checkpoint": "QN003",
+  "status": "PASS",
+  "distribution_A": [
+    "5/8",
+    "1/24",
+    "1/8",
+    "1/24",
+    "1/8",
+    "1/24"
+  ],
+  "distribution_B": [
+    "13/24",
+    "1/8",
+    "1/24",
+    "1/8",
+    "1/24",
+    "1/8"
+  ],
+  "distinct_positive_distributions": true,
+  "original_channels_identical": true,
+  "extended_channels_distinct": true,
+  "original_measurement_rank": 5,
+  "extended_measurement_rank": 6,
+  "original_nullity": 1,
+  "extended_nullity": 0,
+  "third_harmonic_A": "3/4",
+  "third_harmonic_B": "1/4"
+}

@@ -1,0 +1,30 @@
+name: Geometric Quantum Noise Verification
+
+on:
+  push:
+    branches:
+      - research/geometric-quantum-noise
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify evidence manifest
+        working-directory: research/quantum_noise/qn001-qn010
+        run: sha256sum -c SHA256SUMS
+
+      - name: Reproduce QN001-QN010
+        working-directory: research/quantum_noise/qn001-qn010
+        run: bash run_all.sh

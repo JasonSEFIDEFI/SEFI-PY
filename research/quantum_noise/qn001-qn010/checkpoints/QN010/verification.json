@@ -1,0 +1,68 @@
+{
+  "checkpoint": "QN010",
+  "status": "PASS",
+  "exact_arithmetic": true,
+  "cases_verified": 8,
+  "results": {
+    "QN001_A": {
+      "CPTP": true,
+      "classification": "GAUSSIAN_COMPATIBLE",
+      "free_geometry_compatible": true
+    },
+    "QN001_B": {
+      "CPTP": true,
+      "classification": "GAUSSIAN_REJECTED",
+      "reason": "cycle phase obstruction"
+    },
+    "QN007_non_gaussian": {
+      "CPTP": true,
+      "classification": "GAUSSIAN_REJECTED",
+      "reason": "non-Euclidean coherence distances"
+    },
+    "zero_coherence": {
+      "CPTP": true,
+      "classification": "FINITE_GAUSSIAN_REJECTED",
+      "reason": "zero coherence"
+    },
+    "invalid_channel": {
+      "CPTP": false,
+      "classification": "INVALID_CHANNEL"
+    },
+    "non_dyadic": {
+      "CPTP": true,
+      "classification": "INCONCLUSIVE_NON_DYADIC"
+    },
+    "QN009_Gaussian": {
+      "CPTP": true,
+      "classification": "GAUSSIAN_COMPATIBLE",
+      "free_geometry_compatible": true,
+      "fixed_geometry_compatible": true,
+      "normalized_covariance": [
+        [
+          "1",
+          "-1/2"
+        ],
+        [
+          "-1/2",
+          "2"
+        ]
+      ]
+    },
+    "QN009_alternative": {
+      "CPTP": true,
+      "classification": "GAUSSIAN_COMPATIBLE",
+      "free_geometry_compatible": true,
+      "fixed_geometry_compatible": false,
+      "normalized_covariance": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "2"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "checkpoint": "QN006",
+  "status": "PASS",
+  "identical_physical_disturbance": true,
+  "identical_unconditional_noise_channel": true,
+  "exact_recovery_fidelities": {
+    "no_record": "1/2",
+    "partial_record_A": "2/3",
+    "partial_record_B": "5/6",
+    "noisy_record": "3/4",
+    "complete_record": "1"
+  },
+  "exhaustive_inverse_phase_verification": true,
+  "information_processing_monotonicity_verified": true
+}

@@ -1,0 +1,14 @@
+{
+  "checkpoint": "QN008",
+  "status": "PASS",
+  "exact_log_free_certificate": true,
+  "simultaneous_error_radius": "1/400",
+  "simultaneous_error_radius_numeric": 0.0025,
+  "guaranteed_margin": "7059601/25600000000",
+  "guaranteed_margin_numeric": 0.0002757656640625,
+  "limiting_radius_lower_exact": "19421926900293/7036874417766400",
+  "limiting_radius_upper_exact": "77687707601173/28147497671065600",
+  "limiting_radius_lower_numeric": 0.002760021814693374,
+  "limiting_radius_upper_numeric": 0.0027600218146934096,
+  "gaussian_control_witnesses_tested": 230
+}

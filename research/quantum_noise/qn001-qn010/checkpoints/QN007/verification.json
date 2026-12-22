@@ -1,0 +1,21 @@
+{
+  "checkpoint": "QN007",
+  "status": "PASS",
+  "gaussian_compatible_example": true,
+  "exact_gram_factorization": true,
+  "non_gaussian_example_CPTP": true,
+  "non_gaussian_cycle_phase": "0",
+  "gaussian_realizability_obstruction": true,
+  "negative_quadratic_form": "-2",
+  "obstruction_witness": [
+    -2,
+    1,
+    1
+  ],
+  "disturbance_probabilities": {
+    "(-1, -1)": "513/4096",
+    "(-1, 1)": "1023/4096",
+    "(1, -1)": "1023/4096",
+    "(1, 1)": "1537/4096"
+  }
+}

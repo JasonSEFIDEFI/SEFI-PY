@@ -1,0 +1,12 @@
+{
+  "checkpoint": "QN005",
+  "status": "PASS",
+  "identical_reduced_channels": true,
+  "operator_basis_verified": true,
+  "identical_marginals_for_plus_input": true,
+  "distinct_joint_states": true,
+  "classical_XX_expectation": "0",
+  "quantum_XX_expectation": "1",
+  "quantum_partial_transpose_eigenvalue": "-1/2",
+  "environment_assisted_perfect_recovery": true
+}

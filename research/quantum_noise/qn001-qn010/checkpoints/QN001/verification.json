@@ -1,0 +1,77 @@
+{
+  "checkpoint": "QN001",
+  "status": "PASS",
+  "channel_A": {
+    "matrix": [
+      [
+        "1",
+        "1/2",
+        "1/2"
+      ],
+      [
+        "1/2",
+        "1",
+        "1/2"
+      ],
+      [
+        "1/2",
+        "1/2",
+        "1"
+      ]
+    ],
+    "probabilities": [
+      "2/3",
+      "1/6",
+      "1/6"
+    ],
+    "eigenvalues": [
+      "2",
+      "1/2",
+      "1/2"
+    ],
+    "coherence_magnitude": "1/2",
+    "cycle_product": "1/8",
+    "optimal_fidelity": "2/3",
+    "optimal_fidelity_numeric": 0.6666666666666666,
+    "optimal_inverse_phase_power": 0,
+    "CPTP": true
+  },
+  "channel_B": {
+    "matrix": [
+      [
+        "1",
+        "-1/2",
+        "-1/2"
+      ],
+      [
+        "-1/2",
+        "1",
+        "-1/2"
+      ],
+      [
+        "-1/2",
+        "-1/2",
+        "1"
+      ]
+    ],
+    "probabilities": [
+      "0",
+      "1/2",
+      "1/2"
+    ],
+    "eigenvalues": [
+      "0",
+      "3/2",
+      "3/2"
+    ],
+    "coherence_magnitude": "1/2",
+    "cycle_product": "-1/8",
+    "optimal_fidelity": "1/2",
+    "optimal_fidelity_numeric": 0.5,
+    "optimal_inverse_phase_power": 2,
+    "CPTP": true
+  },
+  "identical_pairwise_coherence_magnitude": true,
+  "distinct_cycle_invariants": true,
+  "optimal_fidelity_difference": "1/6"
+}

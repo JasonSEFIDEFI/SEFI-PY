@@ -1,0 +1,10 @@
+{
+  "checkpoint": "QN002",
+  "status": "PASS",
+  "exact_arithmetic": true,
+  "all_channels_CPTP": true,
+  "phase_gauge_equivalence": true,
+  "triangle_cycle_obstruction": true,
+  "four_cycle_obstruction_without_triangles": true,
+  "disconnected_support_verified": true
+}

@@ -1,0 +1,45 @@
+{
+  "checkpoint": "QN009",
+  "status": "PASS",
+  "CP012_geometry": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "exact_covariance_reconstruction": true,
+  "reconstructed_covariance": [
+    [
+      "1",
+      "-1/2"
+    ],
+    [
+      "-1/2",
+      "2"
+    ]
+  ],
+  "gaussian_consistency_checks": [
+    true,
+    true,
+    true
+  ],
+  "non_gaussian_consistency_checks": [
+    false,
+    false,
+    false
+  ],
+  "non_gaussian_fixed_geometry_rejected": true,
+  "alternative_geometry_gaussian_compatible": true
+}

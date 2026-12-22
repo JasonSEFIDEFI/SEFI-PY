@@ -1,0 +1,55 @@
+{
+  "checkpoint": "QN004",
+  "status": "PASS",
+  "exact_arithmetic": true,
+  "identical_single_interval_marginals": true,
+  "two_interval_coherence": {
+    "independent": "1/4",
+    "persistent": "1",
+    "mutually_exclusive": "0"
+  },
+  "higher_order_results": [
+    {
+      "intervals": 3,
+      "proper_subsets_verified": 6,
+      "independent_coherence": "0",
+      "even_parity_coherence": "1",
+      "odd_parity_coherence": "-1"
+    },
+    {
+      "intervals": 4,
+      "proper_subsets_verified": 14,
+      "independent_coherence": "0",
+      "even_parity_coherence": "1",
+      "odd_parity_coherence": "-1"
+    },
+    {
+      "intervals": 5,
+      "proper_subsets_verified": 30,
+      "independent_coherence": "0",
+      "even_parity_coherence": "1",
+      "odd_parity_coherence": "-1"
+    },
+    {
+      "intervals": 6,
+      "proper_subsets_verified": 62,
+      "independent_coherence": "0",
+      "even_parity_coherence": "1",
+      "odd_parity_coherence": "-1"
+    },
+    {
+      "intervals": 7,
+      "proper_subsets_verified": 126,
+      "independent_coherence": "0",
+      "even_parity_coherence": "1",
+      "odd_parity_coherence": "-1"
+    },
+    {
+      "intervals": 8,
+      "proper_subsets_verified": 254,
+      "independent_coherence": "0",
+      "even_parity_coherence": "1",
+      "odd_parity_coherence": "-1"
+    }
+  ]
+}
