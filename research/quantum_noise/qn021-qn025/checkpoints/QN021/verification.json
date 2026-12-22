@@ -1,0 +1,66 @@
+{
+  "checkpoint": "QN021",
+  "status": "PASS",
+  "results": {
+    "16": {
+      "dimension": 16,
+      "distinct_signatures": 16,
+      "distinct_relative_signatures": 16,
+      "exact_environment_rank": 3,
+      "environment_factor_width": 3,
+      "feature_entries": 48,
+      "dense_entries": 256,
+      "certificate_matrix_entries": 9,
+      "sweeps": 14,
+      "uncorrected_fidelity_lower": 0.0048189185690755065,
+      "uncorrected_fidelity_upper": 0.004818918569075509,
+      "recovery_fidelity_lower": 0.8693538464737466,
+      "global_optimum_upper": 0.8693538467237467,
+      "optimality_gap_upper": 2.5000019780408324e-10,
+      "gap_exact": "1661536309364770457240294819/6646139978924579364519035301401722880",
+      "dual_psd_certified": true,
+      "dense_fidelity_crosscheck": true
+    },
+    "256": {
+      "dimension": 256,
+      "distinct_signatures": 256,
+      "distinct_relative_signatures": 256,
+      "exact_environment_rank": 3,
+      "environment_factor_width": 3,
+      "feature_entries": 768,
+      "dense_entries": 65536,
+      "certificate_matrix_entries": 9,
+      "sweeps": 14,
+      "uncorrected_fidelity_lower": 2.3790236032240442e-05,
+      "uncorrected_fidelity_upper": 2.3790236032240584e-05,
+      "recovery_fidelity_lower": 0.8698824785100054,
+      "global_optimum_upper": 0.8698824787600059,
+      "optimality_gap_upper": 2.500004480912984e-10,
+      "gap_exact": "212676860519505613387586471841/850705917302346158658436518579420528640",
+      "dual_psd_certified": true,
+      "dense_fidelity_crosscheck": false
+    },
+    "4096": {
+      "dimension": 4096,
+      "distinct_signatures": 4096,
+      "distinct_relative_signatures": 4096,
+      "exact_environment_rank": 3,
+      "environment_factor_width": 3,
+      "feature_entries": 12288,
+      "dense_entries": 16777216,
+      "certificate_matrix_entries": 9,
+      "sweeps": 14,
+      "uncorrected_fidelity_lower": 1.5559349952326526e-07,
+      "uncorrected_fidelity_upper": 1.5559349952327492e-07,
+      "recovery_fidelity_lower": 0.8699021105017802,
+      "global_optimum_upper": 0.8699021107517805,
+      "optimality_gap_upper": 2.50000325273048e-10,
+      "gap_exact": "217780998182188246656972257294137/871122859317602466466238995025326621327360",
+      "dual_psd_certified": true,
+      "dense_fidelity_crosscheck": false
+    },
+    "invalid_dual_control": {
+      "status": "REJECTED"
+    }
+  }
+}

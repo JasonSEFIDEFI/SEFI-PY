@@ -1,0 +1,22 @@
+{
+  "d16_rank1": {
+    "reconstruction_seconds": 0.00033963110763579607,
+    "recovery_seconds": 0.0006455230759456754
+  },
+  "d16_rank2": {
+    "reconstruction_seconds": 0.0008845380507409573,
+    "recovery_seconds": 0.0015534149715676904
+  },
+  "d16_rank3": {
+    "reconstruction_seconds": 0.00156788295134902,
+    "recovery_seconds": 0.0030795169295743108
+  },
+  "d256_rank3": {
+    "reconstruction_seconds": 0.03633803897537291,
+    "recovery_seconds": 0.04050790099427104
+  },
+  "d4096_rank3": {
+    "reconstruction_seconds": 0.7883193730376661,
+    "recovery_seconds": 0.6926102619618177
+  }
+}

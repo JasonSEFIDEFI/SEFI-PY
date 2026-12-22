@@ -1,0 +1,121 @@
+{
+  "checkpoint": "QN022",
+  "status": "PASS",
+  "results": {
+    "d16_rank1": {
+      "dimension": 16,
+      "discovered_environment_rank": 1,
+      "selected_anchors": [
+        0
+      ],
+      "exact_zero_residual": true,
+      "observed_coherence_entries": 15,
+      "full_coherence_entries": 120,
+      "entry_reduction_factor": 8.0,
+      "dense_reconstruction_crosscheck": true,
+      "recovery": {
+        "status": "CERTIFIED",
+        "sweeps": 1,
+        "recovery_fidelity_lower": 1.0,
+        "global_optimum_upper": 1.00000000025,
+        "optimality_gap_upper": 2.5000002068509275e-10,
+        "optimality_gap_exact": "281475/1125899906842624"
+      }
+    },
+    "d16_rank2": {
+      "dimension": 16,
+      "discovered_environment_rank": 2,
+      "selected_anchors": [
+        0,
+        15
+      ],
+      "exact_zero_residual": true,
+      "observed_coherence_entries": 29,
+      "full_coherence_entries": 120,
+      "entry_reduction_factor": 4.137931034482759,
+      "dense_reconstruction_crosscheck": true,
+      "recovery": {
+        "status": "CERTIFIED",
+        "sweeps": 15,
+        "recovery_fidelity_lower": 0.8754456246435894,
+        "global_optimum_upper": 0.8754456248935896,
+        "optimality_gap_upper": 2.500000688394837e-10,
+        "optimality_gap_exact": "76882900753509432789033294825767/307531518332793921270897705273520801447936"
+      }
+    },
+    "d16_rank3": {
+      "dimension": 16,
+      "discovered_environment_rank": 3,
+      "selected_anchors": [
+        0,
+        14,
+        13
+      ],
+      "exact_zero_residual": true,
+      "observed_coherence_entries": 42,
+      "full_coherence_entries": 120,
+      "entry_reduction_factor": 2.857142857142857,
+      "dense_reconstruction_crosscheck": true,
+      "recovery": {
+        "status": "CERTIFIED",
+        "sweeps": 14,
+        "recovery_fidelity_lower": 0.8693538464737465,
+        "global_optimum_upper": 0.8693538467237464,
+        "optimality_gap_upper": 2.4999989845054734e-10,
+        "optimality_gap_exact": "2018691061910659651555646597797144945375913121/8074767527595530706501562527673019374208841039216640000"
+      }
+    },
+    "d256_rank3": {
+      "dimension": 256,
+      "discovered_environment_rank": 3,
+      "selected_anchors": [
+        0,
+        228,
+        249
+      ],
+      "exact_zero_residual": true,
+      "observed_coherence_entries": 762,
+      "full_coherence_entries": 32640,
+      "entry_reduction_factor": 42.83464566929134,
+      "dense_reconstruction_crosscheck": false,
+      "recovery": {
+        "status": "CERTIFIED",
+        "sweeps": 15,
+        "recovery_fidelity_lower": 0.8698824785100054,
+        "global_optimum_upper": 0.8698824787600055,
+        "optimality_gap_upper": 2.5000001946692175e-10,
+        "optimality_gap_exact": "933144607157086725542497408299290057817426797016191548754803/3732578137981120401806136599089315513018770601210525349173547499520000"
+      }
+    },
+    "d4096_rank3": {
+      "dimension": 4096,
+      "discovered_environment_rank": 3,
+      "selected_anchors": [
+        0,
+        4095,
+        110
+      ],
+      "exact_zero_residual": true,
+      "observed_coherence_entries": 12282,
+      "full_coherence_entries": 8386560,
+      "entry_reduction_factor": 682.8334147532975,
+      "dense_reconstruction_crosscheck": false,
+      "recovery": {
+        "status": "CERTIFIED",
+        "sweeps": 15,
+        "recovery_fidelity_lower": 0.8699021105017802,
+        "global_optimum_upper": 0.8699021107517811,
+        "optimality_gap_upper": 2.5000095286423825e-10,
+        "optimality_gap_exact": "32854724983101777640326758950846328589610675610074136064265461601698507814497041453805446051673767/131418399036836345657197870247480844038424360584861585046909202443666556870731612414682725464889519767552000"
+      }
+    },
+    "insufficient_observations_control": {
+      "status": "FALLBACK_REQUIRED",
+      "reason": "Nonzero residual remains",
+      "anchors": 2
+    },
+    "inconsistent_data_control": {
+      "status": "REJECTED"
+    }
+  }
+}

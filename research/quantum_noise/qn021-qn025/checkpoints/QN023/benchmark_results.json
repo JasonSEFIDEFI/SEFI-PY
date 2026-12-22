@@ -1,0 +1,7 @@
+{
+  "small_noisy": 0.013854681979864836,
+  "large_noisy": 1.2722331809345633,
+  "large_full_rank": 1.2778507110197097,
+  "excessive_uncertainty": 0.012014547013677657,
+  "insufficient_anchors": 0.011680780909955502
+}

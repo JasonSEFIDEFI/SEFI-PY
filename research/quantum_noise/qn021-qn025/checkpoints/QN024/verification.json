@@ -1,0 +1,232 @@
+{
+  "checkpoint": "QN024",
+  "status": "PASS",
+  "results": {
+    "4": [
+      {
+        "cycles": 1,
+        "uncorrected": 0.07993411423315334,
+        "repeated_one_step": 0.9349348259977637,
+        "horizon_fidelity": 0.9349348259977637,
+        "improvement": 0.0,
+        "gap": 2.499998885859562e-11,
+        "sweeps": 1,
+        "all_at_least_as_good_one_cycle_repeat_upper": 0.9349631102627086,
+        "advantage_over_all_certified": false,
+        "certified_advantage_lower": 0.0
+      },
+      {
+        "cycles": 2,
+        "uncorrected": 0.03596386208267197,
+        "repeated_one_step": 0.8758777286602689,
+        "horizon_fidelity": 0.8758798908588159,
+        "improvement": 2.162198546957046e-06,
+        "gap": 2.4999970897762134e-11,
+        "sweeps": 13,
+        "all_at_least_as_good_one_cycle_repeat_upper": 0.8759342971901588,
+        "advantage_over_all_certified": false,
+        "certified_advantage_lower": 0.0
+      },
+      {
+        "cycles": 4,
+        "uncorrected": 0.04436475343617378,
+        "repeated_one_step": 0.7735623995722889,
+        "horizon_fidelity": 0.7736292991840816,
+        "improvement": 6.689961179271784e-05,
+        "gap": 2.5000012576962295e-11,
+        "sweeps": 14,
+        "all_at_least_as_good_one_cycle_repeat_upper": 0.7736755366320687,
+        "advantage_over_all_certified": false,
+        "certified_advantage_lower": 0.0
+      },
+      {
+        "cycles": 8,
+        "uncorrected": 0.2822835597435516,
+        "repeated_one_step": 0.619082935032041,
+        "horizon_fidelity": 0.6201752646074012,
+        "improvement": 0.0010923295753601837,
+        "gap": 2.5000002850177777e-11,
+        "sweeps": 15,
+        "all_at_least_as_good_one_cycle_repeat_upper": 0.6193092091516006,
+        "advantage_over_all_certified": true,
+        "certified_advantage_lower": 0.0008660554558006284
+      },
+      {
+        "cycles": 16,
+        "uncorrected": 0.1973186643473638,
+        "repeated_one_step": 0.43711732805798004,
+        "horizon_fidelity": 0.4489302841598472,
+        "improvement": 0.011812956101867129,
+        "gap": 2.499998949475297e-11,
+        "sweeps": 14,
+        "all_at_least_as_good_one_cycle_repeat_upper": 0.43756987629709915,
+        "advantage_over_all_certified": true,
+        "certified_advantage_lower": 0.011360407862748018
+      },
+      {
+        "cycles": 32,
+        "uncorrected": 0.18776631260422919,
+        "repeated_one_step": 0.2912848328392835,
+        "horizon_fidelity": 0.3422582414701963,
+        "improvement": 0.05097340863091275,
+        "gap": 2.5000004365979855e-11,
+        "sweeps": 15,
+        "all_at_least_as_good_one_cycle_repeat_upper": 0.29218992931752175,
+        "advantage_over_all_certified": true,
+        "certified_advantage_lower": 0.05006831215267453
+      }
+    ],
+    "8": [
+      {
+        "cycles": 1,
+        "uncorrected": 0.018344377518897392,
+        "repeated_one_step": 0.9343749129383639,
+        "horizon_fidelity": 0.9343749129383639,
+        "improvement": 0.0,
+        "gap": 2.4999979935298258e-11,
+        "sweeps": 1,
+        "all_at_least_as_good_one_cycle_repeat_upper": 0.934403197198261,
+        "advantage_over_all_certified": false,
+        "certified_advantage_lower": 0.0
+      },
+      {
+        "cycles": 2,
+        "uncorrected": 0.019098875964008836,
+        "repeated_one_step": 0.8748861257600176,
+        "horizon_fidelity": 0.8748887756973635,
+        "improvement": 2.6499373458600324e-06,
+        "gap": 2.4999946171666543e-11,
+        "sweeps": 13,
+        "all_at_least_as_good_one_cycle_repeat_upper": 0.874942694279812,
+        "advantage_over_all_certified": false,
+        "certified_advantage_lower": 0.0
+      },
+      {
+        "cycles": 4,
+        "uncorrected": 0.030343187076122123,
+        "repeated_one_step": 0.771721607745234,
+        "horizon_fidelity": 0.7717991953423144,
+        "improvement": 7.758759708038295e-05,
+        "gap": 2.499998692563275e-11,
+        "sweeps": 14,
+        "all_at_least_as_good_one_cycle_repeat_upper": 0.7718347447848227,
+        "advantage_over_all_certified": false,
+        "certified_advantage_lower": 0.0
+      },
+      {
+        "cycles": 8,
+        "uncorrected": 0.060490781198478435,
+        "repeated_one_step": 0.6141826120123373,
+        "horizon_fidelity": 0.6153111416862888,
+        "improvement": 0.0011285296739515205,
+        "gap": 2.500001473467914e-11,
+        "sweeps": 16,
+        "all_at_least_as_good_one_cycle_repeat_upper": 0.6144088860915147,
+        "advantage_over_all_certified": true,
+        "certified_advantage_lower": 0.0009022555947741075
+      },
+      {
+        "cycles": 16,
+        "uncorrected": 0.10632027293919173,
+        "repeated_one_step": 0.41865479916222476,
+        "horizon_fidelity": 0.42811748783058834,
+        "improvement": 0.009462688668363594,
+        "gap": 2.500002113421282e-11,
+        "sweeps": 20,
+        "all_at_least_as_good_one_cycle_repeat_upper": 0.4191073473205796,
+        "advantage_over_all_certified": true,
+        "certified_advantage_lower": 0.009010140510008768
+      },
+      {
+        "cycles": 32,
+        "uncorrected": 0.16269054390305027,
+        "repeated_one_step": 0.23549196699432715,
+        "horizon_fidelity": 0.27006382243478316,
+        "improvement": 0.03457185544045603,
+        "gap": 2.5000010415813173e-11,
+        "sweeps": 41,
+        "all_at_least_as_good_one_cycle_repeat_upper": 0.2363970633110368,
+        "advantage_over_all_certified": true,
+        "certified_advantage_lower": 0.03366675912374638
+      }
+    ],
+    "16": [
+      {
+        "cycles": 1,
+        "uncorrected": 0.00447712028753648,
+        "repeated_one_step": 0.9337596547184466,
+        "horizon_fidelity": 0.9337596547184466,
+        "improvement": 1.2130412298899511e-29,
+        "gap": 2.499999948967592e-11,
+        "sweeps": 1,
+        "all_at_least_as_good_one_cycle_repeat_upper": 0.9337879390051063,
+        "advantage_over_all_certified": false,
+        "certified_advantage_lower": 0.0
+      },
+      {
+        "cycles": 2,
+        "uncorrected": 0.021483254273354537,
+        "repeated_one_step": 0.873663129583417,
+        "horizon_fidelity": 0.8736655929875801,
+        "improvement": 2.4634041630930097e-06,
+        "gap": 2.4999992710531008e-11,
+        "sweeps": 14,
+        "all_at_least_as_good_one_cycle_repeat_upper": 0.8737196981567363,
+        "advantage_over_all_certified": false,
+        "certified_advantage_lower": 0.0
+      },
+      {
+        "cycles": 4,
+        "uncorrected": 0.020826660220736936,
+        "repeated_one_step": 0.7693200391785154,
+        "horizon_fidelity": 0.7693935613649001,
+        "improvement": 7.352218638466174e-05,
+        "gap": 2.5000018658944973e-11,
+        "sweeps": 15,
+        "all_at_least_as_good_one_cycle_repeat_upper": 0.7694331763251543,
+        "advantage_over_all_certified": false,
+        "certified_advantage_lower": 0.0
+      },
+      {
+        "cycles": 8,
+        "uncorrected": 0.05733325870276777,
+        "repeated_one_step": 0.6096494784540694,
+        "horizon_fidelity": 0.6107572798250813,
+        "improvement": 0.0011078013710119313,
+        "gap": 2.5000005837720807e-11,
+        "sweeps": 17,
+        "all_at_least_as_good_one_cycle_repeat_upper": 0.6098757527473471,
+        "advantage_over_all_certified": true,
+        "certified_advantage_lower": 0.0008815270777342251
+      },
+      {
+        "cycles": 16,
+        "uncorrected": 0.02150394419655245,
+        "repeated_one_step": 0.41078086194772523,
+        "horizon_fidelity": 0.42061105295702966,
+        "improvement": 0.009830191009304396,
+        "gap": 2.5000004873409598e-11,
+        "sweeps": 26,
+        "all_at_least_as_good_one_cycle_repeat_upper": 0.41123341053428064,
+        "advantage_over_all_certified": true,
+        "certified_advantage_lower": 0.009377642422748984
+      },
+      {
+        "cycles": 32,
+        "uncorrected": 0.09229468343490138,
+        "repeated_one_step": 0.2205660320035805,
+        "horizon_fidelity": 0.2595344813810813,
+        "improvement": 0.038968449377500845,
+        "gap": 2.4999997179296958e-11,
+        "sweeps": 54,
+        "all_at_least_as_good_one_cycle_repeat_upper": 0.22147112917669132,
+        "advantage_over_all_certified": true,
+        "certified_advantage_lower": 0.03806335220439002
+      }
+    ],
+    "reversible_phase_control": {
+      "cycles": 64,
+      "fidelity_exact": "1"
+    }
+  }
+}
