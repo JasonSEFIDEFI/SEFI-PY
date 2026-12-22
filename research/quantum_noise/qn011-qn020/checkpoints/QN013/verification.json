@@ -1,0 +1,74 @@
+{
+  "checkpoint": "QN013",
+  "status": "PASS",
+  "phase_damping": {
+    "CPTP": true,
+    "minimal_environment_dimension": 2,
+    "entanglement_fidelity": "9/16",
+    "unital": true,
+    "operator_basis_reconstruction": true,
+    "choi_matrix": [
+      [
+        "1",
+        "0",
+        "0",
+        "1/8"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1/8",
+        "0",
+        "0",
+        "1"
+      ]
+    ]
+  },
+  "amplitude_damping": {
+    "CPTP": true,
+    "minimal_environment_dimension": 2,
+    "entanglement_fidelity": "9/16",
+    "unital": false,
+    "operator_basis_reconstruction": true,
+    "choi_matrix": [
+      [
+        "1",
+        "0",
+        "0",
+        "1/2"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "3/4",
+        "0"
+      ],
+      [
+        "1/2",
+        "0",
+        "0",
+        "1/4"
+      ]
+    ]
+  },
+  "identical_entanglement_fidelity": true,
+  "identical_minimal_environment_dimension": true,
+  "distinct_bloch_transformations": true,
+  "normalized_choi_distance_squared": "45/128"
+}

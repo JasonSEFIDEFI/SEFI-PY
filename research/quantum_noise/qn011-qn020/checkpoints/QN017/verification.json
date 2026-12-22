@@ -1,0 +1,32 @@
+{
+  "checkpoint": "QN017",
+  "status": "PASS",
+  "target_geometric_gap": "1/100000000",
+  "comparison_solver": "SCS",
+  "cases": [
+    {
+      "dimension": 4,
+      "certified_tolerance_met": true,
+      "sdp_agreement_verified": true,
+      "sdp_numerical_feasibility_verified": true
+    },
+    {
+      "dimension": 8,
+      "certified_tolerance_met": true,
+      "sdp_agreement_verified": true,
+      "sdp_numerical_feasibility_verified": true
+    },
+    {
+      "dimension": 16,
+      "certified_tolerance_met": true,
+      "sdp_agreement_verified": true,
+      "sdp_numerical_feasibility_verified": true
+    },
+    {
+      "dimension": 32,
+      "certified_tolerance_met": true,
+      "sdp_agreement_verified": true,
+      "sdp_numerical_feasibility_verified": true
+    }
+  ]
+}

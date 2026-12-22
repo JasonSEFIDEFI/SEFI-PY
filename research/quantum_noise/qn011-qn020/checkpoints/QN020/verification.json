@@ -1,0 +1,140 @@
+{
+  "checkpoint": "QN020",
+  "status": "PASS",
+  "results": {
+    "d24_amplitude_0": {
+      "status": "CERTIFIED",
+      "reason": null,
+      "logical_dimension": 24,
+      "actual_distinct_signatures": 6,
+      "discovered_classes": 6,
+      "class_sizes": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "compressed_matrix_entries": 36,
+      "normalized_channel_error_upper": 0.0,
+      "compressed_optimality_gap_upper": 3.9528038058826255e-26,
+      "fidelity_lower": 0.8342947654102909,
+      "global_optimum_upper": 0.834294765410291,
+      "optimality_gap_upper": 2.7755575615628914e-17,
+      "target_gap": "1/1000",
+      "dense_crosscheck": true,
+      "fidelity_lower_exact": "86638121790638094405927849153116541/103845937170696552570609926584401920",
+      "optimality_gap_upper_exact": "1/36028797018963968",
+      "normalized_channel_error_upper_exact": "0"
+    },
+    "d24_amplitude_1/1000": {
+      "status": "CERTIFIED",
+      "reason": null,
+      "logical_dimension": 24,
+      "actual_distinct_signatures": 24,
+      "discovered_classes": 6,
+      "class_sizes": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "compressed_matrix_entries": 36,
+      "normalized_channel_error_upper": 0.0005169163655160113,
+      "compressed_optimality_gap_upper": 3.800294512680892e-26,
+      "fidelity_lower": 0.834297171008808,
+      "global_optimum_upper": 0.8347878444952396,
+      "optimality_gap_upper": 0.0004906734864315448,
+      "target_gap": "1/1000",
+      "dense_crosscheck": true,
+      "fidelity_lower_exact": "4158641836908986556872974433821677803/4984604984193434523389276476051292160",
+      "optimality_gap_upper_exact": "35356750890459/72057594037927936",
+      "normalized_channel_error_upper_exact": "446972995414967/864691128455135232"
+    },
+    "d1024_amplitude_1/1000": {
+      "status": "CERTIFIED",
+      "reason": null,
+      "logical_dimension": 1024,
+      "actual_distinct_signatures": 1024,
+      "discovered_classes": 6,
+      "class_sizes": [
+        171,
+        171,
+        171,
+        170,
+        170,
+        171
+      ],
+      "compressed_matrix_entries": 36,
+      "normalized_channel_error_upper": 0.0005632692063570532,
+      "compressed_optimality_gap_upper": 4.467191180448118e-26,
+      "fidelity_lower": 0.8343552240421029,
+      "global_optimum_upper": 0.8349010745867045,
+      "optimality_gap_upper": 0.0005458505446015588,
+      "target_gap": "1/1000",
+      "dense_crosscheck": false,
+      "fidelity_lower_exact": "45426619278383467431532065071572381674987/54445178707350154154139937189082913832960",
+      "optimality_gap_upper_exact": "39332676948281/72057594037927936",
+      "normalized_channel_error_upper_exact": "5195241447135027/9223372036854775808"
+    },
+    "d4096_amplitude_1/1000": {
+      "status": "CERTIFIED",
+      "reason": null,
+      "logical_dimension": 4096,
+      "actual_distinct_signatures": 4096,
+      "discovered_classes": 6,
+      "class_sizes": [
+        682,
+        683,
+        683,
+        683,
+        682,
+        683
+      ],
+      "compressed_matrix_entries": 36,
+      "normalized_channel_error_upper": 0.0005335207331977336,
+      "compressed_optimality_gap_upper": 5.917699398637969e-27,
+      "fidelity_lower": 0.8343097650569108,
+      "global_optimum_upper": 0.8348694960768364,
+      "optimality_gap_upper": 0.0005597310199255967,
+      "target_gap": "1/1000",
+      "dense_crosscheck": false,
+      "fidelity_lower_exact": "363393154046486645795431038693731544001429/435561429658801233233119497512663310663680",
+      "optimality_gap_upper_exact": "20166435302117/36028797018963968",
+      "normalized_channel_error_upper_exact": "19683440846632937/36893488147419103232"
+    },
+    "uncompressible_control": {
+      "status": "FALLBACK_REQUIRED",
+      "reason": "class budget exceeded"
+    },
+    "strict_tolerance_control": {
+      "status": "FALLBACK_REQUIRED",
+      "reason": "target gap not certified",
+      "logical_dimension": 24,
+      "actual_distinct_signatures": 24,
+      "discovered_classes": 6,
+      "class_sizes": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "compressed_matrix_entries": 36,
+      "normalized_channel_error_upper": 0.0005169163655160113,
+      "compressed_optimality_gap_upper": 3.800294512680892e-26,
+      "fidelity_lower": 0.834297171008808,
+      "global_optimum_upper": 0.8347878444952396,
+      "optimality_gap_upper": 0.0004906734864315448,
+      "target_gap": "1/1000000000000",
+      "dense_crosscheck": true,
+      "fidelity_lower_exact": "4158641836908986556872974433821677803/4984604984193434523389276476051292160",
+      "optimality_gap_upper_exact": "35356750890459/72057594037927936",
+      "normalized_channel_error_upper_exact": "446972995414967/864691128455135232"
+    }
+  }
+}

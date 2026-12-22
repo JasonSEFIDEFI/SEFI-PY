@@ -1,0 +1,61 @@
+{
+  "checkpoint": "QN012",
+  "status": "PASS",
+  "exact_complex_gram_factorization": true,
+  "channel_A": {
+    "minimal_environment_dimension": 3,
+    "exact_gram_reconstruction": true,
+    "squared_environment_trace_distances": [
+      [
+        "0",
+        "3/4",
+        "3/4"
+      ],
+      [
+        "3/4",
+        "0",
+        "3/4"
+      ],
+      [
+        "3/4",
+        "3/4",
+        "0"
+      ]
+    ],
+    "positive_metric_weights": [
+      "1",
+      "3/4",
+      "2/3"
+    ]
+  },
+  "channel_B": {
+    "minimal_environment_dimension": 2,
+    "exact_gram_reconstruction": true,
+    "squared_environment_trace_distances": [
+      [
+        "0",
+        "3/4",
+        "3/4"
+      ],
+      [
+        "3/4",
+        "0",
+        "3/4"
+      ],
+      [
+        "3/4",
+        "3/4",
+        "0"
+      ]
+    ],
+    "positive_metric_weights": [
+      "1",
+      "3/4"
+    ]
+  },
+  "identical_pairwise_distinguishability": true,
+  "distinct_minimal_environment_dimensions": true,
+  "complex_phase_gauge_invariance": true,
+  "fully_coherent_environment_dimension": 1,
+  "fully_dephased_environment_dimension": 3
+}

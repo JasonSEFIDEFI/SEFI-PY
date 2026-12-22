@@ -1,0 +1,27 @@
+[
+  {
+    "dimension": 12,
+    "phase_parameter_radius": "1/1000",
+    "elapsed_seconds": 0.03517412894871086
+  },
+  {
+    "dimension": 1024,
+    "phase_parameter_radius": "1/1000",
+    "elapsed_seconds": 0.04673597903456539
+  },
+  {
+    "dimension": 4096,
+    "phase_parameter_radius": "1/10000",
+    "elapsed_seconds": 0.17165402707178146
+  },
+  {
+    "dimension": 4096,
+    "phase_parameter_radius": "1/1000",
+    "elapsed_seconds": 0.17593123903498054
+  },
+  {
+    "dimension": 4096,
+    "phase_parameter_radius": "1/100",
+    "elapsed_seconds": 0.17315395607147366
+  }
+]

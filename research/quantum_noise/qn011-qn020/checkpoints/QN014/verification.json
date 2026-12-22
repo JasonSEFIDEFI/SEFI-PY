@@ -1,0 +1,56 @@
+{
+  "checkpoint": "QN014",
+  "status": "PASS",
+  "exact_arithmetic": true,
+  "compatible_high_fidelity": {
+    "simple_recovery_fidelity": "17/20",
+    "simple_recovery_fidelity_numeric": 0.85,
+    "universal_optimum_upper_bound": "17/20",
+    "certified_optimality_gap_upper": "0",
+    "certified_optimality_gap_upper_numeric": 0.0,
+    "forest_gap_upper": "3/5",
+    "tree_edges": 3,
+    "off_tree_edges": 3,
+    "numerical_optimizer_required": false
+  },
+  "near_compatible_high_fidelity": {
+    "simple_recovery_fidelity": "6813/8020",
+    "simple_recovery_fidelity_numeric": 0.849501246882793,
+    "universal_optimum_upper_bound": "17/20",
+    "certified_optimality_gap_upper": "1/2005",
+    "certified_optimality_gap_upper_numeric": 0.0004987531172069825,
+    "forest_gap_upper": "3/5",
+    "tree_edges": 3,
+    "off_tree_edges": 3,
+    "numerical_optimizer_required": false
+  },
+  "measurement_uncertainty": {
+    "entrywise_absolute_radius": "1/10000",
+    "guaranteed_fidelity_lower": "13624797/16040000",
+    "guaranteed_fidelity_lower_numeric": 0.849426246882793,
+    "guaranteed_gap_upper": "5203/8020000",
+    "guaranteed_gap_upper_numeric": 0.0006487531172069826
+  },
+  "weak_frustrated_cycle": {
+    "simple_recovery_fidelity": "2749/8000",
+    "simple_recovery_fidelity_numeric": 0.343625,
+    "universal_optimum_upper_bound": "2751/8000",
+    "certified_optimality_gap_upper": "1/4000",
+    "certified_optimality_gap_upper_numeric": 0.00025,
+    "forest_gap_upper": "1/4000",
+    "tree_edges": 3,
+    "off_tree_edges": 1,
+    "numerical_optimizer_required": false
+  },
+  "strongly_frustrated_control": {
+    "simple_recovery_fidelity": "4/9",
+    "simple_recovery_fidelity_numeric": 0.4444444444444444,
+    "universal_optimum_upper_bound": "2/3",
+    "certified_optimality_gap_upper": "2/9",
+    "certified_optimality_gap_upper_numeric": 0.2222222222222222,
+    "forest_gap_upper": "2/9",
+    "tree_edges": 2,
+    "off_tree_edges": 1,
+    "numerical_optimizer_required": false
+  }
+}

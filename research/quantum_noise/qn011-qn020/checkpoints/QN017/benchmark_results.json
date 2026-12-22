@@ -1,0 +1,53 @@
+{
+  "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+  "python_version": "3.12.16",
+  "numpy_version": "2.5.5",
+  "cvxpy_version": "1.10.0",
+  "repeats": 3,
+  "results": [
+    {
+      "dimension": 4,
+      "geometric_fidelity": 0.9101631601100115,
+      "certified_gap_upper": 6.328830539034217e-11,
+      "sdp_fidelity": 0.9101631601574376,
+      "geometric_median_seconds": 0.002058201003819704,
+      "sdp_median_seconds": 0.020012774039059877,
+      "sdp_solver_only_median_seconds": 0.000859348,
+      "measured_speed_ratio_sdp_over_geometric": 9.723430317019208,
+      "geometric_sweeps": 4
+    },
+    {
+      "dimension": 8,
+      "geometric_fidelity": 0.8590806389145509,
+      "certified_gap_upper": 5.082806391525477e-10,
+      "sdp_fidelity": 0.8590806393085173,
+      "geometric_median_seconds": 0.005940968985669315,
+      "sdp_median_seconds": 0.011837361962534487,
+      "sdp_solver_only_median_seconds": 0.0014523950000000002,
+      "measured_speed_ratio_sdp_over_geometric": 1.9924968453948055,
+      "geometric_sweeps": 3
+    },
+    {
+      "dimension": 16,
+      "geometric_fidelity": 0.8100528699184614,
+      "certified_gap_upper": 3.3844947634272168e-09,
+      "sdp_fidelity": 0.8100528719083719,
+      "geometric_median_seconds": 0.023097171913832426,
+      "sdp_median_seconds": 0.01966580410953611,
+      "sdp_solver_only_median_seconds": 0.008739021,
+      "measured_speed_ratio_sdp_over_geometric": 0.8514377510330026,
+      "geometric_sweeps": 3
+    },
+    {
+      "dimension": 32,
+      "geometric_fidelity": 0.8373614748665079,
+      "certified_gap_upper": 8.531700268669512e-09,
+      "sdp_fidelity": 0.837361479145426,
+      "geometric_median_seconds": 0.0944488950772211,
+      "sdp_median_seconds": 0.10565352207049727,
+      "sdp_solver_only_median_seconds": 0.090887839,
+      "measured_speed_ratio_sdp_over_geometric": 1.1186316365492186,
+      "geometric_sweeps": 3
+    }
+  ]
+}

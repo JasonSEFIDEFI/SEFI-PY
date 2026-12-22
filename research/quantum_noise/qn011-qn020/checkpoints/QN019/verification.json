@@ -1,0 +1,73 @@
+{
+  "checkpoint": "QN019",
+  "status": "PASS",
+  "approximate_compression_certified": true,
+  "outward_rounded_fidelity_evaluation": true,
+  "results": [
+    {
+      "logical_dimension": 12,
+      "actual_distinct_signatures": 12,
+      "compressed_geometric_classes": 6,
+      "phase_parameter_radius": "1/1000",
+      "normalized_channel_error_upper": 0.0004,
+      "recovery_fidelity_lower": 0.8343000821878108,
+      "recovery_fidelity_upper": 0.8343000821878108,
+      "global_optimum_upper": 0.8346947654102977,
+      "certified_optimality_gap_upper": 0.0003946832224868784,
+      "compressed_sweeps": 6,
+      "dense_crosscheck": true
+    },
+    {
+      "logical_dimension": 1024,
+      "actual_distinct_signatures": 1024,
+      "compressed_geometric_classes": 6,
+      "phase_parameter_radius": "1/1000",
+      "normalized_channel_error_upper": 0.0004,
+      "recovery_fidelity_lower": 0.8343552306341938,
+      "recovery_fidelity_upper": 0.8343552306341938,
+      "global_optimum_upper": 0.8347553646110298,
+      "certified_optimality_gap_upper": 0.00040013397683606153,
+      "compressed_sweeps": 6,
+      "dense_crosscheck": false
+    },
+    {
+      "logical_dimension": 4096,
+      "actual_distinct_signatures": 4096,
+      "compressed_geometric_classes": 6,
+      "phase_parameter_radius": "1/10000",
+      "normalized_channel_error_upper": 4e-05,
+      "recovery_fidelity_lower": 0.8343098352872498,
+      "recovery_fidelity_upper": 0.8343098352872498,
+      "global_optimum_upper": 0.8343498378806059,
+      "certified_optimality_gap_upper": 4.0002593356127416e-05,
+      "compressed_sweeps": 6,
+      "dense_crosscheck": false
+    },
+    {
+      "logical_dimension": 4096,
+      "actual_distinct_signatures": 4096,
+      "compressed_geometric_classes": 6,
+      "phase_parameter_radius": "1/1000",
+      "normalized_channel_error_upper": 0.0004,
+      "recovery_fidelity_lower": 0.8343097695331553,
+      "recovery_fidelity_upper": 0.8343097695331553,
+      "global_optimum_upper": 0.8347098378806059,
+      "certified_optimality_gap_upper": 0.0004000683474506688,
+      "compressed_sweeps": 6,
+      "dense_crosscheck": false
+    },
+    {
+      "logical_dimension": 4096,
+      "actual_distinct_signatures": 4096,
+      "compressed_geometric_classes": 6,
+      "phase_parameter_radius": "1/100",
+      "normalized_channel_error_upper": 0.004,
+      "recovery_fidelity_lower": 0.8343049134686987,
+      "recovery_fidelity_upper": 0.8343049134686987,
+      "global_optimum_upper": 0.8383098378806059,
+      "certified_optimality_gap_upper": 0.004004924411907151,
+      "compressed_sweeps": 6,
+      "dense_crosscheck": false
+    }
+  ]
+}

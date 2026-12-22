@@ -1,0 +1,30 @@
+[
+  {
+    "dimension": 12,
+    "compressed_seconds": 0.006419247016310692,
+    "dense_seconds": 0.018329716054722667,
+    "dense_over_compressed_ratio": 2.855430864110481
+  },
+  {
+    "dimension": 24,
+    "compressed_seconds": 0.006067838054150343,
+    "dense_seconds": 0.061725756037048995,
+    "dense_over_compressed_ratio": 10.172610983714236
+  },
+  {
+    "dimension": 48,
+    "compressed_seconds": 0.0063307760283350945
+  },
+  {
+    "dimension": 96,
+    "compressed_seconds": 0.006040321080945432
+  },
+  {
+    "dimension": 1024,
+    "compressed_seconds": 0.006079896003939211
+  },
+  {
+    "dimension": 4096,
+    "compressed_seconds": 0.006314733996987343
+  }
+]

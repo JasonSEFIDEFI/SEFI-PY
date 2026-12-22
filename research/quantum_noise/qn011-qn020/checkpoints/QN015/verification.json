@@ -1,0 +1,46 @@
+{
+  "checkpoint": "QN015",
+  "status": "PASS",
+  "compatible_baseline": {
+    "status": "CERTIFIED_OPTIMAL",
+    "simple_fidelity": "17/20",
+    "simple_fidelity_numeric": 0.85,
+    "geometric_gap_parameter": "16/5",
+    "imaginary_row_sum_residual_squared": "0",
+    "optimum_upper_bound": "17/20",
+    "optimality_gap_upper": "0",
+    "optimality_gap_upper_numeric": 0.0,
+    "exact_dual_certificate": true
+  },
+  "balanced_frustrated_channel": {
+    "status": "CERTIFIED_OPTIMAL",
+    "simple_fidelity": "17/20",
+    "simple_fidelity_numeric": 0.85,
+    "geometric_gap_parameter": "31/10",
+    "imaginary_row_sum_residual_squared": "0",
+    "optimum_upper_bound": "17/20",
+    "optimality_gap_upper": "0",
+    "optimality_gap_upper_numeric": 0.0,
+    "exact_dual_certificate": true
+  },
+  "nonzero_cycle_phase_verified": true,
+  "near_compatible_channel": {
+    "status": "CERTIFIED_NEAR_OPTIMAL",
+    "simple_fidelity": "6813/8020",
+    "simple_fidelity_numeric": 0.849501246882793,
+    "geometric_gap_parameter": "6224/2005",
+    "imaginary_row_sum_residual_squared": "2048/160801",
+    "optimum_upper_bound": "2651057/3119780",
+    "optimality_gap_upper": "40/155989",
+    "optimality_gap_upper_numeric": 0.00025642833789562083,
+    "exact_dual_certificate": true
+  },
+  "old_gap_upper": "1/2005",
+  "new_gap_upper": "40/155989",
+  "gap_bound_reduction_percent": 48.58611825192802,
+  "strong_frustration_control": {
+    "status": "INCONCLUSIVE",
+    "simple_fidelity": "0",
+    "geometric_gap_parameter": "-3/2"
+  }
+}

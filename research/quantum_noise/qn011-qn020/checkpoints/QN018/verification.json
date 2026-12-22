@@ -1,0 +1,70 @@
+{
+  "checkpoint": "QN018",
+  "status": "PASS",
+  "exact_weighted_geometric_compression": true,
+  "target_optimality_gap": "1/1000000000000",
+  "results": [
+    {
+      "logical_dimension": 12,
+      "distinct_geometric_classes": 6,
+      "full_matrix_entries": 144,
+      "compressed_matrix_entries": 36,
+      "entry_reduction_factor": 4.0,
+      "certified_fidelity": 0.8342947654102801,
+      "optimality_gap_upper": 1.755981597375175e-14,
+      "sweeps": 6,
+      "full_dimension_crosscheck": true
+    },
+    {
+      "logical_dimension": 24,
+      "distinct_geometric_classes": 6,
+      "full_matrix_entries": 576,
+      "compressed_matrix_entries": 36,
+      "entry_reduction_factor": 16.0,
+      "certified_fidelity": 0.8342947654102801,
+      "optimality_gap_upper": 1.755981597375175e-14,
+      "sweeps": 6,
+      "full_dimension_crosscheck": true
+    },
+    {
+      "logical_dimension": 48,
+      "distinct_geometric_classes": 6,
+      "full_matrix_entries": 2304,
+      "compressed_matrix_entries": 36,
+      "entry_reduction_factor": 64.0,
+      "certified_fidelity": 0.8342947654102801,
+      "optimality_gap_upper": 1.755981597375175e-14,
+      "sweeps": 6
+    },
+    {
+      "logical_dimension": 96,
+      "distinct_geometric_classes": 6,
+      "full_matrix_entries": 9216,
+      "compressed_matrix_entries": 36,
+      "entry_reduction_factor": 256.0,
+      "certified_fidelity": 0.8342947654102801,
+      "optimality_gap_upper": 1.755981597375175e-14,
+      "sweeps": 6
+    },
+    {
+      "logical_dimension": 1024,
+      "distinct_geometric_classes": 6,
+      "full_matrix_entries": 1048576,
+      "compressed_matrix_entries": 36,
+      "entry_reduction_factor": 29127.11111111111,
+      "certified_fidelity": 0.8343553646110125,
+      "optimality_gap_upper": 1.7397313050802757e-14,
+      "sweeps": 6
+    },
+    {
+      "logical_dimension": 4096,
+      "distinct_geometric_classes": 6,
+      "full_matrix_entries": 16777216,
+      "compressed_matrix_entries": 36,
+      "entry_reduction_factor": 466033.77777777775,
+      "certified_fidelity": 0.8343098378805884,
+      "optimality_gap_upper": 1.7519256679119753e-14,
+      "sweeps": 6
+    }
+  ]
+}
