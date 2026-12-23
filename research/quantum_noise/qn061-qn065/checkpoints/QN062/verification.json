@@ -1,0 +1,242 @@
+{
+  "checkpoint": "QN062",
+  "status": "PASS",
+  "geometry_basis_checks_each": 80,
+  "interleaved_single_phase_fault_audit": {
+    "cases": 263,
+    "protected_by_majority": 198,
+    "harmful_but_exactly_rejected": 65,
+    "harmful_accepted_count": 0,
+    "first_witness": null
+  },
+  "serial_negative_control": {
+    "cases": 263,
+    "protected_by_majority": 174,
+    "harmful_but_exactly_rejected": 65,
+    "harmful_accepted_count": 24,
+    "first_witness": {
+      "boundary": 10,
+      "mask": 256,
+      "kind": "single_pair_Z",
+      "output_mask": 2044,
+      "acceptance_exact": "1/16"
+    }
+  },
+  "interleaved_first_order": {
+    "accepted_wrong_first_order_coefficient_exact": "0",
+    "factory_rejection_first_order_coefficient_exact": "4237/192",
+    "scheduled_fault_slots_upper": 69,
+    "quadratic_failure_union_bound_coefficient_if_all_rates_le_p": 2346,
+    "bound_scope": "independent modeled initial Z, transfer CNOT phase events, effective flag flip, online resource/data Z and parity-record flips; ideal other operations"
+  },
+  "serial_first_order": {
+    "accepted_wrong_first_order_coefficient_exact": "5/2",
+    "factory_rejection_first_order_coefficient_exact": "1327/64",
+    "scheduled_fault_slots_upper": 69,
+    "quadratic_failure_union_bound_coefficient_if_all_rates_le_p": null,
+    "bound_scope": "independent modeled initial Z, transfer CNOT phase events, effective flag flip, online resource/data Z and parity-record flips; ideal other operations"
+  },
+  "quadratic_certificate": {
+    "resource_wrong_second_order_exact": "4247/96",
+    "unavailable_factory_second_order_exact": "17952169/36864",
+    "total_injection_failure_second_order_exact": "19748905/36864",
+    "total_injection_failure_second_order_numeric": 535.7233344184028
+  },
+  "benchmarks": {
+    "0": {
+      "interleaved": {
+        "q": "0",
+        "transfer_CNOT_fault": "0",
+        "flag_fault": "0",
+        "online_pair_exposure": "0",
+        "attempt_limit": 2,
+        "per_attempt_acceptance": 1.0,
+        "per_attempt_acceptance_exact": "1",
+        "expected_factory_attempts": 1.0,
+        "availability": 1.0,
+        "accepted_resource_error": 0.0,
+        "injection_conditional_fidelity": 1.0,
+        "injection_yield": 1.0,
+        "injection_failure_exact": "0",
+        "mean_counted_two_pair_operations": 94.0
+      },
+      "serial": {
+        "q": "0",
+        "transfer_CNOT_fault": "0",
+        "flag_fault": "0",
+        "online_pair_exposure": "0",
+        "attempt_limit": 2,
+        "per_attempt_acceptance": 1.0,
+        "per_attempt_acceptance_exact": "1",
+        "expected_factory_attempts": 1.0,
+        "availability": 1.0,
+        "accepted_resource_error": 0.0,
+        "injection_conditional_fidelity": 1.0,
+        "injection_yield": 1.0,
+        "injection_failure_exact": "0",
+        "mean_counted_two_pair_operations": 94.0
+      }
+    },
+    "1/10000": {
+      "interleaved": {
+        "q": "1/10000",
+        "transfer_CNOT_fault": "1/10000",
+        "flag_fault": "1/10000",
+        "online_pair_exposure": "1/10000",
+        "attempt_limit": 2,
+        "per_attempt_acceptance": 0.997796654445014,
+        "per_attempt_acceptance_exact": "93754804835686650797617169571981248075649021979301824266010977572270152346724062108508650536499547919/93961835227673873305320739746093750000000000000000000000000000000000000000000000000000000000000000000",
+        "expected_factory_attempts": 1.002203345554986,
+        "availability": 0.9999951452683653,
+        "accepted_resource_error": 4.42373794967835e-07,
+        "injection_conditional_fidelity": 0.9999995126292457,
+        "injection_yield": 0.9999946578999771,
+        "injection_failure_exact": "368472454198021955168731162522679144160950789719070890254253942950320172307746801948064563209898991195036271026963599944533277188490318952441361835996789132187214847713163990353218998232102887396322143844329119393327314853539692836223295781783/68975206869941678800674191609750354747809808486636029556393623352050781250000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "mean_counted_two_pair_operations": 94.16736687700951,
+        "quadratic_ratio_numeric": 534.210002287933
+      },
+      "serial": {
+        "q": "1/10000",
+        "transfer_CNOT_fault": "1/10000",
+        "flag_fault": "1/10000",
+        "online_pair_exposure": "1/10000",
+        "attempt_limit": 2,
+        "per_attempt_acceptance": 0.997929554013887,
+        "per_attempt_acceptance_exact": "25004611286154381271482020204484919262771131696857400187128854327673073700263296760548902788689993/25056489394046366214752197265625000000000000000000000000000000000000000000000000000000000000000000",
+        "expected_factory_attempts": 1.002070445986113,
+        "availability": 0.9999957132534186,
+        "accepted_resource_error": 0.0002501104365209175,
+        "injection_conditional_fidelity": 0.9997498445889884,
+        "injection_yield": 0.9997455589147599,
+        "injection_failure_exact": "1560011243613418763854642652105058974762603273079539722302896054359460995214310218541582946510265074876368695663751346504904415010800300357860515641078463517358344044739190233760806007670928488502673265423344461304204148828059203455841559467/6131129499550371448948817031977809310916427421034313738346099853515625000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "mean_counted_two_pair_operations": 94.15727673350612
+      }
+    },
+    "1/1000": {
+      "interleaved": {
+        "q": "1/1000",
+        "transfer_CNOT_fault": "1/1000",
+        "flag_fault": "1/1000",
+        "online_pair_exposure": "1/1000",
+        "attempt_limit": 2,
+        "per_attempt_acceptance": 0.9782715950727869,
+        "per_attempt_acceptance_exact": "459600972120714521519947968929840763333842294221725497441452347184830914897/469809176138369366526603698730468750000000000000000000000000000000000000000",
+        "expected_factory_attempts": 1.021728404927213,
+        "availability": 0.9995278764193191,
+        "accepted_resource_error": 4.421561528562833e-05,
+        "injection_conditional_fidelity": 0.9999512877913769,
+        "injection_yield": 0.9994791872088783,
+        "injection_failure_exact": "1796158500406732729589328272370162207120697430742635654667290943739110851755130870815937726623367736590413721869561540060110499562491990476078761716273012031708063487393018339570329/3448760343497083940033709580487517737390490424331801477819681167602539062500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "mean_counted_two_pair_operations": 95.64286055001594,
+        "quadratic_ratio_numeric": 520.8127911217532
+      },
+      "serial": {
+        "q": "1/1000",
+        "transfer_CNOT_fault": "1/1000",
+        "flag_fault": "1/1000",
+        "online_pair_exposure": "1/1000",
+        "attempt_limit": 2,
+        "per_attempt_acceptance": 0.979562157847462,
+        "per_attempt_acceptance_exact": "2454438881891410428631984366678716235515652186896473473426352501152993993/2505648939404636621475219726562500000000000000000000000000000000000000000",
+        "expected_factory_attempts": 1.020437842152538,
+        "availability": 0.999582294608148,
+        "accepted_resource_error": 0.002511006686463649,
+        "injection_conditional_fidelity": 0.9974845189064734,
+        "injection_yield": 0.9970678642446371,
+        "injection_failure_exact": "17977304026391491562554191083064314851722359062171212148320639754051082553706689872794178646073063053369258540530521541319423252620970174455495714094188001122937490757086995093467/6131129499550371448948817031977809310916427421034313738346099853515625000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "mean_counted_two_pair_operations": 95.54575730653956
+      }
+    },
+    "1/100": {
+      "interleaved": {
+        "q": "1/100",
+        "transfer_CNOT_fault": "1/100",
+        "flag_fault": "1/100",
+        "online_pair_exposure": "1/100",
+        "attempt_limit": 2,
+        "per_attempt_acceptance": 0.8102626988140691,
+        "per_attempt_acceptance_exact": "29739753983241367041433850493141832672669643299/36703841885810106759890913963317871093750000000",
+        "expected_factory_attempts": 1.189737301185931,
+        "availability": 0.9639997565386793,
+        "accepted_resource_error": 0.004379721716962634,
+        "injection_conditional_fidelity": 0.9951772817803787,
+        "injection_yield": 0.9593506573491097,
+        "injection_failure_exact": "6684772535496468307003974249676079687047260930246471003194906612068340786658768024388811857271302069222312348627/164449708151678273202596167587638747090839883057203363314613397960783913731575012207031250000000000000000000000000",
+        "mean_counted_two_pair_operations": 107.77203050782698,
+        "quadratic_ratio_numeric": 406.4934265089024
+      },
+      "serial": {
+        "q": "1/100",
+        "transfer_CNOT_fault": "1/100",
+        "flag_fault": "1/100",
+        "online_pair_exposure": "1/100",
+        "attempt_limit": 2,
+        "per_attempt_acceptance": 0.819868625498667,
+        "per_attempt_acceptance_exact": "401231045299193777847821479479807495592762439/489384558477468090131878852844238281250000000",
+        "expected_factory_attempts": 1.180131374501333,
+        "availability": 0.9675526879202605,
+        "accepted_resource_error": 0.026061864584342963,
+        "injection_conditional_fidelity": 0.9735145188977998,
+        "injection_yield": 0.9419265894889655,
+        "injection_failure_exact": "169780540620662022735783011956084309754748141136425889634088428435655425446096836649990097273436150047934537421/2923550367140947079157265201558022170503820143239170903370904852636158466339111328125000000000000000000000000000",
+        "mean_counted_two_pair_operations": 107.105932844666
+      }
+    },
+    "1/20": {
+      "interleaved": {
+        "q": "1/20",
+        "transfer_CNOT_fault": "1/20",
+        "flag_fault": "1/20",
+        "online_pair_exposure": "1/20",
+        "attempt_limit": 2,
+        "per_attempt_acceptance": 0.4352871180066083,
+        "per_attempt_acceptance_exact": "44122585540876374876712393/101364326477050781250000000",
+        "expected_factory_attempts": 1.5647128819933918,
+        "availability": 0.6810993609107177,
+        "accepted_resource_error": 0.09368681357765225,
+        "injection_conditional_fidelity": 0.8975185882913843,
+        "injection_yield": 0.6112993368907514,
+        "injection_failure_exact": "3993793074616493543487849025425256317407035962078400384087025351/10274726682146138045936822891235351562500000000000000000000000000",
+        "mean_counted_two_pair_operations": 131.17796752789067,
+        "quadratic_ratio_numeric": 155.48026524369945
+      },
+      "serial": {
+        "q": "1/20",
+        "transfer_CNOT_fault": "1/20",
+        "flag_fault": "1/20",
+        "online_pair_exposure": "1/20",
+        "attempt_limit": 2,
+        "per_attempt_acceptance": 0.44767929069289547,
+        "per_attempt_acceptance_exact": "1008415772862426113163551/2252540588378906250000000",
+        "expected_factory_attempts": 1.5523207093071045,
+        "availability": 0.6949418340704969,
+        "accepted_resource_error": 0.14557761925288204,
+        "injection_conditional_fidelity": 0.8467509526186442,
+        "injection_yield": 0.588442660013741,
+        "injection_failure_exact": "20882168801925456411192608395699536563011099244862442455553721/50739391022943891584873199462890625000000000000000000000000000",
+        "mean_counted_two_pair_operations": 130.48532692060888
+      }
+    }
+  },
+  "resources": {
+    "transfer_CNOT_count": 18,
+    "previous_relabel_CNOT_count": 16,
+    "additional_resource_conversion_CNOT": 2,
+    "offline_factory_counted_two_pair_operations": 76,
+    "online_parity_CZ_three_polls": 18,
+    "online_subset_fanin_masks_tested": 64,
+    "online_only_valid_subset_mask": 63,
+    "online_resource_pairs": 3,
+    "online_data_pairs": 3,
+    "online_sequential_meter_pairs": 1,
+    "online_parity_stage_physical_qubits": 14,
+    "factory_pairs_including_flag_and_aux": 12,
+    "factory_physical_qubits": 24,
+    "strict_clean_syndrome_projection": true
+  },
+  "first_order_suppression_for_specified_phase_fault_model": true,
+  "coherent_syndrome_projection_ideal_except_effective_flag_fault": true,
+  "data_recovery_and_meter_fault_model_as_QN061": true,
+  "physical_validation_claim": false,
+  "full_fault_tolerance_claim": false
+}
