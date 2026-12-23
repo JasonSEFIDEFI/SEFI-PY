@@ -1,0 +1,4 @@
+Python 3.12.16
+Linux x86_64
+QN066-QN070: Python standard library only.
+Prior QN061-QN065 NumPy: 2.5.5

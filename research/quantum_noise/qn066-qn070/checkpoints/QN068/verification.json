@@ -1,0 +1,122 @@
+{
+  "checkpoint": "QN068",
+  "status": "PASS",
+  "geometry": {
+    "transversal_basis_checks": 64,
+    "exact_logical_T_branch_phase_checks": 64,
+    "ideal_raw_measurement_outcomes": 8,
+    "each_ideal_outcome_probability_exact": "1/8",
+    "logical_branch_map": "zeta^m T / sqrt(8)",
+    "reference_system_valid_by_identical_basis_branch_scalar": true
+  },
+  "input_error_contract": {
+    "correctable_X_masks": 64,
+    "correctable_Z_masks": 256,
+    "resource_input_Pauli_branches": 16384,
+    "data_input_Pauli_branches": 16384,
+    "all_accepted_logical_branch_fidelities_exact": "1",
+    "single_block_fault_contract": true,
+    "coherent_Kraus_span_valid_by_linearity_and_ideal_syndrome_decoder": true
+  },
+  "online_fault_models": {
+    "parallel": {
+      "slots": 45,
+      "branches": 225,
+      "first_order_infidelity_exact": "0",
+      "exact_two_event_infidelity_coefficient": "2377/10",
+      "coefficient_numeric": 237.7,
+      "location_pairs": 990,
+      "distinct_slot_distributions": 45,
+      "shortcut_crosschecks": 512,
+      "finite_probability_bounds": {
+        "1/10000": {
+          "infidelity_lower_exact": "591700083751/250000000000000000",
+          "fidelity_lower_exact": "999997619054290271/1000000000000000000",
+          "fidelity_lower": 0.9999976190542903,
+          "fidelity_upper_exact": "249999408299916249/250000000000000000",
+          "fidelity_upper": 0.999997633199665
+        },
+        "1/1000": {
+          "infidelity_lower_exact": "889416557623/3906250000000000",
+          "fidelity_lower_exact": "499879279548234459/500000000000000000",
+          "fidelity_lower": 0.9997585590964689,
+          "fidelity_upper_exact": "3905360583442377/3906250000000000",
+          "fidelity_upper": 0.9997723093612485
+        },
+        "1/100": {
+          "infidelity_lower_exact": "617166779052677/40000000000000000",
+          "fidelity_lower_exact": "974192697734149423/1000000000000000000",
+          "fidelity_lower": 0.9741926977341494,
+          "fidelity_upper_exact": "39382833220947323/40000000000000000",
+          "fidelity_upper": 0.9845708305236831
+        }
+      }
+    },
+    "sequential": {
+      "slots": 297,
+      "branches": 981,
+      "first_order_infidelity_exact": "0",
+      "exact_two_event_infidelity_coefficient": "89589/10",
+      "coefficient_numeric": 8958.9,
+      "location_pairs": 43956,
+      "distinct_slot_distributions": 54,
+      "shortcut_crosschecks": 512,
+      "finite_probability_bounds": {
+        "1/10000": {
+          "infidelity_lower_exact": "43492299043033/500000000000000000",
+          "fidelity_lower_exact": "499954393630754919/500000000000000000",
+          "fidelity_lower": 0.9999087872615099,
+          "fidelity_upper_exact": "499956507700956967/500000000000000000",
+          "fidelity_upper": 0.9999130154019139
+        },
+        "1/1000": {
+          "infidelity_lower_exact": "6669199603061211/1000000000000000000",
+          "fidelity_lower_exact": "989858358538442943/1000000000000000000",
+          "fidelity_lower": 0.989858358538443,
+          "fidelity_upper_exact": "993330800396938789/1000000000000000000",
+          "fidelity_upper": 0.9933308003969388
+        },
+        "1/100": {
+          "infidelity_lower_exact": "46199480840145733/1000000000000000000",
+          "fidelity_lower_exact": "382642098669226983/1000000000000000000",
+          "fidelity_lower": 0.382642098669227,
+          "fidelity_upper_exact": "953800519159854267/1000000000000000000",
+          "fidelity_upper": 0.9538005191598543
+        }
+      }
+    }
+  },
+  "two_input_fault_negative_control": {
+    "data_input_X_mask": 1,
+    "resource_input_X_mask": 8,
+    "each_individually_correctable": true,
+    "combined_entanglement_fidelity_exact": "1/2"
+  },
+  "untracked_frame_control": {
+    "ideal_average_entanglement_fidelity_without_S_frame_exact": "3/4"
+  },
+  "omission_control": {
+    "single_omitted_CNOT_syndrome_leakage_controls": 9,
+    "global_gate_count_optimality_claim": false
+  },
+  "resources": {
+    "resource_pairs": 9,
+    "data_pairs": 9,
+    "online_peak_physical_qubits": 36,
+    "online_pair_CNOTs": 9,
+    "destructive_pair_Z_readouts": 9,
+    "physical_decoding_gates": 0,
+    "physical_S_feedback_gates": 0,
+    "logical_S_frame_bit": 1,
+    "parallel_CNOT_layers": 1,
+    "parallel_readout_layers": 1,
+    "parallel_hardware_connectivity_assumed": true,
+    "pair_level_not_full_physical_compilation": true
+  },
+  "QN067_error_span_consumed_without_physical_decode": true,
+  "ideal_final_decoder_used_only_for_logical_channel_certificate": true,
+  "noisy_decoder_or_repeated_T_frame_propagation_certified": false,
+  "fault_model_includes_full_physical_pair_gate_compilation": false,
+  "physical_validation_claim": false,
+  "global_fault_tolerance_claim": false
+}

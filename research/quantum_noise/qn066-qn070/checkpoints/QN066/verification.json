@@ -1,0 +1,306 @@
+{
+  "checkpoint": "QN066",
+  "status": "PASS",
+  "geometry": {
+    "basis_checks": 2048,
+    "occupied_phase_checks": 80,
+    "retained_output_rows": [
+      1,
+      2,
+      4
+    ],
+    "checksum_rows": [
+      256,
+      512,
+      1279
+    ],
+    "output_code": {
+      "single_Z_effective_masks": [
+        1,
+        2,
+        4,
+        1,
+        2,
+        4
+      ],
+      "single_Z_phase_correctable": true,
+      "KL_logical_Z_obstructions": [],
+      "all_single_X_detectable": true
+    },
+    "minimality": {
+      "nonzero_row_families_tested": 400,
+      "minimum_retained_output_tags": 3,
+      "minimum_tag_families_ordered": 6,
+      "scope": "binary retained parity copies; detect all single X and correct all single Z"
+    }
+  },
+  "compute_gate_audit": {
+    "event_slots": 11,
+    "Pauli_branches": 165,
+    "harmful_accepted_branches": 0,
+    "first_order_rejection_exact": [
+      "533/60",
+      "0",
+      "0",
+      "0"
+    ],
+    "first_order_wrong_mass_exact": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "first_order_wrong_mass_numeric": 0.0,
+    "first_witness": null
+  },
+  "core_gate_audit": {
+    "event_slots": 45,
+    "Pauli_branches": 567,
+    "harmful_accepted_branches": 0,
+    "first_order_rejection_exact": [
+      "644/15",
+      "0",
+      "0",
+      "0"
+    ],
+    "first_order_wrong_mass_exact": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "first_order_wrong_mass_numeric": 0.0,
+    "first_witness": null
+  },
+  "uncompute_gate_audit": {
+    "event_slots": 8,
+    "Pauli_branches": 120,
+    "harmful_accepted_branches": 0,
+    "first_order_rejection_exact": [
+      "437/60",
+      "0",
+      "0",
+      "0"
+    ],
+    "first_order_wrong_mass_exact": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "first_order_wrong_mass_numeric": 0.0,
+    "first_witness": null
+  },
+  "all_boundary_audit": {
+    "event_slots": 910,
+    "Pauli_branches": 2730,
+    "harmful_accepted_branches": 0,
+    "first_order_rejection_exact": [
+      "4397/6",
+      "0",
+      "0",
+      "0"
+    ],
+    "first_order_wrong_mass_exact": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "first_order_wrong_mass_numeric": 0.0,
+    "first_witness": null
+  },
+  "scheduled_initial_and_idle_audit": {
+    "event_slots": 791,
+    "Pauli_branches": 2373,
+    "harmful_accepted_branches": 0,
+    "first_order_rejection_exact": [
+      "15071/24",
+      "0",
+      "0",
+      "0"
+    ],
+    "first_order_wrong_mass_exact": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "first_order_wrong_mass_numeric": 0.0,
+    "first_witness": null
+  },
+  "two_tag_negative_control": {
+    "retained_output_rows": [
+      1,
+      6
+    ],
+    "single_tag_Z_acceptance_exact": "1",
+    "single_tag_Z_wrong_mass_exact": "1",
+    "output_code": {
+      "single_Z_effective_masks": [
+        1,
+        2,
+        4,
+        1,
+        6
+      ],
+      "single_Z_phase_correctable": false,
+      "KL_logical_Z_obstructions": [
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "all_single_X_detectable": true
+    }
+  },
+  "physical_uncompute_negative_control": {
+    "acceptance_exact": "1",
+    "wrong_mass_exact": "1/2"
+  },
+  "two_resource_copy_X_negative_control": {
+    "acceptance_exact": "1",
+    "wrong_mass_exact": "1/2"
+  },
+  "first_order_rejection_coefficient_exact": "82447/120",
+  "first_order_accepted_wrong_coefficient_exact": "0",
+  "scheduled_factory_fault_slots": 855,
+  "including_QN064_syndrome_event_slots": 917,
+  "offline_bounds": {
+    "1/100000;2": {
+      "offline_yield_lower_exact": "999902233460980103/1000000000000000000",
+      "offline_yield_lower": 0.9999022334609801
+    },
+    "1/100000;3": {
+      "offline_yield_lower_exact": "99995752698352521/100000000000000000",
+      "offline_yield_lower": 0.9999575269835252
+    },
+    "1/100000;4": {
+      "offline_yield_lower_exact": "499978969847902809/500000000000000000",
+      "offline_yield_lower": 0.9999579396958056
+    },
+    "1/10000;2": {
+      "offline_yield_lower_exact": "198106907317539497/200000000000000000",
+      "offline_yield_lower": 0.9905345365876975
+    },
+    "1/10000;3": {
+      "offline_yield_lower_exact": "995363395380509131/1000000000000000000",
+      "offline_yield_lower": 0.9953633953805091
+    },
+    "1/10000;4": {
+      "offline_yield_lower_exact": "995712527942233457/1000000000000000000",
+      "offline_yield_lower": 0.9957125279422334
+    },
+    "1/1000;2": {
+      "offline_yield_lower_exact": "178606658229938201/500000000000000000",
+      "offline_yield_lower": 0.3572133164598764
+    },
+    "1/1000;3": {
+      "offline_yield_lower_exact": "211736225016539251/500000000000000000",
+      "offline_yield_lower": 0.4234724500330785
+    },
+    "1/1000;4": {
+      "offline_yield_lower_exact": "458808548422019283/1000000000000000000",
+      "offline_yield_lower": 0.4588085484220193
+    },
+    "1/100;2": {
+      "offline_yield_lower_exact": "0",
+      "offline_yield_lower": 0.0
+    },
+    "1/100;3": {
+      "offline_yield_lower_exact": "0",
+      "offline_yield_lower": 0.0
+    },
+    "1/100;4": {
+      "offline_yield_lower_exact": "0",
+      "offline_yield_lower": 0.0
+    }
+  },
+  "separate_rate_bounds": {
+    "1/1000;1/1000;1/1000": {
+      "gate_rate": "1/1000",
+      "idle_rate": "1/1000",
+      "syndrome_rate": "1/1000",
+      "attempt_limit": 4,
+      "offline_yield_lower_exact": "458808548422019283/1000000000000000000",
+      "offline_yield_lower": 0.4588085484220193
+    },
+    "1/1000;1/10000;1/1000": {
+      "gate_rate": "1/1000",
+      "idle_rate": "1/10000",
+      "syndrome_rate": "1/1000",
+      "attempt_limit": 4,
+      "offline_yield_lower_exact": "488594107488822533/500000000000000000",
+      "offline_yield_lower": 0.9771882149776451
+    },
+    "1/1000;1/100000;1/1000": {
+      "gate_rate": "1/1000",
+      "idle_rate": "1/100000",
+      "syndrome_rate": "1/1000",
+      "attempt_limit": 4,
+      "offline_yield_lower_exact": "990531523655523441/1000000000000000000",
+      "offline_yield_lower": 0.9905315236555234
+    },
+    "1/1000;1/1000000;1/1000": {
+      "gate_rate": "1/1000",
+      "idle_rate": "1/1000000",
+      "syndrome_rate": "1/1000",
+      "attempt_limit": 4,
+      "offline_yield_lower_exact": "247884088606650037/250000000000000000",
+      "offline_yield_lower": 0.9915363544266002
+    },
+    "1/10000;1/100000;1/10000": {
+      "gate_rate": "1/10000",
+      "idle_rate": "1/100000",
+      "syndrome_rate": "1/10000",
+      "attempt_limit": 4,
+      "offline_yield_lower_exact": "999789216792957333/1000000000000000000",
+      "offline_yield_lower": 0.9997892167929573
+    }
+  },
+  "ideal_parity_extraction_and_late_fault_control": {
+    "ideal_basis_checks": 192,
+    "late_X_false_accept_witness_basis_checks": 8,
+    "candidate_two_pair_CNOT_count": 6,
+    "candidate_peak_physical_qubits_with_meter_reuse": 32,
+    "candidate_counted_two_pair_operations_with_basic_extraction": 103,
+    "candidate_extraction_fault_tolerant": false
+  },
+  "resources": {
+    "checksum_compute_CNOTs": 11,
+    "syndrome_only_uncompute_CNOTs": 8,
+    "retained_resource_pairs": 6,
+    "factory_pairs_including_syndrome_flag": 15,
+    "factory_physical_qubits_before_parity_meter": 30,
+    "factory_counted_two_pair_operations_before_parity_check": 97,
+    "transversal_T_controls": 9,
+    "ideal_nondestructive_ZZ_output_parity_checks": 3,
+    "output_parity_extraction_circuit_cost_included": false,
+    "phase_recovery_and_online_injection_circuit_cost_included": false
+  },
+  "arbitrary_single_local_Kraus_fault_suppression_with_ideal_projectors": true,
+  "isolated_QN064_syndrome_segment_fault_theorem_preserved": true,
+  "noisy_output_parity_extraction_audited": false,
+  "noisy_output_parity_extraction_negative_control": true,
+  "retained_code_noisy_online_injection_audited": false,
+  "physical_validation_claim": false,
+  "full_fault_tolerance_claim": false,
+  "field_basis": [
+    "1",
+    "sqrt(2)",
+    "sqrt(7)",
+    "sqrt(14)"
+  ]
+}

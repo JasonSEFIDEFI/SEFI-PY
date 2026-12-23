@@ -1,0 +1,348 @@
+{
+  "checkpoint": "QN069",
+  "status": "PASS",
+  "local_algebra": {
+    "projective_clifford_frames": 24,
+    "exact_composition_checks": 576,
+    "exact_injection_transition_checks": 384,
+    "exact_terminal_readout_basis_checks": 384,
+    "raw_branch_probability": "1/2",
+    "max_shortest_clifford_word": 3,
+    "shortest_word_cost_histogram": {
+      "0": 1,
+      "1": 6,
+      "2": 9,
+      "3": 8
+    }
+  },
+  "results": {
+    "T_only_8": {
+      "RESTORE": {
+        "logical_gate_count": 8,
+        "resource_injections": 8,
+        "boundary": "RESTORE",
+        "eager_expected_clifford_primitives_exact": "4",
+        "greedy_expected_clifford_primitives_exact": "23/32",
+        "greedy_expected_clifford_primitives": 0.71875,
+        "minimum_expected_clifford_primitives_exact": "23/32",
+        "minimum_expected_clifford_primitives": 0.71875,
+        "eager_expected_clifford_primitives": 4.0,
+        "count_reduction_percent": 82.03125,
+        "bellman_action_checks": 768,
+        "forward_frame_visits": 26,
+        "exhaustive_exact_branch_replays": 256,
+        "branch_cost_histogram": {
+          "0": 72,
+          "1": 184
+        },
+        "no_future_measurement_outcome_used": true,
+        "finite_library_optimality_certified": true
+      },
+      "Z_READOUT": {
+        "logical_gate_count": 8,
+        "resource_injections": 8,
+        "boundary": "Z_READOUT",
+        "eager_expected_clifford_primitives_exact": "4",
+        "greedy_expected_clifford_primitives_exact": "0",
+        "greedy_expected_clifford_primitives": 0.0,
+        "minimum_expected_clifford_primitives_exact": "0",
+        "minimum_expected_clifford_primitives": 0.0,
+        "eager_expected_clifford_primitives": 4.0,
+        "count_reduction_percent": 100.0,
+        "bellman_action_checks": 768,
+        "forward_frame_visits": 26,
+        "exhaustive_exact_branch_replays": 256,
+        "branch_cost_histogram": {
+          "0": 256
+        },
+        "no_future_measurement_outcome_used": true,
+        "finite_library_optimality_certified": true
+      }
+    },
+    "alternating_HT_6": {
+      "RESTORE": {
+        "logical_gate_count": 12,
+        "resource_injections": 6,
+        "boundary": "RESTORE",
+        "eager_expected_clifford_primitives_exact": "9",
+        "greedy_expected_clifford_primitives_exact": "9",
+        "greedy_expected_clifford_primitives": 9.0,
+        "minimum_expected_clifford_primitives_exact": "9",
+        "minimum_expected_clifford_primitives": 9.0,
+        "eager_expected_clifford_primitives": 9.0,
+        "count_reduction_percent": 0.0,
+        "bellman_action_checks": 4032,
+        "forward_frame_visits": 22,
+        "exhaustive_exact_branch_replays": 64,
+        "branch_cost_histogram": {
+          "6": 1,
+          "7": 6,
+          "8": 15,
+          "9": 20,
+          "10": 15,
+          "11": 6,
+          "12": 1
+        },
+        "no_future_measurement_outcome_used": true,
+        "finite_library_optimality_certified": true
+      },
+      "Z_READOUT": {
+        "logical_gate_count": 12,
+        "resource_injections": 6,
+        "boundary": "Z_READOUT",
+        "eager_expected_clifford_primitives_exact": "9",
+        "greedy_expected_clifford_primitives_exact": "17/2",
+        "greedy_expected_clifford_primitives": 8.5,
+        "minimum_expected_clifford_primitives_exact": "17/2",
+        "minimum_expected_clifford_primitives": 8.5,
+        "eager_expected_clifford_primitives": 9.0,
+        "count_reduction_percent": 5.555555555555555,
+        "bellman_action_checks": 4032,
+        "forward_frame_visits": 22,
+        "exhaustive_exact_branch_replays": 64,
+        "branch_cost_histogram": {
+          "6": 2,
+          "7": 10,
+          "8": 20,
+          "9": 20,
+          "10": 10,
+          "11": 2
+        },
+        "no_future_measurement_outcome_used": true,
+        "finite_library_optimality_certified": true
+      }
+    },
+    "mixed_7": {
+      "RESTORE": {
+        "logical_gate_count": 14,
+        "resource_injections": 7,
+        "boundary": "RESTORE",
+        "eager_expected_clifford_primitives_exact": "21/2",
+        "greedy_expected_clifford_primitives_exact": "57/8",
+        "greedy_expected_clifford_primitives": 7.125,
+        "minimum_expected_clifford_primitives_exact": "57/8",
+        "minimum_expected_clifford_primitives": 7.125,
+        "eager_expected_clifford_primitives": 10.5,
+        "count_reduction_percent": 32.142857142857146,
+        "bellman_action_checks": 4704,
+        "forward_frame_visits": 35,
+        "exhaustive_exact_branch_replays": 128,
+        "branch_cost_histogram": {
+          "6": 24,
+          "7": 64,
+          "8": 40
+        },
+        "no_future_measurement_outcome_used": true,
+        "finite_library_optimality_certified": true
+      },
+      "Z_READOUT": {
+        "logical_gate_count": 14,
+        "resource_injections": 7,
+        "boundary": "Z_READOUT",
+        "eager_expected_clifford_primitives_exact": "21/2",
+        "greedy_expected_clifford_primitives_exact": "45/8",
+        "greedy_expected_clifford_primitives": 5.625,
+        "minimum_expected_clifford_primitives_exact": "45/8",
+        "minimum_expected_clifford_primitives": 5.625,
+        "eager_expected_clifford_primitives": 10.5,
+        "count_reduction_percent": 46.42857142857143,
+        "bellman_action_checks": 4704,
+        "forward_frame_visits": 35,
+        "exhaustive_exact_branch_replays": 128,
+        "branch_cost_histogram": {
+          "5": 48,
+          "6": 80
+        },
+        "no_future_measurement_outcome_used": true,
+        "finite_library_optimality_certified": true
+      }
+    },
+    "inverse_T_control": {
+      "RESTORE": {
+        "logical_gate_count": 7,
+        "resource_injections": 4,
+        "boundary": "RESTORE",
+        "eager_expected_clifford_primitives_exact": "9",
+        "greedy_expected_clifford_primitives_exact": "53/8",
+        "greedy_expected_clifford_primitives": 6.625,
+        "minimum_expected_clifford_primitives_exact": "13/2",
+        "minimum_expected_clifford_primitives": 6.5,
+        "eager_expected_clifford_primitives": 9.0,
+        "count_reduction_percent": 27.77777777777778,
+        "bellman_action_checks": 2112,
+        "forward_frame_visits": 16,
+        "exhaustive_exact_branch_replays": 16,
+        "branch_cost_histogram": {
+          "6": 8,
+          "7": 8
+        },
+        "no_future_measurement_outcome_used": true,
+        "finite_library_optimality_certified": true
+      },
+      "Z_READOUT": {
+        "logical_gate_count": 7,
+        "resource_injections": 4,
+        "boundary": "Z_READOUT",
+        "eager_expected_clifford_primitives_exact": "9",
+        "greedy_expected_clifford_primitives_exact": "45/8",
+        "greedy_expected_clifford_primitives": 5.625,
+        "minimum_expected_clifford_primitives_exact": "11/2",
+        "minimum_expected_clifford_primitives": 5.5,
+        "eager_expected_clifford_primitives": 9.0,
+        "count_reduction_percent": 38.888888888888886,
+        "bellman_action_checks": 2112,
+        "forward_frame_visits": 16,
+        "exhaustive_exact_branch_replays": 16,
+        "branch_cost_histogram": {
+          "5": 8,
+          "6": 8
+        },
+        "no_future_measurement_outcome_used": true,
+        "finite_library_optimality_certified": true
+      }
+    },
+    "Clifford_only_control": {
+      "RESTORE": {
+        "logical_gate_count": 7,
+        "resource_injections": 0,
+        "boundary": "RESTORE",
+        "eager_expected_clifford_primitives_exact": "7",
+        "greedy_expected_clifford_primitives_exact": "2",
+        "greedy_expected_clifford_primitives": 2.0,
+        "minimum_expected_clifford_primitives_exact": "2",
+        "minimum_expected_clifford_primitives": 2.0,
+        "eager_expected_clifford_primitives": 7.0,
+        "count_reduction_percent": 71.42857142857143,
+        "bellman_action_checks": 4032,
+        "forward_frame_visits": 7,
+        "exhaustive_exact_branch_replays": 1,
+        "branch_cost_histogram": {
+          "2": 1
+        },
+        "no_future_measurement_outcome_used": true,
+        "finite_library_optimality_certified": true
+      },
+      "Z_READOUT": {
+        "logical_gate_count": 7,
+        "resource_injections": 0,
+        "boundary": "Z_READOUT",
+        "eager_expected_clifford_primitives_exact": "7",
+        "greedy_expected_clifford_primitives_exact": "2",
+        "greedy_expected_clifford_primitives": 2.0,
+        "minimum_expected_clifford_primitives_exact": "2",
+        "minimum_expected_clifford_primitives": 2.0,
+        "eager_expected_clifford_primitives": 7.0,
+        "count_reduction_percent": 71.42857142857143,
+        "bellman_action_checks": 4032,
+        "forward_frame_visits": 7,
+        "exhaustive_exact_branch_replays": 1,
+        "branch_cost_histogram": {
+          "2": 1
+        },
+        "no_future_measurement_outcome_used": true,
+        "finite_library_optimality_certified": true
+      }
+    },
+    "long_256_injections": {
+      "RESTORE": {
+        "logical_gate_count": 448,
+        "resource_injections": 256,
+        "boundary": "RESTORE",
+        "eager_expected_clifford_primitives_exact": "320",
+        "greedy_expected_clifford_primitives_exact": "216",
+        "greedy_expected_clifford_primitives": 216.0,
+        "minimum_expected_clifford_primitives_exact": "216",
+        "minimum_expected_clifford_primitives": 216.0,
+        "eager_expected_clifford_primitives": 320.0,
+        "count_reduction_percent": 32.5,
+        "bellman_action_checks": 135168,
+        "forward_frame_visits": 1214,
+        "exhaustive_exact_branch_replays": 0,
+        "branch_cost_histogram": null,
+        "no_future_measurement_outcome_used": true,
+        "finite_library_optimality_certified": true
+      },
+      "Z_READOUT": {
+        "logical_gate_count": 448,
+        "resource_injections": 256,
+        "boundary": "Z_READOUT",
+        "eager_expected_clifford_primitives_exact": "320",
+        "greedy_expected_clifford_primitives_exact": "431/2",
+        "greedy_expected_clifford_primitives": 215.5,
+        "minimum_expected_clifford_primitives_exact": "431/2",
+        "minimum_expected_clifford_primitives": 215.5,
+        "eager_expected_clifford_primitives": 320.0,
+        "count_reduction_percent": 32.65625,
+        "bellman_action_checks": 135168,
+        "forward_frame_visits": 1214,
+        "exhaustive_exact_branch_replays": 0,
+        "branch_cost_histogram": null,
+        "no_future_measurement_outcome_used": true,
+        "finite_library_optimality_certified": true
+      }
+    },
+    "phase_run_256": {
+      "RESTORE": {
+        "logical_gate_count": 256,
+        "resource_injections": 256,
+        "boundary": "RESTORE",
+        "eager_expected_clifford_primitives_exact": "128",
+        "greedy_expected_clifford_primitives_exact": "510423550381407695195061911147652317183/680564733841876926926749214863536422912",
+        "greedy_expected_clifford_primitives": 0.75,
+        "minimum_expected_clifford_primitives_exact": "510423550381407695195061911147652317183/680564733841876926926749214863536422912",
+        "minimum_expected_clifford_primitives": 0.75,
+        "eager_expected_clifford_primitives": 128.0,
+        "count_reduction_percent": 99.4140625,
+        "bellman_action_checks": 24576,
+        "forward_frame_visits": 1018,
+        "exhaustive_exact_branch_replays": 0,
+        "branch_cost_histogram": null,
+        "no_future_measurement_outcome_used": true,
+        "finite_library_optimality_certified": true
+      },
+      "Z_READOUT": {
+        "logical_gate_count": 256,
+        "resource_injections": 256,
+        "boundary": "Z_READOUT",
+        "eager_expected_clifford_primitives_exact": "128",
+        "greedy_expected_clifford_primitives_exact": "0",
+        "greedy_expected_clifford_primitives": 0.0,
+        "minimum_expected_clifford_primitives_exact": "0",
+        "minimum_expected_clifford_primitives": 0.0,
+        "eager_expected_clifford_primitives": 128.0,
+        "count_reduction_percent": 100.0,
+        "bellman_action_checks": 24576,
+        "forward_frame_visits": 1018,
+        "exhaustive_exact_branch_replays": 0,
+        "branch_cost_histogram": null,
+        "no_future_measurement_outcome_used": true,
+        "finite_library_optimality_certified": true
+      }
+    }
+  },
+  "negative_controls": {
+    "unadapted_H_frame_rejected": true,
+    "unadapted_T_entanglement_fidelity": "(3+2*sqrt(2))/8",
+    "incorrect_byproduct_bit_entanglement_fidelity": "1/2",
+    "arbitrary_record_fault_immunity_claim": false
+  },
+  "all_phase_injection_resources_positive_T": true,
+  "optimizes_expected_logical_Clifford_primitive_count": true,
+  "cost_library": [
+    "H",
+    "S",
+    "SDG",
+    "X",
+    "Y",
+    "Z"
+  ],
+  "fixed_injection_slots_no_T_cancellation_or_resynthesis": true,
+  "global_circuit_optimality_claim": false,
+  "physical_control_gate_costs_equal_claim": false,
+  "QN068_clean_logical_branch_contract_used": true,
+  "QN068_physical_fault_audit_rerun": false,
+  "noisy_frame_or_decoder_certified": false,
+  "multiqubit_entangling_frame_certified": false,
+  "full_physical_compilation_claim": false,
+  "physical_validation_claim": false
+}
