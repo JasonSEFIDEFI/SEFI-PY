@@ -1,0 +1,266 @@
+{
+  "checkpoint": "QN072",
+  "status": "PASS",
+  "geometry": {
+    "code_stabilizer_word_checks": 64,
+    "cat_X_measurement_record_checks": 64,
+    "each_ideal_even_cat_record_probability": "1/32",
+    "correctable_input_family_size": 16384,
+    "exact_syndrome_correction_checks": 16384
+  },
+  "sector_algebra": {
+    "subset_correction_exact_checks": 262144,
+    "fault_free_full_syndrome_circuit_replays": 256,
+    "sector_count": 4,
+    "bits_per_sector": 2
+  },
+  "results": {
+    "FULL": {
+      "status": "CERTIFIED_SINGLE_FAULT_MODEL",
+      "clean_pair_CNOTs": 76,
+      "clean_gate_slots": 160,
+      "clean_initial_idle_slots": 1829,
+      "clean_total_locations": 1989,
+      "single_fault_branches_replayed": 6799,
+      "harmful_or_aborted_single_fault_branches": 0,
+      "correctable_nonstabilizer_residual_branches": 1178,
+      "single_fault_histories_with_cat_retry": 340,
+      "maximum_pair_CNOTs_over_single_fault_histories": 152,
+      "full_round_sector_query_histogram": {
+        "(2, 0)": 2648,
+        "(3, 0)": 3032,
+        "(4, 0)": 1119
+      },
+      "fault_free_weight_one_input_pair_CNOTs": {
+        "X": {
+          "min": 76,
+          "max": 76,
+          "mean_exact": "76"
+        },
+        "Y": {
+          "min": 76,
+          "max": 76,
+          "mean_exact": "76"
+        },
+        "Z": {
+          "min": 76,
+          "max": 76,
+          "mean_exact": "76"
+        }
+      },
+      "zero_one_fault_path_bounds": {
+        "1/10000;1/1000000": {
+          "good_output_lower_exact": "999704312725341893/1000000000000000000",
+          "good_output_lower": 0.9997043127253419,
+          "mean_pair_CNOTs_conditioned_on_zero_or_one_event": 76.57919739078793,
+          "correctable_nonstabilizer_residual_mass_on_certified_histories_lower_exact": "153910040962453/100000000000000000",
+          "correctable_nonstabilizer_residual_given_certified_history": 0.0015395556366349112,
+          "conditioned_mean_pair_CNOTs_lower_exact": "76579197390787/1000000000000"
+        },
+        "1/1000;1/100000": {
+          "good_output_lower_exact": "97473096466917369/100000000000000000",
+          "good_output_lower": 0.9747309646691736,
+          "mean_pair_CNOTs_conditioned_on_zero_or_one_event": 80.48198418350114,
+          "correctable_nonstabilizer_residual_mass_on_certified_histories_lower_exact": "6558718178424889/500000000000000000",
+          "correctable_nonstabilizer_residual_given_certified_history": 0.013457494254634531,
+          "conditioned_mean_pair_CNOTs_lower_exact": "80481984183501/1000000000000"
+        },
+        "1/1000;1/1000": {
+          "good_output_lower_exact": "72413835342708129/250000000000000000",
+          "good_output_lower": 0.28965534137083254,
+          "mean_pair_CNOTs_conditioned_on_zero_or_one_event": 83.7402539465819,
+          "correctable_nonstabilizer_residual_mass_on_certified_histories_lower_exact": "12501967744468359/250000000000000000",
+          "correctable_nonstabilizer_residual_given_certified_history": 0.17264612052795064,
+          "conditioned_mean_pair_CNOTs_lower_exact": "83740253946581/1000000000000"
+        }
+      }
+    },
+    "ZERO_GLOBAL": {
+      "status": "CERTIFIED_SINGLE_FAULT_MODEL",
+      "clean_pair_CNOTs": 38,
+      "clean_gate_slots": 80,
+      "clean_initial_idle_slots": 919,
+      "clean_total_locations": 999,
+      "single_fault_branches_replayed": 3413,
+      "harmful_or_aborted_single_fault_branches": 0,
+      "correctable_nonstabilizer_residual_branches": 1178,
+      "single_fault_histories_with_cat_retry": 170,
+      "maximum_pair_CNOTs_over_single_fault_histories": 114,
+      "full_round_sector_query_histogram": {
+        "(1, 0)": 1532,
+        "(2, 0)": 1114,
+        "(3, 0)": 767
+      },
+      "fault_free_weight_one_input_pair_CNOTs": {
+        "X": {
+          "min": 76,
+          "max": 76,
+          "mean_exact": "76"
+        },
+        "Y": {
+          "min": 76,
+          "max": 76,
+          "mean_exact": "76"
+        },
+        "Z": {
+          "min": 76,
+          "max": 76,
+          "mean_exact": "76"
+        }
+      },
+      "zero_one_fault_path_bounds": {
+        "1/10000;1/1000000": {
+          "good_output_lower_exact": "499951086701750569/500000000000000000",
+          "good_output_lower": 0.9999021734035012,
+          "mean_pair_CNOTs_conditioned_on_zero_or_one_event": 38.243380926506504,
+          "correctable_nonstabilizer_residual_mass_on_certified_histories_lower_exact": "388218922788127/250000000000000000",
+          "correctable_nonstabilizer_residual_given_certified_history": 0.0015530276185587012,
+          "conditioned_mean_pair_CNOTs_lower_exact": "19121690463253/500000000000"
+        },
+        "1/1000;1/100000": {
+          "good_output_lower_exact": "991142780754664051/1000000000000000000",
+          "good_output_lower": 0.991142780754664,
+          "mean_pair_CNOTs_conditioned_on_zero_or_one_event": 40.035038886999686,
+          "correctable_nonstabilizer_residual_mass_on_certified_histories_lower_exact": "7170212248105579/500000000000000000",
+          "correctable_nonstabilizer_residual_given_certified_history": 0.014468575844634861,
+          "conditioned_mean_pair_CNOTs_lower_exact": "40035038886999/1000000000000"
+        },
+        "1/1000;1/1000": {
+          "good_output_lower_exact": "58598926561592917/100000000000000000",
+          "good_output_lower": 0.5859892656159291,
+          "mean_pair_CNOTs_conditioned_on_zero_or_one_event": 42.49130446302361,
+          "correctable_nonstabilizer_residual_mass_on_certified_histories_lower_exact": "131493736095279/976562500000000",
+          "correctable_nonstabilizer_residual_given_certified_history": 0.22978165925963928,
+          "conditioned_mean_pair_CNOTs_lower_exact": "42491304463023/1000000000000"
+        }
+      }
+    },
+    "SECTOR": {
+      "status": "CERTIFIED_SINGLE_FAULT_MODEL",
+      "clean_pair_CNOTs": 38,
+      "clean_gate_slots": 80,
+      "clean_initial_idle_slots": 919,
+      "clean_total_locations": 999,
+      "single_fault_branches_replayed": 3413,
+      "harmful_or_aborted_single_fault_branches": 0,
+      "correctable_nonstabilizer_residual_branches": 1786,
+      "single_fault_histories_with_cat_retry": 170,
+      "maximum_pair_CNOTs_over_single_fault_histories": 90,
+      "full_round_sector_query_histogram": {
+        "(1, 0)": 1532,
+        "(1, 1)": 1503,
+        "(1, 2)": 357,
+        "(1, 3)": 21
+      },
+      "fault_free_weight_one_input_pair_CNOTs": {
+        "X": {
+          "min": 42,
+          "max": 42,
+          "mean_exact": "42"
+        },
+        "Y": {
+          "min": 68,
+          "max": 68,
+          "mean_exact": "68"
+        },
+        "Z": {
+          "min": 64,
+          "max": 64,
+          "mean_exact": "64"
+        }
+      },
+      "zero_one_fault_path_bounds": {
+        "1/10000;1/1000000": {
+          "good_output_lower_exact": "31247867887296797/31250000000000000",
+          "good_output_lower": 0.9999317723934975,
+          "mean_pair_CNOTs_conditioned_on_zero_or_one_event": 38.11568267894652,
+          "correctable_nonstabilizer_residual_mass_on_certified_histories_lower_exact": "3761030851531/1600000000000000",
+          "correctable_nonstabilizer_residual_given_certified_history": 0.0023508046719830002,
+          "conditioned_mean_pair_CNOTs_lower_exact": "19057841339473/500000000000"
+        },
+        "1/1000;1/100000": {
+          "good_output_lower_exact": "49683669734669667/50000000000000000",
+          "good_output_lower": 0.9936733946933933,
+          "mean_pair_CNOTs_conditioned_on_zero_or_one_event": 39.014251058599996,
+          "correctable_nonstabilizer_residual_mass_on_certified_histories_lower_exact": "21246793606622031/1000000000000000000",
+          "correctable_nonstabilizer_residual_given_certified_history": 0.021382069521120584,
+          "conditioned_mean_pair_CNOTs_lower_exact": "39014251058599/1000000000000"
+        },
+        "1/1000;1/1000": {
+          "good_output_lower_exact": "62678470573476897/100000000000000000",
+          "good_output_lower": 0.626784705734769,
+          "mean_pair_CNOTs_conditioned_on_zero_or_one_event": 41.76121396111012,
+          "correctable_nonstabilizer_residual_mass_on_certified_histories_lower_exact": "40583268282051183/250000000000000000",
+          "correctable_nonstabilizer_residual_given_certified_history": 0.25899335392669554,
+          "conditioned_mean_pair_CNOTs_lower_exact": "4176121396111/100000000000"
+        }
+      }
+    }
+  },
+  "one_shot_control": {
+    "status": "REJECTED",
+    "witness": {
+      "slot": 20,
+      "operation": "CNOT",
+      "qubits": [
+        0,
+        15
+      ],
+      "fault": [
+        1,
+        0,
+        0
+      ],
+      "accepted": true,
+      "residual_error": [
+        65,
+        0
+      ],
+      "logical_error": [
+        1,
+        0
+      ],
+      "full_records": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "sector_records": []
+    },
+    "branches_searched_before_counterexample": 61
+  },
+  "incoming_plus_fault_control": {
+    "incoming_X_mask": 1,
+    "extra_idle_X_mask": 8,
+    "fault_slot": 14,
+    "accepted": true,
+    "logical_error": [
+      1,
+      0
+    ]
+  },
+  "comparison": {
+    "clean_CNOT_reduction_from_QN071_exact": "1/2",
+    "clean_CNOT_reduction_from_QN071_percent": 50,
+    "clean_location_reduction_exact": "110/221",
+    "same_ordered_cat_extraction_used": true,
+    "same_single_fault_contract": true,
+    "selective_policy_leaves_more_correctable_residual_branches_than_zero_global": true,
+    "full_comparator_reproduces_QN071_branch_count": true,
+    "global_syndrome_circuit_minimum_claim": false
+  },
+  "exact_probability_bounds": true,
+  "correctable_incoming_and_internal_fault_simultaneous_claim": false,
+  "mean_cost_conditioned_on_certified_histories_only": true,
+  "ideal_analysis_decoder_used_for_residual_correctability": true,
+  "noisy_end_to_end_composition_claim": false,
+  "full_physical_pair_compilation_claim": false,
+  "physical_validation_claim": false
+}

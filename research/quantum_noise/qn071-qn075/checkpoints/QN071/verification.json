@@ -1,0 +1,208 @@
+{
+  "checkpoint": "QN071",
+  "status": "PASS",
+  "geometry": {
+    "code_stabilizer_word_checks": 64,
+    "cat_X_measurement_record_checks": 64,
+    "each_ideal_even_cat_record_probability": "1/32",
+    "correctable_input_family_size": 16384,
+    "exact_syndrome_correction_checks": 16384
+  },
+  "cat_checksum_search": {
+    "star_preparation_distinct_single_fault_X_masks": 11,
+    "harmful_masks_without_check": [
+      33,
+      49,
+      57
+    ],
+    "single_parity_checks_tested": 15,
+    "valid_single_checks": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "unrejected_harmful_mask_count_by_check": {
+      "0,1": 0,
+      "0,2": 0,
+      "0,3": 1,
+      "0,4": 2,
+      "0,5": 3,
+      "1,2": 3,
+      "1,3": 2,
+      "1,4": 1,
+      "1,5": 0,
+      "2,3": 2,
+      "2,4": 1,
+      "2,5": 0,
+      "3,4": 2,
+      "3,5": 1,
+      "4,5": 2
+    },
+    "minimum_checks_in_static_relative_parity_family": 1,
+    "selected_check": [
+      0,
+      1
+    ]
+  },
+  "abstract_round_sequences_verified": 262144,
+  "one_check": {
+    "status": "CERTIFIED_SINGLE_FAULT_MODEL",
+    "clean_schedule_gate_slots": 160,
+    "clean_schedule_initial_idle_slots": 1829,
+    "clean_schedule_total_slots": 1989,
+    "clean_schedule_pair_CNOTs": 76,
+    "clean_schedule_pair_H": 4,
+    "clean_schedule_pair_preparations": 40,
+    "clean_schedule_pair_readouts": 40,
+    "peak_simultaneously_live_pairs": 16,
+    "physical_qubits_at_peak_pair_encoding": 32,
+    "fault_free_single_input_Pauli_checks": 27,
+    "single_fault_branches_replayed": 6799,
+    "harmful_or_aborted_single_fault_branches": 0,
+    "accepted_correctable_nonstabilizer_residual_branches": 1178,
+    "single_fault_cat_retries": 340,
+    "round_count_histogram": {
+      "2": 2648,
+      "3": 3032,
+      "4": 1119
+    },
+    "zero_and_one_event_path_probability_lower_bounds": {
+      "1/10000;1/1000000": {
+        "good_output_after_ideal_decoder_lower_exact": "999704312725341893/1000000000000000000",
+        "good_output_after_ideal_decoder_lower": 0.9997043127253419
+      },
+      "1/1000;1/100000": {
+        "good_output_after_ideal_decoder_lower_exact": "97473096466917369/100000000000000000",
+        "good_output_after_ideal_decoder_lower": 0.9747309646691736
+      },
+      "1/1000;1/1000": {
+        "good_output_after_ideal_decoder_lower_exact": "72413835342708129/250000000000000000",
+        "good_output_after_ideal_decoder_lower": 0.28965534137083254
+      }
+    },
+    "distinct_adaptive_path_count_classes": 20,
+    "fault_scope": "one location on clean input, or correctable input with no circuit fault"
+  },
+  "full_comparator": {
+    "status": "CERTIFIED_SINGLE_FAULT_MODEL",
+    "clean_schedule_gate_slots": 224,
+    "clean_schedule_initial_idle_slots": 2757,
+    "clean_schedule_total_slots": 2981,
+    "clean_schedule_pair_CNOTs": 108,
+    "clean_schedule_pair_H": 4,
+    "clean_schedule_pair_preparations": 56,
+    "clean_schedule_pair_readouts": 56,
+    "peak_simultaneously_live_pairs": 16,
+    "physical_qubits_at_peak_pair_encoding": 32,
+    "fault_free_single_input_Pauli_checks": 27,
+    "single_fault_branches_replayed": 10127,
+    "harmful_or_aborted_single_fault_branches": 0,
+    "accepted_correctable_nonstabilizer_residual_branches": 1510,
+    "single_fault_cat_retries": 1492,
+    "round_count_histogram": {
+      "2": 4372,
+      "3": 4096,
+      "4": 1659
+    },
+    "zero_and_one_event_path_probability_lower_bounds": {
+      "1/10000;1/1000000": {
+        "good_output_after_ideal_decoder_lower_exact": "499728249393657049/500000000000000000",
+        "good_output_after_ideal_decoder_lower": 0.9994564987873141
+      },
+      "1/1000;1/100000": {
+        "good_output_after_ideal_decoder_lower_exact": "191199659277709299/200000000000000000",
+        "good_output_after_ideal_decoder_lower": 0.9559982963885465
+      },
+      "1/1000;1/1000": {
+        "good_output_after_ideal_decoder_lower_exact": "121009868551474673/1000000000000000000",
+        "good_output_after_ideal_decoder_lower": 0.12100986855147468
+      }
+    },
+    "distinct_adaptive_path_count_classes": 20,
+    "fault_scope": "one location on clean input, or correctable input with no circuit fault"
+  },
+  "no_check_negative_control": {
+    "status": "REJECTED",
+    "first_witness": {
+      "slot": 342,
+      "location": "CNOT",
+      "qubits": [
+        9,
+        11
+      ],
+      "Pauli_X_mask": 512,
+      "Pauli_Z_mask": 0,
+      "readout_flip": 0,
+      "accepted": true,
+      "residual_X_mask": 146,
+      "residual_Z_mask": 0,
+      "logical_error": [
+        1,
+        0
+      ],
+      "syndrome_records": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "branches_searched_before_counterexample": 1171
+  },
+  "resource_comparison": {
+    "one_check_pair_CNOTs": 76,
+    "full_check_pair_CNOTs": 108,
+    "pair_CNOT_reduction_exact": "8/27",
+    "pair_CNOT_reduction_percent": 29.62962962962963,
+    "one_check_location_reduction_percent": 33.27742368332775,
+    "cat_check_family_minimum_certified": true,
+    "global_syndrome_circuit_minimality_claim": false
+  },
+  "actual_pair_level_ancilla_preparation_and_readout_faults": true,
+  "explicit_idle_slots_in_sequential_schedule": true,
+  "actual_syndrome_conditioned_pair_Pauli_feedback": true,
+  "single_fault_input_and_circuit_simultaneous_claim": false,
+  "ideal_analysis_decoder_used_for_residual_correctability": true,
+  "noisy_decoder_composed_with_QN070_claim": false,
+  "full_physical_pair_compilation_claim": false,
+  "physical_validation_claim": false
+}
