@@ -1,0 +1,14 @@
+{
+  "moderate": {
+    "optimization_seconds": 0.14398329996038228,
+    "total_seconds": 0.8099939039675519
+  },
+  "weak": {
+    "optimization_seconds": 0.20399216609075665,
+    "total_seconds": 1.4879454689798877
+  },
+  "noiseless_control": {
+    "optimization_seconds": 0.18021565803792328,
+    "total_seconds": 0.23003199906088412
+  }
+}

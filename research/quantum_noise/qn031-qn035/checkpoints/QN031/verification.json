@@ -1,0 +1,359 @@
+{
+  "checkpoint": "QN031",
+  "status": "PASS",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "equal_start_and_budget": true,
+  "results": {
+    "grover_moderate": {
+      "qubits": 2,
+      "oracle_instances_weighted": 4,
+      "layers": 5,
+      "correction_slots": 10,
+      "starts": 3,
+      "paired_pass_budget_per_start": 80,
+      "baseline_success": 0.4127647300860388,
+      "amplitude_damping_probability": "49/625",
+      "dephasing_factor": "4/5",
+      "gradient_max_finite_difference_error": 4.780821571959137e-12,
+      "geometric_coordinate": {
+        "best_success": 0.4159314824057796,
+        "best_success_exact_lower": "119884087627156935/288230376151711744",
+        "robust_gain_lower_exact": "901224997252137/288230376151711744",
+        "robust_gain_certified": true,
+        "per_start_success": [
+          0.4143427052147347,
+          0.4143591028489835,
+          0.4159314824057796
+        ],
+        "paired_passes_per_start": [
+          80,
+          80,
+          80
+        ],
+        "total_paired_passes": 240
+      },
+      "lbfgs_analytic_gradient": {
+        "best_success": 0.4151826384683133,
+        "best_success_exact_lower": "478672992229528379/1152921504606846976",
+        "robust_gain_lower_exact": "2741541709909187/1152921504606846976",
+        "robust_gain_certified": true,
+        "per_start_success": [
+          0.4147105304797639,
+          0.4151826384683133,
+          0.4151826384683131
+        ],
+        "paired_passes_per_start": [
+          25,
+          41,
+          49
+        ],
+        "total_paired_passes": 115
+      },
+      "geometric_minus_lbfgs_exact_lower": "863358279099361/1152921504606846976",
+      "geometric_minus_lbfgs": 0.0007488439374662995,
+      "exact_rational_evaluation": true,
+      "global_schedule_optimum_certified": false
+    },
+    "bv_moderate": {
+      "qubits": 3,
+      "oracle_instances_weighted": 4,
+      "layers": 3,
+      "correction_slots": 9,
+      "starts": 3,
+      "paired_pass_budget_per_start": 80,
+      "baseline_success": 0.555564493805743,
+      "amplitude_damping_probability": "49/625",
+      "dephasing_factor": "4/5",
+      "gradient_max_finite_difference_error": 1.0385636795007258e-11,
+      "geometric_coordinate": {
+        "best_success": 0.5581878199503693,
+        "best_success_exact_lower": "643546741230395501/1152921504606846976",
+        "robust_gain_lower_exact": "372872993946391/144115188075855872",
+        "robust_gain_certified": true,
+        "per_start_success": [
+          0.5581878199503693,
+          0.5581878199503693,
+          0.5581878199503693
+        ],
+        "paired_passes_per_start": [
+          2,
+          35,
+          41
+        ],
+        "total_paired_passes": 78
+      },
+      "lbfgs_analytic_gradient": {
+        "best_success": 0.5581878199503693,
+        "best_success_exact_lower": "643546741230395501/1152921504606846976",
+        "robust_gain_lower_exact": "372872993946391/144115188075855872",
+        "robust_gain_certified": true,
+        "per_start_success": [
+          0.5581878199503693,
+          0.5581878199503693,
+          0.5581878199503693
+        ],
+        "paired_passes_per_start": [
+          7,
+          17,
+          33
+        ],
+        "total_paired_passes": 57
+      },
+      "geometric_minus_lbfgs_exact_lower": "0",
+      "geometric_minus_lbfgs": 1.6532431107023987e-21,
+      "exact_rational_evaluation": true,
+      "global_schedule_optimum_certified": false
+    },
+    "dj_balanced": {
+      "qubits": 3,
+      "oracle_instances_weighted": 12,
+      "layers": 3,
+      "correction_slots": 9,
+      "starts": 3,
+      "paired_pass_budget_per_start": 80,
+      "baseline_success": 0.7162674167662256,
+      "amplitude_damping_probability": "49/625",
+      "dephasing_factor": "4/5",
+      "gradient_max_finite_difference_error": 9.686466906355662e-12,
+      "geometric_coordinate": {
+        "best_success": 0.7184184724500314,
+        "best_success_exact_lower": "25883753318576341/36028797018963968",
+        "robust_gain_lower_exact": "609623295325157/288230376151711744",
+        "robust_gain_certified": true,
+        "per_start_success": [
+          0.7184184724500314,
+          0.7184184724500174,
+          0.6931634336735888
+        ],
+        "paired_passes_per_start": [
+          13,
+          31,
+          56
+        ],
+        "total_paired_passes": 100
+      },
+      "lbfgs_analytic_gradient": {
+        "best_success": 0.7184184724501455,
+        "best_success_exact_lower": "828280106194574299/1152921504606846976",
+        "robust_gain_lower_exact": "152405823839501/72057594037927936",
+        "robust_gain_certified": true,
+        "per_start_success": [
+          0.7184184724501455,
+          0.7184184724501455,
+          0.6931634336739261
+        ],
+        "paired_passes_per_start": [
+          13,
+          19,
+          36
+        ],
+        "total_paired_passes": 68
+      },
+      "geometric_minus_lbfgs_exact_lower": "-32847/288230376151711744",
+      "geometric_minus_lbfgs": -1.1396041554463142e-13,
+      "exact_rational_evaluation": true,
+      "global_schedule_optimum_certified": false
+    },
+    "ghz_moderate": {
+      "qubits": 3,
+      "oracle_instances_weighted": 2,
+      "layers": 3,
+      "correction_slots": 9,
+      "starts": 3,
+      "paired_pass_budget_per_start": 80,
+      "baseline_success": 0.528292999480743,
+      "amplitude_damping_probability": "49/625",
+      "dephasing_factor": "4/5",
+      "gradient_max_finite_difference_error": 6.250711753752469e-12,
+      "geometric_coordinate": {
+        "best_success": 0.528292999480743,
+        "best_success_exact_lower": "609080359834602487/1152921504606846976",
+        "robust_gain_lower_exact": "-41505174165847/1152921504606846976",
+        "robust_gain_certified": false,
+        "per_start_success": [
+          0.528292999480743,
+          0.528292999480743,
+          0.47625833261996897
+        ],
+        "paired_passes_per_start": [
+          1,
+          58,
+          80
+        ],
+        "total_paired_passes": 139
+      },
+      "lbfgs_analytic_gradient": {
+        "best_success": 0.528292999480743,
+        "best_success_exact_lower": "609080359834602487/1152921504606846976",
+        "robust_gain_lower_exact": "-41505174165847/1152921504606846976",
+        "robust_gain_certified": false,
+        "per_start_success": [
+          0.528292999480743,
+          0.528292999480743,
+          0.5121509113850757
+        ],
+        "paired_passes_per_start": [
+          1,
+          21,
+          29
+        ],
+        "total_paired_passes": 51
+      },
+      "geometric_minus_lbfgs_exact_lower": "0",
+      "geometric_minus_lbfgs": 0.0,
+      "exact_rational_evaluation": true,
+      "global_schedule_optimum_certified": false
+    },
+    "grover_weak": {
+      "qubits": 2,
+      "oracle_instances_weighted": 4,
+      "layers": 5,
+      "correction_slots": 10,
+      "starts": 3,
+      "paired_pass_budget_per_start": 80,
+      "baseline_success": 0.7936262936984249,
+      "amplitude_damping_probability": "1600/160801",
+      "dephasing_factor": "19/20",
+      "gradient_max_finite_difference_error": 1.2543042993140574e-11,
+      "geometric_coordinate": {
+        "best_success": 0.7940318733945939,
+        "best_success_exact_lower": "915456422179888625/1152921504606846976",
+        "robust_gain_lower_exact": "421484693360991/1152921504606846976",
+        "robust_gain_certified": true,
+        "per_start_success": [
+          0.7936360529580487,
+          0.7937040022730552,
+          0.7940318733945939
+        ],
+        "paired_passes_per_start": [
+          80,
+          80,
+          80
+        ],
+        "total_paired_passes": 240
+      },
+      "lbfgs_analytic_gradient": {
+        "best_success": 0.7940458727957652,
+        "best_success_exact_lower": "457736281195275309/576460752303423488",
+        "robust_gain_lower_exact": "437624904022983/1152921504606846976",
+        "robust_gain_certified": true,
+        "per_start_success": [
+          0.7938630980048195,
+          0.7940458727852745,
+          0.7940458727957652
+        ],
+        "paired_passes_per_start": [
+          29,
+          80,
+          65
+        ],
+        "total_paired_passes": 174
+      },
+      "geometric_minus_lbfgs_exact_lower": "-16140210661993/1152921504606846976",
+      "geometric_minus_lbfgs": -1.3999401171284758e-05,
+      "exact_rational_evaluation": true,
+      "global_schedule_optimum_certified": false
+    },
+    "bv4_moderate": {
+      "qubits": 4,
+      "oracle_instances_weighted": 8,
+      "layers": 3,
+      "correction_slots": 12,
+      "starts": 3,
+      "paired_pass_budget_per_start": 80,
+      "baseline_success": 0.4208976841611272,
+      "amplitude_damping_probability": "49/625",
+      "dephasing_factor": "4/5",
+      "gradient_max_finite_difference_error": 4.016894455949327e-12,
+      "geometric_coordinate": {
+        "best_success": 0.42380612406882956,
+        "best_success_exact_lower": "244307597111515525/576460752303423488",
+        "robust_gain_lower_exact": "3297862682225669/1152921504606846976",
+        "robust_gain_certified": true,
+        "per_start_success": [
+          0.42380612406882956,
+          0.42380612406882956,
+          0.42380612406882956
+        ],
+        "paired_passes_per_start": [
+          2,
+          34,
+          41
+        ],
+        "total_paired_passes": 77
+      },
+      "lbfgs_analytic_gradient": {
+        "best_success": 0.42380612406882956,
+        "best_success_exact_lower": "488615194223031049/1152921504606846976",
+        "robust_gain_lower_exact": "3297862682225669/1152921504606846976",
+        "robust_gain_certified": true,
+        "per_start_success": [
+          0.42380612406882956,
+          0.42380612406882945,
+          0.42380612406882956
+        ],
+        "paired_passes_per_start": [
+          7,
+          17,
+          27
+        ],
+        "total_paired_passes": 51
+      },
+      "geometric_minus_lbfgs_exact_lower": "0",
+      "geometric_minus_lbfgs": 5.826501448950327e-19,
+      "exact_rational_evaluation": true,
+      "global_schedule_optimum_certified": false
+    },
+    "grover_noiseless": {
+      "qubits": 2,
+      "oracle_instances_weighted": 4,
+      "layers": 5,
+      "correction_slots": 10,
+      "starts": 3,
+      "paired_pass_budget_per_start": 80,
+      "baseline_success": 1.0,
+      "amplitude_damping_probability": "0",
+      "dephasing_factor": "1",
+      "gradient_max_finite_difference_error": 1.1052908588382593e-11,
+      "geometric_coordinate": {
+        "best_success": 1.0,
+        "best_success_exact_lower": "1",
+        "robust_gain_lower_exact": "-23058430092137/576460752303423488",
+        "robust_gain_certified": false,
+        "per_start_success": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "paired_passes_per_start": [
+          1,
+          2,
+          2
+        ],
+        "total_paired_passes": 5
+      },
+      "lbfgs_analytic_gradient": {
+        "best_success": 1.0,
+        "best_success_exact_lower": "1",
+        "robust_gain_lower_exact": "-23058430092137/576460752303423488",
+        "robust_gain_certified": false,
+        "per_start_success": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "paired_passes_per_start": [
+          1,
+          10,
+          20
+        ],
+        "total_paired_passes": 31
+      },
+      "geometric_minus_lbfgs_exact_lower": "0",
+      "geometric_minus_lbfgs": 0.0,
+      "exact_rational_evaluation": true,
+      "global_schedule_optimum_certified": false
+    }
+  }
+}

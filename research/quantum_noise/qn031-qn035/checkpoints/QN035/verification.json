@@ -1,0 +1,17 @@
+{
+  "checkpoint": "QN035",
+  "status": "PASS",
+  "QN031_saved_arithmetic_cases": 7,
+  "QN031_independent_witness_replay": false,
+  "QN032_independent_exact_cases": 15,
+  "QN033_independent_exact_cases": 88,
+  "QN034_independent_decisions": 88,
+  "QN034_candidate_certificates": 4224,
+  "QN034_actions": {
+    "RECOVER": 58,
+    "SKIP": 30
+  },
+  "optimizer_rerun": false,
+  "physical_validation_claim": false,
+  "global_recovery_optimum_claim": false
+}
