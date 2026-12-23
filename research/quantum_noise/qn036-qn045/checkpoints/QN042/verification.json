@@ -1,0 +1,235 @@
+{
+  "checkpoint": "QN042",
+  "status": "PASS",
+  "case_count": 13,
+  "exact_gaussian_rational_arithmetic": true,
+  "controls_synthesized_from_pauli_spaces": true,
+  "scope": "specified static diagonal charges and ideal Hamiltonian controls",
+  "physical_gate_implementation_claim": false,
+  "entangling_logical_gate_claim": false,
+  "universal_noise_protection_claim": false,
+  "results": {
+    "pair_X_one_local_control": {
+      "locality_ceiling": 1,
+      "candidate_pauli_terms": 7,
+      "constraint_count": 20,
+      "coefficient_rank": 6,
+      "status": "NO_SOLUTION_IN_LOCAL_CONTROL_SPACE"
+    },
+    "pair_X": {
+      "locality_ceiling": 2,
+      "candidate_pauli_terms": 16,
+      "constraint_count": 26,
+      "coefficient_rank": 14,
+      "status": "CERTIFIED",
+      "pauli_coefficients": {
+        "XX": "1/2",
+        "YY": "1/2"
+      },
+      "nonzero_pauli_terms": 2,
+      "actual_locality": 2,
+      "exact_logical_action": true,
+      "zero_leakage": true,
+      "all_charge_commutators_zero": true,
+      "continuous_hamiltonian_path_certified": true,
+      "full_exponential_polynomial_applicable": true,
+      "exact_full_exponential_crosscheck": true,
+      "no_recovery_for_modeled_noise": true
+    },
+    "pair_Y": {
+      "locality_ceiling": 2,
+      "candidate_pauli_terms": 16,
+      "constraint_count": 26,
+      "coefficient_rank": 14,
+      "status": "CERTIFIED",
+      "pauli_coefficients": {
+        "XY": "1/2",
+        "YX": "-1/2"
+      },
+      "nonzero_pauli_terms": 2,
+      "actual_locality": 2,
+      "exact_logical_action": true,
+      "zero_leakage": true,
+      "all_charge_commutators_zero": true,
+      "continuous_hamiltonian_path_certified": true,
+      "full_exponential_polynomial_applicable": true,
+      "exact_full_exponential_crosscheck": true,
+      "no_recovery_for_modeled_noise": true
+    },
+    "pair_Z": {
+      "locality_ceiling": 2,
+      "candidate_pauli_terms": 16,
+      "constraint_count": 26,
+      "coefficient_rank": 14,
+      "status": "CERTIFIED",
+      "pauli_coefficients": {
+        "IZ": "1"
+      },
+      "nonzero_pauli_terms": 1,
+      "actual_locality": 1,
+      "exact_logical_action": true,
+      "zero_leakage": true,
+      "all_charge_commutators_zero": true,
+      "continuous_hamiltonian_path_certified": true,
+      "full_exponential_polynomial_applicable": true,
+      "exact_full_exponential_crosscheck": true,
+      "no_recovery_for_modeled_noise": true
+    },
+    "two_pairs_logical_0_X": {
+      "locality_ceiling": 2,
+      "candidate_pauli_terms": 67,
+      "constraint_count": 308,
+      "coefficient_rank": 60,
+      "status": "CERTIFIED",
+      "pauli_coefficients": {
+        "XXII": "1/2",
+        "YYII": "1/2"
+      },
+      "nonzero_pauli_terms": 2,
+      "actual_locality": 2,
+      "exact_logical_action": true,
+      "zero_leakage": true,
+      "all_charge_commutators_zero": true,
+      "continuous_hamiltonian_path_certified": true,
+      "full_exponential_polynomial_applicable": true,
+      "exact_full_exponential_crosscheck": true,
+      "no_recovery_for_modeled_noise": true
+    },
+    "two_pairs_logical_0_Y": {
+      "locality_ceiling": 2,
+      "candidate_pauli_terms": 67,
+      "constraint_count": 308,
+      "coefficient_rank": 60,
+      "status": "CERTIFIED",
+      "pauli_coefficients": {
+        "XYII": "1/2",
+        "YXII": "-1/2"
+      },
+      "nonzero_pauli_terms": 2,
+      "actual_locality": 2,
+      "exact_logical_action": true,
+      "zero_leakage": true,
+      "all_charge_commutators_zero": true,
+      "continuous_hamiltonian_path_certified": true,
+      "full_exponential_polynomial_applicable": true,
+      "exact_full_exponential_crosscheck": true,
+      "no_recovery_for_modeled_noise": true
+    },
+    "two_pairs_logical_0_Z": {
+      "locality_ceiling": 2,
+      "candidate_pauli_terms": 67,
+      "constraint_count": 308,
+      "coefficient_rank": 60,
+      "status": "CERTIFIED",
+      "pauli_coefficients": {
+        "IZII": "1"
+      },
+      "nonzero_pauli_terms": 1,
+      "actual_locality": 1,
+      "exact_logical_action": true,
+      "zero_leakage": true,
+      "all_charge_commutators_zero": true,
+      "continuous_hamiltonian_path_certified": true,
+      "full_exponential_polynomial_applicable": true,
+      "exact_full_exponential_crosscheck": true,
+      "no_recovery_for_modeled_noise": true
+    },
+    "two_pairs_logical_1_X": {
+      "locality_ceiling": 2,
+      "candidate_pauli_terms": 67,
+      "constraint_count": 308,
+      "coefficient_rank": 60,
+      "status": "CERTIFIED",
+      "pauli_coefficients": {
+        "IIXX": "1/2",
+        "IIYY": "1/2"
+      },
+      "nonzero_pauli_terms": 2,
+      "actual_locality": 2,
+      "exact_logical_action": true,
+      "zero_leakage": true,
+      "all_charge_commutators_zero": true,
+      "continuous_hamiltonian_path_certified": true,
+      "full_exponential_polynomial_applicable": true,
+      "exact_full_exponential_crosscheck": true,
+      "no_recovery_for_modeled_noise": true
+    },
+    "two_pairs_logical_1_Y": {
+      "locality_ceiling": 2,
+      "candidate_pauli_terms": 67,
+      "constraint_count": 308,
+      "coefficient_rank": 60,
+      "status": "CERTIFIED",
+      "pauli_coefficients": {
+        "IIXY": "1/2",
+        "IIYX": "-1/2"
+      },
+      "nonzero_pauli_terms": 2,
+      "actual_locality": 2,
+      "exact_logical_action": true,
+      "zero_leakage": true,
+      "all_charge_commutators_zero": true,
+      "continuous_hamiltonian_path_certified": true,
+      "full_exponential_polynomial_applicable": true,
+      "exact_full_exponential_crosscheck": true,
+      "no_recovery_for_modeled_noise": true
+    },
+    "two_pairs_logical_1_Z": {
+      "locality_ceiling": 2,
+      "candidate_pauli_terms": 67,
+      "constraint_count": 308,
+      "coefficient_rank": 60,
+      "status": "CERTIFIED",
+      "pauli_coefficients": {
+        "IIIZ": "1"
+      },
+      "nonzero_pauli_terms": 1,
+      "actual_locality": 1,
+      "exact_logical_action": true,
+      "zero_leakage": true,
+      "all_charge_commutators_zero": true,
+      "continuous_hamiltonian_path_certified": true,
+      "full_exponential_polynomial_applicable": true,
+      "exact_full_exponential_crosscheck": true,
+      "no_recovery_for_modeled_noise": true
+    },
+    "high_rate_X_two_local": {
+      "locality_ceiling": 2,
+      "candidate_pauli_terms": 67,
+      "constraint_count": 260,
+      "coefficient_rank": 60,
+      "status": "NO_SOLUTION_IN_LOCAL_CONTROL_SPACE"
+    },
+    "high_rate_X_three_local": {
+      "locality_ceiling": 3,
+      "candidate_pauli_terms": 175,
+      "constraint_count": 388,
+      "coefficient_rank": 150,
+      "status": "CERTIFIED",
+      "pauli_coefficients": {
+        "IIXX": "1/4",
+        "IIYY": "1/4",
+        "IZXX": "1/4",
+        "IZYY": "1/4",
+        "XIXI": "1/4",
+        "XIXZ": "1/4",
+        "YIYI": "1/4",
+        "YIYZ": "1/4"
+      },
+      "nonzero_pauli_terms": 8,
+      "actual_locality": 3,
+      "exact_logical_action": true,
+      "zero_leakage": true,
+      "all_charge_commutators_zero": true,
+      "continuous_hamiltonian_path_certified": true,
+      "full_exponential_polynomial_applicable": false,
+      "exact_full_exponential_crosscheck": null,
+      "no_recovery_for_modeled_noise": true
+    },
+    "endpoint_only_control": {
+      "status": "REJECTED_CONTINUOUS_PATH",
+      "endpoint_preserves_code": true,
+      "generator_preserves_code": false
+    }
+  }
+}

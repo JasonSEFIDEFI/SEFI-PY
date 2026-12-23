@@ -1,0 +1,5859 @@
+{
+  "checkpoint": "QN037",
+  "status": "PASS",
+  "budget_limited_search": true,
+  "reference_constructed_after_search": true,
+  "global_optimality_claim": false,
+  "physical_validation_claim": false,
+  "summary": {
+    "cases": 32,
+    "recover_decisions": 24,
+    "skip_decisions": 8,
+    "exact_nominal_optimum_cases": 25,
+    "matching_exhaustive_robust_decisions": 24,
+    "maximum_nominal_gap": 0.01670105323487757,
+    "total_search_models": 475,
+    "total_exhaustive_models": 1536
+  },
+  "results": {
+    "moderate": [
+      {
+        "bits": 16,
+        "gate_error_probability": "0",
+        "cost_per_control": "0",
+        "selected_mask": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "reference_selected_mask": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.6924275502319719,
+        "baseline_accuracy": 0.6478200934872854,
+        "selected_controls": 4,
+        "available_controls": 5,
+        "selected_utility": 0.6924275502319719,
+        "exact_nominal_optimum": 0.6924275502319719,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "25378246751036921/576460752303423488",
+        "exhaustive_robust_regret_upper_exact": "183146980028231/144115188075855872",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 16,
+        "search_budget": 16,
+        "exhaustive_models": 32,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.5,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              1,
+              1,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 16,
+        "gate_error_probability": "0",
+        "cost_per_control": "1/200",
+        "selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.6914842209122404,
+        "baseline_accuracy": 0.6478200934872854,
+        "selected_controls": 3,
+        "available_controls": 5,
+        "selected_utility": 0.6764842209122404,
+        "exact_nominal_optimum": 0.6764842209122404,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "16266835901867851/576460752303423488",
+        "exhaustive_robust_regret_upper_exact": "494786851756663/576460752303423488",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 16,
+        "search_budget": 16,
+        "exhaustive_models": 32,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.5,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              1,
+              1,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 1024,
+        "gate_error_probability": "0",
+        "cost_per_control": "0",
+        "selected_mask": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "reference_selected_mask": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.6965920484139043,
+        "baseline_accuracy": 0.6360817727463446,
+        "selected_controls": 4,
+        "available_controls": 5,
+        "selected_utility": 0.6965920484139043,
+        "exact_nominal_optimum": 0.6965920484139043,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "17272798855530773/288230376151711744",
+        "exhaustive_robust_regret_upper_exact": "732586248800649/576460752303423488",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 16,
+        "search_budget": 16,
+        "exhaustive_models": 32,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.5,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              1,
+              1,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 1024,
+        "gate_error_probability": "0",
+        "cost_per_control": "1/200",
+        "selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.6958187396274826,
+        "baseline_accuracy": 0.6360817727463446,
+        "selected_controls": 3,
+        "available_controls": 5,
+        "selected_utility": 0.6808187396274826,
+        "exact_nominal_optimum": 0.6808187396274826,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "25532197026431251/576460752303423488",
+        "exhaustive_robust_regret_upper_exact": "494786851756663/576460752303423488",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 16,
+        "search_budget": 16,
+        "exhaustive_models": 32,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.5,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              1,
+              1,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 16,
+        "gate_error_probability": "1/100",
+        "cost_per_control": "0",
+        "selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.6883775701376244,
+        "baseline_accuracy": 0.6478200934872854,
+        "selected_controls": 3,
+        "available_controls": 5,
+        "selected_utility": 0.6883775701376244,
+        "exact_nominal_optimum": 0.6883775701376244,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "46245769887480089/1152921504606846976",
+        "exhaustive_robust_regret_upper_exact": "494786851756663/576460752303423488",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 16,
+        "search_budget": 16,
+        "exhaustive_models": 32,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.5,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              1,
+              1,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 16,
+        "gate_error_probability": "1/100",
+        "cost_per_control": "1/200",
+        "selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.6883775701376244,
+        "baseline_accuracy": 0.6478200934872854,
+        "selected_controls": 3,
+        "available_controls": 5,
+        "selected_utility": 0.6733775701376243,
+        "exact_nominal_optimum": 0.6738867790533754,
+        "nominal_optimality_gap_upper_exact": "587077909306781/1152921504606846976",
+        "nominal_optimality_gap": 0.0005092089157509274,
+        "nominal_optimum_attained": false,
+        "robust_improvement_lower_exact": "3618993414797173/144115188075855872",
+        "exhaustive_robust_regret_upper_exact": "1418066083410919/1152921504606846976",
+        "reference_lower_bound_loss_upper_exact": "11650991229937/18014398509481984",
+        "same_decision_as_exhaustive_robust": false,
+        "search_models": 16,
+        "search_budget": 16,
+        "exhaustive_models": 32,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.5,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              1,
+              1,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 1024,
+        "gate_error_probability": "1/100",
+        "cost_per_control": "0",
+        "selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.6918483299421428,
+        "baseline_accuracy": 0.6360817727463446,
+        "selected_controls": 3,
+        "available_controls": 5,
+        "selected_utility": 0.6918483299421428,
+        "exact_nominal_optimum": 0.6918483299421428,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "63780645913637737/1152921504606846976",
+        "exhaustive_robust_regret_upper_exact": "494786851756663/576460752303423488",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 16,
+        "search_budget": 16,
+        "exhaustive_models": 32,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.5,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              1,
+              1,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 1024,
+        "gate_error_probability": "1/100",
+        "cost_per_control": "1/200",
+        "selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.6918483299421428,
+        "baseline_accuracy": 0.6360817727463446,
+        "selected_controls": 3,
+        "available_controls": 5,
+        "selected_utility": 0.6768483299421428,
+        "exact_nominal_optimum": 0.6768483299421428,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "5810852918066879/144115188075855872",
+        "exhaustive_robust_regret_upper_exact": "494786851756663/576460752303423488",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 16,
+        "search_budget": 16,
+        "exhaustive_models": 32,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.5,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              1,
+              1,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 16,
+        "gate_error_probability": "1/10",
+        "cost_per_control": "0",
+        "selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.6713290889057317,
+        "baseline_accuracy": 0.6478200934872854,
+        "selected_controls": 2,
+        "available_controls": 5,
+        "selected_utility": 0.6713290889057317,
+        "exact_nominal_optimum": 0.6713290889057317,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "26748794783754003/1152921504606846976",
+        "exhaustive_robust_regret_upper_exact": "84050330586869/144115188075855872",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 16,
+        "search_budget": 16,
+        "exhaustive_models": 32,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.5,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "bits": 16,
+        "gate_error_probability": "1/10",
+        "cost_per_control": "1/200",
+        "selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.6713290889057317,
+        "baseline_accuracy": 0.6478200934872854,
+        "selected_controls": 2,
+        "available_controls": 5,
+        "selected_utility": 0.6613290889057317,
+        "exact_nominal_optimum": 0.6613290889057317,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "15219579737685533/1152921504606846976",
+        "exhaustive_robust_regret_upper_exact": "84050330586869/144115188075855872",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 16,
+        "search_budget": 16,
+        "exhaustive_models": 32,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.5,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "bits": 1024,
+        "gate_error_probability": "1/10",
+        "cost_per_control": "0",
+        "selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.6705430295427013,
+        "baseline_accuracy": 0.6360817727463446,
+        "selected_controls": 2,
+        "available_controls": 5,
+        "selected_utility": 0.6705430295427013,
+        "exact_nominal_optimum": 0.6705430295427013,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "19687946225210927/576460752303423488",
+        "exhaustive_robust_regret_upper_exact": "84050330586869/144115188075855872",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 16,
+        "search_budget": 16,
+        "exhaustive_models": 32,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.5,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "bits": 1024,
+        "gate_error_probability": "1/10",
+        "cost_per_control": "1/200",
+        "selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.6705430295427013,
+        "baseline_accuracy": 0.6360817727463446,
+        "selected_controls": 2,
+        "available_controls": 5,
+        "selected_utility": 0.6605430295427013,
+        "exact_nominal_optimum": 0.6605430295427013,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "3480834675544173/144115188075855872",
+        "exhaustive_robust_regret_upper_exact": "84050330586869/144115188075855872",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 16,
+        "search_budget": 16,
+        "exhaustive_models": 32,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.5,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "bits": 16,
+        "gate_error_probability": "1/4",
+        "cost_per_control": "0",
+        "selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.6590662969947515,
+        "baseline_accuracy": 0.6478200934872854,
+        "selected_controls": 2,
+        "available_controls": 5,
+        "selected_utility": 0.6590662969947515,
+        "exact_nominal_optimum": 0.6590662969947515,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "12610758283065949/1152921504606846976",
+        "exhaustive_robust_regret_upper_exact": "84050330586869/144115188075855872",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 16,
+        "search_budget": 16,
+        "exhaustive_models": 32,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.5,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "bits": 16,
+        "gate_error_probability": "1/4",
+        "cost_per_control": "1/200",
+        "selected_mask": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.6582847810476927,
+        "baseline_accuracy": 0.6478200934872854,
+        "selected_controls": 1,
+        "available_controls": 5,
+        "selected_utility": 0.6532847810476928,
+        "exact_nominal_optimum": 0.6532847810476928,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "6103709747883769/1152921504606846976",
+        "exhaustive_robust_regret_upper_exact": "355231585876579/1152921504606846976",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 14,
+        "search_budget": 16,
+        "exhaustive_models": 32,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.5625,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 1024,
+        "gate_error_probability": "1/4",
+        "cost_per_control": "0",
+        "selected_mask": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.6592007985146218,
+        "baseline_accuracy": 0.6360817727463446,
+        "selected_controls": 1,
+        "available_controls": 5,
+        "selected_utility": 0.6592007985146218,
+        "exact_nominal_optimum": 0.6592007985146218,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "26457775917339165/1152921504606846976",
+        "exhaustive_robust_regret_upper_exact": "355231585876579/1152921504606846976",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 14,
+        "search_budget": 16,
+        "exhaustive_models": 32,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.5625,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 1024,
+        "gate_error_probability": "1/4",
+        "cost_per_control": "1/200",
+        "selected_mask": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.6592007985146218,
+        "baseline_accuracy": 0.6360817727463446,
+        "selected_controls": 1,
+        "available_controls": 5,
+        "selected_utility": 0.6542007985146218,
+        "exact_nominal_optimum": 0.6542007985146218,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "10346584197152465/576460752303423488",
+        "exhaustive_robust_regret_upper_exact": "355231585876579/1152921504606846976",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 14,
+        "search_budget": 16,
+        "exhaustive_models": 32,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.5625,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "weak": [
+      {
+        "bits": 16,
+        "gate_error_probability": "0",
+        "cost_per_control": "0",
+        "selected_mask": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.8220814836476505,
+        "baseline_accuracy": 0.799601768035333,
+        "selected_controls": 4,
+        "available_controls": 6,
+        "selected_utility": 0.8220814836476505,
+        "exact_nominal_optimum": 0.8220814836476505,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "10477802003620603/576460752303423488",
+        "exhaustive_robust_regret_upper_exact": "11983078639584645/1152921504606846976",
+        "reference_lower_bound_loss_upper_exact": "1146345101872347/1152921504606846976",
+        "same_decision_as_exhaustive_robust": false,
+        "search_models": 19,
+        "search_budget": 19,
+        "exhaustive_models": 64,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.703125,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 16,
+        "gate_error_probability": "0",
+        "cost_per_control": "1/200",
+        "selected_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "action": "SKIP",
+        "selected_accuracy": 0.799601768035333,
+        "baseline_accuracy": 0.799601768035333,
+        "selected_controls": 0,
+        "available_controls": 6,
+        "selected_utility": 0.799601768035333,
+        "exact_nominal_optimum": 0.807060773277545,
+        "nominal_optimality_gap_upper_exact": "4299823773360697/576460752303423488",
+        "nominal_optimality_gap": 0.007459005242211978,
+        "nominal_optimum_attained": false,
+        "robust_improvement_lower_exact": "0",
+        "exhaustive_robust_regret_upper_exact": "12391168553431939/1152921504606846976",
+        "reference_lower_bound_loss_upper_exact": "2544489973957667/576460752303423488",
+        "same_decision_as_exhaustive_robust": false,
+        "search_models": 11,
+        "search_budget": 19,
+        "exhaustive_models": 64,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.828125,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 1024,
+        "gate_error_probability": "0",
+        "cost_per_control": "0",
+        "selected_mask": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.7587836766827021,
+        "baseline_accuracy": 0.7224711226855226,
+        "selected_controls": 4,
+        "available_controls": 6,
+        "selected_utility": 0.7587836766827021,
+        "exact_nominal_optimum": 0.7587836766827021,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "36895698945143695/1152921504606846976",
+        "exhaustive_robust_regret_upper_exact": "2997790141134007/288230376151711744",
+        "reference_lower_bound_loss_upper_exact": "579480965036307/576460752303423488",
+        "same_decision_as_exhaustive_robust": false,
+        "search_models": 19,
+        "search_budget": 19,
+        "exhaustive_models": 64,
+        "reference_exact_finalists": 4,
+        "model_count_reduction_fraction": 0.703125,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 1024,
+        "gate_error_probability": "0",
+        "cost_per_control": "1/200",
+        "selected_mask": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.7320728564317547,
+        "baseline_accuracy": 0.7224711226855226,
+        "selected_controls": 1,
+        "available_controls": 6,
+        "selected_utility": 0.7270728564317547,
+        "exact_nominal_optimum": 0.7437739096666323,
+        "nominal_optimality_gap_upper_exact": "19255003424074095/1152921504606846976",
+        "nominal_optimality_gap": 0.01670105323487757,
+        "nominal_optimum_attained": false,
+        "robust_improvement_lower_exact": "3846279947910217/1152921504606846976",
+        "exhaustive_robust_regret_upper_exact": "24224828869475891/1152921504606846976",
+        "reference_lower_bound_loss_upper_exact": "4228639589550847/288230376151711744",
+        "same_decision_as_exhaustive_robust": false,
+        "search_models": 16,
+        "search_budget": 19,
+        "exhaustive_models": 64,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.75,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 16,
+        "gate_error_probability": "1/100",
+        "cost_per_control": "0",
+        "selected_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "action": "SKIP",
+        "selected_accuracy": 0.799601768035333,
+        "baseline_accuracy": 0.799601768035333,
+        "selected_controls": 0,
+        "available_controls": 6,
+        "selected_utility": 0.799601768035333,
+        "exact_nominal_optimum": 0.8074837380113574,
+        "nominal_optimality_gap_upper_exact": "4543646342012053/576460752303423488",
+        "nominal_optimality_gap": 0.007881969976024453,
+        "nominal_optimum_attained": false,
+        "robust_improvement_lower_exact": "0",
+        "exhaustive_robust_regret_upper_exact": "12878813690734651/1152921504606846976",
+        "reference_lower_bound_loss_upper_exact": "2788312542609023/576460752303423488",
+        "same_decision_as_exhaustive_robust": false,
+        "search_models": 11,
+        "search_budget": 19,
+        "exhaustive_models": 64,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.828125,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 16,
+        "gate_error_probability": "1/100",
+        "cost_per_control": "1/200",
+        "selected_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "action": "SKIP",
+        "selected_accuracy": 0.799601768035333,
+        "baseline_accuracy": 0.799601768035333,
+        "selected_controls": 0,
+        "available_controls": 6,
+        "selected_utility": 0.799601768035333,
+        "exact_nominal_optimum": 0.799601768035333,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "0",
+        "exhaustive_robust_regret_upper_exact": "280853407904485/1152921504606846976",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 11,
+        "search_budget": 19,
+        "exhaustive_models": 64,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.828125,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 1024,
+        "gate_error_probability": "1/100",
+        "cost_per_control": "0",
+        "selected_mask": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.747779771220869,
+        "baseline_accuracy": 0.7224711226855226,
+        "selected_controls": 4,
+        "available_controls": 6,
+        "selected_utility": 0.747779771220869,
+        "exact_nominal_optimum": 0.7502717752915771,
+        "nominal_optimality_gap_upper_exact": "2873085082687211/1152921504606846976",
+        "nominal_optimality_gap": 0.002492004070708135,
+        "nominal_optimum_attained": false,
+        "robust_improvement_lower_exact": "24209059703535569/1152921504606846976",
+        "exhaustive_robust_regret_upper_exact": "2838394531723767/288230376151711744",
+        "reference_lower_bound_loss_upper_exact": "4043307615622565/1152921504606846976",
+        "same_decision_as_exhaustive_robust": false,
+        "search_models": 19,
+        "search_budget": 19,
+        "exhaustive_models": 64,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.703125,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "stage": "one_flip",
+            "mask": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 1024,
+        "gate_error_probability": "1/100",
+        "cost_per_control": "1/200",
+        "selected_mask": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.7319098912679443,
+        "baseline_accuracy": 0.7224711226855226,
+        "selected_controls": 1,
+        "available_controls": 6,
+        "selected_utility": 0.7269098912679443,
+        "exact_nominal_optimum": 0.7352717752915771,
+        "nominal_optimality_gap_upper_exact": "4820297954937389/576460752303423488",
+        "nominal_optimality_gap": 0.008361884023632882,
+        "nominal_optimum_attained": false,
+        "robust_improvement_lower_exact": "3658393906051357/1152921504606846976",
+        "exhaustive_robust_regret_upper_exact": "14610421355276575/1152921504606846976",
+        "reference_lower_bound_loss_upper_exact": "7300150844004071/1152921504606846976",
+        "same_decision_as_exhaustive_robust": false,
+        "search_models": 16,
+        "search_budget": 19,
+        "exhaustive_models": 64,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.75,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 16,
+        "gate_error_probability": "1/10",
+        "cost_per_control": "0",
+        "selected_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "action": "SKIP",
+        "selected_accuracy": 0.799601768035333,
+        "baseline_accuracy": 0.799601768035333,
+        "selected_controls": 0,
+        "available_controls": 6,
+        "selected_utility": 0.799601768035333,
+        "exact_nominal_optimum": 0.799601768035333,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "0",
+        "exhaustive_robust_regret_upper_exact": "280853407904485/1152921504606846976",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 11,
+        "search_budget": 19,
+        "exhaustive_models": 64,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.828125,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 16,
+        "gate_error_probability": "1/10",
+        "cost_per_control": "1/200",
+        "selected_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "action": "SKIP",
+        "selected_accuracy": 0.799601768035333,
+        "baseline_accuracy": 0.799601768035333,
+        "selected_controls": 0,
+        "available_controls": 6,
+        "selected_utility": 0.799601768035333,
+        "exact_nominal_optimum": 0.799601768035333,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "0",
+        "exhaustive_robust_regret_upper_exact": "280853407904485/1152921504606846976",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 11,
+        "search_budget": 19,
+        "exhaustive_models": 64,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.828125,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 1024,
+        "gate_error_probability": "1/10",
+        "cost_per_control": "0",
+        "selected_mask": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.730429577921315,
+        "baseline_accuracy": 0.7224711226855226,
+        "selected_controls": 1,
+        "available_controls": 6,
+        "selected_utility": 0.730429577921315,
+        "exact_nominal_optimum": 0.730429577921315,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "7716316338200311/1152921504606846976",
+        "exhaustive_robust_regret_upper_exact": "604624557752961/144115188075855872",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 16,
+        "search_budget": 19,
+        "exhaustive_models": 64,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.75,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 1024,
+        "gate_error_probability": "1/10",
+        "cost_per_control": "1/200",
+        "selected_mask": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.730429577921315,
+        "baseline_accuracy": 0.7224711226855226,
+        "selected_controls": 1,
+        "available_controls": 6,
+        "selected_utility": 0.7254295779213151,
+        "exact_nominal_optimum": 0.7254295779213151,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "487927203791519/288230376151711744",
+        "exhaustive_robust_regret_upper_exact": "1314690189765545/576460752303423488",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 16,
+        "search_budget": 19,
+        "exhaustive_models": 64,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.75,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 16,
+        "gate_error_probability": "1/4",
+        "cost_per_control": "0",
+        "selected_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "action": "SKIP",
+        "selected_accuracy": 0.799601768035333,
+        "baseline_accuracy": 0.799601768035333,
+        "selected_controls": 0,
+        "available_controls": 6,
+        "selected_utility": 0.799601768035333,
+        "exact_nominal_optimum": 0.799601768035333,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "0",
+        "exhaustive_robust_regret_upper_exact": "280853407904485/1152921504606846976",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 11,
+        "search_budget": 19,
+        "exhaustive_models": 64,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.828125,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 16,
+        "gate_error_probability": "1/4",
+        "cost_per_control": "1/200",
+        "selected_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "action": "SKIP",
+        "selected_accuracy": 0.799601768035333,
+        "baseline_accuracy": 0.799601768035333,
+        "selected_controls": 0,
+        "available_controls": 6,
+        "selected_utility": 0.799601768035333,
+        "exact_nominal_optimum": 0.799601768035333,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "0",
+        "exhaustive_robust_regret_upper_exact": "280853407904485/1152921504606846976",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 11,
+        "search_budget": 19,
+        "exhaustive_models": 64,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.828125,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 1024,
+        "gate_error_probability": "1/4",
+        "cost_per_control": "0",
+        "selected_mask": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "action": "RECOVER",
+        "selected_accuracy": 0.7280487435072084,
+        "baseline_accuracy": 0.7224711226855226,
+        "selected_controls": 1,
+        "available_controls": 6,
+        "selected_utility": 0.7280487435072084,
+        "exact_nominal_optimum": 0.7280487435072084,
+        "nominal_optimality_gap_upper_exact": "0",
+        "nominal_optimality_gap": 0.0,
+        "nominal_optimum_attained": true,
+        "robust_improvement_lower_exact": "1242850285817155/288230376151711744",
+        "exhaustive_robust_regret_upper_exact": "1314690189765545/576460752303423488",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 16,
+        "search_budget": 19,
+        "exhaustive_models": 64,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.75,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "bits": 1024,
+        "gate_error_probability": "1/4",
+        "cost_per_control": "1/200",
+        "selected_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference_selected_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "action": "SKIP",
+        "selected_accuracy": 0.7224711226855226,
+        "baseline_accuracy": 0.7224711226855226,
+        "selected_controls": 0,
+        "available_controls": 6,
+        "selected_utility": 0.7224711226855226,
+        "exact_nominal_optimum": 0.7230487435072084,
+        "nominal_optimality_gap_upper_exact": "332975733415061/576460752303423488",
+        "nominal_optimality_gap": 0.0005776208216857006,
+        "nominal_optimum_attained": false,
+        "robust_improvement_lower_exact": "0",
+        "exhaustive_robust_regret_upper_exact": "2125109313425857/1152921504606846976",
+        "reference_lower_bound_loss_upper_exact": "0",
+        "same_decision_as_exhaustive_robust": true,
+        "search_models": 11,
+        "search_budget": 19,
+        "exhaustive_models": 64,
+        "reference_exact_finalists": 1,
+        "model_count_reduction_fraction": 0.828125,
+        "search_history": [
+          {
+            "stage": "baseline_full_and_singletons",
+            "mask": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "evaluated_masks": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  }
+}

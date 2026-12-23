@@ -1,0 +1,151 @@
+{
+  "checkpoint": "QN043",
+  "status": "PASS",
+  "case_count": 12,
+  "exact_gaussian_rational_arithmetic": true,
+  "ideal_universal_logical_gate_set": true,
+  "universality_scope": "arbitrary single-logical rotations plus CZ on a connected pair-encoded array under independent collective phase noise",
+  "physical_validation_claim": false,
+  "arbitrary_noise_protection_claim": false,
+  "fault_tolerance_claim": false,
+  "results": {
+    "CZ_one_local": {
+      "locality_ceiling": 1,
+      "candidate_pauli_terms": 13,
+      "constraint_count": 132,
+      "coefficient_rank": 11,
+      "status": "NO_SOLUTION_IN_LOCAL_CONTROL_SPACE"
+    },
+    "CZ_two_local": {
+      "locality_ceiling": 2,
+      "candidate_pauli_terms": 67,
+      "constraint_count": 308,
+      "coefficient_rank": 60,
+      "status": "CERTIFIED",
+      "pauli_coefficients": {
+        "IIII": "1/4",
+        "IIIZ": "-1/4",
+        "IZII": "-1/4",
+        "IZIZ": "1/4"
+      },
+      "nonzero_pauli_terms": 4,
+      "actual_locality": 2,
+      "exact_logical_action": true,
+      "zero_leakage_throughout_path": true,
+      "global_charge_commutation": true,
+      "full_exponential_polynomial_applicable": true,
+      "full_physical_endpoint_crosscheck": true
+    },
+    "ZZ_two_local": {
+      "locality_ceiling": 2,
+      "candidate_pauli_terms": 67,
+      "constraint_count": 308,
+      "coefficient_rank": 60,
+      "status": "CERTIFIED",
+      "pauli_coefficients": {
+        "IZIZ": "1"
+      },
+      "nonzero_pauli_terms": 1,
+      "actual_locality": 2,
+      "exact_logical_action": true,
+      "zero_leakage": true,
+      "all_charge_commutators_zero": true,
+      "continuous_hamiltonian_path_certified": true,
+      "full_exponential_polynomial_applicable": true,
+      "exact_full_exponential_crosscheck": true,
+      "no_recovery_for_modeled_noise": true
+    },
+    "CNOT_direct_two_local": {
+      "locality_ceiling": 2,
+      "candidate_pauli_terms": 67,
+      "constraint_count": 308,
+      "coefficient_rank": 60,
+      "status": "NO_SOLUTION_IN_LOCAL_CONTROL_SPACE"
+    },
+    "CNOT_direct_three_local": {
+      "locality_ceiling": 3,
+      "candidate_pauli_terms": 175,
+      "constraint_count": 436,
+      "coefficient_rank": 160,
+      "status": "CERTIFIED",
+      "pauli_coefficients": {
+        "IIII": "1/4",
+        "IIXX": "-1/8",
+        "IIYY": "-1/8",
+        "IZII": "-1/4",
+        "IZXX": "1/8",
+        "IZYY": "1/8"
+      },
+      "nonzero_pauli_terms": 6,
+      "actual_locality": 3,
+      "exact_logical_action": true,
+      "zero_leakage_throughout_path": true,
+      "global_charge_commutation": true,
+      "full_exponential_polynomial_applicable": false,
+      "full_physical_endpoint_crosscheck": null
+    },
+    "CNOT_via_CZ_and_local_H": {
+      "status": "CERTIFIED",
+      "exact_logical_matrix_identity": true,
+      "uses_single_logical_rotations_from_QN042": true,
+      "entangling_gate_count": 1
+    },
+    "entanglement": {
+      "input_reduced_purity": "1",
+      "CZ_output_reduced_purity": "1/2",
+      "CZ_maximally_entangled": true,
+      "ZZ_rotation_output_reduced_purity": "337/625",
+      "ZZ_rotation_entangled": true
+    },
+    "noise_with_entanglement": {
+      "CPTP": true,
+      "complete_encoded_operator_basis_verified": 16,
+      "entangled_state_exactly_preserved": true,
+      "recovery_operations": 0
+    },
+    "connected_array_2": {
+      "logical_qubits": 2,
+      "physical_qubits": 4,
+      "nearest_neighbor_edges": 1,
+      "local_truth_table_cases": 4,
+      "connected_interaction_graph": true,
+      "maximum_entangling_hamiltonian_locality": 2,
+      "spectator_independence_by_disjoint_support": true,
+      "dense_matrix_constructed": false,
+      "ideal_logical_universality_construction": true
+    },
+    "connected_array_8": {
+      "logical_qubits": 8,
+      "physical_qubits": 16,
+      "nearest_neighbor_edges": 7,
+      "local_truth_table_cases": 28,
+      "connected_interaction_graph": true,
+      "maximum_entangling_hamiltonian_locality": 2,
+      "spectator_independence_by_disjoint_support": true,
+      "dense_matrix_constructed": false,
+      "ideal_logical_universality_construction": true
+    },
+    "connected_array_64": {
+      "logical_qubits": 64,
+      "physical_qubits": 128,
+      "nearest_neighbor_edges": 63,
+      "local_truth_table_cases": 252,
+      "connected_interaction_graph": true,
+      "maximum_entangling_hamiltonian_locality": 2,
+      "spectator_independence_by_disjoint_support": true,
+      "dense_matrix_constructed": false,
+      "ideal_logical_universality_construction": true
+    },
+    "connected_array_128": {
+      "logical_qubits": 128,
+      "physical_qubits": 256,
+      "nearest_neighbor_edges": 127,
+      "local_truth_table_cases": 508,
+      "connected_interaction_graph": true,
+      "maximum_entangling_hamiltonian_locality": 2,
+      "spectator_independence_by_disjoint_support": true,
+      "dense_matrix_constructed": false,
+      "ideal_logical_universality_construction": true
+    }
+  }
+}

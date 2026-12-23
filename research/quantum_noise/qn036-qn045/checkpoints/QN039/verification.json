@@ -1,0 +1,325 @@
+{
+  "checkpoint": "QN039",
+  "status": "PASS",
+  "exact_gaussian_rational_arithmetic": true,
+  "physical_dimension": 4,
+  "logical_dimension": 2,
+  "logical_qubits": 1,
+  "hamiltonian_cases": {
+    "collective_phase": {
+      "scalar": {
+        "real": "0",
+        "imag": "0"
+      },
+      "projected_scalar": true,
+      "no_leakage": true,
+      "passive_sovereignty": true,
+      "internal_residual_squared": "0",
+      "leakage_residual_squared": "0",
+      "full_residual_squared": "0",
+      "operator_basis_crosscheck": true,
+      "status": "PROTECTED"
+    },
+    "global_energy_shift": {
+      "scalar": {
+        "real": "7/3",
+        "imag": "0"
+      },
+      "projected_scalar": true,
+      "no_leakage": true,
+      "passive_sovereignty": true,
+      "internal_residual_squared": "0",
+      "leakage_residual_squared": "0",
+      "full_residual_squared": "0",
+      "operator_basis_crosscheck": true,
+      "status": "PROTECTED"
+    },
+    "arbitrary_combination": {
+      "scalar": {
+        "real": "13/5",
+        "imag": "0"
+      },
+      "projected_scalar": true,
+      "no_leakage": true,
+      "passive_sovereignty": true,
+      "internal_residual_squared": "0",
+      "leakage_residual_squared": "0",
+      "full_residual_squared": "0",
+      "operator_basis_crosscheck": true,
+      "status": "PROTECTED"
+    },
+    "noncoordinate_geometry": {
+      "scalar": {
+        "real": "0",
+        "imag": "0"
+      },
+      "projected_scalar": true,
+      "no_leakage": true,
+      "passive_sovereignty": true,
+      "internal_residual_squared": "0",
+      "leakage_residual_squared": "0",
+      "full_residual_squared": "0",
+      "operator_basis_crosscheck": true,
+      "status": "PROTECTED"
+    },
+    "complex_logical_basis": {
+      "scalar": {
+        "real": "0",
+        "imag": "0"
+      },
+      "projected_scalar": true,
+      "no_leakage": true,
+      "passive_sovereignty": true,
+      "internal_residual_squared": "0",
+      "leakage_residual_squared": "0",
+      "full_residual_squared": "0",
+      "operator_basis_crosscheck": true,
+      "status": "PROTECTED"
+    },
+    "differential_phase": {
+      "scalar": {
+        "real": "0",
+        "imag": "0"
+      },
+      "projected_scalar": false,
+      "no_leakage": true,
+      "passive_sovereignty": false,
+      "internal_residual_squared": "8",
+      "leakage_residual_squared": "0",
+      "full_residual_squared": "8",
+      "operator_basis_crosscheck": false,
+      "status": "NOT_PROTECTED"
+    },
+    "projected_scalar_leakage": {
+      "scalar": {
+        "real": "0",
+        "imag": "0"
+      },
+      "projected_scalar": true,
+      "no_leakage": false,
+      "passive_sovereignty": false,
+      "internal_residual_squared": "0",
+      "leakage_residual_squared": "2",
+      "full_residual_squared": "2",
+      "operator_basis_crosscheck": false,
+      "status": "NOT_PROTECTED"
+    },
+    "complex_leakage": {
+      "scalar": {
+        "real": "0",
+        "imag": "0"
+      },
+      "projected_scalar": true,
+      "no_leakage": false,
+      "passive_sovereignty": false,
+      "internal_residual_squared": "0",
+      "leakage_residual_squared": "2",
+      "full_residual_squared": "2",
+      "operator_basis_crosscheck": false,
+      "status": "NOT_PROTECTED"
+    }
+  },
+  "channel_cases": {
+    "common_random_phase": {
+      "status": "PROTECTED",
+      "CPTP": true,
+      "all_kraus_scalar_on_code": true,
+      "operator_basis_crosscheck": true,
+      "kraus_certificates": [
+        {
+          "scalar": {
+            "real": "3/5",
+            "imag": "0"
+          },
+          "projected_scalar": true,
+          "no_leakage": true,
+          "passive_sovereignty": true,
+          "internal_residual_squared": "0",
+          "leakage_residual_squared": "0",
+          "full_residual_squared": "0"
+        },
+        {
+          "scalar": {
+            "real": "-4/5",
+            "imag": "0"
+          },
+          "projected_scalar": true,
+          "no_leakage": true,
+          "passive_sovereignty": true,
+          "internal_residual_squared": "0",
+          "leakage_residual_squared": "0",
+          "full_residual_squared": "0"
+        }
+      ]
+    },
+    "global_complex_phase": {
+      "status": "PROTECTED",
+      "CPTP": true,
+      "all_kraus_scalar_on_code": true,
+      "operator_basis_crosscheck": true,
+      "kraus_certificates": [
+        {
+          "scalar": {
+            "real": "0",
+            "imag": "1"
+          },
+          "projected_scalar": true,
+          "no_leakage": true,
+          "passive_sovereignty": true,
+          "internal_residual_squared": "0",
+          "leakage_residual_squared": "0",
+          "full_residual_squared": "0"
+        }
+      ]
+    },
+    "rotated_common_noise": {
+      "status": "PROTECTED",
+      "CPTP": true,
+      "all_kraus_scalar_on_code": true,
+      "operator_basis_crosscheck": true,
+      "kraus_certificates": [
+        {
+          "scalar": {
+            "real": "3/5",
+            "imag": "0"
+          },
+          "projected_scalar": true,
+          "no_leakage": true,
+          "passive_sovereignty": true,
+          "internal_residual_squared": "0",
+          "leakage_residual_squared": "0",
+          "full_residual_squared": "0"
+        },
+        {
+          "scalar": {
+            "real": "-4/5",
+            "imag": "0"
+          },
+          "projected_scalar": true,
+          "no_leakage": true,
+          "passive_sovereignty": true,
+          "internal_residual_squared": "0",
+          "leakage_residual_squared": "0",
+          "full_residual_squared": "0"
+        }
+      ]
+    },
+    "logical_phase_control": {
+      "status": "NOT_PROTECTED",
+      "CPTP": true,
+      "all_kraus_scalar_on_code": false,
+      "operator_basis_crosscheck": false,
+      "kraus_certificates": [
+        {
+          "scalar": {
+            "real": "0",
+            "imag": "0"
+          },
+          "projected_scalar": false,
+          "no_leakage": true,
+          "passive_sovereignty": false,
+          "internal_residual_squared": "2",
+          "leakage_residual_squared": "0",
+          "full_residual_squared": "2"
+        }
+      ]
+    },
+    "amplitude_damping_control": {
+      "status": "NOT_PROTECTED",
+      "CPTP": true,
+      "all_kraus_scalar_on_code": false,
+      "operator_basis_crosscheck": false,
+      "kraus_certificates": [
+        {
+          "scalar": {
+            "real": "9/10",
+            "imag": "0"
+          },
+          "projected_scalar": false,
+          "no_leakage": true,
+          "passive_sovereignty": false,
+          "internal_residual_squared": "1/50",
+          "leakage_residual_squared": "0",
+          "full_residual_squared": "1/50"
+        },
+        {
+          "scalar": {
+            "real": "0",
+            "imag": "0"
+          },
+          "projected_scalar": true,
+          "no_leakage": false,
+          "passive_sovereignty": false,
+          "internal_residual_squared": "0",
+          "leakage_residual_squared": "9/25",
+          "full_residual_squared": "9/25"
+        }
+      ]
+    },
+    "leaking_unitary_control": {
+      "status": "NOT_PROTECTED",
+      "CPTP": true,
+      "all_kraus_scalar_on_code": false,
+      "operator_basis_crosscheck": false,
+      "kraus_certificates": [
+        {
+          "scalar": {
+            "real": "0",
+            "imag": "0"
+          },
+          "projected_scalar": true,
+          "no_leakage": false,
+          "passive_sovereignty": false,
+          "internal_residual_squared": "0",
+          "leakage_residual_squared": "2",
+          "full_residual_squared": "2"
+        }
+      ]
+    },
+    "invalid_channel": {
+      "status": "INVALID_CHANNEL",
+      "CPTP": false
+    },
+    "complex_kraus_remix": {
+      "status": "PROTECTED",
+      "CPTP": true,
+      "all_kraus_scalar_on_code": true,
+      "operator_basis_crosscheck": true,
+      "kraus_certificates": [
+        {
+          "scalar": {
+            "real": "9/25",
+            "imag": "-16/25"
+          },
+          "projected_scalar": true,
+          "no_leakage": true,
+          "passive_sovereignty": true,
+          "internal_residual_squared": "0",
+          "leakage_residual_squared": "0",
+          "full_residual_squared": "0"
+        },
+        {
+          "scalar": {
+            "real": "-12/25",
+            "imag": "12/25"
+          },
+          "projected_scalar": true,
+          "no_leakage": true,
+          "passive_sovereignty": true,
+          "internal_residual_squared": "0",
+          "leakage_residual_squared": "0",
+          "full_residual_squared": "0"
+        }
+      ]
+    }
+  },
+  "hamiltonian_case_count": 8,
+  "channel_case_count": 8,
+  "false_positive_projection_control_rejected": true,
+  "physical_and_logical_basis_invariance_verified": true,
+  "kraus_remix_invariance_verified": true,
+  "universal_noise_immunity_claim": false,
+  "dynamic_gate_closure_claim": false,
+  "physical_validation_claim": false,
+  "numerical_optimizer_required": false
+}

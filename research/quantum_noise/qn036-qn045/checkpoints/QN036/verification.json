@@ -1,0 +1,2941 @@
+{
+  "checkpoint": "QN036",
+  "status": "PASS",
+  "exact_resolvent_identities": true,
+  "continuous_optimizer_used": false,
+  "exhaustive_subset_search": false,
+  "stationary_objective": true,
+  "finite_horizon_crosschecks": true,
+  "global_policy_optimality_claim": false,
+  "physical_validation_claim": false,
+  "results": {
+    "moderate": [
+      {
+        "gate_noise": "0",
+        "assigned_cost": "1/1000",
+        "active_slots": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "stationary_baseline": 0.6358954496,
+        "stationary_full": 0.6966580818700224,
+        "best_single_slot": 1,
+        "stationary_best_single": 0.6664815897237824,
+        "finite_1024_single_accuracy_lower": "768369139487770439/1152921504606846976",
+        "finite_1024_single_accuracy_upper": "96046142435971305/144115188075855872",
+        "finite_1024_single_robust_utility_gain_lower": "2104201089936877/72057594037927936",
+        "finite_1024_single_robust_gain_certified": true,
+        "finite_1024_full_accuracy_upper": "803115794760384625/1152921504606846976",
+        "positive_pair_interactions": 4,
+        "negative_pair_interactions": 6,
+        "robust_signs_certified": 2,
+        "models_constructed": 22,
+        "exhaustive_library_size": 32,
+        "add_sensitivities": [
+          {
+            "slot": 0,
+            "layer": 0,
+            "qubit": 0,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.0007061690503562649,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": -0.0002938309496437351,
+            "exact_stationary_utility_change": -0.0002938309496437351,
+            "exact_stationary_change_lower": "-169382010281657/576460752303423488",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "49376536321019/576460752303423488",
+            "robust_stationary_sign": "NEGATIVE",
+            "finite_1024_robust_gain_lower": "-534293804304183/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-141001691369399/1152921504606846976",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 1,
+            "layer": 0,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.04849774736633498,
+            "ancilla_memory_derivative": 0.04016112391076822,
+            "linear_utility_prediction": 0.08765887127710319,
+            "exact_stationary_utility_change": 0.029586140123782384,
+            "exact_stationary_change_lower": "34110497187020193/1152921504606846976",
+            "nonlinear_remainder": -0.05807273115332081,
+            "remainder_bound_upper_exact": "1682715749094132227/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "2104201089936877/72057594037927936",
+            "finite_1024_robust_gain_upper": "2128781846995301/72057594037927936",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 2,
+            "layer": 1,
+            "qubit": 0,
+            "action": "ADD",
+            "immediate_accuracy_derivative": -9.460848689910688e-08,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": -0.001000094608486899,
+            "exact_stationary_utility_change": -0.001000094608486899,
+            "exact_stationary_change_lower": "-144128822595739/144115188075855872",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "NEGATIVE",
+            "finite_1024_robust_gain_lower": "-1349676786785133/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-956384673850349/1152921504606846976",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 3,
+            "layer": 1,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": -0.03825415893968599,
+            "linear_utility_prediction": -0.03925415893968599,
+            "exact_stationary_utility_change": -0.012657097108786408,
+            "exact_stationary_change_lower": "-14592639442616999/1152921504606846976",
+            "nonlinear_remainder": 0.026597061830899583,
+            "remainder_bound_upper_exact": "811623666292761457/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-3721481959849639/288230376151711744",
+            "finite_1024_robust_gain_upper": "-3623158931615943/288230376151711744",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 5,
+            "layer": 2,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": 0.012750769029990408,
+            "linear_utility_prediction": 0.011750769029990409,
+            "exact_stationary_utility_change": 0.011029383242024916,
+            "exact_stationary_change_lower": "6358006561140455/576460752303423488",
+            "nonlinear_remainder": -0.0007213857879654921,
+            "remainder_bound_upper_exact": "629123720957853/36028797018963968",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "12477730036274509/1152921504606846976",
+            "finite_1024_robust_gain_upper": "12871022149209293/1152921504606846976",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          }
+        ],
+        "remove_sensitivities": [
+          {
+            "slot": 0,
+            "layer": 0,
+            "qubit": 0,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": -0.001016634006910987,
+            "ancilla_memory_derivative": 0.00023981387373933212,
+            "linear_utility_prediction": 0.00022317986682834516,
+            "exact_stationary_utility_change": 0.00022939584949016004,
+            "exact_stationary_change_lower": "264475407944761/1152921504606846976",
+            "nonlinear_remainder": 6.2159826618149e-06,
+            "remainder_bound_upper_exact": "108126951878093/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-601986248003327/576460752303423488",
+            "finite_1024_robust_gain_upper": "1726688087475117/1152921504606846976",
+            "finite_1024_robust_sign": "INCONCLUSIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 1,
+            "layer": 0,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": -0.05699405689657771,
+            "ancilla_memory_derivative": -0.09185276898762212,
+            "linear_utility_prediction": -0.14784682588419984,
+            "exact_stationary_utility_change": -0.07008298695440915,
+            "exact_stationary_change_lower": "-80800182766819421/1152921504606846976",
+            "nonlinear_remainder": 0.07776383892979068,
+            "remainder_bound_upper_exact": "427744202945011769/144115188075855872",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-41027065698882449/576460752303423488",
+            "finite_1024_robust_gain_upper": "-39561735407141563/576460752303423488",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 2,
+            "layer": 1,
+            "qubit": 0,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 1.3691066602950076e-07,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": 0.0010001369106660296,
+            "exact_stationary_utility_change": 0.0010001369106660296,
+            "exact_stationary_change_lower": "576539675928961/576460752303423488",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-312250992994451/1152921504606846976",
+            "finite_1024_robust_gain_upper": "2618409590487321/1152921504606846976",
+            "finite_1024_robust_sign": "INCONCLUSIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 3,
+            "layer": 1,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": -0.07008489898112084,
+            "linear_utility_prediction": -0.06908489898112084,
+            "exact_stationary_utility_change": -0.03193286080735801,
+            "exact_stationary_change_lower": "-36816081928420209/1152921504606846976",
+            "nonlinear_remainder": 0.037152038173762836,
+            "remainder_bound_upper_exact": "2508815669344760101/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-38225182094066593/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-35294521510584821/1152921504606846976",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 5,
+            "layer": 2,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": -0.007136610558013477,
+            "linear_utility_prediction": -0.006136610558013477,
+            "exact_stationary_utility_change": -0.008137381867574189,
+            "exact_stationary_change_lower": "-9381762546324109/1152921504606846976",
+            "nonlinear_remainder": -0.0020007713095607114,
+            "remainder_bound_upper_exact": "7992666242533585/288230376151711744",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-10784920162775311/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-1963564894823385/288230376151711744",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          }
+        ],
+        "pair_interactions": [
+          {
+            "slots": [
+              0,
+              1
+            ],
+            "interaction": 0.00030110712182755694,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "21697054746579/72057594037927936",
+            "interaction_upper_exact": "347152875945265/1152921504606846976"
+          },
+          {
+            "slots": [
+              0,
+              2
+            ],
+            "interaction": -4.916248891764616e-10,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-566804907/1152921504606846976",
+            "interaction_upper_exact": "-283402453/576460752303423488"
+          },
+          {
+            "slots": [
+              0,
+              3
+            ],
+            "interaction": 0.00025862563743011657,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "149087529517917/576460752303423488",
+            "interaction_upper_exact": "298175059035835/1152921504606846976"
+          },
+          {
+            "slots": [
+              0,
+              5
+            ],
+            "interaction": -0.0006466298956222978,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-745513512184629/1152921504606846976",
+            "interaction_upper_exact": "-186378378046157/288230376151711744"
+          },
+          {
+            "slots": [
+              1,
+              2
+            ],
+            "interaction": -2.129363746698339e-08,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-24549892547/1152921504606846976",
+            "interaction_upper_exact": "-12274946273/576460752303423488"
+          },
+          {
+            "slots": [
+              1,
+              3
+            ],
+            "interaction": 0.03157834316986488,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "36407350920391971/1152921504606846976",
+            "interaction_upper_exact": "9101837730097993/288230376151711744"
+          },
+          {
+            "slots": [
+              1,
+              5
+            ],
+            "interaction": -0.015812086448063114,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-9115047249337231/576460752303423488",
+            "interaction_upper_exact": "-18230094498674461/1152921504606846976"
+          },
+          {
+            "slots": [
+              2,
+              3
+            ],
+            "interaction": 8.11550587120053e-09,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "9356541239/1152921504606846976",
+            "interaction_upper_exact": "1169567655/144115188075855872"
+          },
+          {
+            "slots": [
+              2,
+              5
+            ],
+            "interaction": -8.374686203307945e-09,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-9655355819/1152921504606846976",
+            "interaction_upper_exact": "-4827677909/576460752303423488"
+          },
+          {
+            "slots": [
+              3,
+              5
+            ],
+            "interaction": -0.011776594471444725,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-13577489017162729/1152921504606846976",
+            "interaction_upper_exact": "-1697186127145341/144115188075855872"
+          }
+        ]
+      },
+      {
+        "gate_noise": "1/100",
+        "assigned_cost": "1/1000",
+        "active_slots": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "stationary_baseline": 0.6358954496,
+        "stationary_full": 0.6888495150266097,
+        "best_single_slot": 1,
+        "stationary_best_single": 0.6662106821109385,
+        "finite_1024_single_accuracy_lower": "384028722930105241/576460752303423488",
+        "finite_1024_single_accuracy_upper": "768057445860210483/1152921504606846976",
+        "finite_1024_single_robust_utility_gain_lower": "16677761905715037/576460752303423488",
+        "finite_1024_single_robust_gain_certified": true,
+        "finite_1024_full_accuracy_upper": "794129820087498093/1152921504606846976",
+        "positive_pair_interactions": 4,
+        "negative_pair_interactions": 6,
+        "robust_signs_certified": 4,
+        "models_constructed": 22,
+        "exhaustive_library_size": 32,
+        "add_sensitivities": [
+          {
+            "slot": 0,
+            "layer": 0,
+            "qubit": 0,
+            "action": "ADD",
+            "immediate_accuracy_derivative": -0.0006598471361472977,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": -0.0016598471361472977,
+            "exact_stationary_utility_change": -0.0016598471361472977,
+            "exact_stationary_change_lower": "-1913673457624309/1152921504606846976",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "23071291437409/288230376151711744",
+            "robust_stationary_sign": "NEGATIVE",
+            "finite_1024_robust_gain_lower": "-1055681281857355/576460752303423488",
+            "finite_1024_robust_gain_upper": "-859035225389963/576460752303423488",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 1,
+            "layer": 0,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.04801276989267163,
+            "ancilla_memory_derivative": 0.03975951267166053,
+            "linear_utility_prediction": 0.08677228256433216,
+            "exact_stationary_utility_change": 0.029315232510938465,
+            "exact_stationary_change_lower": "33798161974410733/1152921504606846976",
+            "nonlinear_remainder": -0.057457050053393695,
+            "remainder_bound_upper_exact": "416783187094310667/288230376151711744",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "16677761905715037/576460752303423488",
+            "finite_1024_robust_gain_upper": "16874407962182429/576460752303423488",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 2,
+            "layer": 1,
+            "qubit": 0,
+            "action": "ADD",
+            "immediate_accuracy_derivative": -0.00135904815840203,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": -0.00235904815840203,
+            "exact_stationary_utility_change": -0.00235904815840203,
+            "exact_stationary_change_lower": "-2719797352224881/1152921504606846976",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "NEGATIVE",
+            "finite_1024_robust_gain_lower": "-2918591716370851/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-2525299603436067/1152921504606846976",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 3,
+            "layer": 1,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": -0.03787161735028913,
+            "linear_utility_prediction": -0.03887161735028913,
+            "exact_stationary_utility_change": -0.01256580245277372,
+            "exact_stationary_change_lower": "-7243691935222143/576460752303423488",
+            "nonlinear_remainder": 0.02630581489751541,
+            "remainder_bound_upper_exact": "402723300060107381/576460752303423488",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-1847549066732881/144115188075855872",
+            "finite_1024_robust_gain_upper": "-1798387552616033/144115188075855872",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 5,
+            "layer": 2,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": 0.012623261339690503,
+            "linear_utility_prediction": 0.011623261339690504,
+            "exact_stationary_utility_change": 0.010742422481819253,
+            "exact_stationary_change_lower": "387036559089421/36028797018963968",
+            "nonlinear_remainder": -0.0008808388578712514,
+            "remainder_bound_upper_exact": "21572734665380889/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "6073255890923527/576460752303423488",
+            "finite_1024_robust_gain_upper": "6269901947390919/576460752303423488",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          }
+        ],
+        "remove_sensitivities": [
+          {
+            "slot": 0,
+            "layer": 0,
+            "qubit": 0,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.0009214423523304241,
+            "ancilla_memory_derivative": 0.00020613148130190555,
+            "linear_utility_prediction": 0.0021275738336323296,
+            "exact_stationary_utility_change": 0.0021347773649534056,
+            "exact_stationary_change_lower": "76913460362585/36028797018963968",
+            "nonlinear_remainder": 7.2035313210760874e-06,
+            "remainder_bound_upper_exact": "67310438892053/576460752303423488",
+            "robust_stationary_sign": "POSITIVE",
+            "finite_1024_robust_gain_lower": "992575543126279/1152921504606846976",
+            "finite_1024_robust_gain_upper": "3923236126608051/1152921504606846976",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 1,
+            "layer": 0,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": -0.05257640669350242,
+            "ancilla_memory_derivative": -0.078214376135064,
+            "linear_utility_prediction": -0.12979078282856643,
+            "exact_stationary_utility_change": -0.06451631857467546,
+            "exact_stationary_change_lower": "-74382251082809499/1152921504606846976",
+            "nonlinear_remainder": 0.06527446425389097,
+            "remainder_bound_upper_exact": "1462047955869117779/576460752303423488",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-75655410770068501/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-36362375093293365/576460752303423488",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 2,
+            "layer": 1,
+            "qubit": 0,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.0019077036613280036,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": 0.0029077036613280034,
+            "exact_stationary_utility_change": 0.0029077036613280034,
+            "exact_stationary_change_lower": "3352354080169119/1152921504606846976",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "POSITIVE",
+            "finite_1024_robust_gain_lower": "1886421734146475/1152921504606846976",
+            "finite_1024_robust_gain_upper": "2408541158814123/576460752303423488",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 3,
+            "layer": 1,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": -0.05690532392282773,
+            "linear_utility_prediction": -0.05590532392282773,
+            "exact_stationary_utility_change": -0.02770105639444693,
+            "exact_stationary_change_lower": "-15968571808742439/576460752303423488",
+            "nonlinear_remainder": 0.028204267528380796,
+            "remainder_bound_upper_exact": "2072264808359559921/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-8340442695864137/288230376151711744",
+            "finite_1024_robust_gain_upper": "-3803888774996847/144115188075855872",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 5,
+            "layer": 2,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": -0.00530534680782753,
+            "linear_utility_prediction": -0.00430534680782753,
+            "exact_stationary_utility_change": -0.006138819704887025,
+            "exact_stationary_change_lower": "-3538788625334255/576460752303423488",
+            "nonlinear_remainder": -0.0018334728970594949,
+            "remainder_bound_upper_exact": "3071601151914281/144115188075855872",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-8492193570346793/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-5561532986865021/1152921504606846976",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          }
+        ],
+        "pair_interactions": [
+          {
+            "slots": [
+              0,
+              1
+            ],
+            "interaction": -1.3451039428594911e-05,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-7753996308271/576460752303423488",
+            "interaction_upper_exact": "-15507992616541/1152921504606846976"
+          },
+          {
+            "slots": [
+              0,
+              2
+            ],
+            "interaction": 6.598926143939397e-06,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "1902010964665/288230376151711744",
+            "interaction_upper_exact": "7608043858661/1152921504606846976"
+          },
+          {
+            "slots": [
+              0,
+              3
+            ],
+            "interaction": 0.0003719277473326546,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "428803498059799/1152921504606846976",
+            "interaction_upper_exact": "53600437257475/144115188075855872"
+          },
+          {
+            "slots": [
+              0,
+              5
+            ],
+            "interaction": -0.0007346655523438154,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-211752928497763/288230376151711744",
+            "interaction_upper_exact": "-847011713991051/1152921504606846976"
+          },
+          {
+            "slots": [
+              1,
+              2
+            ],
+            "interaction": -0.00030317321909445504,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-349534923914881/1152921504606846976",
+            "interaction_upper_exact": "-2730741593085/9007199254740992"
+          },
+          {
+            "slots": [
+              1,
+              3
+            ],
+            "interaction": 0.029662485275848798,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "34198517154610039/1152921504606846976",
+            "interaction_upper_exact": "4274814644326255/144115188075855872"
+          },
+          {
+            "slots": [
+              1,
+              5
+            ],
+            "interaction": -0.015566220789085688,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-17946630693195053/1152921504606846976",
+            "interaction_upper_exact": "-4486657673298763/288230376151711744"
+          },
+          {
+            "slots": [
+              2,
+              3
+            ],
+            "interaction": 0.00011566599595608392,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "133353814089537/1152921504606846976",
+            "interaction_upper_exact": "66676907044769/576460752303423488"
+          },
+          {
+            "slots": [
+              2,
+              5
+            ],
+            "interaction": -0.00011743231797729784,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-8461890295741/72057594037927936",
+            "interaction_upper_exact": "-135390244731855/1152921504606846976"
+          },
+          {
+            "slots": [
+              3,
+              5
+            ],
+            "interaction": -0.01131389083389116,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-6522014021583705/576460752303423488",
+            "interaction_upper_exact": "-13044028043167409/1152921504606846976"
+          }
+        ]
+      },
+      {
+        "gate_noise": "1/10",
+        "assigned_cost": "1/1000",
+        "active_slots": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "stationary_baseline": 0.6358954496,
+        "stationary_full": 0.6382285665775584,
+        "best_single_slot": 1,
+        "stationary_best_single": 0.6636912723315688,
+        "finite_1024_single_accuracy_lower": "765158421737409321/1152921504606846976",
+        "finite_1024_single_accuracy_upper": "382579210868704661/576460752303423488",
+        "finite_1024_single_robust_utility_gain_lower": "15228249844314457/576460752303423488",
+        "finite_1024_single_robust_gain_certified": true,
+        "finite_1024_full_accuracy_upper": "735828103095460353/1152921504606846976",
+        "positive_pair_interactions": 4,
+        "negative_pair_interactions": 6,
+        "robust_signs_certified": 4,
+        "models_constructed": 22,
+        "exhaustive_library_size": 32,
+        "add_sensitivities": [
+          {
+            "slot": 0,
+            "layer": 0,
+            "qubit": 0,
+            "action": "ADD",
+            "immediate_accuracy_derivative": -0.012953992814679361,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": -0.013953992814679362,
+            "exact_stationary_utility_change": -0.013953992814679362,
+            "exact_stationary_change_lower": "-8043929195586631/576460752303423488",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "226684384820419/144115188075855872",
+            "robust_stationary_sign": "NEGATIVE",
+            "finite_1024_robust_gain_lower": "-16304981398409457/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-15911689285474673/1152921504606846976",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 1,
+            "layer": 0,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.04364797262970148,
+            "ancilla_memory_derivative": 0.03614501151969139,
+            "linear_utility_prediction": 0.07879298414939287,
+            "exact_stationary_utility_change": 0.026795822731568816,
+            "exact_stationary_change_lower": "30893480260858671/1152921504606846976",
+            "nonlinear_remainder": -0.05199716141782405,
+            "remainder_bound_upper_exact": "191268202253045915/144115188075855872",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "15228249844314457/576460752303423488",
+            "finite_1024_robust_gain_upper": "15424895900781849/576460752303423488",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 2,
+            "layer": 1,
+            "qubit": 0,
+            "action": "ADD",
+            "immediate_accuracy_derivative": -0.01358963010763821,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": -0.014589630107638208,
+            "exact_stationary_utility_change": -0.014589630107638208,
+            "exact_stationary_change_lower": "-16820698295355599/1152921504606846976",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "NEGATIVE",
+            "finite_1024_robust_gain_lower": "-2129853260330289/144115188075855872",
+            "finite_1024_robust_gain_upper": "-2080691746213441/144115188075855872",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 3,
+            "layer": 1,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": -0.03442874304571739,
+            "linear_utility_prediction": -0.035428743045717394,
+            "exact_stationary_utility_change": -0.011707636457154603,
+            "exact_stationary_change_lower": "-3374496459893165/288230376151711744",
+            "nonlinear_remainder": 0.023721106588562788,
+            "remainder_bound_upper_exact": "750913979606659787/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-6894357403144027/576460752303423488",
+            "finite_1024_robust_gain_upper": "-6697711346676635/576460752303423488",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 5,
+            "layer": 2,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": 0.011475692126991368,
+            "linear_utility_prediction": 0.010475692126991367,
+            "exact_stationary_utility_change": 0.0084383421709436,
+            "exact_stationary_change_lower": "4864373076055851/576460752303423488",
+            "nonlinear_remainder": -0.0020373499560477674,
+            "remainder_bound_upper_exact": "36776611002731807/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "2371504103652011/288230376151711744",
+            "finite_1024_robust_gain_upper": "2469827131885707/288230376151711744",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          }
+        ],
+        "remove_sensitivities": [
+          {
+            "slot": 0,
+            "layer": 0,
+            "qubit": 0,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.014564752241026976,
+            "ancilla_memory_derivative": 6.029424584781703e-05,
+            "linear_utility_prediction": 0.015625046486874794,
+            "exact_stationary_utility_change": 0.015632754370477956,
+            "exact_stationary_change_lower": "18023338689960709/1152921504606846976",
+            "nonlinear_remainder": 7.70788360316406e-06,
+            "remainder_bound_upper_exact": "210420012618941/576460752303423488",
+            "robust_stationary_sign": "POSITIVE",
+            "finite_1024_robust_gain_lower": "16557096972642505/1152921504606846976",
+            "finite_1024_robust_gain_upper": "4871939389031069/288230376151711744",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 1,
+            "layer": 0,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": -0.027832456369223966,
+            "ancilla_memory_derivative": -0.022253305472597056,
+            "linear_utility_prediction": -0.04908576184182102,
+            "exact_stationary_utility_change": -0.03346536646748244,
+            "exact_stationary_change_lower": "-9645735164977345/288230376151711744",
+            "nonlinear_remainder": 0.015620395374338583,
+            "remainder_bound_upper_exact": "874343904549426361/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-39939124211593229/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-18504231814055729/576460752303423488",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 2,
+            "layer": 1,
+            "qubit": 0,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.015358836545103033,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": 0.016358836545103034,
+            "exact_stationary_utility_change": 0.016358836545103034,
+            "exact_stationary_change_lower": "9430227221598831/576460752303423488",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "POSITIVE",
+            "finite_1024_robust_gain_lower": "17395197911280329/1152921504606846976",
+            "finite_1024_robust_gain_upper": "5081464623690525/288230376151711744",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 3,
+            "layer": 1,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": -0.009259317372256569,
+            "linear_utility_prediction": -0.008259317372256568,
+            "exact_stationary_utility_change": -0.007368407977157008,
+            "exact_stationary_change_lower": "-8495196011580951/1152921504606846976",
+            "nonlinear_remainder": 0.0008909093950995605,
+            "remainder_bound_upper_exact": "224923105680870171/576460752303423488",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-9971195549315945/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-3520267482917087/576460752303423488",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 5,
+            "layer": 2,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": 0.0011416063023151522,
+            "linear_utility_prediction": 0.002141606302315152,
+            "exact_stationary_utility_change": 0.0016672004929513934,
+            "exact_stationary_change_lower": "1922151300814797/1152921504606846976",
+            "nonlinear_remainder": -0.0004744058093637586,
+            "remainder_bound_upper_exact": "8215800567654795/576460752303423488",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "467352679040053/1152921504606846976",
+            "finite_1024_robust_gain_upper": "3398013262521825/1152921504606846976",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          }
+        ],
+        "pair_interactions": [
+          {
+            "slots": [
+              0,
+              1
+            ],
+            "interaction": -0.0025784190784811554,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-1486357401734747/576460752303423488",
+            "interaction_upper_exact": "-2972714803469493/1152921504606846976"
+          },
+          {
+            "slots": [
+              0,
+              2
+            ],
+            "interaction": 0.0012954073980155968,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "746751523199491/576460752303423488",
+            "interaction_upper_exact": "1493503046398983/1152921504606846976"
+          },
+          {
+            "slots": [
+              0,
+              3
+            ],
+            "interaction": 0.0013026847630568498,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "1501893277051917/1152921504606846976",
+            "interaction_upper_exact": "750946638525959/576460752303423488"
+          },
+          {
+            "slots": [
+              0,
+              5
+            ],
+            "interaction": -0.0013465950079502987,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-97032396416383/72057594037927936",
+            "interaction_upper_exact": "-1552518342662127/1152921504606846976"
+          },
+          {
+            "slots": [
+              1,
+              2
+            ],
+            "interaction": -0.0027795996891091055,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-1602330127886197/576460752303423488",
+            "interaction_upper_exact": "-3204660255772393/1152921504606846976"
+          },
+          {
+            "slots": [
+              1,
+              3
+            ],
+            "interaction": 0.017546916115009355,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "20230216928526717/1152921504606846976",
+            "interaction_upper_exact": "10115108464263359/576460752303423488"
+          },
+          {
+            "slots": [
+              1,
+              5
+            ],
+            "interaction": -0.013721936974293253,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-7910158111261251/576460752303423488",
+            "interaction_upper_exact": "-15820316222522501/1152921504606846976"
+          },
+          {
+            "slots": [
+              2,
+              3
+            ],
+            "interaction": 0.0010707703547697945,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "617257084254799/576460752303423488",
+            "interaction_upper_exact": "1234514168509599/1152921504606846976"
+          },
+          {
+            "slots": [
+              2,
+              5
+            ],
+            "interaction": -0.0009438401308504632,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-136021697971055/144115188075855872",
+            "interaction_upper_exact": "-1088173583768439/1152921504606846976"
+          },
+          {
+            "slots": [
+              3,
+              5
+            ],
+            "interaction": -0.0075489114502754594,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-8703302347395439/1152921504606846976",
+            "interaction_upper_exact": "-4351651173697719/576460752303423488"
+          }
+        ]
+      },
+      {
+        "gate_noise": "1/4",
+        "assigned_cost": "1/1000",
+        "active_slots": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "stationary_baseline": 0.6358954496,
+        "stationary_full": 0.587377420746635,
+        "best_single_slot": 1,
+        "stationary_best_single": 0.6592153384756827,
+        "finite_1024_single_accuracy_lower": "380003388230756363/576460752303423488",
+        "finite_1024_single_accuracy_upper": "760006776461512727/1152921504606846976",
+        "finite_1024_single_robust_utility_gain_lower": "12652427206366159/576460752303423488",
+        "finite_1024_single_robust_gain_certified": true,
+        "finite_1024_full_accuracy_upper": "677210247945335421/1152921504606846976",
+        "positive_pair_interactions": 4,
+        "negative_pair_interactions": 6,
+        "robust_signs_certified": 4,
+        "models_constructed": 22,
+        "exhaustive_library_size": 32,
+        "add_sensitivities": [
+          {
+            "slot": 0,
+            "layer": 0,
+            "qubit": 0,
+            "action": "ADD",
+            "immediate_accuracy_derivative": -0.0334442356122328,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": -0.0344442356122328,
+            "exact_stationary_utility_change": -0.0344442356122328,
+            "exact_stationary_change_lower": "-39711499947088183/1152921504606846976",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "146547125075235/36028797018963968",
+            "robust_stationary_sign": "NEGATIVE",
+            "finite_1024_robust_gain_lower": "-39961012789567367/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-39567720676632583/1152921504606846976",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 1,
+            "layer": 0,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.036373310524751234,
+            "ancilla_memory_derivative": 0.03012084293307616,
+            "linear_utility_prediction": 0.0654941534578274,
+            "exact_stationary_utility_change": 0.022319888875682686,
+            "exact_stationary_change_lower": "25733079865209709/1152921504606846976",
+            "nonlinear_remainder": -0.043174264582144704,
+            "remainder_bound_upper_exact": "328718309624857785/288230376151711744",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "12652427206366159/576460752303423488",
+            "finite_1024_robust_gain_upper": "12849073262833551/576460752303423488",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 2,
+            "layer": 1,
+            "qubit": 0,
+            "action": "ADD",
+            "immediate_accuracy_derivative": -0.03397393335636517,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": -0.03497393335636517,
+            "exact_stationary_utility_change": -0.03497393335636517,
+            "exact_stationary_change_lower": "-40322199867240131/1152921504606846976",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "NEGATIVE",
+            "finite_1024_robust_gain_lower": "-2535784376651755/72057594037927936",
+            "finite_1024_robust_gain_upper": "-2511203619593331/72057594037927936",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 3,
+            "layer": 1,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": -0.028690619204764494,
+            "linear_utility_prediction": -0.02969061920476449,
+            "exact_stationary_utility_change": -0.010141183875700526,
+            "exact_stationary_change_lower": "-5845994486233673/576460752303423488",
+            "nonlinear_remainder": 0.019549435329063967,
+            "remainder_bound_upper_exact": "664270178908195929/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-5989971292070343/576460752303423488",
+            "finite_1024_robust_gain_upper": "-5793325235602951/576460752303423488",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 5,
+            "layer": 2,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": 0.009563076772492806,
+            "linear_utility_prediction": 0.008563076772492807,
+            "exact_stationary_utility_change": 0.005495011241491325,
+            "exact_stationary_change_lower": "6335316628371717/1152921504606846976",
+            "nonlinear_remainder": -0.0030680655310014802,
+            "remainder_bound_upper_exact": "71063988837455027/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "3042050046922371/576460752303423488",
+            "finite_1024_robust_gain_upper": "3238696103389763/576460752303423488",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          }
+        ],
+        "remove_sensitivities": [
+          {
+            "slot": 0,
+            "layer": 0,
+            "qubit": 0,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.028523537524783087,
+            "ancilla_memory_derivative": 9.67791944130456e-06,
+            "linear_utility_prediction": 0.02953321544422439,
+            "exact_stationary_utility_change": 0.029536509642186133,
+            "exact_stationary_change_lower": "34053277137503879/1152921504606846976",
+            "nonlinear_remainder": 3.294197961740616e-06,
+            "remainder_bound_upper_exact": "80882213773405/288230376151711744",
+            "robust_stationary_sign": "POSITIVE",
+            "finite_1024_robust_gain_lower": "32591062866928917/1152921504606846976",
+            "finite_1024_robust_gain_upper": "35521723450410689/1152921504606846976",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 1,
+            "layer": 0,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": -0.011091816635791264,
+            "ancilla_memory_derivative": -0.003726876694300224,
+            "linear_utility_prediction": -0.013818693330091489,
+            "exact_stationary_utility_change": -0.0125042355384765,
+            "exact_stationary_change_lower": "-14416402050978735/1152921504606846976",
+            "nonlinear_remainder": 0.0013144577916149882,
+            "remainder_bound_upper_exact": "5278073015753185/36028797018963968",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-15817273094578895/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-3221653127774281/288230376151711744",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 2,
+            "layer": 1,
+            "qubit": 0,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.029125888023498168,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": 0.030125888023498165,
+            "exact_stationary_utility_change": 0.030125888023498165,
+            "exact_stationary_change_lower": "34732784147668897/1152921504606846976",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "POSITIVE",
+            "finite_1024_robust_gain_lower": "33270849947397227/1152921504606846976",
+            "finite_1024_robust_gain_upper": "36201510530878999/1152921504606846976",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 3,
+            "layer": 1,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": 0.0008105448417897066,
+            "linear_utility_prediction": 0.0018105448417897066,
+            "exact_stationary_utility_change": 0.0007559177363355149,
+            "exact_stationary_change_lower": "871513813934943/1152921504606846976",
+            "nonlinear_remainder": -0.0010546271054541919,
+            "remainder_bound_upper_exact": "46580591799662297/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-605198257015999/1152921504606846976",
+            "finite_1024_robust_gain_upper": "581365581616443/288230376151711744",
+            "finite_1024_robust_sign": "INCONCLUSIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 5,
+            "layer": 2,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": 0.001829350035358824,
+            "linear_utility_prediction": 0.002829350035358824,
+            "exact_stationary_utility_change": 0.002956113492691341,
+            "exact_stationary_change_lower": "1704083407891151/576460752303423488",
+            "nonlinear_remainder": 0.0001267634573325171,
+            "remainder_bound_upper_exact": "4849005508670937/576460752303423488",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "971818201583721/576460752303423488",
+            "finite_1024_robust_gain_upper": "2437148493324607/576460752303423488",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          }
+        ],
+        "pair_interactions": [
+          {
+            "slots": [
+              0,
+              1
+            ],
+            "interaction": -0.00572763983919658,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-6603519141252641/1152921504606846976",
+            "interaction_upper_exact": "-206359973164145/36028797018963968"
+          },
+          {
+            "slots": [
+              0,
+              2
+            ],
+            "interaction": 0.008361076365610494,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "4819832371786199/576460752303423488",
+            "interaction_upper_exact": "9639664743572399/1152921504606846976"
+          },
+          {
+            "slots": [
+              0,
+              3
+            ],
+            "interaction": 0.002467257117161681,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "2844553787769997/1152921504606846976",
+            "interaction_upper_exact": "1422276893884999/576460752303423488"
+          },
+          {
+            "slots": [
+              0,
+              5
+            ],
+            "interaction": -0.0018130474171255283,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-1045150678037961/576460752303423488",
+            "interaction_upper_exact": "-2090301356075921/1152921504606846976"
+          },
+          {
+            "slots": [
+              1,
+              2
+            ],
+            "interaction": -0.005829984395152883,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-3360757190347051/576460752303423488",
+            "interaction_upper_exact": "-6721514380694101/1152921504606846976"
+          },
+          {
+            "slots": [
+              1,
+              3
+            ],
+            "interaction": 0.007902072059509576,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "4555234404180753/576460752303423488",
+            "interaction_upper_exact": "9110468808361507/1152921504606846976"
+          },
+          {
+            "slots": [
+              1,
+              5
+            ],
+            "interaction": -0.01161833388799089,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-13395026987167177/1152921504606846976",
+            "interaction_upper_exact": "-1674378373395897/144115188075855872"
+          },
+          {
+            "slots": [
+              2,
+              3
+            ],
+            "interaction": 0.0022853007418971705,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "2634772369827229/1152921504606846976",
+            "interaction_upper_exact": "1317386184913615/576460752303423488"
+          },
+          {
+            "slots": [
+              2,
+              5
+            ],
+            "interaction": -0.0016237562016739443,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-1872063443148623/1152921504606846976",
+            "interaction_upper_exact": "-936031721574311/576460752303423488"
+          },
+          {
+            "slots": [
+              3,
+              5
+            ],
+            "interaction": -0.0028390371052602194,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-204574183189455/72057594037927936",
+            "interaction_upper_exact": "-3273186931031279/1152921504606846976"
+          }
+        ]
+      }
+    ],
+    "weak": [
+      {
+        "gate_noise": "0",
+        "assigned_cost": "1/1000",
+        "active_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "stationary_baseline": 0.7211573164499138,
+        "stationary_full": 0.7575348250822735,
+        "best_single_slot": 1,
+        "stationary_best_single": 0.7319383061943867,
+        "finite_1024_single_accuracy_lower": "422009249083126471/576460752303423488",
+        "finite_1024_single_accuracy_upper": "105503322509001105/144115188075855872",
+        "finite_1024_single_robust_utility_gain_lower": "2114491491584401/288230376151711744",
+        "finite_1024_single_robust_gain_certified": true,
+        "finite_1024_full_accuracy_upper": "437411029533268127/576460752303423488",
+        "positive_pair_interactions": 4,
+        "negative_pair_interactions": 11,
+        "robust_signs_certified": 0,
+        "models_constructed": 29,
+        "exhaustive_library_size": 64,
+        "add_sensitivities": [
+          {
+            "slot": 0,
+            "layer": 0,
+            "qubit": 0,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 1.2252243362471121e-05,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": -0.0009877477566375289,
+            "exact_stationary_utility_change": -0.0009877477566375289,
+            "exact_stationary_change_lower": "-569397814877289/576460752303423488",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "380061272231/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-2597869560236833/1152921504606846976",
+            "finite_1024_robust_gain_upper": "20027883309665/72057594037927936",
+            "finite_1024_robust_sign": "INCONCLUSIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 1,
+            "layer": 0,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.008193741862808867,
+            "ancilla_memory_derivative": 0.04453654248855001,
+            "linear_utility_prediction": 0.051730284351358874,
+            "exact_stationary_utility_change": 0.009780989744472942,
+            "exact_stationary_change_lower": "11276713412741883/1152921504606846976",
+            "nonlinear_remainder": -0.041949294606885935,
+            "remainder_bound_upper_exact": "697212220905898971/144115188075855872",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "2114491491584401/288230376151711744",
+            "finite_1024_robust_gain_upper": "11376281659529077/1152921504606846976",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 2,
+            "layer": 1,
+            "qubit": 0,
+            "action": "ADD",
+            "immediate_accuracy_derivative": -1.6269502682233453e-11,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": -0.0010000000162695027,
+            "exact_stationary_utility_change": -0.0010000000162695027,
+            "exact_stationary_change_lower": "-1152921523364307/1152921504606846976",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-2612079370071473/1152921504606846976",
+            "finite_1024_robust_gain_upper": "306236323119999/1152921504606846976",
+            "finite_1024_robust_sign": "INCONCLUSIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 3,
+            "layer": 1,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": -0.04949862284030166,
+            "linear_utility_prediction": -0.050498622840301655,
+            "exact_stationary_utility_change": -0.003800396113042587,
+            "exact_stationary_change_lower": "-4381558404751073/1152921504606846976",
+            "nonlinear_remainder": 0.04669822672725907,
+            "remainder_bound_upper_exact": "3808873269421717617/288230376151711744",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-7186102189870635/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-4267786496679163/1152921504606846976",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 4,
+            "layer": 2,
+            "qubit": 0,
+            "action": "ADD",
+            "immediate_accuracy_derivative": -1.3550171606291038e-11,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": -0.0010000000135501716,
+            "exact_stationary_utility_change": -0.0010000000135501716,
+            "exact_stationary_change_lower": "-288230380057283/288230376151711744",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-2612079366917673/1152921504606846976",
+            "finite_1024_robust_gain_upper": "306236326273799/1152921504606846976",
+            "finite_1024_robust_sign": "INCONCLUSIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 5,
+            "layer": 2,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": 0.049001209611534015,
+            "linear_utility_prediction": 0.048001209611534014,
+            "exact_stationary_utility_change": 0.00628654520809706,
+            "exact_stationary_change_lower": "3623946580049113/576460752303423488",
+            "nonlinear_remainder": -0.041714664403436956,
+            "remainder_bound_upper_exact": "337703818930833389/72057594037927936",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "2281903844244069/576460752303423488",
+            "finite_1024_robust_gain_upper": "7482123381679611/1152921504606846976",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          }
+        ],
+        "remove_sensitivities": [
+          {
+            "slot": 0,
+            "layer": 0,
+            "qubit": 0,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": -1.4266788011850813e-05,
+            "ancilla_memory_derivative": 4.6647170445025675e-06,
+            "linear_utility_prediction": 0.0009903979290326517,
+            "exact_stationary_utility_change": 0.000990436898215156,
+            "exact_stationary_change_lower": "285473999727089/288230376151711744",
+            "nonlinear_remainder": 3.896918250423851e-08,
+            "remainder_bound_upper_exact": "611772138387/144115188075855872",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-6009861137101101/576460752303423488",
+            "finite_1024_robust_gain_upper": "3575761019424085/288230376151711744",
+            "finite_1024_robust_sign": "INCONCLUSIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 1,
+            "layer": 0,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": -0.014449064114000718,
+            "ancilla_memory_derivative": -0.13218620438119374,
+            "linear_utility_prediction": -0.14563526849519448,
+            "exact_stationary_utility_change": -0.03875780294412512,
+            "exact_stationary_change_lower": "-44684704485596417/1152921504606846976",
+            "nonlinear_remainder": 0.10687746555106936,
+            "remainder_bound_upper_exact": "18213918368229901907/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-58884339523350295/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-32561573171451753/1152921504606846976",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 2,
+            "layer": 1,
+            "qubit": 0,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 5.196123034406775e-11,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": 0.0010000000519612303,
+            "exact_stationary_utility_change": 0.0010000000519612303,
+            "exact_stationary_change_lower": "576460782257033/576460752303423488",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-12008461611144699/1152921504606846976",
+            "finite_1024_robust_gain_upper": "14314304740753843/1152921504606846976",
+            "finite_1024_robust_sign": "INCONCLUSIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 3,
+            "layer": 1,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": -0.268939568369066,
+            "linear_utility_prediction": -0.267939568369066,
+            "exact_stationary_utility_change": -0.030739075679650594,
+            "exact_stationary_change_lower": "-35439741382806501/1152921504606846976",
+            "nonlinear_remainder": 0.23720049268941543,
+            "remainder_bound_upper_exact": "35589503770451331045/576460752303423488",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-24982805628188215/576460752303423488",
+            "finite_1024_robust_gain_upper": "-369419451632467/18014398509481984",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 4,
+            "layer": 2,
+            "qubit": 0,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 4.879460459363081e-11,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": 0.0010000000487946047,
+            "exact_stationary_utility_change": 0.0010000000487946047,
+            "exact_stationary_change_lower": "1152921560863195/1152921504606846976",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-6004230807406637/576460752303423488",
+            "finite_1024_robust_gain_upper": "3578576184271317/288230376151711744",
+            "finite_1024_robust_sign": "INCONCLUSIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 5,
+            "layer": 2,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": -0.16725706140230626,
+            "linear_utility_prediction": -0.16625706140230626,
+            "exact_stationary_utility_change": -0.03657680627868535,
+            "exact_stationary_change_lower": "-42170186528535081/1152921504606846976",
+            "nonlinear_remainder": 0.1296802551236209,
+            "remainder_bound_upper_exact": "632852309013506679/36028797018963968",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-56421920023537543/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-30099153671639001/1152921504606846976",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          }
+        ],
+        "pair_interactions": [
+          {
+            "slots": [
+              0,
+              1
+            ],
+            "interaction": 1.0785506510339294e-05,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "12434842393847/1152921504606846976",
+            "interaction_upper_exact": "1554355299231/144115188075855872"
+          },
+          {
+            "slots": [
+              0,
+              2
+            ],
+            "interaction": -9.013398672444359e-16,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-65/72057594037927936",
+            "interaction_upper_exact": "-1039/1152921504606846976"
+          },
+          {
+            "slots": [
+              0,
+              3
+            ],
+            "interaction": 5.576335097332549e-06,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "401817290663/72057594037927936",
+            "interaction_upper_exact": "6429076650609/1152921504606846976"
+          },
+          {
+            "slots": [
+              0,
+              4
+            ],
+            "interaction": -7.506873513774216e-16,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-433/576460752303423488",
+            "interaction_upper_exact": "-865/1152921504606846976"
+          },
+          {
+            "slots": [
+              0,
+              5
+            ],
+            "interaction": -1.7228130208856774e-06,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-496567045049/288230376151711744",
+            "interaction_upper_exact": "-1986268180195/1152921504606846976"
+          },
+          {
+            "slots": [
+              1,
+              2
+            ],
+            "interaction": -7.931066644343084e-13,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-457195/576460752303423488",
+            "interaction_upper_exact": "-914389/1152921504606846976"
+          },
+          {
+            "slots": [
+              1,
+              3
+            ],
+            "interaction": -0.009225968653446506,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-664801103836697/72057594037927936",
+            "interaction_upper_exact": "-10636817661387151/1152921504606846976"
+          },
+          {
+            "slots": [
+              1,
+              4
+            ],
+            "interaction": -6.605445547461973e-13,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-761557/1152921504606846976",
+            "interaction_upper_exact": "-190389/288230376151711744"
+          },
+          {
+            "slots": [
+              1,
+              5
+            ],
+            "interaction": -0.013448947132330295,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-15505580363184185/1152921504606846976",
+            "interaction_upper_exact": "-1938197545398023/144115188075855872"
+          },
+          {
+            "slots": [
+              2,
+              3
+            ],
+            "interaction": 2.0601195928682233e-13,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "237515/1152921504606846976",
+            "interaction_upper_exact": "59379/288230376151711744"
+          },
+          {
+            "slots": [
+              2,
+              4
+            ],
+            "interaction": -2.8352059685636604e-11,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-8171925/288230376151711744",
+            "interaction_upper_exact": "-32687699/1152921504606846976"
+          },
+          {
+            "slots": [
+              2,
+              5
+            ],
+            "interaction": -5.360368298473115e-13,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-618009/1152921504606846976",
+            "interaction_upper_exact": "-77251/144115188075855872"
+          },
+          {
+            "slots": [
+              3,
+              4
+            ],
+            "interaction": 1.7157853290334704e-13,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "24727/144115188075855872",
+            "interaction_upper_exact": "197817/1152921504606846976"
+          },
+          {
+            "slots": [
+              3,
+              5
+            ],
+            "interaction": -0.00791435911364972,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-9124634817307949/1152921504606846976",
+            "interaction_upper_exact": "-2281158704326987/288230376151711744"
+          },
+          {
+            "slots": [
+              4,
+              5
+            ],
+            "interaction": -4.46442105428031e-13,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-514713/1152921504606846976",
+            "interaction_upper_exact": "-64339/144115188075855872"
+          }
+        ]
+      },
+      {
+        "gate_noise": "1/100",
+        "assigned_cost": "1/1000",
+        "active_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "stationary_baseline": 0.7211573164499138,
+        "stationary_full": 0.7418467618311138,
+        "best_single_slot": 1,
+        "stationary_best_single": 0.7317749748769138,
+        "finite_1024_single_accuracy_lower": "421915306062197041/576460752303423488",
+        "finite_1024_single_accuracy_upper": "843838694030149981/1152921504606846976",
+        "finite_1024_single_robust_utility_gain_lower": "8270079924478745/1152921504606846976",
+        "finite_1024_single_robust_gain_certified": true,
+        "finite_1024_full_accuracy_upper": "856450574359483059/1152921504606846976",
+        "positive_pair_interactions": 6,
+        "negative_pair_interactions": 9,
+        "robust_signs_certified": 3,
+        "models_constructed": 29,
+        "exhaustive_library_size": 64,
+        "add_sensitivities": [
+          {
+            "slot": 0,
+            "layer": 0,
+            "qubit": 0,
+            "action": "ADD",
+            "immediate_accuracy_derivative": -0.002199443443570291,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": -0.003199443443570291,
+            "exact_stationary_utility_change": -0.003199443443570291,
+            "exact_stationary_change_lower": "-922176787216393/288230376151711744",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "8528090005025/144115188075855872",
+            "robust_stationary_sign": "NEGATIVE",
+            "finite_1024_robust_gain_lower": "-5162929073128163/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-1122306689968345/576460752303423488",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 1,
+            "layer": 0,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.008111804444180777,
+            "ancilla_memory_derivative": 0.044091177063664506,
+            "linear_utility_prediction": 0.05120298150784529,
+            "exact_stationary_utility_change": 0.009617658427000087,
+            "exact_stationary_change_lower": "11088405224451661/1152921504606846976",
+            "nonlinear_remainder": -0.0415853230808452,
+            "remainder_bound_upper_exact": "5568333298891643559/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "8270079924478745/1152921504606846976",
+            "finite_1024_robust_gain_upper": "5594197808835109/576460752303423488",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 2,
+            "layer": 1,
+            "qubit": 0,
+            "action": "ADD",
+            "immediate_accuracy_derivative": -0.002211573180605945,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": -0.003211573180605945,
+            "exact_stationary_utility_change": -0.003211573180605945,
+            "exact_stationary_change_lower": "-925672945884801/288230376151711744",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "NEGATIVE",
+            "finite_1024_robust_gain_lower": "-647124598108057/144115188075855872",
+            "finite_1024_robust_gain_upper": "-282335136459123/144115188075855872",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 3,
+            "layer": 1,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": -0.04900363661189864,
+            "linear_utility_prediction": -0.05000363661189864,
+            "exact_stationary_utility_change": -0.0037885263159985164,
+            "exact_stationary_change_lower": "-4367873460483645/1152921504606846976",
+            "nonlinear_remainder": 0.04621511029590013,
+            "remainder_bound_upper_exact": "15108061077101312527/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-7171418503371515/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-4253102810180043/1152921504606846976",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 4,
+            "layer": 2,
+            "qubit": 0,
+            "action": "ADD",
+            "immediate_accuracy_derivative": -0.002211573177913807,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": -0.003211573177913807,
+            "exact_stationary_utility_change": -0.003211573177913807,
+            "exact_stationary_change_lower": "-925672945108845/288230376151711744",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "NEGATIVE",
+            "finite_1024_robust_gain_lower": "-2588498390871097/576460752303423488",
+            "finite_1024_robust_gain_upper": "-1129340544275361/576460752303423488",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 5,
+            "layer": 2,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": 0.04851119751541867,
+            "linear_utility_prediction": 0.04751119751541867,
+            "exact_stationary_utility_change": 0.0062059244710222835,
+            "exact_stationary_change_lower": "3577471889303731/576460752303423488",
+            "nonlinear_remainder": -0.041305273044396386,
+            "remainder_bound_upper_exact": "5414359077492057891/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "4471948490623851/1152921504606846976",
+            "finite_1024_robust_gain_upper": "1847566045953831/288230376151711744",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          }
+        ],
+        "remove_sensitivities": [
+          {
+            "slot": 0,
+            "layer": 0,
+            "qubit": 0,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.0024293635453918497,
+            "ancilla_memory_derivative": 3.0185399704405096e-06,
+            "linear_utility_prediction": 0.00343238208536229,
+            "exact_stationary_utility_change": 0.0034324366486448766,
+            "exact_stationary_change_lower": "1978665012711667/576460752303423488",
+            "nonlinear_remainder": 5.4563282586343974e-08,
+            "remainder_bound_upper_exact": "83581100963199/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-9192550982541367/1152921504606846976",
+            "finite_1024_robust_gain_upper": "17130215369357175/1152921504606846976",
+            "finite_1024_robust_sign": "INCONCLUSIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 1,
+            "layer": 0,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": -0.011401622155254913,
+            "ancilla_memory_derivative": -0.07949086053351075,
+            "linear_utility_prediction": -0.08989248268876565,
+            "exact_stationary_utility_change": -0.029376610975273797,
+            "exact_stationary_change_lower": "-33868926525862681/1152921504606846976",
+            "nonlinear_remainder": 0.06051587171349186,
+            "remainder_bound_upper_exact": "11100677474538653991/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-47796393664442371/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-21473627312543829/1152921504606846976",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 2,
+            "layer": 1,
+            "qubit": 0,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.0024428966334414984,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": 0.0034428966334414985,
+            "exact_stationary_utility_change": 0.0034428966334414985,
+            "exact_stationary_change_lower": "992347391708305/288230376151711744",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-1147540301402293/144115188075855872",
+            "finite_1024_robust_gain_upper": "8571221970340099/576460752303423488",
+            "finite_1024_robust_sign": "INCONCLUSIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 3,
+            "layer": 1,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": -0.14518555898548052,
+            "linear_utility_prediction": -0.14418555898548052,
+            "exact_stationary_utility_change": -0.021791926342600885,
+            "exact_stationary_change_lower": "-25124380507192997/1152921504606846976",
+            "nonlinear_remainder": 0.12239363264287963,
+            "remainder_bound_upper_exact": "41245552527251312843/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-19683511756635039/576460752303423488",
+            "finite_1024_robust_gain_upper": "-815266072585721/72057594037927936",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 4,
+            "layer": 2,
+            "qubit": 0,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.002442896630437734,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": 0.003442896630437734,
+            "exact_stationary_utility_change": 0.003442896630437734,
+            "exact_stationary_change_lower": "3969389563370115/1152921504606846976",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-1147540301836975/144115188075855872",
+            "finite_1024_robust_gain_upper": "8571221968601371/576460752303423488",
+            "finite_1024_robust_sign": "INCONCLUSIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 5,
+            "layer": 2,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": -0.10135882332433034,
+            "linear_utility_prediction": -0.10035882332433034,
+            "exact_stationary_utility_change": -0.027308977667590495,
+            "exact_stationary_change_lower": "-15742553810896609/576460752303423488",
+            "nonlinear_remainder": 0.07304984565673985,
+            "remainder_bound_upper_exact": "2806570676041690879/288230376151711744",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-45467257755325429/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-19144491403426887/1152921504606846976",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          }
+        ],
+        "pair_interactions": [
+          {
+            "slots": [
+              0,
+              1
+            ],
+            "interaction": -9.690497521689763e-05,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-111723829830955/1152921504606846976",
+            "interaction_upper_exact": "-55861914915477/576460752303423488"
+          },
+          {
+            "slots": [
+              0,
+              2
+            ],
+            "interaction": 2.1994434595887584e-05,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "25357856627267/1152921504606846976",
+            "interaction_upper_exact": "6339464156817/288230376151711744"
+          },
+          {
+            "slots": [
+              0,
+              3
+            ],
+            "interaction": 3.3496349065522925e-05,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "19309330581729/576460752303423488",
+            "interaction_upper_exact": "38618661163459/1152921504606846976"
+          },
+          {
+            "slots": [
+              0,
+              4
+            ],
+            "interaction": 2.199443456911386e-05,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "25357856596399/1152921504606846976",
+            "interaction_upper_exact": "1584866037275/72057594037927936"
+          },
+          {
+            "slots": [
+              0,
+              5
+            ],
+            "interaction": -7.442002312466278e-05,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-85800445033763/1152921504606846976",
+            "interaction_upper_exact": "-42900222516881/576460752303423488"
+          },
+          {
+            "slots": [
+              1,
+              2
+            ],
+            "interaction": -0.00010617658504328111,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-122413268182117/1152921504606846976",
+            "interaction_upper_exact": "-30603317045529/288230376151711744"
+          },
+          {
+            "slots": [
+              1,
+              3
+            ],
+            "interaction": -0.008957635378865583,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-645465653670077/72057594037927936",
+            "interaction_upper_exact": "-10327450458721231/1152921504606846976"
+          },
+          {
+            "slots": [
+              1,
+              4
+            ],
+            "interaction": -0.00010617658491403284,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-7650829252069/72057594037927936",
+            "interaction_upper_exact": "-122413268033103/1152921504606846976"
+          },
+          {
+            "slots": [
+              1,
+              5
+            ],
+            "interaction": -0.013240231274378192,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-954059210137421/72057594037927936",
+            "interaction_upper_exact": "-15264947362198735/1152921504606846976"
+          },
+          {
+            "slots": [
+              2,
+              3
+            ],
+            "interaction": 2.788526336307253e-05,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "32149519792911/1152921504606846976",
+            "interaction_upper_exact": "2009344987057/72057594037927936"
+          },
+          {
+            "slots": [
+              2,
+              4
+            ],
+            "interaction": 2.2115704152352452e-05,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "12748835453385/576460752303423488",
+            "interaction_upper_exact": "25497670906771/1152921504606846976"
+          },
+          {
+            "slots": [
+              2,
+              5
+            ],
+            "interaction": -7.205924523502772e-05,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-41539326718601/576460752303423488",
+            "interaction_upper_exact": "-83078653437201/1152921504606846976"
+          },
+          {
+            "slots": [
+              3,
+              4
+            ],
+            "interaction": 2.7885263329127927e-05,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "2009344984611/72057594037927936",
+            "interaction_upper_exact": "32149519753777/1152921504606846976"
+          },
+          {
+            "slots": [
+              3,
+              5
+            ],
+            "interaction": -0.007678932954150261,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-2213301733818505/288230376151711744",
+            "interaction_upper_exact": "-8853206935274019/1152921504606846976"
+          },
+          {
+            "slots": [
+              4,
+              5
+            ],
+            "interaction": -7.205924514731034e-05,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-83078653336071/1152921504606846976",
+            "interaction_upper_exact": "-41539326668035/576460752303423488"
+          }
+        ]
+      },
+      {
+        "gate_noise": "1/10",
+        "assigned_cost": "1/1000",
+        "active_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "stationary_baseline": 0.7211573164499138,
+        "stationary_full": 0.6676236643159783,
+        "best_single_slot": 1,
+        "stationary_best_single": 0.7302945825991449,
+        "finite_1024_single_accuracy_lower": "421061963516754401/576460752303423488",
+        "finite_1024_single_accuracy_upper": "210533002234816175/288230376151711744",
+        "finite_1024_single_robust_utility_gain_lower": "820424354199183/144115188075855872",
+        "finite_1024_single_robust_gain_certified": true,
+        "finite_1024_full_accuracy_upper": "770049746927225873/1152921504606846976",
+        "positive_pair_interactions": 6,
+        "negative_pair_interactions": 9,
+        "robust_signs_certified": 6,
+        "models_constructed": 29,
+        "exhaustive_library_size": 64,
+        "add_sensitivities": [
+          {
+            "slot": 0,
+            "layer": 0,
+            "qubit": 0,
+            "action": "ADD",
+            "immediate_accuracy_derivative": -0.02210470462596515,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": -0.023104704625965148,
+            "exact_stationary_utility_change": -0.023104704625965148,
+            "exact_stationary_change_lower": "-13318955410432259/576460752303423488",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "685539225841821/1152921504606846976",
+            "robust_stationary_sign": "NEGATIVE",
+            "finite_1024_robust_gain_lower": "-28248464689150129/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-25330148995958657/1152921504606846976",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 1,
+            "layer": 0,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.00737436767652798,
+            "ancilla_memory_derivative": 0.04008288823969501,
+            "linear_utility_prediction": 0.04645725591622299,
+            "exact_stationary_utility_change": 0.008137266149231206,
+            "exact_stationary_change_lower": "4690814566079003/576460752303423488",
+            "nonlinear_remainder": -0.03831998976699178,
+            "remainder_bound_upper_exact": "5482512485036258263/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "820424354199183/144115188075855872",
+            "finite_1024_robust_gain_upper": "9481710526784937/1152921504606846976",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 2,
+            "layer": 1,
+            "qubit": 0,
+            "action": "ADD",
+            "immediate_accuracy_derivative": -0.022115731659633927,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": -0.023115731659633924,
+            "exact_stationary_utility_change": -0.023115731659633924,
+            "exact_stationary_change_lower": "-13325312062556637/576460752303423488",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "NEGATIVE",
+            "finite_1024_robust_gain_lower": "-14130626759000653/576460752303423488",
+            "finite_1024_robust_gain_upper": "-25342937824809833/1152921504606846976",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 3,
+            "layer": 1,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": -0.044548760556271494,
+            "linear_utility_prediction": -0.045548760556271495,
+            "exact_stationary_utility_change": -0.003667607080679937,
+            "exact_stationary_change_lower": "-4228463073764239/1152921504606846976",
+            "nonlinear_remainder": 0.04188115347559156,
+            "remainder_bound_upper_exact": "13984642491569522125/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-7022997705364535/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-2052341006086531/576460752303423488",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 4,
+            "layer": 2,
+            "qubit": 0,
+            "action": "ADD",
+            "immediate_accuracy_derivative": -0.022115731657186527,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": -0.023115731657186528,
+            "exact_stationary_utility_change": -0.023115731657186528,
+            "exact_stationary_change_lower": "-832832003821613/36028797018963968",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "NEGATIVE",
+            "finite_1024_robust_gain_lower": "-14130626757581443/576460752303423488",
+            "finite_1024_robust_gain_upper": "-25342937821971413/1152921504606846976",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 5,
+            "layer": 2,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": 0.044101088650380614,
+            "linear_utility_prediction": 0.04310108865038061,
+            "exact_stationary_utility_change": 0.005443500298433257,
+            "exact_stationary_change_lower": "3137964277198745/576460752303423488",
+            "nonlinear_remainder": -0.03765758835194735,
+            "remainder_bound_upper_exact": "5513067387120705155/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "900200222096401/288230376151711744",
+            "finite_1024_robust_gain_upper": "6519116581577077/1152921504606846976",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          }
+        ],
+        "remove_sensitivities": [
+          {
+            "slot": 0,
+            "layer": 0,
+            "qubit": 0,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.018614533886667856,
+            "ancilla_memory_derivative": 3.0309024552946233e-07,
+            "linear_utility_prediction": 0.019614836976913387,
+            "exact_stationary_utility_change": 0.019614872307584724,
+            "exact_stationary_change_lower": "22614408093531755/1152921504606846976",
+            "nonlinear_remainder": 3.5330671336420124e-08,
+            "remainder_bound_upper_exact": "303581759454993/1152921504606846976",
+            "robust_stationary_sign": "POSITIVE",
+            "finite_1024_robust_gain_lower": "9489437827823167/1152921504606846976",
+            "finite_1024_robust_gain_upper": "35812204179721709/1152921504606846976",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 1,
+            "layer": 0,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": -0.003499986408909603,
+            "ancilla_memory_derivative": -0.006688810426120233,
+            "linear_utility_prediction": -0.009188796835029836,
+            "exact_stationary_utility_change": -0.0067926391352426925,
+            "exact_stationary_change_lower": "-3915689866027679/576460752303423488",
+            "nonlinear_remainder": 0.0023961576997871426,
+            "remainder_bound_upper_exact": "1043877502679371617/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-21038900030485023/1152921504606846976",
+            "finite_1024_robust_gain_upper": "5283866321413519/1152921504606846976",
+            "finite_1024_robust_sign": "INCONCLUSIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 2,
+            "layer": 1,
+            "qubit": 0,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.018624851628242477,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": 0.019624851628242478,
+            "exact_stationary_utility_change": 0.019624851628242478,
+            "exact_stationary_change_lower": "22625913466919447/1152921504606846976",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "POSITIVE",
+            "finite_1024_robust_gain_lower": "9500977668825241/1152921504606846976",
+            "finite_1024_robust_gain_upper": "35823744020723783/1152921504606846976",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 3,
+            "layer": 1,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": -0.004645982743194738,
+            "linear_utility_prediction": -0.0036459827431947383,
+            "exact_stationary_utility_change": -0.0023242362449715915,
+            "exact_stationary_change_lower": "-167478871788401/72057594037927936",
+            "nonlinear_remainder": 0.001321746498223147,
+            "remainder_bound_upper_exact": "1355937434036113441/576460752303423488",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-8053563508390101/576460752303423488",
+            "finite_1024_robust_gain_upper": "2553909833779585/288230376151711744",
+            "finite_1024_robust_sign": "INCONCLUSIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 4,
+            "layer": 2,
+            "qubit": 0,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.01862485162595238,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": 0.019624851625952382,
+            "exact_stationary_utility_change": 0.019624851625952382,
+            "exact_stationary_change_lower": "22625913464279147/1152921504606846976",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "POSITIVE",
+            "finite_1024_robust_gain_lower": "9500977666180459/1152921504606846976",
+            "finite_1024_robust_gain_upper": "35823744018079001/1152921504606846976",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 5,
+            "layer": 2,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": -0.009684886751385551,
+            "linear_utility_prediction": -0.00868488675138555,
+            "exact_stationary_utility_change": -0.005531047277077371,
+            "exact_stationary_change_lower": "-99638489824057/18014398509481984",
+            "nonlinear_remainder": 0.003153839474308179,
+            "remainder_bound_upper_exact": "747913207733325249/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-2456129954376911/144115188075855872",
+            "finite_1024_robust_gain_upper": "3336863358441627/576460752303423488",
+            "finite_1024_robust_sign": "INCONCLUSIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          }
+        ],
+        "pair_interactions": [
+          {
+            "slots": [
+              0,
+              1
+            ],
+            "interaction": -0.0009140394042296029,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-263453921298585/288230376151711744",
+            "interaction_upper_exact": "-1053815685194339/1152921504606846976"
+          },
+          {
+            "slots": [
+              0,
+              2
+            ],
+            "interaction": 0.00221047046406004,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "318562366664137/144115188075855872",
+            "interaction_upper_exact": "2548498933313097/1152921504606846976"
+          },
+          {
+            "slots": [
+              0,
+              3
+            ],
+            "interaction": 0.00027253613610675925,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "314212772099941/1152921504606846976",
+            "interaction_upper_exact": "157106386049971/576460752303423488"
+          },
+          {
+            "slots": [
+              0,
+              4
+            ],
+            "interaction": 0.0022104704638154222,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "2548498933031071/1152921504606846976",
+            "interaction_upper_exact": "79640591657221/36028797018963968"
+          },
+          {
+            "slots": [
+              0,
+              5
+            ],
+            "interaction": -0.0006507790337982682,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-375148571406645/576460752303423488",
+            "interaction_upper_exact": "-750297142813289/1152921504606846976"
+          },
+          {
+            "slots": [
+              1,
+              2
+            ],
+            "interaction": -0.0009137266155280877,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-1053455064373965/1152921504606846976",
+            "interaction_upper_exact": "-263363766093491/288230376151711744"
+          },
+          {
+            "slots": [
+              1,
+              3
+            ],
+            "interaction": -0.0066870513104414645,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-7709645258217361/1152921504606846976",
+            "interaction_upper_exact": "-481852828638585/72057594037927936"
+          },
+          {
+            "slots": [
+              1,
+              4
+            ],
+            "interaction": -0.0009137266154269718,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-1053455064257387/1152921504606846976",
+            "interaction_upper_exact": "-526727532128693/576460752303423488"
+          },
+          {
+            "slots": [
+              1,
+              5
+            ],
+            "interaction": -0.01137804780835442,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-13117995998696617/1152921504606846976",
+            "interaction_upper_exact": "-1639749499837077/144115188075855872"
+          },
+          {
+            "slots": [
+              2,
+              3
+            ],
+            "interaction": 0.00026676070824461264,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "153777078559683/576460752303423488",
+            "interaction_upper_exact": "307554157119367/1152921504606846976"
+          },
+          {
+            "slots": [
+              2,
+              4
+            ],
+            "interaction": 0.00221157314421774,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "2549770236979611/1152921504606846976",
+            "interaction_upper_exact": "637442559244903/288230376151711744"
+          },
+          {
+            "slots": [
+              2,
+              5
+            ],
+            "interaction": -0.0006443500302699418,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-742885006392289/1152921504606846976",
+            "interaction_upper_exact": "-23215156449759/36028797018963968"
+          },
+          {
+            "slots": [
+              3,
+              4
+            ],
+            "interaction": 0.00026676070821509204,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "76888539271333/288230376151711744",
+            "interaction_upper_exact": "307554157085333/1152921504606846976"
+          },
+          {
+            "slots": [
+              3,
+              5
+            ],
+            "interaction": -0.005726550885330537,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-3301131831461477/576460752303423488",
+            "interaction_upper_exact": "-6602263662922953/1152921504606846976"
+          },
+          {
+            "slots": [
+              4,
+              5
+            ],
+            "interaction": -0.000644350030198636,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-742885006310079/1152921504606846976",
+            "interaction_upper_exact": "-371442503155039/576460752303423488"
+          }
+        ]
+      },
+      {
+        "gate_noise": "1/4",
+        "assigned_cost": "1/1000",
+        "active_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "stationary_baseline": 0.7211573164499138,
+        "stationary_full": 0.5948424450393215,
+        "best_single_slot": 1,
+        "stationary_best_single": 0.7279247301893601,
+        "finite_1024_single_accuracy_lower": "419689505919288555/576460752303423488",
+        "finite_1024_single_accuracy_upper": "839387093744333009/1152921504606846976",
+        "finite_1024_single_robust_utility_gain_lower": "3818479638661773/1152921504606846976",
+        "finite_1024_single_robust_gain_certified": true,
+        "finite_1024_full_accuracy_upper": "685901051110187055/1152921504606846976",
+        "positive_pair_interactions": 6,
+        "negative_pair_interactions": 9,
+        "robust_signs_certified": 6,
+        "models_constructed": 29,
+        "exhaustive_library_size": 64,
+        "add_sensitivities": [
+          {
+            "slot": 0,
+            "layer": 0,
+            "qubit": 0,
+            "action": "ADD",
+            "immediate_accuracy_derivative": -0.05528013992995658,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": -0.05628013992995658,
+            "exact_stationary_utility_change": -0.05628013992995658,
+            "exact_stationary_change_lower": "-16221645901882357/288230376151711744",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "1713882631470229/1152921504606846976",
+            "robust_stationary_sign": "NEGATIVE",
+            "finite_1024_robust_gain_lower": "-33362178691260037/576460752303423488",
+            "finite_1024_robust_gain_upper": "-31903020844664301/576460752303423488",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 1,
+            "layer": 0,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.006145306397106649,
+            "ancilla_memory_derivative": 0.03340240686641251,
+            "linear_utility_prediction": 0.038547713263519155,
+            "exact_stationary_utility_change": 0.005767413739446329,
+            "exact_stationary_change_lower": "6649375326172663/1152921504606846976",
+            "nonlinear_remainder": -0.032780299524072826,
+            "remainder_bound_upper_exact": "666664425081934639/144115188075855872",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "3818479638661773/1152921504606846976",
+            "finite_1024_robust_gain_upper": "6736795331853245/1152921504606846976",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 2,
+            "layer": 1,
+            "qubit": 0,
+            "action": "ADD",
+            "immediate_accuracy_derivative": -0.05528932912468056,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": -0.05628932912468056,
+            "exact_stationary_utility_change": -0.05628932912468056,
+            "exact_stationary_change_lower": "-16224294506934181/288230376151711744",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "NEGATIVE",
+            "finite_1024_robust_gain_lower": "-66735014739896055/1152921504606846976",
+            "finite_1024_robust_gain_upper": "-31908349523352291/576460752303423488",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 3,
+            "layer": 1,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": -0.03712396713022624,
+            "linear_utility_prediction": -0.03812396713022624,
+            "exact_stationary_utility_change": -0.003405610042004199,
+            "exact_stationary_change_lower": "-3926401053731669/1152921504606846976",
+            "nonlinear_remainder": 0.034718357088222046,
+            "remainder_bound_upper_exact": "12206155861302795727/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-3353065716462347/576460752303423488",
+            "finite_1024_robust_gain_upper": "-3787815739733221/1152921504606846976",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 4,
+            "layer": 2,
+            "qubit": 0,
+            "action": "ADD",
+            "immediate_accuracy_derivative": -0.05528932912264106,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": -0.05628932912264106,
+            "exact_stationary_utility_change": -0.05628932912264106,
+            "exact_stationary_change_lower": "-64897178025385343/1152921504606846976",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "NEGATIVE",
+            "finite_1024_robust_gain_lower": "-4170938421095669/72057594037927936",
+            "finite_1024_robust_gain_upper": "-1994271845135601/36028797018963968",
+            "finite_1024_robust_sign": "NEGATIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 5,
+            "layer": 2,
+            "qubit": 1,
+            "action": "ADD",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": 0.03675090720865051,
+            "linear_utility_prediction": 0.03575090720865051,
+            "exact_stationary_utility_change": 0.0040906968617474525,
+            "exact_stationary_change_lower": "4716252380736379/1152921504606846976",
+            "nonlinear_remainder": -0.031660210346903056,
+            "remainder_bound_upper_exact": "5672887389462320951/1152921504606846976",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "2046316399193445/1152921504606846976",
+            "finite_1024_robust_gain_upper": "2482316046192459/576460752303423488",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          }
+        ],
+        "remove_sensitivities": [
+          {
+            "slot": 0,
+            "layer": 0,
+            "qubit": 0,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.03160714296606153,
+            "ancilla_memory_derivative": 2.58946776637519e-08,
+            "linear_utility_prediction": 0.03260716886073919,
+            "exact_stationary_utility_change": 0.03260717757220797,
+            "exact_stationary_change_lower": "37593516227532651/1152921504606846976",
+            "nonlinear_remainder": 8.711468782138107e-09,
+            "remainder_bound_upper_exact": "170206443272045/1152921504606846976",
+            "robust_stationary_sign": "POSITIVE",
+            "finite_1024_robust_gain_lower": "6115561431251351/288230376151711744",
+            "finite_1024_robust_gain_upper": "50785012076903945/1152921504606846976",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 1,
+            "layer": 0,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": -0.0009569675054402079,
+            "ancilla_memory_derivative": -0.0005849051291906,
+            "linear_utility_prediction": -0.0005418726346308077,
+            "exact_stationary_utility_change": -0.0007744515756437497,
+            "exact_stationary_change_lower": "-55805117239771/72057594037927936",
+            "nonlinear_remainder": -0.00023257894101294188,
+            "remainder_bound_upper_exact": "55079848784955367/576460752303423488",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-14000345005008091/1152921504606846976",
+            "finite_1024_robust_gain_upper": "6161210673445225/576460752303423488",
+            "finite_1024_robust_sign": "INCONCLUSIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 2,
+            "layer": 1,
+            "qubit": 0,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.031614148371954885,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": 0.03261414837195488,
+            "exact_stationary_utility_change": 0.03261414837195488,
+            "exact_stationary_change_lower": "37601553012465171/1152921504606846976",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "POSITIVE",
+            "finite_1024_robust_gain_lower": "12235145488029915/576460752303423488",
+            "finite_1024_robust_gain_upper": "12698264331989593/288230376151711744",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 3,
+            "layer": 1,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": 0.0003588016292448949,
+            "linear_utility_prediction": 0.0013588016292448949,
+            "exact_stationary_utility_change": 0.0008844820906112014,
+            "exact_stationary_change_lower": "1019738422705275/1152921504606846976",
+            "nonlinear_remainder": -0.00047431953863369354,
+            "remainder_bound_upper_exact": "21608177188855069/144115188075855872",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-1524180523974897/144115188075855872",
+            "finite_1024_robust_gain_upper": "7064661080049683/576460752303423488",
+            "finite_1024_robust_sign": "INCONCLUSIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 4,
+            "layer": 2,
+            "qubit": 0,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.03161414837039998,
+            "ancilla_memory_derivative": 0.0,
+            "linear_utility_prediction": 0.032614148370399984,
+            "exact_stationary_utility_change": 0.032614148370399984,
+            "exact_stationary_change_lower": "18800776505336247/576460752303423488",
+            "nonlinear_remainder": 0.0,
+            "remainder_bound_upper_exact": "0",
+            "robust_stationary_sign": "POSITIVE",
+            "finite_1024_robust_gain_lower": "3058786371783209/144115188075855872",
+            "finite_1024_robust_gain_upper": "25396528663082107/576460752303423488",
+            "finite_1024_robust_sign": "POSITIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          },
+          {
+            "slot": 5,
+            "layer": 2,
+            "qubit": 1,
+            "action": "REMOVE",
+            "immediate_accuracy_derivative": 0.0,
+            "ancilla_memory_derivative": -0.001144363712296578,
+            "linear_utility_prediction": -0.0001443637122965782,
+            "exact_stationary_utility_change": -0.000242848317659081,
+            "exact_stationary_change_lower": "-139992523893375/576460752303423488",
+            "nonlinear_remainder": -9.84846053625028e-05,
+            "remainder_bound_upper_exact": "9415057535226259/144115188075855872",
+            "robust_stationary_sign": "INCONCLUSIVE",
+            "finite_1024_robust_gain_lower": "-13440752532494417/1152921504606846976",
+            "finite_1024_robust_gain_upper": "12882013819404125/1152921504606846976",
+            "finite_1024_robust_sign": "INCONCLUSIVE",
+            "resolvent_identity_verified": true,
+            "randomized_activation_check": true
+          }
+        ],
+        "pair_interactions": [
+          {
+            "slots": [
+              0,
+              1
+            ],
+            "interaction": -0.0016969541020128679,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-1956454876541437/1152921504606846976",
+            "interaction_upper_exact": "-489113719135359/288230376151711744"
+          },
+          {
+            "slots": [
+              0,
+              2
+            ],
+            "interaction": 0.01382003498553917,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "3983353882311771/288230376151711744",
+            "interaction_upper_exact": "15933415529247085/1152921504606846976"
+          },
+          {
+            "slots": [
+              0,
+              3
+            ],
+            "interaction": 0.0006068557604850644,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "174914264114443/288230376151711744",
+            "interaction_upper_exact": "699657056457773/1152921504606846976"
+          },
+          {
+            "slots": [
+              0,
+              4
+            ],
+            "interaction": 0.01382003498502938,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "1991676941082417/144115188075855872",
+            "interaction_upper_exact": "15933415528659337/1152921504606846976"
+          },
+          {
+            "slots": [
+              0,
+              5
+            ],
+            "interaction": -0.0012806109237756358,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-1476443873055371/1152921504606846976",
+            "interaction_upper_exact": "-738221936527685/576460752303423488"
+          },
+          {
+            "slots": [
+              1,
+              2
+            ],
+            "interaction": -0.0016918534352349673,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-975287104062681/576460752303423488",
+            "interaction_upper_exact": "-1950574208125361/1152921504606846976"
+          },
+          {
+            "slots": [
+              1,
+              3
+            ],
+            "interaction": -0.0036782510157937643,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-4240734695450611/1152921504606846976",
+            "interaction_upper_exact": "-2120367347725305/576460752303423488"
+          },
+          {
+            "slots": [
+              1,
+              4
+            ],
+            "interaction": -0.0016918534351725587,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-975287104026705/576460752303423488",
+            "interaction_upper_exact": "-1950574208053409/1152921504606846976"
+          },
+          {
+            "slots": [
+              1,
+              5
+            ],
+            "interaction": -0.008490576781299162,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-4894484278837695/576460752303423488",
+            "interaction_upper_exact": "-9788968557675389/1152921504606846976"
+          },
+          {
+            "slots": [
+              2,
+              3
+            ],
+            "interaction": 0.0006014025106337768,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "693369887434229/1152921504606846976",
+            "interaction_upper_exact": "346684943717115/576460752303423488"
+          },
+          {
+            "slots": [
+              2,
+              4
+            ],
+            "interaction": 0.013822332267762763,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "996004007207801/72057594037927936",
+            "interaction_upper_exact": "15936064115324817/1152921504606846976"
+          },
+          {
+            "slots": [
+              2,
+              5
+            ],
+            "interaction": -0.001272674215717737,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-1467293471659633/1152921504606846976",
+            "interaction_upper_exact": "-91705841978727/72057594037927936"
+          },
+          {
+            "slots": [
+              3,
+              4
+            ],
+            "interaction": 0.0006014025106115924,
+            "interaction_sign": 1,
+            "interaction_lower_exact": "173342471852163/288230376151711744",
+            "interaction_upper_exact": "693369887408653/1152921504606846976"
+          },
+          {
+            "slots": [
+              3,
+              5
+            ],
+            "interaction": -0.003263420155557271,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-470308409488675/144115188075855872",
+            "interaction_upper_exact": "-3762467275909399/1152921504606846976"
+          },
+          {
+            "slots": [
+              4,
+              5
+            ],
+            "interaction": -0.001272674215670791,
+            "interaction_sign": -1,
+            "interaction_lower_exact": "-366823367901377/288230376151711744",
+            "interaction_upper_exact": "-1467293471605507/1152921504606846976"
+          }
+        ]
+      }
+    ]
+  }
+}

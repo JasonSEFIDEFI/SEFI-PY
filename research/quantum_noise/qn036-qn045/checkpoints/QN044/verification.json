@@ -1,0 +1,229 @@
+{
+  "checkpoint": "QN044",
+  "status": "PASS",
+  "case_count": 11,
+  "exact_rational_certificate_arithmetic": true,
+  "fidelity_target": "999/1000",
+  "leakage_target": "1/1000",
+  "bounds_cover_reference_entanglement": true,
+  "hamiltonian_time_units": "hbar=1",
+  "physical_validation_claim": false,
+  "fault_tolerance_claim": false,
+  "results": {
+    "large_common_noise": {
+      "status": "CERTIFIED",
+      "duration": "1",
+      "harmful_amplitude_upper": "0",
+      "leakage_amplitude_upper": "0",
+      "worst_case_pure_state_fidelity_lower": "1",
+      "fidelity_lower_numeric": 1.0,
+      "worst_case_leakage_probability_upper": "0",
+      "leakage_probability_upper_numeric": 0.0,
+      "half_diamond_distance_upper": "0",
+      "valid_with_reference_system": true,
+      "numerical_propagation_crosscheck": true,
+      "terms": {
+        "common": {
+          "coefficient_radius": "1000",
+          "harmless_scalar": "0",
+          "harmful_norm_upper": "0",
+          "leakage_norm_upper": "0",
+          "internal_norm_upper": "0"
+        }
+      }
+    },
+    "differential_phase": {
+      "status": "CERTIFIED",
+      "duration": "1",
+      "harmful_amplitude_upper": "1/100",
+      "leakage_amplitude_upper": "0",
+      "worst_case_pure_state_fidelity_lower": "9999/10000",
+      "fidelity_lower_numeric": 0.9999,
+      "worst_case_leakage_probability_upper": "0",
+      "leakage_probability_upper_numeric": 0.0,
+      "half_diamond_distance_upper": "1/100",
+      "valid_with_reference_system": true,
+      "numerical_propagation_crosscheck": true,
+      "terms": {
+        "differential": {
+          "coefficient_radius": "1/100",
+          "harmless_scalar": "0",
+          "harmful_norm_upper": "1",
+          "leakage_norm_upper": "0",
+          "internal_norm_upper": "1"
+        }
+      }
+    },
+    "weak_leakage": {
+      "status": "CERTIFIED",
+      "duration": "1",
+      "harmful_amplitude_upper": "1/100",
+      "leakage_amplitude_upper": "1/100",
+      "worst_case_pure_state_fidelity_lower": "9999/10000",
+      "fidelity_lower_numeric": 0.9999,
+      "worst_case_leakage_probability_upper": "1/10000",
+      "leakage_probability_upper_numeric": 0.0001,
+      "half_diamond_distance_upper": "1/100",
+      "valid_with_reference_system": true,
+      "numerical_propagation_crosscheck": true,
+      "terms": {
+        "bit_flip": {
+          "coefficient_radius": "1/100",
+          "harmless_scalar": "0",
+          "harmful_norm_upper": "1",
+          "leakage_norm_upper": "1",
+          "internal_norm_upper": "0"
+        }
+      }
+    },
+    "mixed_time_dependent_noise": {
+      "status": "CERTIFIED",
+      "duration": "1",
+      "harmful_amplitude_upper": "3/100",
+      "leakage_amplitude_upper": "1/100",
+      "worst_case_pure_state_fidelity_lower": "9991/10000",
+      "fidelity_lower_numeric": 0.9991,
+      "worst_case_leakage_probability_upper": "1/10000",
+      "leakage_probability_upper_numeric": 0.0001,
+      "half_diamond_distance_upper": "3/100",
+      "valid_with_reference_system": true,
+      "numerical_propagation_crosscheck": true,
+      "terms": {
+        "common": {
+          "coefficient_radius": "1000",
+          "harmless_scalar": "0",
+          "harmful_norm_upper": "0",
+          "leakage_norm_upper": "0",
+          "internal_norm_upper": "0"
+        },
+        "global": {
+          "coefficient_radius": "100",
+          "harmless_scalar": "1",
+          "harmful_norm_upper": "0",
+          "leakage_norm_upper": "0",
+          "internal_norm_upper": "0"
+        },
+        "differential": {
+          "coefficient_radius": "1/100",
+          "harmless_scalar": "0",
+          "harmful_norm_upper": "1",
+          "leakage_norm_upper": "0",
+          "internal_norm_upper": "1"
+        },
+        "leakage": {
+          "coefficient_radius": "1/100",
+          "harmless_scalar": "0",
+          "harmful_norm_upper": "1",
+          "leakage_norm_upper": "1",
+          "internal_norm_upper": "0"
+        },
+        "control_calibration": {
+          "coefficient_radius": "1/100",
+          "harmless_scalar": "0",
+          "harmful_norm_upper": "1",
+          "leakage_norm_upper": "0",
+          "internal_norm_upper": "1"
+        }
+      }
+    },
+    "excessive_uncertainty": {
+      "status": "FALLBACK_REQUIRED",
+      "duration": "1",
+      "harmful_amplitude_upper": "1/5",
+      "leakage_amplitude_upper": "1/5",
+      "worst_case_pure_state_fidelity_lower": "24/25",
+      "fidelity_lower_numeric": 0.96,
+      "worst_case_leakage_probability_upper": "1/25",
+      "leakage_probability_upper_numeric": 0.04,
+      "half_diamond_distance_upper": "1/5",
+      "valid_with_reference_system": true,
+      "numerical_propagation_crosscheck": true,
+      "terms": {
+        "leakage": {
+          "coefficient_radius": "1/5",
+          "harmless_scalar": "0",
+          "harmful_norm_upper": "1",
+          "leakage_norm_upper": "1",
+          "internal_norm_upper": "0"
+        }
+      }
+    },
+    "entangling_gate_with_drift": {
+      "status": "CERTIFIED",
+      "duration": "22/7",
+      "harmful_amplitude_upper": "11/1750",
+      "leakage_amplitude_upper": "11/3500",
+      "worst_case_pure_state_fidelity_lower": "3062379/3062500",
+      "fidelity_lower_numeric": 0.9999604897959183,
+      "worst_case_leakage_probability_upper": "121/12250000",
+      "leakage_probability_upper_numeric": 9.877551020408164e-06,
+      "half_diamond_distance_upper": "11/1750",
+      "valid_with_reference_system": true,
+      "numerical_propagation_crosscheck": true,
+      "terms": {
+        "differential": {
+          "coefficient_radius": "1/1000",
+          "harmless_scalar": "0",
+          "harmful_norm_upper": "1",
+          "leakage_norm_upper": "0",
+          "internal_norm_upper": "1"
+        },
+        "leakage": {
+          "coefficient_radius": "1/1000",
+          "harmless_scalar": "0",
+          "harmful_norm_upper": "1",
+          "leakage_norm_upper": "1",
+          "internal_norm_upper": "0"
+        }
+      }
+    },
+    "common_random_phase_channel": {
+      "status": "CERTIFIED",
+      "CPTP": true,
+      "worst_case_pure_state_fidelity_lower": "1",
+      "fidelity_lower_numeric": 1.0,
+      "worst_case_leakage_probability_upper": "0",
+      "leakage_probability_upper_numeric": 0.0,
+      "half_diamond_distance_upper": "0",
+      "valid_with_reference_system": true,
+      "numerical_reference_state_checks": 24
+    },
+    "weak_differential_phase_channel": {
+      "status": "CERTIFIED",
+      "CPTP": true,
+      "worst_case_pure_state_fidelity_lower": "99980001/100020001",
+      "fidelity_lower_numeric": 0.9996000799880016,
+      "worst_case_leakage_probability_upper": "0",
+      "leakage_probability_upper_numeric": 0.0,
+      "half_diamond_distance_upper": "19999/1000000",
+      "valid_with_reference_system": true,
+      "numerical_reference_state_checks": 24
+    },
+    "weak_amplitude_damping_channel": {
+      "status": "CERTIFIED",
+      "CPTP": true,
+      "worst_case_pure_state_fidelity_lower": "99980000/100020001",
+      "fidelity_lower_numeric": 0.9996000699900013,
+      "worst_case_leakage_probability_upper": "40000/100020001",
+      "leakage_probability_upper_numeric": 0.0003999200119984002,
+      "half_diamond_distance_upper": "19999/1000000",
+      "valid_with_reference_system": true,
+      "numerical_reference_state_checks": 24
+    },
+    "strong_amplitude_damping_channel": {
+      "status": "FALLBACK_REQUIRED",
+      "CPTP": true,
+      "worst_case_pure_state_fidelity_lower": "63/100",
+      "fidelity_lower_numeric": 0.63,
+      "worst_case_leakage_probability_upper": "9/25",
+      "leakage_probability_upper_numeric": 0.36,
+      "half_diamond_distance_upper": "608277/1000000",
+      "valid_with_reference_system": true,
+      "numerical_reference_state_checks": 24
+    },
+    "invalid_channel_control": {
+      "status": "INVALID_CHANNEL",
+      "CPTP": false
+    }
+  }
+}
