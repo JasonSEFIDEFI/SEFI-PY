@@ -1,0 +1,214 @@
+{
+  "checkpoint": "QN059",
+  "status": "PASS",
+  "results": {
+    "2": {
+      "geometry": {
+        "prepared_components": 4,
+        "exact_error_mask_checks": 8,
+        "flag_reset_on_support": true,
+        "off_support_unitary_difference": false
+      },
+      "resources": {
+        "m": 2,
+        "old_Toffoli": 2,
+        "new_Toffoli_equivalents": 2,
+        "new_native_three_pair_gates": 0,
+        "old_compiled_two_pair_gates": 26,
+        "new_compiled_two_pair_gates": 26,
+        "new_total_pair_CNOT": 16,
+        "new_controlled_V_or_Vdag": 6,
+        "new_pair_Givens": 4,
+        "flag_RY_both": 2,
+        "old_extra_pairs": 1,
+        "new_extra_pairs": 1,
+        "two_pair_gate_reduction_percent": 0.0,
+        "physical_qubits_removed_from_work_register": 0
+      },
+      "clean_numeric": {
+        "numerical_max_preparation_error": 5.551115123125783e-17,
+        "independent_error_insertion_checks": 7,
+        "projection_basis_checks": 4
+      },
+      "rotated_numeric": {
+        "numerical_max_preparation_error": 5.551115123125783e-17,
+        "independent_error_insertion_checks": 7,
+        "projection_basis_checks": 4
+      }
+    },
+    "4": {
+      "geometry": {
+        "prepared_components": 6,
+        "exact_error_mask_checks": 32,
+        "flag_reset_on_support": true,
+        "off_support_unitary_difference": true
+      },
+      "resources": {
+        "m": 4,
+        "old_Toffoli": 10,
+        "new_Toffoli_equivalents": 2,
+        "new_native_three_pair_gates": 0,
+        "old_compiled_two_pair_gates": 82,
+        "new_compiled_two_pair_gates": 42,
+        "new_total_pair_CNOT": 28,
+        "new_controlled_V_or_Vdag": 6,
+        "new_pair_Givens": 8,
+        "flag_RY_both": 2,
+        "old_extra_pairs": 3,
+        "new_extra_pairs": 1,
+        "two_pair_gate_reduction_percent": 48.78048780487805,
+        "physical_qubits_removed_from_work_register": 4
+      },
+      "clean_numeric": {
+        "numerical_max_preparation_error": 0.0,
+        "independent_error_insertion_checks": 16,
+        "projection_basis_checks": 9
+      },
+      "rotated_numeric": {
+        "numerical_max_preparation_error": 5.551115123125783e-17,
+        "independent_error_insertion_checks": 16,
+        "projection_basis_checks": 9
+      }
+    },
+    "8": {
+      "geometry": {
+        "prepared_components": 10,
+        "exact_error_mask_checks": 512,
+        "flag_reset_on_support": true,
+        "off_support_unitary_difference": true
+      },
+      "resources": {
+        "m": 8,
+        "old_Toffoli": 26,
+        "new_Toffoli_equivalents": 2,
+        "new_native_three_pair_gates": 0,
+        "old_compiled_two_pair_gates": 194,
+        "new_compiled_two_pair_gates": 74,
+        "new_total_pair_CNOT": 52,
+        "new_controlled_V_or_Vdag": 6,
+        "new_pair_Givens": 16,
+        "flag_RY_both": 2,
+        "old_extra_pairs": 7,
+        "new_extra_pairs": 1,
+        "two_pair_gate_reduction_percent": 61.855670103092784,
+        "physical_qubits_removed_from_work_register": 12
+      },
+      "clean_numeric": {
+        "numerical_max_preparation_error": 5.551115123125783e-17,
+        "independent_error_insertion_checks": 46,
+        "projection_basis_checks": 13
+      },
+      "rotated_numeric": {
+        "numerical_max_preparation_error": 1.1102230246251565e-16,
+        "independent_error_insertion_checks": 46,
+        "projection_basis_checks": 13
+      }
+    },
+    "16": {
+      "geometry": {
+        "prepared_components": 18,
+        "exact_error_mask_checks": 0,
+        "flag_reset_on_support": true,
+        "off_support_unitary_difference": true
+      },
+      "resources": {
+        "m": 16,
+        "old_Toffoli": 58,
+        "new_Toffoli_equivalents": 2,
+        "new_native_three_pair_gates": 0,
+        "old_compiled_two_pair_gates": 418,
+        "new_compiled_two_pair_gates": 138,
+        "new_total_pair_CNOT": 100,
+        "new_controlled_V_or_Vdag": 6,
+        "new_pair_Givens": 32,
+        "flag_RY_both": 2,
+        "old_extra_pairs": 15,
+        "new_extra_pairs": 1,
+        "two_pair_gate_reduction_percent": 66.98564593301435,
+        "physical_qubits_removed_from_work_register": 28
+      }
+    },
+    "32": {
+      "geometry": {
+        "prepared_components": 34,
+        "exact_error_mask_checks": 0,
+        "flag_reset_on_support": true,
+        "off_support_unitary_difference": true
+      },
+      "resources": {
+        "m": 32,
+        "old_Toffoli": 122,
+        "new_Toffoli_equivalents": 2,
+        "new_native_three_pair_gates": 0,
+        "old_compiled_two_pair_gates": 866,
+        "new_compiled_two_pair_gates": 266,
+        "new_total_pair_CNOT": 196,
+        "new_controlled_V_or_Vdag": 6,
+        "new_pair_Givens": 64,
+        "flag_RY_both": 2,
+        "old_extra_pairs": 31,
+        "new_extra_pairs": 1,
+        "two_pair_gate_reduction_percent": 69.28406466512702,
+        "physical_qubits_removed_from_work_register": 60
+      }
+    },
+    "64": {
+      "geometry": {
+        "prepared_components": 66,
+        "exact_error_mask_checks": 0,
+        "flag_reset_on_support": true,
+        "off_support_unitary_difference": true
+      },
+      "resources": {
+        "m": 64,
+        "old_Toffoli": 250,
+        "new_Toffoli_equivalents": 2,
+        "new_native_three_pair_gates": 0,
+        "old_compiled_two_pair_gates": 1762,
+        "new_compiled_two_pair_gates": 522,
+        "new_total_pair_CNOT": 388,
+        "new_controlled_V_or_Vdag": 6,
+        "new_pair_Givens": 128,
+        "flag_RY_both": 2,
+        "old_extra_pairs": 63,
+        "new_extra_pairs": 1,
+        "two_pair_gate_reduction_percent": 70.37457434733258,
+        "physical_qubits_removed_from_work_register": 124
+      }
+    }
+  },
+  "exact_Toffoli_compilation_basis_cases": 8,
+  "same_rank_one_projection_because_U_zero_is_unchanged": true,
+  "all_inputs_unitary_equivalence_claim": false,
+  "flag_Z_false_syndrome_probability": "15/64",
+  "extra_control_error_budget": {
+    "0": {
+      "old_lower": 0.9999798577568646,
+      "new_lower": 0.9999798577568646,
+      "old_lower_exact": "6249874110980403394782632855028158746397507/6250000000000000000000000000000000000000000",
+      "new_lower_exact": "6249874110980403394782632855028158746397507/6250000000000000000000000000000000000000000"
+    },
+    "1/1000000": {
+      "old_lower": 0.9997838577568645,
+      "new_lower": 0.9999038577568645,
+      "old_lower_exact": "6248649110980403394782632855028158746397507/6250000000000000000000000000000000000000000",
+      "new_lower_exact": "6249399110980403394782632855028158746397507/6250000000000000000000000000000000000000000"
+    },
+    "1/100000": {
+      "old_lower": 0.9980198577568645,
+      "new_lower": 0.9992198577568645,
+      "old_lower_exact": "6237624110980403394782632855028158746397507/6250000000000000000000000000000000000000000",
+      "new_lower_exact": "6245124110980403394782632855028158746397507/6250000000000000000000000000000000000000000"
+    },
+    "1/10000": {
+      "old_lower": 0.9803798577568645,
+      "new_lower": 0.9923798577568645,
+      "old_lower_exact": "6127374110980403394782632855028158746397507/6250000000000000000000000000000000000000000",
+      "new_lower_exact": "6202374110980403394782632855028158746397507/6250000000000000000000000000000000000000000"
+    }
+  },
+  "budget_scope": "added half-diamond error per listed encoded operation; other errors as QN056; lower bounds only",
+  "counts_scope": "encoded pair CNOT, CV, Givens, flag RY; no physical compilation or data recovery",
+  "physical_validation_claim": false,
+  "full_fault_tolerance_claim": false
+}

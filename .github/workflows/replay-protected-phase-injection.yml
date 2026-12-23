@@ -1,0 +1,29 @@
+name: Replay protected phase injection
+
+on:
+  push:
+    branches:
+      - research/geometric-quantum-noise
+    paths:
+      - 'research/quantum_noise/qn056-qn060/**'
+      - '.github/workflows/replay-protected-phase-injection.yml'
+  pull_request:
+    paths:
+      - 'research/quantum_noise/qn056-qn060/**'
+      - '.github/workflows/replay-protected-phase-injection.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reproduce QN056-QN060
+        working-directory: research/quantum_noise/qn056-qn060
+        run: bash run_all.sh

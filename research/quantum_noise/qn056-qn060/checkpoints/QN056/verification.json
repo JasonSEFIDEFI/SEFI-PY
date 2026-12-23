@@ -1,0 +1,125 @@
+{
+  "checkpoint": "QN056",
+  "status": "PASS",
+  "exact_rational_and_modular_arithmetic": true,
+  "ideal_T_injection_branches_verified": 4,
+  "branch_probability_exact": "1/4",
+  "conditional_logical_T_fidelity_exact": "1",
+  "reported_outcome_and_logical_fault_cases": 64,
+  "meter_certificate": {
+    "joint_basis_components": 160,
+    "meter_fanin_masks_tested": 4096,
+    "only_valid_subset_mask": 4095,
+    "minimum_CZ_per_meter_in_subset_fanin_model": 12,
+    "one_meter_error_checks": 8,
+    "two_meter_error_control_rejected": true
+  },
+  "logical_parity_sector_KL_checks": 12800,
+  "unrecovered_destructive_X_readout": {
+    "ambiguous_reported_strings": 512,
+    "single_phase_error_cannot_be_certifiably_decoded_without_extra_information": true,
+    "ideal_resource_recovery_before_readout_required_by_protocol": true
+  },
+  "resources": {
+    "data_pairs": 3,
+    "resource_pairs": 9,
+    "repeated_meter_pairs": 3,
+    "peak_physical_qubits_parallel_meters": 30,
+    "peak_physical_qubits_sequential_meter_reuse": 26,
+    "resource_transversal_T_controls": 9,
+    "parity_meter_CZ_controls": 36,
+    "parity_meter_X_readouts": 3,
+    "resource_pair_X_readouts_after_recovery": 9,
+    "feedback_phase_control_counts_by_branch": {
+      "00": 0,
+      "01": 3,
+      "10": 6,
+      "11": 6
+    },
+    "maximum_feedback_phase_controls": 6,
+    "mean_feedback_phase_controls_exact": "15/4",
+    "maximum_diagonal_pair_control_locality": 2,
+    "resource_state_preparation_gate_count_included": false,
+    "data_and_resource_recovery_gate_counts_included": false
+  },
+  "phenomenological_performance": {
+    "q_1/1000_meters1": {
+      "meter_count": 1,
+      "pair_phase_error": "1/1000",
+      "extra_logical_X_readout_flip": "0",
+      "parity_error_exact": "1/1000",
+      "data_logical_Z_error_exact": "1499/500000000",
+      "resource_logical_Z_error_exact": "782269641892138831493/50000000000000000000000000",
+      "entanglement_fidelity_exact": "12493517191803387009329954415549598993/12500000000000000000000000000000000000",
+      "entanglement_fidelity": 0.999481375344271
+    },
+    "q_1/1000_meters3": {
+      "meter_count": 3,
+      "pair_phase_error": "1/1000",
+      "extra_logical_X_readout_flip": "0",
+      "parity_error_exact": "1499/500000000",
+      "data_logical_Z_error_exact": "1499/500000000",
+      "resource_logical_Z_error_exact": "782269641892138831493/50000000000000000000000000",
+      "entanglement_fidelity_exact": "6249874110980403394782632855028158746397507/6250000000000000000000000000000000000000000",
+      "entanglement_fidelity": 0.9999798577568646
+    },
+    "q_1/100_meters1": {
+      "meter_count": 1,
+      "pair_phase_error": "1/100",
+      "extra_logical_X_readout_flip": "0",
+      "parity_error_exact": "1/100",
+      "data_logical_Z_error_exact": "149/500000",
+      "resource_logical_Z_error_exact": "73692374091143/50000000000000000",
+      "entanglement_fidelity_exact": "1241558425777454429200393/1250000000000000000000000",
+      "entanglement_fidelity": 0.9932467406219635
+    },
+    "q_1/100_meters3": {
+      "meter_count": 3,
+      "pair_phase_error": "1/100",
+      "extra_logical_X_readout_flip": "0",
+      "parity_error_exact": "149/500000",
+      "data_logical_Z_error_exact": "149/500000",
+      "resource_logical_Z_error_exact": "73692374091143/50000000000000000",
+      "entanglement_fidelity_exact": "6238003491750367413032784257/6250000000000000000000000000",
+      "entanglement_fidelity": 0.9980805586800587
+    },
+    "q_1/20_meters1": {
+      "meter_count": 1,
+      "pair_phase_error": "1/20",
+      "extra_logical_X_readout_flip": "0",
+      "parity_error_exact": "1/20",
+      "data_logical_Z_error_exact": "29/4000",
+      "resource_logical_Z_error_exact": "728205743/25600000000",
+      "entanglement_fidelity_exact": "964076623130393/1024000000000000",
+      "entanglement_fidelity": 0.9414810772757745
+    },
+    "q_1/20_meters3": {
+      "meter_count": 3,
+      "pair_phase_error": "1/20",
+      "extra_logical_X_readout_flip": "0",
+      "parity_error_exact": "29/4000",
+      "data_logical_Z_error_exact": "29/4000",
+      "resource_logical_Z_error_exact": "728205743/25600000000",
+      "entanglement_fidelity_exact": "196884014234252137/204800000000000000",
+      "entanglement_fidelity": 0.9613477257531843
+    },
+    "readout_error_control": {
+      "meter_count": 3,
+      "pair_phase_error": "1/100",
+      "extra_logical_X_readout_flip": "1/1000",
+      "parity_error_exact": "149/500000",
+      "data_logical_Z_error_exact": "149/500000",
+      "resource_logical_Z_error_exact": "73692374091143/50000000000000000",
+      "entanglement_fidelity_exact": "3115888742383433339103359344243/3125000000000000000000000000000",
+      "entanglement_fidelity": 0.9970843975626986
+    }
+  },
+  "data_geometry_conversion_required": false,
+  "protocol_uses_standard_phase_state_injection_identity": true,
+  "novelty_claim": false,
+  "performance_is_phenomenological_not_full_circuit_noise": true,
+  "ideal_resource_state_preparation_and_block_recovery_assumed": true,
+  "meter_preparation_reset_and_readout_fault_tolerance_claim": false,
+  "total_resource_advantage_claim": false,
+  "physical_validation_claim": false
+}
