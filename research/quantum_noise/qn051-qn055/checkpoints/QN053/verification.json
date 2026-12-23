@@ -1,0 +1,203 @@
+{
+  "checkpoint": "QN053",
+  "status": "PASS",
+  "exact_phase_arithmetic": true,
+  "results": {
+    "Z": {
+      "status": "CERTIFIED",
+      "logical_qubits": 1,
+      "physical_qubits": 6,
+      "monomial_phase_controls": 3,
+      "maximum_pair_locality": 1,
+      "maximum_physical_Z_support": 1,
+      "minimum_diagonal_monomial_locality": 1,
+      "phase_schedule": [
+        {
+          "pair_mask": 1,
+          "phase_pi_over_4": 4
+        },
+        {
+          "pair_mask": 2,
+          "phase_pi_over_4": 4
+        },
+        {
+          "pair_mask": 4,
+          "phase_pi_over_4": 4
+        }
+      ],
+      "exact_path_snapshots": 13,
+      "exact_error_image_gram_checks": 832,
+      "exact_error_insertion_component_checks": 416,
+      "physical_embedding_checks": 24,
+      "inner_pair_code_preserved": true,
+      "moving_outer_code_correctable_continuously": true,
+      "fixed_outer_code_left_during_path": true,
+      "fixed_outer_code_restored_at_endpoint": true,
+      "intermediate_syndrome_measurement_required": false
+    },
+    "S": {
+      "status": "CERTIFIED",
+      "logical_qubits": 1,
+      "physical_qubits": 6,
+      "monomial_phase_controls": 6,
+      "maximum_pair_locality": 2,
+      "maximum_physical_Z_support": 2,
+      "minimum_diagonal_monomial_locality": 2,
+      "phase_schedule": [
+        {
+          "pair_mask": 1,
+          "phase_pi_over_4": 2
+        },
+        {
+          "pair_mask": 2,
+          "phase_pi_over_4": 2
+        },
+        {
+          "pair_mask": 3,
+          "phase_pi_over_4": 4
+        },
+        {
+          "pair_mask": 4,
+          "phase_pi_over_4": 2
+        },
+        {
+          "pair_mask": 5,
+          "phase_pi_over_4": 4
+        },
+        {
+          "pair_mask": 6,
+          "phase_pi_over_4": 4
+        }
+      ],
+      "exact_path_snapshots": 25,
+      "exact_error_image_gram_checks": 1600,
+      "exact_error_insertion_component_checks": 800,
+      "physical_embedding_checks": 48,
+      "inner_pair_code_preserved": true,
+      "moving_outer_code_correctable_continuously": true,
+      "fixed_outer_code_left_during_path": true,
+      "fixed_outer_code_restored_at_endpoint": true,
+      "intermediate_syndrome_measurement_required": false
+    },
+    "T": {
+      "status": "CERTIFIED",
+      "logical_qubits": 1,
+      "physical_qubits": 6,
+      "monomial_phase_controls": 7,
+      "maximum_pair_locality": 3,
+      "maximum_physical_Z_support": 3,
+      "minimum_diagonal_monomial_locality": 3,
+      "phase_schedule": [
+        {
+          "pair_mask": 1,
+          "phase_pi_over_4": 1
+        },
+        {
+          "pair_mask": 2,
+          "phase_pi_over_4": 1
+        },
+        {
+          "pair_mask": 3,
+          "phase_pi_over_4": -2
+        },
+        {
+          "pair_mask": 4,
+          "phase_pi_over_4": 1
+        },
+        {
+          "pair_mask": 5,
+          "phase_pi_over_4": -2
+        },
+        {
+          "pair_mask": 6,
+          "phase_pi_over_4": -2
+        },
+        {
+          "pair_mask": 7,
+          "phase_pi_over_4": 4
+        }
+      ],
+      "exact_path_snapshots": 29,
+      "exact_error_image_gram_checks": 1856,
+      "exact_error_insertion_component_checks": 928,
+      "physical_embedding_checks": 56,
+      "inner_pair_code_preserved": true,
+      "moving_outer_code_correctable_continuously": true,
+      "fixed_outer_code_left_during_path": true,
+      "fixed_outer_code_restored_at_endpoint": true,
+      "intermediate_syndrome_measurement_required": false
+    },
+    "CZ": {
+      "status": "CERTIFIED",
+      "logical_qubits": 2,
+      "physical_qubits": 12,
+      "monomial_phase_controls": 9,
+      "maximum_pair_locality": 2,
+      "maximum_physical_Z_support": 2,
+      "minimum_diagonal_monomial_locality": 2,
+      "phase_schedule": [
+        {
+          "pair_mask": 9,
+          "phase_pi_over_4": 4
+        },
+        {
+          "pair_mask": 10,
+          "phase_pi_over_4": 4
+        },
+        {
+          "pair_mask": 12,
+          "phase_pi_over_4": 4
+        },
+        {
+          "pair_mask": 17,
+          "phase_pi_over_4": 4
+        },
+        {
+          "pair_mask": 18,
+          "phase_pi_over_4": 4
+        },
+        {
+          "pair_mask": 20,
+          "phase_pi_over_4": 4
+        },
+        {
+          "pair_mask": 33,
+          "phase_pi_over_4": 4
+        },
+        {
+          "pair_mask": 34,
+          "phase_pi_over_4": 4
+        },
+        {
+          "pair_mask": 36,
+          "phase_pi_over_4": 4
+        }
+      ],
+      "exact_path_snapshots": 37,
+      "exact_error_image_gram_checks": 151552,
+      "exact_error_insertion_component_checks": 37888,
+      "physical_embedding_checks": 576,
+      "inner_pair_code_preserved": true,
+      "moving_outer_code_correctable_continuously": true,
+      "fixed_outer_code_left_during_path": true,
+      "fixed_outer_code_restored_at_endpoint": true,
+      "intermediate_syndrome_measurement_required": false
+    }
+  },
+  "T_two_local_diagonal_obstruction": {
+    "third_mixed_difference_in_pi_over_4_units": 4,
+    "nonzero_modulo_2pi": true,
+    "arbitrary_real_diagonal_angles_covered": true,
+    "truncated_gate_returns_to_fixed_code": false,
+    "truncated_gate_logical_one_fidelity_exact": "1/4",
+    "truncated_gate_logical_one_leakage_exact": "3/4"
+  },
+  "S_one_local_diagonal_obstruction": true,
+  "noise_model": "at most one residual phase flip per outer block between endpoint recoveries",
+  "continuous_correctability_argument": "all diagonal controls commute with phase errors and transport the code isometrically",
+  "continuous_correctability_distinct_from_fixed_code_membership": true,
+  "monomial_locality_only": true,
+  "intermediate_syndrome_extraction_not_synthesized": true,
+  "arbitrary_noise_or_fault_tolerance_claim": false,
+  "physical_validation_claim": false
+}

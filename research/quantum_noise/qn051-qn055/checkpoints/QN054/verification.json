@@ -1,0 +1,269 @@
+{
+  "checkpoint": "QN054",
+  "status": "PASS",
+  "exact_rational_and_modular_arithmetic": true,
+  "results": {
+    "2": {
+      "status": "CERTIFIED",
+      "phase_order_m": 2,
+      "logical_qubits": 1,
+      "minimum_pairs_uniform_transversal_family": 3,
+      "physical_qubits": 6,
+      "nonzero_components_per_logical_basis_state": 4,
+      "one_pair_phase_controls": 3,
+      "max_physical_Z_support": 1,
+      "exact_KL_matrix_element_checks": 64,
+      "gram_eigenvalues": [
+        {
+          "value": "1",
+          "multiplicity": 1
+        },
+        {
+          "value": "1",
+          "multiplicity": 2
+        },
+        {
+          "value": "1",
+          "multiplicity": 1
+        }
+      ],
+      "physical_embedding_checks": 8,
+      "exact_error_insertion_checks": 160,
+      "exact_all_mask_recovery_overlap_checks": 8,
+      "smaller_size_residue_cases_excluded": 4,
+      "signed_uniform_transversal_equivalent_by_bit_complement": true,
+      "single_residual_phase_error_correctable": true,
+      "no_dense_hilbert_space_matrix_constructed": true
+    },
+    "3": {
+      "status": "CERTIFIED",
+      "phase_order_m": 3,
+      "logical_qubits": 1,
+      "minimum_pairs_uniform_transversal_family": 4,
+      "physical_qubits": 8,
+      "nonzero_components_per_logical_basis_state": 5,
+      "one_pair_phase_controls": 4,
+      "max_physical_Z_support": 1,
+      "exact_KL_matrix_element_checks": 100,
+      "gram_eigenvalues": [
+        {
+          "value": "1",
+          "multiplicity": 1
+        },
+        {
+          "value": "2/3",
+          "multiplicity": 3
+        },
+        {
+          "value": "2",
+          "multiplicity": 1
+        }
+      ],
+      "physical_embedding_checks": 10,
+      "exact_error_insertion_checks": 250,
+      "exact_all_mask_recovery_overlap_checks": 16,
+      "smaller_size_residue_cases_excluded": 9,
+      "signed_uniform_transversal_equivalent_by_bit_complement": true,
+      "single_residual_phase_error_correctable": true,
+      "no_dense_hilbert_space_matrix_constructed": true
+    },
+    "4": {
+      "status": "CERTIFIED",
+      "phase_order_m": 4,
+      "logical_qubits": 1,
+      "minimum_pairs_uniform_transversal_family": 5,
+      "physical_qubits": 10,
+      "nonzero_components_per_logical_basis_state": 6,
+      "one_pair_phase_controls": 5,
+      "max_physical_Z_support": 1,
+      "exact_KL_matrix_element_checks": 144,
+      "gram_eigenvalues": [
+        {
+          "value": "1",
+          "multiplicity": 1
+        },
+        {
+          "value": "1/2",
+          "multiplicity": 4
+        },
+        {
+          "value": "3",
+          "multiplicity": 1
+        }
+      ],
+      "physical_embedding_checks": 12,
+      "exact_error_insertion_checks": 360,
+      "exact_all_mask_recovery_overlap_checks": 32,
+      "smaller_size_residue_cases_excluded": 16,
+      "signed_uniform_transversal_equivalent_by_bit_complement": true,
+      "single_residual_phase_error_correctable": true,
+      "no_dense_hilbert_space_matrix_constructed": true
+    },
+    "8": {
+      "status": "CERTIFIED",
+      "phase_order_m": 8,
+      "logical_qubits": 1,
+      "minimum_pairs_uniform_transversal_family": 9,
+      "physical_qubits": 18,
+      "nonzero_components_per_logical_basis_state": 10,
+      "one_pair_phase_controls": 9,
+      "max_physical_Z_support": 1,
+      "exact_KL_matrix_element_checks": 400,
+      "gram_eigenvalues": [
+        {
+          "value": "1",
+          "multiplicity": 1
+        },
+        {
+          "value": "1/4",
+          "multiplicity": 8
+        },
+        {
+          "value": "7",
+          "multiplicity": 1
+        }
+      ],
+      "physical_embedding_checks": 20,
+      "exact_error_insertion_checks": 1000,
+      "exact_all_mask_recovery_overlap_checks": 512,
+      "smaller_size_residue_cases_excluded": 64,
+      "signed_uniform_transversal_equivalent_by_bit_complement": true,
+      "single_residual_phase_error_correctable": true,
+      "no_dense_hilbert_space_matrix_constructed": true
+    },
+    "16": {
+      "status": "CERTIFIED",
+      "phase_order_m": 16,
+      "logical_qubits": 1,
+      "minimum_pairs_uniform_transversal_family": 17,
+      "physical_qubits": 34,
+      "nonzero_components_per_logical_basis_state": 18,
+      "one_pair_phase_controls": 17,
+      "max_physical_Z_support": 1,
+      "exact_KL_matrix_element_checks": 1296,
+      "gram_eigenvalues": [
+        {
+          "value": "1",
+          "multiplicity": 1
+        },
+        {
+          "value": "1/8",
+          "multiplicity": 16
+        },
+        {
+          "value": "15",
+          "multiplicity": 1
+        }
+      ],
+      "physical_embedding_checks": 36,
+      "exact_error_insertion_checks": 3240,
+      "exact_all_mask_recovery_overlap_checks": 0,
+      "smaller_size_residue_cases_excluded": 256,
+      "signed_uniform_transversal_equivalent_by_bit_complement": true,
+      "single_residual_phase_error_correctable": true,
+      "no_dense_hilbert_space_matrix_constructed": true
+    },
+    "32": {
+      "status": "CERTIFIED",
+      "phase_order_m": 32,
+      "logical_qubits": 1,
+      "minimum_pairs_uniform_transversal_family": 33,
+      "physical_qubits": 66,
+      "nonzero_components_per_logical_basis_state": 34,
+      "one_pair_phase_controls": 33,
+      "max_physical_Z_support": 1,
+      "exact_KL_matrix_element_checks": 4624,
+      "gram_eigenvalues": [
+        {
+          "value": "1",
+          "multiplicity": 1
+        },
+        {
+          "value": "1/16",
+          "multiplicity": 32
+        },
+        {
+          "value": "31",
+          "multiplicity": 1
+        }
+      ],
+      "physical_embedding_checks": 68,
+      "exact_error_insertion_checks": 11560,
+      "exact_all_mask_recovery_overlap_checks": 0,
+      "smaller_size_residue_cases_excluded": 1024,
+      "signed_uniform_transversal_equivalent_by_bit_complement": true,
+      "single_residual_phase_error_correctable": true,
+      "no_dense_hilbert_space_matrix_constructed": true
+    },
+    "64": {
+      "status": "CERTIFIED",
+      "phase_order_m": 64,
+      "logical_qubits": 1,
+      "minimum_pairs_uniform_transversal_family": 65,
+      "physical_qubits": 130,
+      "nonzero_components_per_logical_basis_state": 66,
+      "one_pair_phase_controls": 65,
+      "max_physical_Z_support": 1,
+      "exact_KL_matrix_element_checks": 17424,
+      "gram_eigenvalues": [
+        {
+          "value": "1",
+          "multiplicity": 1
+        },
+        {
+          "value": "1/32",
+          "multiplicity": 64
+        },
+        {
+          "value": "63",
+          "multiplicity": 1
+        }
+      ],
+      "physical_embedding_checks": 132,
+      "exact_error_insertion_checks": 43560,
+      "exact_all_mask_recovery_overlap_checks": 0,
+      "smaller_size_residue_cases_excluded": 4096,
+      "signed_uniform_transversal_equivalent_by_bit_complement": true,
+      "single_residual_phase_error_correctable": true,
+      "no_dense_hilbert_space_matrix_constructed": true
+    }
+  },
+  "resource_tradeoff": {
+    "1/1000": {
+      "three_pair_memory_logical_error_exact": "1499/500000000",
+      "nine_pair_T_code_memory_logical_error_exact": "782269641892138831493/50000000000000000000000000",
+      "three_pair_memory_logical_error": 2.998e-06,
+      "nine_pair_T_code_memory_logical_error": 1.5645392837842778e-05,
+      "recovery": "specified ideal support decoder and binary environment projection"
+    },
+    "1/100": {
+      "three_pair_memory_logical_error_exact": "149/500000",
+      "nine_pair_T_code_memory_logical_error_exact": "73692374091143/50000000000000000",
+      "three_pair_memory_logical_error": 0.000298,
+      "nine_pair_T_code_memory_logical_error": 0.00147384748182286,
+      "recovery": "specified ideal support decoder and binary environment projection"
+    },
+    "1/20": {
+      "three_pair_memory_logical_error_exact": "29/4000",
+      "nine_pair_T_code_memory_logical_error_exact": "728205743/25600000000",
+      "three_pair_memory_logical_error": 0.00725,
+      "nine_pair_T_code_memory_logical_error": 0.0284455368359375,
+      "recovery": "specified ideal support decoder and binary environment projection"
+    }
+  },
+  "T_code": {
+    "pairs": 9,
+    "physical_qubits": 18,
+    "one_pair_T_controls": 9,
+    "codewords": "sqrt(7)/4 times vacuum/full plus 1/4 times each weight-8/weight-1 string",
+    "two_error_failure_probability_under_specified_recovery": "7/16",
+    "single_pair_X_not_corrected": true,
+    "single_pair_X_logical_offdiagonal": "sqrt(7)/8"
+  },
+  "minimum_size_scope": "one logical R_m up to global phase, identical R_m or signed R_m on each pair, exact correction of I and all single pair Z errors, no extra systems",
+  "continuous_moving_code_correctability": "transversal phase controls commute with residual phase errors",
+  "preparation_and_recovery_gate_cost_not_synthesized": true,
+  "universal_fault_tolerant_gate_set_claim": false,
+  "physical_validation_claim": false,
+  "novelty_claim": false
+}

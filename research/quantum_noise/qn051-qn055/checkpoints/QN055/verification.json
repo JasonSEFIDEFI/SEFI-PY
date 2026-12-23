@@ -1,0 +1,65 @@
+{
+  "checkpoint": "QN055",
+  "status": "PASS",
+  "exact_weighted_rational_gram_schmidt": true,
+  "logical_qubits": 1,
+  "data_pairs": 9,
+  "flag_pairs": 1,
+  "physical_qubits": 20,
+  "source_error_rank": 4,
+  "target_error_rank": 10,
+  "transport_frame_dimension": 40,
+  "source_frame_padding": 6,
+  "frame_orthogonality_checks": 232,
+  "results": {
+    "expand_3_to_9": {
+      "status": "CERTIFIED",
+      "source_pairs": 3,
+      "target_pairs": 9,
+      "path_samples": 5,
+      "exact_moving_KL_matrix_elements": 2420,
+      "error_insertion_cases": 55,
+      "exact_logical_matrix_unit_checks": 220,
+      "no_logical_information_leaked_to_frame": true,
+      "logical_fidelity_after_joint_recovery_exact": "1",
+      "flag_error_control": {
+        "wrong_geometry_probability": "576/625",
+        "target_geometry_probability": "49/625",
+        "target_geometry_only_recovery_insufficient": true
+      }
+    },
+    "contract_9_to_3": {
+      "status": "CERTIFIED",
+      "source_pairs": 9,
+      "target_pairs": 3,
+      "path_samples": 5,
+      "exact_moving_KL_matrix_elements": 2420,
+      "error_insertion_cases": 55,
+      "exact_logical_matrix_unit_checks": 220,
+      "no_logical_information_leaked_to_frame": true,
+      "logical_fidelity_after_joint_recovery_exact": "1",
+      "flag_error_control": {
+        "wrong_geometry_probability": "576/625",
+        "target_geometry_probability": "49/625",
+        "target_geometry_only_recovery_insufficient": true
+      }
+    }
+  },
+  "roundtrip_T_logical_phase_units_mod8": [
+    0,
+    1
+  ],
+  "roundtrip_requires_ideal_stage_recoveries": true,
+  "joint_recovery_kraus_labels_on_verified_frame": 20,
+  "joint_recovery_extension_CPTP_exists": true,
+  "arbitrary_reference_system_preserved_under_model": true,
+  "diagonal_only_conversion_obstruction": true,
+  "fixed_physical_error_intertwiner_obstruction": {
+    "unused_pair_Z_expectation_before": "1",
+    "unused_pair_Z_expectation_after": "0"
+  },
+  "model": "one residual phase error at any time during one conversion, ideal transport and joint recovery",
+  "transport_and_joint_recovery_local_synthesis_verified": false,
+  "total_resource_advantage_claim": false,
+  "physical_validation_claim": false
+}

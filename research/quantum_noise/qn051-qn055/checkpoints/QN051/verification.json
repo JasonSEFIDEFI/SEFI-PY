@@ -1,0 +1,88 @@
+{
+  "checkpoint": "QN051",
+  "status": "PASS",
+  "exact_rational_arithmetic": true,
+  "results": {
+    "transparent_X": {
+      "status": "CERTIFIED",
+      "logical_qubits": 1,
+      "physical_qubits": 6,
+      "exact_sector_intertwining_checks": 8,
+      "exact_physical_embedding_checks": 8,
+      "outer_pair_locality": 3,
+      "projector_generator": false,
+      "continuous_path_intertwining": true,
+      "zero_pair_code_leakage": true,
+      "exact_interrupted_rotation_checks": 8
+    },
+    "transparent_Z": {
+      "status": "CERTIFIED",
+      "logical_qubits": 1,
+      "physical_qubits": 6,
+      "exact_sector_intertwining_checks": 8,
+      "exact_physical_embedding_checks": 8,
+      "outer_pair_locality": 3,
+      "projector_generator": false,
+      "continuous_path_intertwining": true,
+      "zero_pair_code_leakage": true,
+      "exact_interrupted_rotation_checks": 8
+    },
+    "transparent_T_generator": {
+      "status": "CERTIFIED",
+      "logical_qubits": 1,
+      "physical_qubits": 6,
+      "exact_sector_intertwining_checks": 8,
+      "exact_physical_embedding_checks": 8,
+      "outer_pair_locality": 3,
+      "projector_generator": true,
+      "continuous_path_intertwining": true,
+      "zero_pair_code_leakage": true,
+      "exact_projector_identity": true
+    },
+    "transparent_ZZ": {
+      "status": "CERTIFIED",
+      "logical_qubits": 2,
+      "physical_qubits": 12,
+      "exact_sector_intertwining_checks": 64,
+      "exact_physical_embedding_checks": 64,
+      "outer_pair_locality": 6,
+      "projector_generator": false,
+      "continuous_path_intertwining": true,
+      "zero_pair_code_leakage": true,
+      "exact_interrupted_rotation_checks": 64
+    },
+    "transparent_CZ_generator": {
+      "status": "CERTIFIED",
+      "logical_qubits": 2,
+      "physical_qubits": 12,
+      "exact_sector_intertwining_checks": 64,
+      "exact_physical_embedding_checks": 64,
+      "outer_pair_locality": 6,
+      "projector_generator": true,
+      "continuous_path_intertwining": true,
+      "zero_pair_code_leakage": true,
+      "exact_projector_identity": true
+    }
+  },
+  "locality_obstructions": {
+    "transparent_X_minimum_outer_pair_locality": 3,
+    "X_degree_three_Walsh_coefficient": "-1/2",
+    "direct_Z_minimum_outer_pair_locality": 3,
+    "direct_T_projector_minimum_outer_pair_locality": 3,
+    "direct_ZZ_minimum_outer_pair_locality": 6,
+    "direct_CZ_projector_minimum_outer_pair_locality": 6,
+    "CZ_six_bit_transition_amplitude": "1/4"
+  },
+  "naive_X_control": {
+    "clean_code_correct": true,
+    "correctable_error_sector_transparency": false,
+    "corrected_state_fidelity_exact": "49/625",
+    "transparent_X_corrected_fidelity_exact": "1"
+  },
+  "T_and_CZ_endpoint_by_projector_identity": true,
+  "error_model": "at most one residual Z error per outer block between recoveries",
+  "direct_generator_locality_only": true,
+  "physical_control_synthesis_claim": false,
+  "physical_validation_claim": false,
+  "unrestricted_fault_tolerance_claim": false
+}
