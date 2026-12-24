@@ -1,0 +1,95 @@
+{
+  "checkpoint": "QN080",
+  "status": "PASS",
+  "source_sha256": {
+    "QN076": "371ddb26e0ca4dd61db0631483511088d80fe0bce74f26cc39aae99ee43165c5",
+    "QN077": "931aaca237e5d490697298c037d24ff8314a3e9ae27d636cd9ea584ee235eca7",
+    "QN078": "92cbb8bc1d828ff54595199bddd319589142e1944c5635f9d201718f2cab795b",
+    "QN079": "72eaf18f0cf72e6bad68b207e6d315a1683bd9f10abd23f78b7613ce9059b766"
+  },
+  "independent_audits": {
+    "QN076": {
+      "saved_intervals": 64,
+      "independent_exact_short_replays": 15,
+      "selections": 5,
+      "prefix_boundary_arithmetic_checks": 20
+    },
+    "QN077": {
+      "saved_intervals": 96,
+      "independent_exact_short_replays": 28,
+      "exact_local_refinement_checks": 4,
+      "summary_checks": 8
+    },
+    "QN078": {
+      "saved_intervals": 88,
+      "independent_exact_short_replays": 116,
+      "predictive_initial_table_only_replays": 8,
+      "summary_checks": 8
+    },
+    "QN079": {
+      "saved_intervals": 54,
+      "independent_exact_short_replays": 108,
+      "robust_candidate_certificates": 54,
+      "robust_decisions": 14,
+      "decision_status_counts": {
+        "CERTIFIED_LIBRARY_COST_MINIMUM": 8,
+        "FALLBACK_REQUIRED_LIBRARY_INFEASIBLE": 5,
+        "INCONCLUSIVE_ROBUST_TARGET": 1
+      },
+      "independent_heterogeneous_replays": 4
+    }
+  },
+  "total_saved_intervals": 302,
+  "total_independent_short_replays": 267,
+  "cross_checkpoint_interval_overlaps": 24,
+  "independent_long_horizon_replays": {
+    "QN076_every_and_QN077_every": {
+      "injections": 32,
+      "orbit_states": 8,
+      "independent_lower_exact": "47445792955800349581912372596197206290875170116043979/47890485652059026823698344598447161988085597568237568",
+      "independent_upper_exact": "23722896477903653920620028710557367507019612709422429/23945242826029513411849172299223580994042798784118784",
+      "independent_lower": 0.9907143832390942,
+      "independent_upper": 0.9907143832392395,
+      "interval_width": 1.4529523417738943e-13,
+      "saved_certificates_overlapped": 2
+    },
+    "QN077_agreement_and_QN078_block": {
+      "injections": 32,
+      "orbit_states": 20,
+      "independent_lower_exact": "3039438160610314943379964092844002559844292436780873389/3064991081731777716716694054300618367237478244367204352",
+      "independent_upper_exact": "759859540154285115336922962704577842373822594818070117/766247770432944429179173513575154591809369561091801088",
+      "independent_lower": 0.9916629704817852,
+      "independent_upper": 0.9916629704840122,
+      "interval_width": 2.2269291445609074e-12,
+      "saved_certificates_overlapped": 2
+    },
+    "QN078_streaming_two": {
+      "injections": 32,
+      "orbit_states": 20,
+      "independent_lower_exact": "47498764823901829435954267229237309097411783163627187/47890485652059026823698344598447161988085597568237568",
+      "independent_upper_exact": "379990118592069040314141754466543875564969767248741777/383123885216472214589586756787577295904684780545900544",
+      "independent_lower": 0.9918204874554168,
+      "independent_upper": 0.991820487457647,
+      "interval_width": 2.230100652755862e-12,
+      "saved_certificates_overlapped": 1
+    },
+    "QN079_envelope_two": {
+      "injections": 32,
+      "orbit_states": 20,
+      "independent_lower_exact": "3039307205406265366403471209017729696587500221709323999/3064991081731777716716694054300618367237478244367204352",
+      "independent_upper_exact": "759826801353273418272883530936124872432517381156689113/766247770432944429179173513575154591809369561091801088",
+      "independent_lower": 0.9916202443528807,
+      "independent_upper": 0.9916202443551084,
+      "interval_width": 2.2278390070240572e-12,
+      "saved_certificates_overlapped": 1,
+      "independent_robust_fidelity_lower_exact": "3503687736601676749340034203755029335341813831775208461314997108490719347/3533694129556768659166595001485837031654967793751237916243212402585239552"
+    }
+  },
+  "corrupt_interval_rejected": true,
+  "earlier_verifiers_imported": false,
+  "unsaved_predictive_policy_history_replayed": false,
+  "all_long_trajectories_independently_replayed": false,
+  "QN075_optional_comparison_independently_audited": false,
+  "physical_validation_claim": false,
+  "global_recovery_optimality_claim": false
+}
