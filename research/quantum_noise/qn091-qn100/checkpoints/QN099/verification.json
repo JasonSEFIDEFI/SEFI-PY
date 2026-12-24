@@ -1,0 +1,1754 @@
+{
+  "checkpoint": "QN099",
+  "status": "PASS",
+  "results": {
+    "mixed;0": {
+      "joint_utility": "271705750335086411505380024886409/1125899906842624000000000000000",
+      "equal_quota_utility": "271705750335086411505380024886409/1125899906842624000000000000000",
+      "improvement": "0",
+      "global_risk_upper": "510978211729037105733/250000000000000000000000",
+      "risk_units_used": 22,
+      "total_calibration_work": 44957864,
+      "schedule": [
+        [
+          {
+            "action": "CALIBRATE",
+            "mode": "RUN2",
+            "units": 8,
+            "charge": 11,
+            "risk": "500679133/500000000000",
+            "utility": "52667377884863430985785188860131/562949953421312000000000000000",
+            "calibration_work": 1358266
+          }
+        ],
+        [
+          {
+            "action": "CALIBRATE",
+            "mode": "RUN2",
+            "units": 16,
+            "charge": 11,
+            "risk": "521799799/500000000000",
+            "utility": "166370994565359549533809647166147/1125899906842624000000000000000",
+            "calibration_work": 43599598
+          }
+        ],
+        [
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          }
+        ]
+      ]
+    },
+    "mixed;1/1000000": {
+      "joint_utility": "271636337428829141676902493636409/1125899906842624000000000000000",
+      "equal_quota_utility": "271636337428829141676902493636409/1125899906842624000000000000000",
+      "improvement": "0",
+      "global_risk_upper": "606872537612877105733/250000000000000000000000",
+      "risk_units_used": 25,
+      "total_calibration_work": 44957864,
+      "schedule": [
+        [
+          {
+            "action": "CALIBRATE",
+            "mode": "RUN2",
+            "units": 8,
+            "charge": 12,
+            "risk": "564679133/500000000000",
+            "utility": "52660437622997149132676532610131/562949953421312000000000000000",
+            "calibration_work": 1358266
+          }
+        ],
+        [
+          {
+            "action": "CALIBRATE",
+            "mode": "RUN2",
+            "units": 16,
+            "charge": 13,
+            "risk": "649799799/500000000000",
+            "utility": "166315462182834843411549428416147/1125899906842624000000000000000",
+            "calibration_work": 43599598
+          }
+        ],
+        [
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          }
+        ]
+      ]
+    },
+    "mixed;1/10000": {
+      "joint_utility": "30178619830978323350423716061379/450359962737049600000000000000",
+      "equal_quota_utility": "48390745743606052073458473129047/2251799813685248000000000000000",
+      "improvement": "12812794176410695584832513397231/281474976710656000000000000000",
+      "global_risk_upper": "97824030035499427199/10000000000000000000000",
+      "risk_units_used": 100,
+      "total_calibration_work": 3871980,
+      "schedule": [
+        [
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "CALIBRATE",
+            "mode": "RUN2",
+            "units": 2,
+            "charge": 34,
+            "risk": "330193599/100000000000",
+            "utility": "9791864020195335141279905353793/450359962737049600000000000000",
+            "calibration_work": 1935990
+          },
+          {
+            "action": "CALIBRATE",
+            "mode": "RUN2",
+            "units": 4,
+            "charge": 66,
+            "risk": "650193599/100000000000",
+            "utility": "10193377905391494104571905353793/225179981368524800000000000000",
+            "calibration_work": 1935990
+          }
+        ],
+        [
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          }
+        ],
+        [
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          }
+        ]
+      ]
+    },
+    "asymmetric;0": {
+      "joint_utility": "53240854720938744809529188860131/140737488355328000000000000000",
+      "equal_quota_utility": "53240854720938744809529188860131/140737488355328000000000000000",
+      "improvement": "0",
+      "global_risk_upper": "500679133/500000000000",
+      "risk_units_used": 11,
+      "total_calibration_work": 1358266,
+      "schedule": [
+        [
+          {
+            "action": "CALIBRATE",
+            "mode": "RUN2",
+            "units": 32,
+            "charge": 11,
+            "risk": "500679133/500000000000",
+            "utility": "53240854720938744809529188860131/140737488355328000000000000000",
+            "calibration_work": 1358266
+          }
+        ],
+        [
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          }
+        ],
+        [
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          }
+        ]
+      ]
+    },
+    "asymmetric;1/1000000": {
+      "joint_utility": "53213255074912368137864532610131/140737488355328000000000000000",
+      "equal_quota_utility": "53213255074912368137864532610131/140737488355328000000000000000",
+      "improvement": "0",
+      "global_risk_upper": "756679133/500000000000",
+      "risk_units_used": 16,
+      "total_calibration_work": 1358266,
+      "schedule": [
+        [
+          {
+            "action": "CALIBRATE",
+            "mode": "RUN2",
+            "units": 32,
+            "charge": 16,
+            "risk": "756679133/500000000000",
+            "utility": "53213255074912368137864532610131/140737488355328000000000000000",
+            "calibration_work": 1358266
+          }
+        ],
+        [
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          }
+        ],
+        [
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          }
+        ]
+      ]
+    },
+    "asymmetric;1/10000": {
+      "joint_utility": "30178619830978323350423716061379/450359962737049600000000000000",
+      "equal_quota_utility": "48107657657526194587012516879047/2251799813685248000000000000000",
+      "improvement": "12848180187170677770638257928481/281474976710656000000000000000",
+      "global_risk_upper": "97824030035499427199/10000000000000000000000",
+      "risk_units_used": 100,
+      "total_calibration_work": 3871980,
+      "schedule": [
+        [
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "CALIBRATE",
+            "mode": "RUN2",
+            "units": 2,
+            "charge": 34,
+            "risk": "330193599/100000000000",
+            "utility": "9791864020195335141279905353793/450359962737049600000000000000",
+            "calibration_work": 1935990
+          },
+          {
+            "action": "CALIBRATE",
+            "mode": "RUN2",
+            "units": 4,
+            "charge": 66,
+            "risk": "650193599/100000000000",
+            "utility": "10193377905391494104571905353793/225179981368524800000000000000",
+            "calibration_work": 1935990
+          }
+        ],
+        [
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          }
+        ],
+        [
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          }
+        ]
+      ]
+    },
+    "persistent;0": {
+      "joint_utility": "287280024682889777387/225179981368524800000",
+      "equal_quota_utility": "426166372995482500893/1125899906842624000000",
+      "improvement": "505116875209483193021/562949953421312000000",
+      "global_risk_upper": "1/100",
+      "risk_units_used": 100,
+      "total_calibration_work": 0,
+      "schedule": [
+        [
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          }
+        ],
+        [
+          {
+            "action": "RANDOMIZED_UNCALIBRATED",
+            "mode": "RUN2",
+            "units": 16,
+            "charge": 100,
+            "risk": "1/100",
+            "utility": "287280024682889777387/225179981368524800000",
+            "calibration_work": 0
+          }
+        ],
+        [
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          }
+        ]
+      ]
+    },
+    "persistent;1/1000000": {
+      "joint_utility": "4594703358685445842279673/3602879701896396800000000",
+      "equal_quota_utility": "1363531918301255730748467/3602879701896396800000000",
+      "improvement": "1615585720192095055765603/1801439850948198400000000",
+      "global_risk_upper": "1/100",
+      "risk_units_used": 100,
+      "total_calibration_work": 0,
+      "schedule": [
+        [
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          }
+        ],
+        [
+          {
+            "action": "RANDOMIZED_UNCALIBRATED",
+            "mode": "RUN2",
+            "units": 16,
+            "charge": 100,
+            "risk": "1/100",
+            "utility": "4594703358685445842279673/3602879701896396800000000",
+            "calibration_work": 0
+          }
+        ],
+        [
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          }
+        ]
+      ]
+    },
+    "persistent;1/10000": {
+      "joint_utility": "44187767708471768469593/36028797018963968000000",
+      "equal_quota_utility": "13436848651567167919443/36028797018963968000000",
+      "improvement": "615018381138092011003/720575940379279360000",
+      "global_risk_upper": "1/100",
+      "risk_units_used": 100,
+      "total_calibration_work": 0,
+      "schedule": [
+        [
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          }
+        ],
+        [
+          {
+            "action": "RANDOMIZED_UNCALIBRATED",
+            "mode": "RUN2",
+            "units": 16,
+            "charge": 100,
+            "risk": "1/100",
+            "utility": "44187767708471768469593/36028797018963968000000",
+            "calibration_work": 0
+          }
+        ],
+        [
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          },
+          {
+            "action": "SKIP",
+            "units": 1,
+            "charge": 0,
+            "risk": "0",
+            "utility": "0"
+          }
+        ]
+      ]
+    }
+  },
+  "finite_library_dynamic_programming_optimum": true,
+  "conservative_discrete_risk_budget": true,
+  "physical_validation_claim": false
+}

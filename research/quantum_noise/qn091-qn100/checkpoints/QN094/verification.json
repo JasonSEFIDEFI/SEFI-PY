@@ -1,0 +1,427 @@
+{
+  "checkpoint": "QN094",
+  "status": "PASS",
+  "exact_variance_checks": 882,
+  "finite_library_cost_minimum": true,
+  "adaptive_early_stopping": true,
+  "maximum_decision_opportunities": 4,
+  "known_persistence_bound_required": true,
+  "global_optimum_claim": false,
+  "physical_validation_claim": false,
+  "results": {
+    "moderate_32": {
+      "0": {
+        "rho_upper": "0",
+        "selected_ticks": 2048,
+        "maximum_transitions": 188,
+        "maximum_observations": 189,
+        "maximum_modeled_work": 1161594,
+        "QN093_modeled_work_corrected": 1545690,
+        "old_over_new_cost": 1.3306628649941374,
+        "bound": "HOEFFDING",
+        "error_upper": "1/100",
+        "tested_duration_candidates": 18,
+        "decision_schedule": [
+          {
+            "transitions": 24,
+            "accept_count_at_most": 2,
+            "reject_count_at_least": 14
+          },
+          {
+            "transitions": 47,
+            "accept_count_at_most": 9,
+            "reject_count_at_least": 22
+          },
+          {
+            "transitions": 94,
+            "accept_count_at_most": 26,
+            "reject_count_at_least": 37
+          },
+          {
+            "transitions": 188,
+            "accept_count_at_most": 63,
+            "reject_count_at_least": 64
+          }
+        ]
+      },
+      "1/2": {
+        "rho_upper": "1/2",
+        "selected_ticks": 2048,
+        "maximum_transitions": 768,
+        "maximum_observations": 769,
+        "maximum_modeled_work": 4726274,
+        "QN093_modeled_work_corrected": 6238128,
+        "old_over_new_cost": 1.319882850634559,
+        "bound": "HOEFFDING",
+        "error_upper": "1/100",
+        "tested_duration_candidates": 18,
+        "decision_schedule": [
+          {
+            "transitions": 96,
+            "accept_count_at_most": 9,
+            "reject_count_at_least": 56
+          },
+          {
+            "transitions": 192,
+            "accept_count_at_most": 39,
+            "reject_count_at_least": 90
+          },
+          {
+            "transitions": 384,
+            "accept_count_at_most": 108,
+            "reject_count_at_least": 150
+          },
+          {
+            "transitions": 768,
+            "accept_count_at_most": 257,
+            "reject_count_at_least": 258
+          }
+        ]
+      },
+      "9/10": {
+        "rho_upper": "9/10",
+        "selected_ticks": 2048,
+        "maximum_transitions": 7970,
+        "maximum_observations": 7971,
+        "maximum_modeled_work": 48989766,
+        "QN093_modeled_work_corrected": 154925816,
+        "old_over_new_cost": 3.1624118392400566,
+        "bound": "FREEDMAN",
+        "error_upper": "1/100",
+        "tested_duration_candidates": 18,
+        "decision_schedule": [
+          {
+            "transitions": 997,
+            "accept_count_at_most": 85,
+            "reject_count_at_least": 585
+          },
+          {
+            "transitions": 1993,
+            "accept_count_at_most": 402,
+            "reject_count_at_least": 936
+          },
+          {
+            "transitions": 3985,
+            "accept_count_at_most": 1121,
+            "reject_count_at_least": 1556
+          },
+          {
+            "transitions": 7970,
+            "accept_count_at_most": 2676,
+            "reject_count_at_least": 2677
+          }
+        ]
+      },
+      "99/100": {
+        "rho_upper": "99/100",
+        "selected_ticks": 2048,
+        "maximum_transitions": 79836,
+        "maximum_observations": 79837,
+        "maximum_modeled_work": 490678202,
+        "QN093_modeled_work_corrected": 15442981100,
+        "old_over_new_cost": 31.472727007343195,
+        "bound": "FREEDMAN",
+        "error_upper": "1/100",
+        "tested_duration_candidates": 18,
+        "decision_schedule": [
+          {
+            "transitions": 9980,
+            "accept_count_at_most": 847,
+            "reject_count_at_least": 5856
+          },
+          {
+            "transitions": 19959,
+            "accept_count_at_most": 4028,
+            "reject_count_at_least": 9378
+          },
+          {
+            "transitions": 39918,
+            "accept_count_at_most": 11227,
+            "reject_count_at_least": 15585
+          },
+          {
+            "transitions": 79836,
+            "accept_count_at_most": 26811,
+            "reject_count_at_least": 26812
+          }
+        ]
+      }
+    },
+    "weak_96": {
+      "0": {
+        "rho_upper": "0",
+        "selected_ticks": 16384,
+        "maximum_transitions": 187,
+        "maximum_observations": 188,
+        "maximum_modeled_work": 9240952,
+        "QN093_modeled_work_corrected": 21338912,
+        "old_over_new_cost": 2.309168146312198,
+        "bound": "HOEFFDING",
+        "error_upper": "1/100",
+        "tested_duration_candidates": 21,
+        "decision_schedule": [
+          {
+            "transitions": 24,
+            "accept_count_at_most": 2,
+            "reject_count_at_least": 14
+          },
+          {
+            "transitions": 47,
+            "accept_count_at_most": 9,
+            "reject_count_at_least": 22
+          },
+          {
+            "transitions": 94,
+            "accept_count_at_most": 25,
+            "reject_count_at_least": 36
+          },
+          {
+            "transitions": 187,
+            "accept_count_at_most": 61,
+            "reject_count_at_least": 62
+          }
+        ]
+      },
+      "1/2": {
+        "rho_upper": "1/2",
+        "selected_ticks": 16384,
+        "maximum_transitions": 762,
+        "maximum_observations": 763,
+        "maximum_modeled_work": 37504502,
+        "QN093_modeled_work_corrected": 85792014,
+        "old_over_new_cost": 2.2875124165093568,
+        "bound": "HOEFFDING",
+        "error_upper": "1/100",
+        "tested_duration_candidates": 21,
+        "decision_schedule": [
+          {
+            "transitions": 96,
+            "accept_count_at_most": 8,
+            "reject_count_at_least": 55
+          },
+          {
+            "transitions": 191,
+            "accept_count_at_most": 37,
+            "reject_count_at_least": 88
+          },
+          {
+            "transitions": 381,
+            "accept_count_at_most": 104,
+            "reject_count_at_least": 145
+          },
+          {
+            "transitions": 762,
+            "accept_count_at_most": 249,
+            "reject_count_at_least": 250
+          }
+        ]
+      },
+      "9/10": {
+        "rho_upper": "9/10",
+        "selected_ticks": 16384,
+        "maximum_transitions": 7910,
+        "maximum_observations": 7911,
+        "maximum_modeled_work": 388857294,
+        "QN093_modeled_work_corrected": 2137234624,
+        "old_over_new_cost": 5.496192708680424,
+        "bound": "FREEDMAN",
+        "error_upper": "1/100",
+        "tested_duration_candidates": 21,
+        "decision_schedule": [
+          {
+            "transitions": 989,
+            "accept_count_at_most": 75,
+            "reject_count_at_least": 573
+          },
+          {
+            "transitions": 1978,
+            "accept_count_at_most": 381,
+            "reject_count_at_least": 913
+          },
+          {
+            "transitions": 3955,
+            "accept_count_at_most": 1077,
+            "reject_count_at_least": 1511
+          },
+          {
+            "transitions": 7910,
+            "accept_count_at_most": 2588,
+            "reject_count_at_least": 2589
+          }
+        ]
+      },
+      "99/100": {
+        "rho_upper": "99/100",
+        "selected_ticks": 16384,
+        "maximum_transitions": 79234,
+        "maximum_observations": 79235,
+        "maximum_modeled_work": 3894717190,
+        "QN093_modeled_work_corrected": 213356054520,
+        "old_over_new_cost": 54.78088500695477,
+        "bound": "FREEDMAN",
+        "error_upper": "1/100",
+        "tested_duration_candidates": 21,
+        "decision_schedule": [
+          {
+            "transitions": 9905,
+            "accept_count_at_most": 745,
+            "reject_count_at_least": 5738
+          },
+          {
+            "transitions": 19809,
+            "accept_count_at_most": 3816,
+            "reject_count_at_least": 9149
+          },
+          {
+            "transitions": 39617,
+            "accept_count_at_most": 10793,
+            "reject_count_at_least": 15136
+          },
+          {
+            "transitions": 79234,
+            "accept_count_at_most": 25929,
+            "reject_count_at_least": 25930
+          }
+        ]
+      }
+    },
+    "readout_32_strict": {
+      "0": {
+        "rho_upper": "0",
+        "selected_ticks": 8192,
+        "maximum_transitions": 1997,
+        "maximum_observations": 1998,
+        "maximum_modeled_work": 49106844,
+        "QN093_modeled_work_corrected": 41749130,
+        "old_over_new_cost": 0.8501692757938181,
+        "bound": "HOEFFDING",
+        "error_upper": "1/100",
+        "tested_duration_candidates": 19,
+        "decision_schedule": [
+          {
+            "transitions": 250,
+            "accept_count_at_most": 81,
+            "reject_count_at_least": 117
+          },
+          {
+            "transitions": 500,
+            "accept_count_at_most": 178,
+            "reject_count_at_least": 218
+          },
+          {
+            "transitions": 999,
+            "accept_count_at_most": 379,
+            "reject_count_at_least": 412
+          },
+          {
+            "transitions": 1997,
+            "accept_count_at_most": 790,
+            "reject_count_at_least": 791
+          }
+        ]
+      },
+      "1/2": {
+        "rho_upper": "1/2",
+        "selected_ticks": 8192,
+        "maximum_transitions": 8036,
+        "maximum_observations": 8037,
+        "maximum_modeled_work": 197533386,
+        "QN093_modeled_work_corrected": 167844530,
+        "old_over_new_cost": 0.8497020852971153,
+        "bound": "HOEFFDING",
+        "error_upper": "1/100",
+        "tested_duration_candidates": 19,
+        "decision_schedule": [
+          {
+            "transitions": 1005,
+            "accept_count_at_most": 326,
+            "reject_count_at_least": 470
+          },
+          {
+            "transitions": 2009,
+            "accept_count_at_most": 717,
+            "reject_count_at_least": 875
+          },
+          {
+            "transitions": 4018,
+            "accept_count_at_most": 1526,
+            "reject_count_at_least": 1657
+          },
+          {
+            "transitions": 8036,
+            "accept_count_at_most": 3182,
+            "reject_count_at_least": 3183
+          }
+        ]
+      },
+      "9/10": {
+        "rho_upper": "9/10",
+        "selected_ticks": 8192,
+        "maximum_transitions": 81338,
+        "maximum_observations": 81339,
+        "maximum_modeled_work": 1999149942,
+        "QN093_modeled_work_corrected": 4181217770,
+        "old_over_new_cost": 2.0914978322321356,
+        "bound": "FREEDMAN",
+        "error_upper": "1/100",
+        "tested_duration_candidates": 19,
+        "decision_schedule": [
+          {
+            "transitions": 10168,
+            "accept_count_at_most": 3287,
+            "reject_count_at_least": 4767
+          },
+          {
+            "transitions": 20335,
+            "accept_count_at_most": 7251,
+            "reject_count_at_least": 8857
+          },
+          {
+            "transitions": 40669,
+            "accept_count_at_most": 15446,
+            "reject_count_at_least": 16770
+          },
+          {
+            "transitions": 81338,
+            "accept_count_at_most": 32215,
+            "reject_count_at_least": 32216
+          }
+        ]
+      },
+      "99/100": {
+        "rho_upper": "99/100",
+        "selected_ticks": 8192,
+        "maximum_transitions": 813834,
+        "maximum_observations": 813835,
+        "maximum_modeled_work": 20002436630,
+        "QN093_modeled_work_corrected": 417394233580,
+        "old_over_new_cost": 20.86716940045119,
+        "bound": "FREEDMAN",
+        "error_upper": "1/100",
+        "tested_duration_candidates": 19,
+        "decision_schedule": [
+          {
+            "transitions": 101730,
+            "accept_count_at_most": 32886,
+            "reject_count_at_least": 47698
+          },
+          {
+            "transitions": 203459,
+            "accept_count_at_most": 72545,
+            "reject_count_at_least": 88622
+          },
+          {
+            "transitions": 406917,
+            "accept_count_at_most": 154544,
+            "reject_count_at_least": 167790
+          },
+          {
+            "transitions": 813834,
+            "accept_count_at_most": 322333,
+            "reject_count_at_least": 322334
+          }
+        ]
+      }
+    }
+  }
+}

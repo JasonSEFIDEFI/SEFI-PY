@@ -1,0 +1,32 @@
+{
+  "checkpoint": "QN100",
+  "status": "PASS",
+  "source_checkpoints": [
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+  ],
+  "audit_counts": {
+    "QN092_witnesses": 9,
+    "QN093_budgets": 15,
+    "QN094_stopping_boundaries": 48,
+    "QN095_utilities": 72,
+    "QN96_decisions": 90,
+    "QN97_decisions": 144,
+    "QN098_workloads": 108,
+    "QN099_schedule_epochs": 225,
+    "QN099_workloads": 9
+  },
+  "exact_rational_certificate_replay": true,
+  "independent_full_optimizer_replay": false,
+  "independent_physical_validation": false,
+  "QN091_source_status_checked": true,
+  "QN092_KL_bounds_recomputed": false,
+  "QN099_schedule_feasibility_replayed": true
+}

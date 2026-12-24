@@ -1,0 +1,1061 @@
+{
+  "checkpoint": "QN098",
+  "status": "PASS",
+  "exact_risk_composition_checks": 256,
+  "decision_counts": {
+    "CERTIFIED_WORKLOAD": 41,
+    "SKIP_ALL": 42,
+    "RANDOMIZED_UNCALIBRATED": 25
+  },
+  "results": {
+    "moderate_32": {
+      "0": {
+        "128;1/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 128,
+          "ticks": 2048,
+          "total_calibration_work": 1358266,
+          "epoch_risk_upper": "500679133/500000000000",
+          "global_risk_upper": "500679133/500000000000",
+          "global_risk_numeric": 0.001001358266,
+          "utility": 0.23589302306052748,
+          "utility_exact": "16997883692075062880145633023393/72057594037927936000000000000000",
+          "feasible_candidates": 1005
+        },
+        "128;1/4;1/1000000": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 128,
+          "ticks": 2048,
+          "total_calibration_work": 1358266,
+          "epoch_risk_upper": "564679133/500000000000",
+          "global_risk_upper": "564679133/500000000000",
+          "global_risk_numeric": 0.001129358266,
+          "utility": 0.23586091790002384,
+          "utility_exact": "16995570271452968929109414273393/72057594037927936000000000000000",
+          "feasible_candidates": 1005
+        },
+        "128;1/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "128;3/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 128,
+          "ticks": 2048,
+          "total_calibration_work": 1358266,
+          "epoch_risk_upper": "500679133/500000000000",
+          "global_risk_upper": "500679133/500000000000",
+          "global_risk_numeric": 0.001001358266,
+          "utility": 0.7309066946801145,
+          "utility_exact": "52667377884863430985785188860131/72057594037927936000000000000000",
+          "feasible_candidates": 1005
+        },
+        "128;3/4;1/1000000": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 128,
+          "ticks": 2048,
+          "total_calibration_work": 1358266,
+          "epoch_risk_upper": "564679133/500000000000",
+          "global_risk_upper": "564679133/500000000000",
+          "global_risk_numeric": 0.001129358266,
+          "utility": 0.7308103791986036,
+          "utility_exact": "52660437622997149132676532610131/72057594037927936000000000000000",
+          "feasible_candidates": 1005
+        },
+        "128;3/4;1/10000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "global_risk_upper": "1/100",
+          "utility": 0.004826317310880688,
+          "utility_exact": "11128730031541268501003/2305843009213693952000000",
+          "feasible_candidates": 0
+        },
+        "1024;1/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 1024,
+          "ticks": 2048,
+          "total_calibration_work": 1935990,
+          "epoch_risk_upper": "10193599/100000000000",
+          "global_risk_upper": "10193599/100000000000",
+          "global_risk_numeric": 0.00010193599,
+          "utility": 0.245511568643953,
+          "utility_exact": "3538194588992168502322140590379/14411518807585587200000000000000",
+          "feasible_candidates": 1005
+        },
+        "1024;1/4;1/1000000": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 1024,
+          "ticks": 2048,
+          "total_calibration_work": 1935990,
+          "epoch_risk_upper": "112593599/100000000000",
+          "global_risk_upper": "112593599/100000000000",
+          "global_risk_numeric": 0.00112593599,
+          "utility": 0.2452564695004163,
+          "utility_exact": "3534518222887290518117296840379/14411518807585587200000000000000",
+          "feasible_candidates": 993
+        },
+        "1024;1/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "1024;3/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 1024,
+          "ticks": 2048,
+          "total_calibration_work": 1935990,
+          "epoch_risk_upper": "10193599/100000000000",
+          "global_risk_upper": "10193599/100000000000",
+          "global_risk_numeric": 0.00010193599,
+          "utility": 0.740520012252589,
+          "utility_exact": "10672018083971695620305030353793/14411518807585587200000000000000",
+          "feasible_candidates": 1005
+        },
+        "1024;3/4;1/1000000": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 1024,
+          "ticks": 2048,
+          "total_calibration_work": 1935990,
+          "epoch_risk_upper": "112593599/100000000000",
+          "global_risk_upper": "112593599/100000000000",
+          "global_risk_numeric": 0.00112593599,
+          "utility": 0.739754714821979,
+          "utility_exact": "10660988985657061667690499103793/14411518807585587200000000000000",
+          "feasible_candidates": 993
+        },
+        "1024;3/4;1/10000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "global_risk_upper": "1/100",
+          "utility": 0.004157335361781544,
+          "utility_exact": "1917232536184171076431/461168601842738790400000",
+          "feasible_candidates": 0
+        },
+        "8192;1/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 8192,
+          "ticks": 2048,
+          "total_calibration_work": 2317042,
+          "epoch_risk_upper": "6158521/500000000000",
+          "global_risk_upper": "6158521/500000000000",
+          "global_risk_numeric": 1.2317042e-05,
+          "utility": 0.24720870899058084,
+          "utility_exact": "17813264795083540880002936628141/72057594037927936000000000000000",
+          "feasible_candidates": 1005
+        },
+        "8192;1/4;1/1000000": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 4,
+          "epoch_jobs": 2048,
+          "ticks": 2048,
+          "total_calibration_work": 7743960,
+          "epoch_risk_upper": "214993599/100000000000",
+          "global_risk_upper": "857205034001792558607670430824142438214399/100000000000000000000000000000000000000000000",
+          "global_risk_numeric": 0.008572050340017925,
+          "utility": 0.24594692685128033,
+          "utility_exact": "3544468761985103011998896840379/14411518807585587200000000000000",
+          "feasible_candidates": 678
+        },
+        "8192;1/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "8192;3/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 8192,
+          "ticks": 2048,
+          "total_calibration_work": 2317042,
+          "epoch_risk_upper": "6158521/500000000000",
+          "global_risk_upper": "6158521/500000000000",
+          "global_risk_numeric": 1.2317042e-05,
+          "utility": 0.7422164697718578,
+          "utility_exact": "53482333067084540961658141879047/72057594037927936000000000000000",
+          "feasible_candidates": 1005
+        },
+        "8192;3/4;1/1000000": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 4,
+          "epoch_jobs": 2048,
+          "ticks": 2048,
+          "total_calibration_work": 7743960,
+          "epoch_risk_upper": "214993599/100000000000",
+          "global_risk_upper": "857205034001792558607670430824142438214399/100000000000000000000000000000000000000000000",
+          "global_risk_numeric": 0.008572050340017925,
+          "utility": 0.739935471640196,
+          "utility_exact": "10663593965942396003863299103793/14411518807585587200000000000000",
+          "feasible_candidates": 678
+        },
+        "8192;3/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        }
+      },
+      "99/100": {
+        "128;1/4;0": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 237
+        },
+        "128;1/4;1/1000000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 234
+        },
+        "128;1/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "128;3/4;0": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "global_risk_upper": "1/100",
+          "utility": 0.004922632792391614,
+          "utility_exact": "70942615070389298753/14411518807585587200000",
+          "feasible_candidates": 237
+        },
+        "128;3/4;1/1000000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "global_risk_upper": "1/100",
+          "utility": 0.004921669637576505,
+          "utility_exact": "1134859752746507760748523/230584300921369395200000000",
+          "feasible_candidates": 234
+        },
+        "128;3/4;1/10000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "global_risk_upper": "1/100",
+          "utility": 0.004826317310880688,
+          "utility_exact": "11128730031541268501003/2305843009213693952000000",
+          "feasible_candidates": 0
+        },
+        "1024;1/4;0": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 237
+        },
+        "1024;1/4;1/1000000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 219
+        },
+        "1024;1/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "1024;3/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 1024,
+          "ticks": 2048,
+          "total_calibration_work": 570895794,
+          "epoch_risk_upper": "785447897/500000000000",
+          "global_risk_upper": "785447897/500000000000",
+          "global_risk_numeric": 0.001570895794,
+          "utility": 0.18300972773389643,
+          "utility_exact": "13187240666040830117048353071079/72057594037927936000000000000000",
+          "feasible_candidates": 237
+        },
+        "1024;3/4;1/1000000": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 1024,
+          "ticks": 2048,
+          "total_calibration_work": 570895794,
+          "epoch_risk_upper": "1297447897/500000000000",
+          "global_risk_upper": "1297447897/500000000000",
+          "global_risk_numeric": 0.002594895794,
+          "utility": 0.18224443030328635,
+          "utility_exact": "13132095174467660353975696821079/72057594037927936000000000000000",
+          "feasible_candidates": 219
+        },
+        "1024;3/4;1/10000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "global_risk_upper": "1/100",
+          "utility": 0.004157335361781544,
+          "utility_exact": "1917232536184171076431/461168601842738790400000",
+          "feasible_candidates": 0
+        },
+        "8192;1/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 8192,
+          "ticks": 2048,
+          "total_calibration_work": 570895794,
+          "epoch_risk_upper": "785447897/500000000000",
+          "global_risk_upper": "785447897/500000000000",
+          "global_risk_numeric": 0.001570895794,
+          "utility": 0.17610397808229553,
+          "utility_exact": "12689628961118209419863691900237/72057594037927936000000000000000",
+          "feasible_candidates": 237
+        },
+        "8192;1/4;1/1000000": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 8192,
+          "ticks": 2048,
+          "total_calibration_work": 570895794,
+          "epoch_risk_upper": "4881447897/500000000000",
+          "global_risk_upper": "4881447897/500000000000",
+          "global_risk_numeric": 0.009762895794,
+          "utility": 0.17406492707449445,
+          "utility_exact": "12542699851375451738935473150237/72057594037927936000000000000000",
+          "feasible_candidates": 42
+        },
+        "8192;1/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "8192;3/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 8192,
+          "ticks": 2048,
+          "total_calibration_work": 570895794,
+          "epoch_risk_upper": "785447897/500000000000",
+          "global_risk_upper": "785447897/500000000000",
+          "global_risk_numeric": 0.001570895794,
+          "utility": 0.6708357235835058,
+          "utility_exact": "48338808236119900669112353071079/72057594037927936000000000000000",
+          "feasible_candidates": 237
+        },
+        "8192;3/4;1/1000000": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 8192,
+          "ticks": 2048,
+          "total_calibration_work": 570895794,
+          "epoch_risk_upper": "4881447897/500000000000",
+          "global_risk_upper": "4881447897/500000000000",
+          "global_risk_numeric": 0.009762895794,
+          "utility": 0.6647185705601025,
+          "utility_exact": "47898020906891627626327696821079/72057594037927936000000000000000",
+          "feasible_candidates": 42
+        },
+        "8192;3/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        }
+      }
+    },
+    "weak_96": {
+      "0": {
+        "128;1/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 128,
+          "ticks": 16384,
+          "total_calibration_work": 10764726,
+          "epoch_risk_upper": "505382363/500000000000",
+          "global_risk_upper": "505382363/500000000000",
+          "global_risk_numeric": 0.001010764726,
+          "utility": 0.16442063366914814,
+          "utility_exact": "47391021089561368530955165931517/288230376151711744000000000000000",
+          "feasible_candidates": 1072
+        },
+        "128;1/4;1/1000000": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 128,
+          "ticks": 16384,
+          "total_calibration_work": 10764726,
+          "epoch_risk_upper": "569382363/500000000000",
+          "global_risk_upper": "569382363/500000000000",
+          "global_risk_numeric": 0.001138764726,
+          "utility": 0.16438839761398372,
+          "utility_exact": "47381729679255678401549759681517/288230376151711744000000000000000",
+          "feasible_candidates": 1064
+        },
+        "128;1/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "128;3/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 128,
+          "ticks": 16384,
+          "total_calibration_work": 10764726,
+          "epoch_risk_upper": "505382363/500000000000",
+          "global_risk_upper": "505382363/500000000000",
+          "global_risk_numeric": 0.001010764726,
+          "utility": 0.6634842957388964,
+          "utility_exact": "191236328131575670951382492366839/288230376151711744000000000000000",
+          "feasible_candidates": 1072
+        },
+        "128;3/4;1/1000000": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 128,
+          "ticks": 16384,
+          "total_calibration_work": 10764726,
+          "epoch_risk_upper": "569382363/500000000000",
+          "global_risk_upper": "569382363/500000000000",
+          "global_risk_numeric": 0.001138764726,
+          "utility": 0.6633875875734031,
+          "utility_exact": "191208453900658600563166273616839/288230376151711744000000000000000",
+          "feasible_candidates": 1064
+        },
+        "128;3/4;1/10000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "global_risk_upper": "1/100",
+          "utility": 0.004886805864472774,
+          "utility_exact": "45072828559916111959001/9223372036854775808000000",
+          "feasible_candidates": 0
+        },
+        "1024;1/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 1024,
+          "ticks": 16384,
+          "total_calibration_work": 10764726,
+          "epoch_risk_upper": "505382363/500000000000",
+          "global_risk_upper": "505382363/500000000000",
+          "global_risk_numeric": 0.001010764726,
+          "utility": 0.23800762780977314,
+          "utility_exact": "68601028090587520372747165931517/288230376151711744000000000000000",
+          "feasible_candidates": 1072
+        },
+        "1024;1/4;1/1000000": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 1024,
+          "ticks": 16384,
+          "total_calibration_work": 10764726,
+          "epoch_risk_upper": "1017382363/500000000000",
+          "global_risk_upper": "1017382363/500000000000",
+          "global_risk_numeric": 0.002034764726,
+          "utility": 0.2377514886117612,
+          "utility_exact": "68527200993197346863905759681517/288230376151711744000000000000000",
+          "feasible_candidates": 1048
+        },
+        "1024;1/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "1024;3/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 1024,
+          "ticks": 16384,
+          "total_calibration_work": 10764726,
+          "epoch_risk_upper": "505382363/500000000000",
+          "global_risk_upper": "505382363/500000000000",
+          "global_risk_numeric": 0.001010764726,
+          "utility": 0.7370712898795214,
+          "utility_exact": "212446335132601822793174492366839/288230376151711744000000000000000",
+          "feasible_candidates": 1072
+        },
+        "1024;3/4;1/1000000": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 1024,
+          "ticks": 16384,
+          "total_calibration_work": 10764726,
+          "epoch_risk_upper": "1017382363/500000000000",
+          "global_risk_upper": "1017382363/500000000000",
+          "global_risk_numeric": 0.002034764726,
+          "utility": 0.7363028722854856,
+          "utility_exact": "212224853840431302266650273616839/288230376151711744000000000000000",
+          "feasible_candidates": 1048
+        },
+        "1024;3/4;1/10000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "global_risk_upper": "1/100",
+          "utility": 0.004215096435930294,
+          "utility_exact": "7775480519961141506629/1844674407370955161600000",
+          "feasible_candidates": 0
+        },
+        "8192;1/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 8192,
+          "ticks": 16384,
+          "total_calibration_work": 15336048,
+          "epoch_risk_upper": "7208503/62500000000",
+          "global_risk_upper": "7208503/62500000000",
+          "global_risk_numeric": 0.000115336048,
+          "utility": 0.24754251820049586,
+          "utility_exact": "8918659141808859393707350011777/36028797018963968000000000000000",
+          "feasible_candidates": 1072
+        },
+        "8192;1/4;1/1000000": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 8192,
+          "ticks": 16384,
+          "total_calibration_work": 15336048,
+          "epoch_risk_upper": "519208503/62500000000",
+          "global_risk_upper": "519208503/62500000000",
+          "global_risk_numeric": 0.008307336048,
+          "utility": 0.245495153859704,
+          "utility_exact": "8844895067550604325666174230527/36028797018963968000000000000000",
+          "feasible_candidates": 588
+        },
+        "8192;1/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "8192;3/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 8192,
+          "ticks": 16384,
+          "total_calibration_work": 15336048,
+          "epoch_risk_upper": "7208503/62500000000",
+          "global_risk_upper": "7208503/62500000000",
+          "global_risk_numeric": 0.000115336048,
+          "utility": 0.7466026097133336,
+          "utility_exact": "26899193879190472828323334000259/36028797018963968000000000000000",
+          "feasible_candidates": 1072
+        },
+        "8192;3/4;1/1000000": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 2,
+          "epoch_jobs": 4096,
+          "ticks": 16384,
+          "total_calibration_work": 30672096,
+          "epoch_risk_upper": "263208503/62500000000",
+          "global_risk_upper": "32831784158948498991/3906250000000000000000",
+          "global_risk_numeric": 0.008404936744690816,
+          "utility": 0.7416591121924201,
+          "utility_exact": "26721085610445727083383806656509/36028797018963968000000000000000",
+          "feasible_candidates": 588
+        },
+        "8192;3/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        }
+      },
+      "99/100": {
+        "128;1/4;0": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 40
+        },
+        "128;1/4;1/1000000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 40
+        },
+        "128;1/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "128;3/4;0": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "global_risk_upper": "1/100",
+          "utility": 0.004983514029966055,
+          "utility_exact": "287280024682889777387/57646075230342348800000",
+          "feasible_candidates": 40
+        },
+        "128;3/4;1/1000000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "global_risk_upper": "1/100",
+          "utility": 0.004982546948311122,
+          "utility_exact": "4595588419536890185769081/922337203685477580800000000",
+          "feasible_candidates": 40
+        },
+        "128;3/4;1/10000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "global_risk_upper": "1/100",
+          "utility": 0.004886805864472774,
+          "utility_exact": "45072828559916111959001/9223372036854775808000000",
+          "feasible_candidates": 0
+        },
+        "1024;1/4;0": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 40
+        },
+        "1024;1/4;1/1000000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 32
+        },
+        "1024;1/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "1024;3/4;0": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "global_risk_upper": "1/100",
+          "utility": 0.004983514029966055,
+          "utility_exact": "287280024682889777387/57646075230342348800000",
+          "feasible_candidates": 40
+        },
+        "1024;3/4;1/1000000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "global_risk_upper": "1/100",
+          "utility": 0.004975829854025698,
+          "utility_exact": "183575719743071191253729/36893488147419103232000000",
+          "feasible_candidates": 32
+        },
+        "1024;3/4;1/10000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "global_risk_upper": "1/100",
+          "utility": 0.004215096435930294,
+          "utility_exact": "7775480519961141506629/1844674407370955161600000",
+          "feasible_candidates": 0
+        },
+        "8192;1/4;0": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 40
+        },
+        "8192;1/4;1/1000000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "8192;1/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "8192;3/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN2",
+          "rounds": 1,
+          "epoch_jobs": 8192,
+          "ticks": 16384,
+          "total_calibration_work": 4531408952,
+          "epoch_risk_upper": "691426119/125000000000",
+          "global_risk_upper": "691426119/125000000000",
+          "global_risk_numeric": 0.005531408952,
+          "utility": 0.1865238852977008,
+          "utility_exact": "13440462405158760128410027185107/72057594037927936000000000000000",
+          "feasible_candidates": 40
+        },
+        "8192;3/4;1/1000000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "global_risk_upper": "1/100",
+          "utility": 0.004922093099742299,
+          "utility_exact": "4539829585895896545936377/922337203685477580800000000",
+          "feasible_candidates": 0
+        },
+        "8192;3/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        }
+      }
+    },
+    "readout_32_strict": {
+      "0": {
+        "128;1/4;0": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 187
+        },
+        "128;1/4;1/1000000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 187
+        },
+        "128;1/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "128;3/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN3",
+          "rounds": 1,
+          "epoch_jobs": 128,
+          "ticks": 8192,
+          "total_calibration_work": 57266740,
+          "epoch_risk_upper": "52863337/50000000000",
+          "global_risk_upper": "52863337/50000000000",
+          "global_risk_numeric": 0.00105726674,
+          "utility": 0.28971249024789625,
+          "utility_exact": "8350394004000024814077289971261/28823037615171174400000000000000",
+          "feasible_candidates": 187
+        },
+        "128;3/4;1/1000000": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN3",
+          "rounds": 1,
+          "epoch_jobs": 128,
+          "ticks": 8192,
+          "total_calibration_work": 57266740,
+          "epoch_risk_upper": "59263337/50000000000",
+          "global_risk_upper": "59263337/50000000000",
+          "global_risk_numeric": 0.00118526674,
+          "utility": 0.2896164531701644,
+          "utility_exact": "8347625923696109574142968096261/28823037615171174400000000000000",
+          "feasible_candidates": 187
+        },
+        "128;3/4;1/10000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN3",
+          "global_risk_upper": "1/100",
+          "utility": 0.004783432338053554,
+          "utility_exact": "44119376066990007922937/9223372036854775808000000",
+          "feasible_candidates": 0
+        },
+        "1024;1/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN3",
+          "rounds": 1,
+          "epoch_jobs": 1024,
+          "ticks": 8192,
+          "total_calibration_work": 57266740,
+          "epoch_risk_upper": "52863337/50000000000",
+          "global_risk_upper": "52863337/50000000000",
+          "global_risk_numeric": 0.00105726674,
+          "utility": 0.18907286538022208,
+          "utility_exact": "5449654310862336540597790446783/28823037615171174400000000000000",
+          "feasible_candidates": 187
+        },
+        "1024;1/4;1/1000000": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN3",
+          "rounds": 1,
+          "epoch_jobs": 1024,
+          "ticks": 8192,
+          "total_calibration_work": 57266740,
+          "epoch_risk_upper": "104063337/50000000000",
+          "global_risk_upper": "104063337/50000000000",
+          "global_risk_numeric": 0.00208126674,
+          "utility": 0.18881850361103575,
+          "utility_exact": "5442322832021217365061149821783/28823037615171174400000000000000",
+          "feasible_candidates": 181
+        },
+        "1024;1/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "1024;3/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN3",
+          "rounds": 1,
+          "epoch_jobs": 1024,
+          "ticks": 8192,
+          "total_calibration_work": 57266740,
+          "epoch_risk_upper": "52863337/50000000000",
+          "global_risk_upper": "52863337/50000000000",
+          "global_risk_numeric": 0.00105726674,
+          "utility": 0.6811843457166462,
+          "utility_exact": "19633802019456659481085289971261/28823037615171174400000000000000",
+          "feasible_candidates": 187
+        },
+        "1024;3/4;1/1000000": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN3",
+          "rounds": 1,
+          "epoch_jobs": 1024,
+          "ticks": 8192,
+          "total_calibration_work": 57266740,
+          "epoch_risk_upper": "104063337/50000000000",
+          "global_risk_upper": "104063337/50000000000",
+          "global_risk_numeric": 0.00208126674,
+          "utility": 0.6804212604090872,
+          "utility_exact": "19611807582933301954475368096261/28823037615171174400000000000000",
+          "feasible_candidates": 181
+        },
+        "1024;3/4;1/10000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN3",
+          "global_risk_upper": "1/100",
+          "utility": 0.0041163841082263695,
+          "utility_exact": "7593388415353695237349/1844674407370955161600000",
+          "feasible_candidates": 0
+        },
+        "8192;1/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN3",
+          "rounds": 1,
+          "epoch_jobs": 8192,
+          "ticks": 8192,
+          "total_calibration_work": 57266740,
+          "epoch_risk_upper": "52863337/50000000000",
+          "global_risk_upper": "52863337/50000000000",
+          "global_risk_numeric": 0.00105726674,
+          "utility": 0.23800684731381583,
+          "utility_exact": "6860080312794415873973790446783/28823037615171174400000000000000",
+          "feasible_candidates": 187
+        },
+        "8192;1/4;1/1000000": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN3",
+          "rounds": 1,
+          "epoch_jobs": 8192,
+          "ticks": 8192,
+          "total_calibration_work": 57266740,
+          "epoch_risk_upper": "462463337/50000000000",
+          "global_risk_upper": "462463337/50000000000",
+          "global_risk_numeric": 0.00924926674,
+          "utility": 0.23597369026509032,
+          "utility_exact": "6801478550701450600635549821783/28823037615171174400000000000000",
+          "feasible_candidates": 84
+        },
+        "8192;1/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "8192;3/4;0": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN3",
+          "rounds": 1,
+          "epoch_jobs": 8192,
+          "ticks": 8192,
+          "total_calibration_work": 57266740,
+          "epoch_risk_upper": "52863337/50000000000",
+          "global_risk_upper": "52863337/50000000000",
+          "global_risk_numeric": 0.00105726674,
+          "utility": 0.73011832765024,
+          "utility_exact": "21044228021388738814461289971261/28823037615171174400000000000000",
+          "feasible_candidates": 187
+        },
+        "8192;3/4;1/1000000": {
+          "action": "CERTIFIED_WORKLOAD",
+          "mode": "RUN3",
+          "rounds": 1,
+          "epoch_jobs": 8192,
+          "ticks": 8192,
+          "total_calibration_work": 57266740,
+          "epoch_risk_upper": "462463337/50000000000",
+          "global_risk_upper": "462463337/50000000000",
+          "global_risk_numeric": 0.00924926674,
+          "utility": 0.7240188565040635,
+          "utility_exact": "20868422735109842994446568096261/28823037615171174400000000000000",
+          "feasible_candidates": 84
+        },
+        "8192;3/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        }
+      },
+      "99/100": {
+        "128;1/4;0": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "128;1/4;1/1000000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "128;1/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "128;3/4;0": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN3",
+          "global_risk_upper": "1/100",
+          "utility": 0.00487946941578537,
+          "utility_exact": "281282261026518029387/57646075230342348800000",
+          "feasible_candidates": 0
+        },
+        "128;3/4;1/1000000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN3",
+          "global_risk_upper": "1/100",
+          "utility": 0.004878509045008051,
+          "utility_exact": "4499630390727035593413017/922337203685477580800000000",
+          "feasible_candidates": 0
+        },
+        "128;3/4;1/10000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN3",
+          "global_risk_upper": "1/100",
+          "utility": 0.004783432338053554,
+          "utility_exact": "44119376066990007922937/9223372036854775808000000",
+          "feasible_candidates": 0
+        },
+        "1024;1/4;0": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "1024;1/4;1/1000000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "1024;1/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "1024;3/4;0": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN3",
+          "global_risk_upper": "1/100",
+          "utility": 0.00487946941578537,
+          "utility_exact": "281282261026518029387/57646075230342348800000",
+          "feasible_candidates": 0
+        },
+        "1024;3/4;1/1000000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN3",
+          "global_risk_upper": "1/100",
+          "utility": 0.00487183856270978,
+          "utility_exact": "179739118269472562467073/36893488147419103232000000",
+          "feasible_candidates": 0
+        },
+        "1024;3/4;1/10000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN3",
+          "global_risk_upper": "1/100",
+          "utility": 0.0041163841082263695,
+          "utility_exact": "7593388415353695237349/1844674407370955161600000",
+          "feasible_candidates": 0
+        },
+        "8192;1/4;0": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "8192;1/4;1/1000000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "8192;1/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        },
+        "8192;3/4;0": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN3",
+          "global_risk_upper": "1/100",
+          "utility": 0.00487946941578537,
+          "utility_exact": "281282261026518029387/57646075230342348800000",
+          "feasible_candidates": 0
+        },
+        "8192;3/4;1/1000000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN3",
+          "global_risk_upper": "1/100",
+          "utility": 0.004818474704323604,
+          "utility_exact": "4444258484815041807787289/922337203685477580800000000",
+          "feasible_candidates": 0
+        },
+        "8192;3/4;1/10000": {
+          "action": "SKIP_ALL",
+          "utility": 0.0,
+          "utility_exact": "0",
+          "feasible_candidates": 0
+        }
+      }
+    }
+  },
+  "global_unsafe_execution_risk_cap": "1/100",
+  "conditional_epoch_bounds_required": true,
+  "independent_epochs_required": false,
+  "finite_equal_epoch_library": true,
+  "physical_validation_claim": false
+}

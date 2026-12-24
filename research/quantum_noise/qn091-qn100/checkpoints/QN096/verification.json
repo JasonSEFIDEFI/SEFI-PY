@@ -1,0 +1,842 @@
+{
+  "checkpoint": "QN096",
+  "status": "PASS",
+  "exact_epoch_optimality_checks": 48,
+  "decision_counts": {
+    "CALIBRATE_PERIODICALLY": 44,
+    "SKIP": 25,
+    "RANDOMIZED_UNCALIBRATED": 21
+  },
+  "results": {
+    "moderate_32": {
+      "0": {
+        "1/4;0": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 1000000,
+          "ticks": 2048,
+          "calibration_work": 1935990,
+          "calibration_error": "1/10000",
+          "epoch_unsafe_execution_risk_upper": "1/10000",
+          "work_per_job": 1.93599,
+          "utility_exact": "222840509963250666521932917/900719925474099200000000000",
+          "utility": 0.2474026649804125
+        },
+        "1/4;1/1000000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 2789,
+          "ticks": 2048,
+          "calibration_work": 1935990,
+          "calibration_error": "1/10000",
+          "epoch_unsafe_execution_risk_upper": "2889/1000000",
+          "work_per_job": 694.1520258157045,
+          "utility_exact": "3955321184387763961405926759/16077490381742481080320000000",
+          "utility": 0.24601608151975057
+        },
+        "1/4;1/10000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 90,
+          "ticks": 2048,
+          "calibration_work": 1358266,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/100",
+          "work_per_job": 15091.844444444445,
+          "utility_exact": "5944307356989170182209491/25940733853654056960000000",
+          "utility": 0.2291495449020169
+        },
+        "1/4;1/1000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 9,
+          "ticks": 2048,
+          "calibration_work": 1358266,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/100",
+          "work_per_job": 150918.44444444444,
+          "utility_exact": "60376380608685384535187/648518346341351424000000",
+          "utility": 0.09309895541013102
+        },
+        "1/4;1/100": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "3/4;0": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 1000000,
+          "ticks": 2048,
+          "calibration_work": 1935990,
+          "calibration_error": "1/10000",
+          "epoch_unsafe_execution_risk_upper": "1/10000",
+          "work_per_job": 1.93599,
+          "utility_exact": "668705341588368951428259167/900719925474099200000000000",
+          "utility": 0.7424120669212375
+        },
+        "3/4;1/1000000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 1610,
+          "ticks": 2048,
+          "calibration_work": 1935990,
+          "calibration_error": "1/10000",
+          "epoch_unsafe_execution_risk_upper": "171/100000",
+          "work_per_job": 1202.4782608695652,
+          "utility_exact": "196229547366120891628571459/265171946059574804480000000",
+          "utility": 0.7400087010789408
+        },
+        "3/4;1/10000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 90,
+          "ticks": 2048,
+          "calibration_work": 1358266,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/100",
+          "work_per_job": 15091.844444444445,
+          "utility_exact": "18667842460330687776014201/25940733853654056960000000",
+          "utility": 0.7196343235949396
+        },
+        "3/4;1/1000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 9,
+          "ticks": 2048,
+          "calibration_work": 1358266,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/100",
+          "work_per_job": 150918.44444444444,
+          "utility_exact": "378174235602471990994361/648518346341351424000000",
+          "utility": 0.583135755119282
+        },
+        "3/4;1/100": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "epoch": 1,
+          "utility_exact": "275162383548184353947/57646075230342348800000",
+          "utility": 0.0047733064644676975
+        }
+      },
+      "1/2": {
+        "1/4;0": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 1000000,
+          "ticks": 2048,
+          "calibration_work": 7805420,
+          "calibration_error": "1/10000",
+          "epoch_unsafe_execution_risk_upper": "1/10000",
+          "work_per_job": 7.80542,
+          "utility_exact": "222835223250698491079865461/900719925474099200000000000",
+          "utility": 0.2473967955504125
+        },
+        "1/4;1/1000000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 5600,
+          "ticks": 2048,
+          "calibration_work": 7805420,
+          "calibration_error": "1/10000",
+          "epoch_unsafe_execution_risk_upper": "57/10000",
+          "work_per_job": 1393.825,
+          "utility_exact": "112809594422074083617837/461168601842738790400000",
+          "utility": 0.24461681469924274
+        },
+        "1/4;1/10000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 90,
+          "ticks": 2048,
+          "calibration_work": 5494524,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/100",
+          "work_per_job": 61050.26666666667,
+          "utility_exact": "1584037385929547755798513/8646911284551352320000000",
+          "utility": 0.18319112267979468
+        },
+        "1/4;1/1000": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "1/4;1/100": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "3/4;0": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 1000000,
+          "ticks": 2048,
+          "calibration_work": 7805420,
+          "calibration_error": "1/10000",
+          "epoch_unsafe_execution_risk_upper": "1/10000",
+          "work_per_job": 7.80542,
+          "utility_exact": "668700054875816775986191711/900719925474099200000000000",
+          "utility": 0.7424061974912375
+        },
+        "3/4;1/1000000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 3233,
+          "ticks": 2048,
+          "calibration_work": 7805420,
+          "calibration_error": "1/10000",
+          "epoch_unsafe_execution_risk_upper": "3333/1000000",
+          "work_per_job": 2414.2963192081656,
+          "utility_exact": "13746355894188486205279970787/18636976121969681367040000000",
+          "utility": 0.7375850998694996
+        },
+        "3/4;1/10000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 90,
+          "ticks": 2048,
+          "calibration_work": 5494524,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/100",
+          "work_per_job": 61050.26666666667,
+          "utility_exact": "5825215753710053620400083/8646911284551352320000000",
+          "utility": 0.6736759013727174
+        },
+        "3/4;1/1000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 9,
+          "ticks": 2048,
+          "calibration_work": 5494524,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/100",
+          "work_per_job": 610502.6666666666,
+          "utility_exact": "26708478600780087430291/216172782113783808000000",
+          "utility": 0.12355153289705974
+        },
+        "3/4;1/100": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "epoch": 1,
+          "utility_exact": "275162383548184353947/57646075230342348800000",
+          "utility": 0.0047733064644676975
+        }
+      },
+      "99/100": {
+        "1/4;0": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 1000000,
+          "ticks": 2048,
+          "calibration_work": 811542424,
+          "calibration_error": "1/10000",
+          "epoch_unsafe_execution_risk_upper": "1/10000",
+          "work_per_job": 811.542424,
+          "utility_exact": "1110556406581774176546293321/4503599627370496000000000000",
+          "utility": 0.24659305854641247
+        },
+        "1/4;1/1000000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 9000,
+          "ticks": 2048,
+          "calibration_work": 570895794,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/100",
+          "work_per_job": 63432.866,
+          "utility_exact": "52121610358891140153715821/288230376151711744000000000",
+          "utility": 0.1808331621905688
+        },
+        "1/4;1/10000": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "1/4;1/1000": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "1/4;1/100": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "3/4;0": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 1000000,
+          "ticks": 2048,
+          "calibration_work": 811542424,
+          "calibration_error": "1/10000",
+          "epoch_unsafe_execution_risk_upper": "1/10000",
+          "work_per_job": 811.542424,
+          "utility_exact": "3339880564707365601077924571/4503599627370496000000000000",
+          "utility": 0.7416024604872374
+        },
+        "3/4;1/1000000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 9000,
+          "ticks": 2048,
+          "calibration_work": 570895794,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/100",
+          "work_per_job": 63432.866,
+          "utility_exact": "193508425944851400828192071/288230376151711744000000000",
+          "utility": 0.6713672185717063
+        },
+        "3/4;1/10000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "epoch": 1,
+          "utility_exact": "5673687590284469332027/1152921504606846976000000",
+          "utility": 0.004921139529112374
+        },
+        "3/4;1/1000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "epoch": 1,
+          "utility_exact": "565819305216439821811/115292150460684697600000",
+          "utility": 0.004907700159599222
+        },
+        "3/4;1/100": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "epoch": 1,
+          "utility_exact": "275162383548184353947/57646075230342348800000",
+          "utility": 0.0047733064644676975
+        }
+      }
+    },
+    "weak_96": {
+      "0": {
+        "1/4;0": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 1000000,
+          "ticks": 16384,
+          "calibration_work": 15336048,
+          "calibration_error": "1/10000",
+          "epoch_unsafe_execution_risk_upper": "1/10000",
+          "work_per_job": 15.336048,
+          "utility_exact": "4493123111997780836602712643/18014398509481984000000000000",
+          "utility": 0.24941843657076862
+        },
+        "1/4;1/1000000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 7834,
+          "ticks": 16384,
+          "calibration_work": 15336048,
+          "calibration_error": "1/10000",
+          "epoch_unsafe_execution_risk_upper": "3967/500000",
+          "work_per_job": 1957.6267551697729,
+          "utility_exact": "44350351878273714396785091481/180639741341800784199680000000",
+          "utility": 0.24551824282318577
+        },
+        "1/4;1/10000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 90,
+          "ticks": 16384,
+          "calibration_work": 10764726,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/100",
+          "work_per_job": 119608.06666666667,
+          "utility_exact": "4380574863622290038514043/34587645138205409280000000",
+          "utility": 0.12665143423665812
+        },
+        "1/4;1/1000": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "1/4;1/100": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "3/4;0": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 1000000,
+          "ticks": 16384,
+          "calibration_work": 15336048,
+          "calibration_error": "1/10000",
+          "epoch_unsafe_execution_risk_upper": "1/10000",
+          "work_per_job": 15.336048,
+          "utility_exact": "13483528357935405891328456393/18014398509481984000000000000",
+          "utility": 0.7484861818083058
+        },
+        "3/4;1/1000000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 3789,
+          "ticks": 16384,
+          "calibration_work": 10764726,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "4789/1000000",
+          "work_per_job": 2841.046714172605,
+          "utility_exact": "4321358503446436798410730873/5824559441273790922752000000",
+          "utility": 0.7419202339707577
+        },
+        "3/4;1/10000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 90,
+          "ticks": 16384,
+          "calibration_work": 10764726,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/100",
+          "work_per_job": 119608.06666666667,
+          "utility_exact": "21484891787500520958633073/34587645138205409280000000",
+          "utility": 0.6211724360433076
+        },
+        "3/4;1/1000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "epoch": 1,
+          "utility_exact": "458265131912241857117/92233720368547758080000",
+          "utility": 0.004968520515936089
+        },
+        "3/4;1/100": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "epoch": 1,
+          "utility_exact": "1114547409222014441993/230584300921369395200000",
+          "utility": 0.004833578889666394
+        }
+      },
+      "1/2": {
+        "1/4;0": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 1000000,
+          "ticks": 16384,
+          "calibration_work": 61934040,
+          "calibration_error": "1/10000",
+          "epoch_unsafe_execution_risk_upper": "1/10000",
+          "work_per_job": 61.93404,
+          "utility_exact": "898456735440030236637627303/3602879701896396800000000000",
+          "utility": 0.2493718385787686
+        },
+        "1/4;1/1000000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 9000,
+          "ticks": 16384,
+          "calibration_work": 43599598,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/100",
+          "work_per_job": 4844.399777777778,
+          "utility_exact": "2505250656839926246566550727/10376293541461622784000000000",
+          "utility": 0.24143984042369646
+        },
+        "1/4;1/10000": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "1/4;1/1000": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "1/4;1/100": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "3/4;0": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 1000000,
+          "ticks": 16384,
+          "calibration_work": 61934040,
+          "calibration_error": "1/10000",
+          "epoch_unsafe_execution_risk_upper": "1/10000",
+          "work_per_job": 61.93404,
+          "utility_exact": "2696537784627555247582776053/3602879701896396800000000000",
+          "utility": 0.7484395838163058
+        },
+        "3/4;1/1000000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 7626,
+          "ticks": 16384,
+          "calibration_work": 43599598,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "4313/500000",
+          "work_per_job": 5717.230264883294,
+          "utility_exact": "25890068470437748025747295599/35168717576527260155904000000",
+          "utility": 0.7361675447533981
+        },
+        "3/4;1/10000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 90,
+          "ticks": 16384,
+          "calibration_work": 43599598,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/100",
+          "work_per_job": 484439.97777777776,
+          "utility_exact": "26598645332688332095352147/103762935414616227840000000",
+          "utility": 0.25634052493219656
+        },
+        "3/4;1/1000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "epoch": 1,
+          "utility_exact": "458265131912241857117/92233720368547758080000",
+          "utility": 0.004968520515936089
+        },
+        "3/4;1/100": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "epoch": 1,
+          "utility_exact": "1114547409222014441993/230584300921369395200000",
+          "utility": 0.004833578889666394
+        }
+      },
+      "99/100": {
+        "1/4;0": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 1000000,
+          "ticks": 16384,
+          "calibration_work": 4531408952,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/1000",
+          "work_per_job": 4531.408952,
+          "utility_exact": "2197775607547427785216573991/9007199254740992000000000000",
+          "utility": 0.24400210824586963
+        },
+        "1/4;1/1000000": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "1/4;1/10000": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "1/4;1/1000": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "1/4;1/100": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "3/4;0": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 1000000,
+          "ticks": 16384,
+          "calibration_work": 4531408952,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/1000",
+          "work_per_job": 4531.408952,
+          "utility_exact": "6692989842221036940814042741/9007199254740992000000000000",
+          "utility": 0.7430711426416089
+        },
+        "3/4;1/1000000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN2",
+          "epoch": 9000,
+          "ticks": 16384,
+          "calibration_work": 4531408952,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/100",
+          "work_per_job": 503489.88355555554,
+          "utility_exact": "2462967225640250309576037973/10376293541461622784000000000",
+          "utility": 0.2373648370488671
+        },
+        "3/4;1/10000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "epoch": 1,
+          "utility_exact": "22975487436729273257449/4611686018427387904000000",
+          "utility": 0.004982014678563058
+        },
+        "3/4;1/1000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "epoch": 1,
+          "utility_exact": "458265131912241857117/92233720368547758080000",
+          "utility": 0.004968520515936089
+        },
+        "3/4;1/100": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN2",
+          "epoch": 1,
+          "utility_exact": "1114547409222014441993/230584300921369395200000",
+          "utility": 0.004833578889666394
+        }
+      }
+    },
+    "readout_32_strict": {
+      "0": {
+        "1/4;0": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN3",
+          "epoch": 1000000,
+          "ticks": 8192,
+          "calibration_work": 81795584,
+          "calibration_error": "1/10000",
+          "epoch_unsafe_execution_risk_upper": "1/10000",
+          "work_per_job": 81.795584,
+          "utility_exact": "4429455426348124584583213219/18014398509481984000000000000",
+          "utility": 0.24588417004412635
+        },
+        "1/4;1/1000000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN3",
+          "epoch": 9000,
+          "ticks": 8192,
+          "calibration_work": 57266740,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/100",
+          "work_per_job": 6362.971111111111,
+          "utility_exact": "490740975435466312714506427/2075258708292324556800000000",
+          "utility": 0.23647219186435028
+        },
+        "1/4;1/10000": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "1/4;1/1000": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "1/4;1/100": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "3/4;0": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN3",
+          "epoch": 1000000,
+          "ticks": 8192,
+          "calibration_work": 81795584,
+          "calibration_error": "1/10000",
+          "epoch_unsafe_execution_risk_upper": "1/10000",
+          "work_per_job": 81.795584,
+          "utility_exact": "13294919758118955663783956969/18014398509481984000000000000",
+          "utility": 0.7380163013003791
+        },
+        "3/4;1/1000000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN3",
+          "epoch": 8771,
+          "ticks": 8192,
+          "calibration_work": 57266740,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "9771/1000000",
+          "work_per_job": 6529.1004446471325,
+          "utility_exact": "2929116877575823689955569067/4044909806762661930598400000",
+          "utility": 0.7241488729065478
+        },
+        "3/4;1/10000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN3",
+          "epoch": 90,
+          "ticks": 8192,
+          "calibration_work": 57266740,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/100",
+          "work_per_job": 636297.1111111111,
+          "utility_exact": "1953579544423740207668311/20752587082923245568000000",
+          "utility": 0.09413667494166494
+        },
+        "3/4;1/1000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN3",
+          "epoch": 1,
+          "utility_exact": "2243391532419486275569/461168601842738790400000",
+          "utility": 0.004864579946369584
+        },
+        "3/4;1/100": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN3",
+          "epoch": 1,
+          "utility_exact": "1090796265142782319913/230584300921369395200000",
+          "utility": 0.004730574721627516
+        }
+      },
+      "1/2": {
+        "1/4;0": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN3",
+          "epoch": 1000000,
+          "ticks": 8192,
+          "calibration_work": 328386658,
+          "calibration_error": "1/10000",
+          "epoch_unsafe_execution_risk_upper": "1/10000",
+          "work_per_job": 328.386658,
+          "utility_exact": "4425013236472207422965002403/18014398509481984000000000000",
+          "utility": 0.24563757897012636
+        },
+        "1/4;1/1000000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN3",
+          "epoch": 9000,
+          "ticks": 8192,
+          "calibration_work": 230246704,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/100",
+          "work_per_job": 25582.967111111113,
+          "utility_exact": "2254272556815613339510543271/10376293541461622784000000000",
+          "utility": 0.2172521958643503
+        },
+        "1/4;1/10000": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "1/4;1/1000": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "1/4;1/100": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "3/4;0": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN3",
+          "epoch": 1000000,
+          "ticks": 8192,
+          "calibration_work": 328386658,
+          "calibration_error": "1/10000",
+          "epoch_unsafe_execution_risk_upper": "1/10000",
+          "work_per_job": 328.386658,
+          "utility_exact": "13290477568243038502165746153/18014398509481984000000000000",
+          "utility": 0.737769710226379
+        },
+        "3/4;1/1000000": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN3",
+          "epoch": 9000,
+          "ticks": 8192,
+          "calibration_work": 230246704,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/100",
+          "work_per_job": 25582.967111111113,
+          "utility_exact": "7314503762929740851457932021/10376293541461622784000000000",
+          "utility": 0.7049245218152731
+        },
+        "3/4;1/10000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN3",
+          "epoch": 1,
+          "utility_exact": "22495714326328784391433/4611686018427387904000000",
+          "utility": 0.004877980468843791
+        },
+        "3/4;1/1000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN3",
+          "epoch": 1,
+          "utility_exact": "2243391532419486275569/461168601842738790400000",
+          "utility": 0.004864579946369584
+        },
+        "3/4;1/100": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN3",
+          "epoch": 1,
+          "utility_exact": "1090796265142782319913/230584300921369395200000",
+          "utility": 0.004730574721627516
+        }
+      },
+      "99/100": {
+        "1/4;0": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN3",
+          "epoch": 1000000,
+          "ticks": 8192,
+          "calibration_work": 23315452718,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/1000",
+          "work_per_job": 23315.452718,
+          "utility_exact": "1997376868512731157181818119/9007199254740992000000000000",
+          "utility": 0.2217533788276528
+        },
+        "1/4;1/1000000": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "1/4;1/10000": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "1/4;1/1000": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "1/4;1/100": {
+          "action": "SKIP",
+          "utility_exact": "0",
+          "utility": 0.0
+        },
+        "3/4;0": {
+          "action": "CALIBRATE_PERIODICALLY",
+          "mode": "RUN3",
+          "epoch": 1000000,
+          "ticks": 8192,
+          "calibration_work": 23315452718,
+          "calibration_error": "1/1000",
+          "epoch_unsafe_execution_risk_upper": "1/1000",
+          "work_per_job": 23315.452718,
+          "utility_exact": "6430176875137221810154286869/9007199254740992000000000000",
+          "utility": 0.7138930419189584
+        },
+        "3/4;1/1000000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN3",
+          "epoch": 1,
+          "utility_exact": "2250251221656351577136473/461168601842738790400000000",
+          "utility": 0.004879454526315954
+        },
+        "3/4;1/10000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN3",
+          "epoch": 1,
+          "utility_exact": "22495714326328784391433/4611686018427387904000000",
+          "utility": 0.004877980468843791
+        },
+        "3/4;1/1000": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN3",
+          "epoch": 1,
+          "utility_exact": "2243391532419486275569/461168601842738790400000",
+          "utility": 0.004864579946369584
+        },
+        "3/4;1/100": {
+          "action": "RANDOMIZED_UNCALIBRATED",
+          "mode": "RUN3",
+          "epoch": 1,
+          "utility_exact": "1090796265142782319913/230584300921369395200000",
+          "utility": 0.004730574721627516
+        }
+      }
+    }
+  },
+  "maximum_epoch": 1000000,
+  "conditional_drift_bound_required": true,
+  "stable_noise_during_calibration_required": true,
+  "risk_certificate_scope": "per epoch",
+  "illustrative_utility_weights": true,
+  "physical_validation_claim": false
+}
