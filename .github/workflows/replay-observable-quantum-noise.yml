@@ -1,0 +1,26 @@
+name: Replay observable quantum noise and calibration
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'research/quantum_noise/qn081-qn090/**'
+      - '.github/workflows/replay-observable-quantum-noise.yml'
+  pull_request:
+    paths:
+      - 'research/quantum_noise/qn081-qn090/**'
+      - '.github/workflows/replay-observable-quantum-noise.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned NumPy
+        run: python -m pip install -r research/quantum_noise/qn081-qn090/requirements.txt
+      - name: Verify exact replay
+        run: bash research/quantum_noise/qn081-qn090/run_all.sh

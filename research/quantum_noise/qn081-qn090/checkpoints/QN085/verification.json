@@ -1,0 +1,44 @@
+{
+  "checkpoint": "QN085",
+  "status": "PASS",
+  "source_sha256": {
+    "QN081": "55a2b1616ca12e68d2c82b86497b4fb2763ccd0529ff00f306248b017f2030b9",
+    "QN082": "463e59caa83731c06ec2aa657f1bc06ac11bac955332f5b6cf6a822db979f556",
+    "QN083": "90a030836a3fcee9b3abeb3479fa5c2d6b376aeb7690960643a70886d9e8e005",
+    "QN084": "792920bb5320da0f76f9eecd4db7e549692e6a203afaefde678fe44614df05a6"
+  },
+  "independent_audits": {
+    "QN081": {
+      "independent_moment_checks": 54,
+      "equal_record_probability_checks": 1024,
+      "fidelity_exact_checks": 4
+    },
+    "QN082": {
+      "independent_exact_record_moment_and_TV_checks": 112,
+      "unknown_initial_and_saturation_controls": true
+    },
+    "QN083": {
+      "independent_binomial_grid_checks": 798,
+      "grid_max_failure_probability_numeric": 3.163477243331714e-05,
+      "synthetic_count_confidence_boxes_checked": 40,
+      "sufficient_planning_boxes_checked": 8,
+      "discrimination_bounds_reconstructed": 10
+    },
+    "QN084": {
+      "candidate_rows_checked": 224,
+      "independent_sufficient_budget_replays": 204,
+      "cost_selection_checks": 40,
+      "QN083_one_tick_budget_overlaps": 8,
+      "corrupt_planning_box_rejected": true
+    }
+  },
+  "previous_verifier_imports": false,
+  "optimizer_rerun": false,
+  "independent_analytic_confidence_inversion": true,
+  "independent_decimal_grid": 1000000000000000000000000000000,
+  "all_certified_QN084_budgets_independently_checked": true,
+  "fallback_rows_not_claimed_impossible": true,
+  "globally_minimal_sample_count_claim": false,
+  "hardware_measurements_used": false,
+  "physical_validation_claim": false
+}

@@ -1,0 +1,3875 @@
+{
+  "checkpoint": "QN088",
+  "status": "PASS",
+  "source_sha256_QN086": "6178a7b9de647676fb3bb19d7a630716c325d486598d4fcf124cb5f92c1f1807",
+  "mixture_identity_and_pointwise_domination_controls": 241,
+  "confidence_error_spending": "delta/((j+1)*(j+2)), j starts at 0",
+  "standing_confidence_lower": "99/100",
+  "fresh_batches_require_prechosen_sizes_and_duration": true,
+  "conditional_validity_with_adaptive_probe_choice": true,
+  "all_three_observable_parameters_interval_bounded_not_supplied_exactly": true,
+  "policy_library": [
+    "NONE",
+    "RUN1",
+    "BLOCK2",
+    "RUN2",
+    "RUN3"
+  ],
+  "results": {
+    "moderate_16": {
+      "decision": {
+        "policy_bounds": {
+          "NONE": {
+            "fidelity_lower_exact": "1137458981930646829/1152921504606846976",
+            "fidelity_lower": 0.9865883994578859,
+            "fidelity_upper_exact": null,
+            "memory_bits_per_group": 0
+          },
+          "RUN1": {
+            "fidelity_lower_exact": "569974858251893389/576460752303423488",
+            "fidelity_lower": 0.9887487673261124,
+            "fidelity_upper_exact": null,
+            "memory_bits_per_group": 0
+          },
+          "BLOCK2": {
+            "fidelity_lower_exact": "570807402950132513/576460752303423488",
+            "fidelity_lower": 0.9901930021589479,
+            "fidelity_upper_exact": null,
+            "memory_bits_per_group": 2
+          },
+          "RUN2": {
+            "fidelity_lower_exact": "1141931841698691933/1152921504606846976",
+            "fidelity_lower": 0.990467986880076,
+            "fidelity_upper_exact": null,
+            "memory_bits_per_group": 2
+          },
+          "RUN3": {
+            "fidelity_lower_exact": "285326941957354029/288230376151711744",
+            "fidelity_lower": 0.9899266890841877,
+            "fidelity_upper_exact": null,
+            "memory_bits_per_group": 3
+          }
+        },
+        "observable_C_interval": [
+          "18411408850309038153/18446744073709551616",
+          "18441743105901784125/18446744073709551616"
+        ],
+        "observable_B_interval": [
+          "9192992155968032093/9223372036854775808",
+          "9196621021045128295/9223372036854775808"
+        ],
+        "c_interval": [
+          "18444737002540316061/18446744073709551616",
+          "1"
+        ],
+        "upper_mixture_weights": [
+          "16849147511/8796093022208",
+          "17564289640423/17592186044416",
+          "6646966215/4398046511104"
+        ],
+        "lower_mixture_weights": [
+          "4769294555/17592186044416",
+          "34270242939/34359738368",
+          "2165652301/4398046511104"
+        ],
+        "upper_envelope_scale": "17624575800305/17592186044416",
+        "status": "CERTIFIED_ACCEPT",
+        "selected": "RUN2",
+        "certified_fidelity_lower": 0.990467986880076,
+        "probe_needed": false
+      },
+      "looks": [
+        {
+          "look": 1,
+          "conditional_failure_budget": "1/200",
+          "two_tail_three_stat_upper": "819801357942324368558982737884343344422086246400000/192394377780072079377975049842574238329494921531093773",
+          "baseline_trials_fresh": 1024,
+          "baseline_counts": [
+            9,
+            11
+          ],
+          "Bernstein_L": "29/4",
+          "baseline_contrast_intervals": [
+            [
+              "9921905917913935375/10376293541461622784",
+              "20713966276722901867/20752587082923245568"
+            ],
+            [
+              "19764383097607940489/20752587082923245568",
+              "41380295552502074909/41505174165846491136"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 1.0
+              }
+            },
+            "observable_C_interval": [
+              "2280173790397259189/2305843009213693952",
+              "1"
+            ],
+            "observable_B_interval": [
+              "2280173790397259189/2305843009213693952",
+              "2304769459542551185/2305843009213693952"
+            ],
+            "c_interval": [
+              "18343779840597408621/18446744073709551616",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "48960149415/4398046511104",
+              "17588090777421/17592186044416",
+              "48960149415/8796093022208"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "4349086361689/4398046511104",
+              "0"
+            ],
+            "upper_envelope_scale": "17881851673911/17592186044416",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 2,
+          "conditional_failure_budget": "1/600",
+          "two_tail_three_stat_upper": "9108093939412317833890957679241304473600000/5810395924029721007667674717694229558696133581",
+          "baseline_trials_fresh": 8192,
+          "baseline_counts": [
+            76,
+            89
+          ],
+          "Bernstein_L": "33/4",
+          "baseline_contrast_intervals": [
+            [
+              "847228281227129561/864691128455135232",
+              "13732232845813465525/13835058055282163712"
+            ],
+            [
+              "1126675176381165545/1152921504606846976",
+              "4569812819608666803/4611686018427387904"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "906339026844802575/1152921504606846976",
+                "fidelity_lower": 0.7861237935308263,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "116834134361910353/144115188075855872",
+                "fidelity_lower": 0.8106996626921378,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "945015792798592895/1152921504606846976",
+                "fidelity_lower": 0.8196705404682766,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "474045010421906739/576460752303423488",
+                "fidelity_lower": 0.8223370082485518,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "941998352360187279/1152921504606846976",
+                "fidelity_lower": 0.8170533280853446,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 1.0
+              }
+            },
+            "observable_C_interval": [
+              "18352895120985896795/18446744073709551616",
+              "1"
+            ],
+            "observable_B_interval": [
+              "18352895120985896795/18446744073709551616",
+              "4603093265035582333/4611686018427387904"
+            ],
+            "c_interval": [
+              "1149984985140532199/1152921504606846976",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "89501335835/17592186044416",
+              "17575796667983/17592186044416",
+              "22375333959/8796093022208"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "17502684708581/17592186044416",
+              "0"
+            ],
+            "upper_envelope_scale": "2213756083967/2199023255552",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 3,
+          "conditional_failure_budget": "1/1200",
+          "two_tail_three_stat_upper": "47154961148971969413120000000/63683434594041034891752339536687",
+          "baseline_trials_fresh": 65536,
+          "baseline_counts": [
+            605,
+            711
+          ],
+          "Bernstein_L": "9",
+          "baseline_contrast_intervals": [
+            [
+              "2271970176890776401/2305843009213693952",
+              "2282083120414648105/2305843009213693952"
+            ],
+            [
+              "1133294186191344317/1152921504606846976",
+              "3416282005444518653/3458764513820540928"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "1066599822943568915/1152921504606846976",
+                "fidelity_lower": 0.9251278761664574,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "1076543609691835513/1152921504606846976",
+                "fidelity_lower": 0.93375273632262,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "33756985369952279/36028797018963968",
+                "fidelity_lower": 0.9369445599913895,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "67580016904911505/72057594037927936",
+                "fidelity_lower": 0.9378611346548757,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "67449458271230883/72057594037927936",
+                "fidelity_lower": 0.9360492696401779,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 1.0
+              }
+            },
+            "observable_C_interval": [
+              "9192006562394118413/9223372036854775808",
+              "1"
+            ],
+            "observable_B_interval": [
+              "18378621984531796797/18446744073709551616",
+              "18399039564380886097/18446744073709551616"
+            ],
+            "c_interval": [
+              "1150959493003089913/1152921504606846976",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "59824894831/17592186044416",
+              "17569438761755/17592186044416",
+              "32483143415/17592186044416"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "8764895226793/8796093022208",
+              "0"
+            ],
+            "upper_envelope_scale": "17661746800001/17592186044416",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 4,
+          "conditional_failure_budget": "1/2000",
+          "two_tail_three_stat_upper": "71377158265220376792946785696589283328000000/158929889035031274912368712962979177800544733919",
+          "baseline_trials_fresh": 524288,
+          "baseline_counts": [
+            4839,
+            5688
+          ],
+          "Bernstein_L": "19/2",
+          "baseline_contrast_intervals": [
+            [
+              "40961032138373403179/41505174165846491136",
+              "41025746691678936991/41505174165846491136"
+            ],
+            [
+              "40868725431598776185/41505174165846491136",
+              "40938825830825862931/41505174165846491136"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "1129093370218226259/1152921504606846976",
+                "fidelity_lower": 0.9793323879436647,
+                "fidelity_upper_exact": "576338957265236469/576460752303423488",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9997887192879995
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "1131465848417063121/1152921504606846976",
+                "fidelity_lower": 0.9813901847575475,
+                "fidelity_upper_exact": "576338223495058377/576460752303423488",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9997874463996456
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "1133129070056041071/1152921504606846976",
+                "fidelity_lower": 0.9828327995689913,
+                "fidelity_upper_exact": "144094990845464405/144115188075855872",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9998598535611608
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "1133436761295120439/1152921504606846976",
+                "fidelity_lower": 0.9830996791768829,
+                "fidelity_upper_exact": "1152766096909864969/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9998652053098489
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "566415475296716161/576460752303423488",
+                "fidelity_lower": 0.9825742221537748,
+                "fidelity_upper_exact": "576377024593916161/576460752303423488",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.9998547555767279
+              }
+            },
+            "observable_C_interval": [
+              "18411408850309038153/18446744073709551616",
+              "18441743105901784125/18446744073709551616"
+            ],
+            "observable_B_interval": [
+              "9192992155968032093/9223372036854775808",
+              "9196621021045128295/9223372036854775808"
+            ],
+            "c_interval": [
+              "18429067993202527621/18446744073709551616",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "16849147511/8796093022208",
+              "17564289640423/17592186044416",
+              "6646966215/4398046511104"
+            ],
+            "lower_mixture_weights": [
+              "4769294555/17592186044416",
+              "34270242939/34359738368",
+              "2165652301/4398046511104"
+            ],
+            "upper_envelope_scale": "17624575800305/17592186044416",
+            "status": "PROBE_CAN_RESOLVE_IF_SUFFICIENT_CONTRAST",
+            "probe_needed": true,
+            "required_c_sufficient": "4294234091/4294967296",
+            "probe_candidate": "RUN2"
+          },
+          "probe_ticks": 2048,
+          "probe_trials_fresh": 128,
+          "probe_nonzero_count": 6,
+          "probe_contrast_interval": [
+            "6568082318501486975/10376293541461622784",
+            "1"
+          ],
+          "after_probe": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "1137458981930646829/1152921504606846976",
+                "fidelity_lower": 0.9865883994578859,
+                "fidelity_upper_exact": null,
+                "memory_bits_per_group": 0
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "569974858251893389/576460752303423488",
+                "fidelity_lower": 0.9887487673261124,
+                "fidelity_upper_exact": null,
+                "memory_bits_per_group": 0
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "570807402950132513/576460752303423488",
+                "fidelity_lower": 0.9901930021589479,
+                "fidelity_upper_exact": null,
+                "memory_bits_per_group": 2
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "1141931841698691933/1152921504606846976",
+                "fidelity_lower": 0.990467986880076,
+                "fidelity_upper_exact": null,
+                "memory_bits_per_group": 2
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "285326941957354029/288230376151711744",
+                "fidelity_lower": 0.9899266890841877,
+                "fidelity_upper_exact": null,
+                "memory_bits_per_group": 3
+              }
+            },
+            "observable_C_interval": [
+              "18411408850309038153/18446744073709551616",
+              "18441743105901784125/18446744073709551616"
+            ],
+            "observable_B_interval": [
+              "9192992155968032093/9223372036854775808",
+              "9196621021045128295/9223372036854775808"
+            ],
+            "c_interval": [
+              "18444737002540316061/18446744073709551616",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "16849147511/8796093022208",
+              "17564289640423/17592186044416",
+              "6646966215/4398046511104"
+            ],
+            "lower_mixture_weights": [
+              "4769294555/17592186044416",
+              "34270242939/34359738368",
+              "2165652301/4398046511104"
+            ],
+            "upper_envelope_scale": "17624575800305/17592186044416",
+            "status": "CERTIFIED_ACCEPT",
+            "selected": "RUN2",
+            "certified_fidelity_lower": 0.990467986880076,
+            "probe_needed": false
+          }
+        }
+      ],
+      "looks_used": 4,
+      "baseline_trials": 599040,
+      "probe_trials": 128,
+      "total_readout_records": 1797376,
+      "extra_pair_idle_locations": 786432,
+      "weighted_cost_equal_record_and_idle": 2583808,
+      "confidence_lower_simultaneously_all_looks": "99/100",
+      "spent_failure_budget_exact": "1/125",
+      "rounded_expected_counts_not_hardware": true,
+      "design_rates_for_comparison_only": [
+        "1/1000",
+        "1/100000",
+        "1/1000"
+      ]
+    },
+    "moderate_32": {
+      "decision": {
+        "policy_bounds": {
+          "NONE": {
+            "fidelity_lower_exact": "1135940278956854233/1152921504606846976",
+            "fidelity_lower": 0.9852711346070491,
+            "fidelity_upper_exact": null,
+            "memory_bits_per_group": 0
+          },
+          "RUN1": {
+            "fidelity_lower_exact": "142536271363763585/144115188075855872",
+            "fidelity_lower": 0.9890440644516856,
+            "fidelity_upper_exact": null,
+            "memory_bits_per_group": 0
+          },
+          "BLOCK2": {
+            "fidelity_lower_exact": "71341660151213311/72057594037927936",
+            "fidelity_lower": 0.9900644214357506,
+            "fidelity_upper_exact": null,
+            "memory_bits_per_group": 2
+          },
+          "RUN2": {
+            "fidelity_lower_exact": "1141663267596900577/1152921504606846976",
+            "fidelity_lower": 0.9902350359803676,
+            "fidelity_upper_exact": null,
+            "memory_bits_per_group": 2
+          },
+          "RUN3": {
+            "fidelity_lower_exact": "142659081664812255/144115188075855872",
+            "fidelity_lower": 0.9898962321009692,
+            "fidelity_upper_exact": null,
+            "memory_bits_per_group": 3
+          }
+        },
+        "observable_C_interval": [
+          "18425878488000377065/18446744073709551616",
+          "2303409232156345813/2305843009213693952"
+        ],
+        "observable_B_interval": [
+          "9194777951127116373/9223372036854775808",
+          "18389889616172641539/18446744073709551616"
+        ],
+        "c_interval": [
+          "4611329527344173471/4611686018427387904",
+          "2305842766104791217/2305843009213693952"
+        ],
+        "upper_mixture_weights": [
+          "4974743297/4398046511104",
+          "2194473950471/2199023255552",
+          "8992661237/8796093022208"
+        ],
+        "lower_mixture_weights": [
+          "18568245371/17592186044416",
+          "8777483556331/8796093022208",
+          "17160831369/17592186044416"
+        ],
+        "upper_envelope_scale": "8796837949715/8796093022208",
+        "status": "CERTIFIED_ACCEPT",
+        "selected": "RUN2",
+        "certified_fidelity_lower": 0.9902350359803676,
+        "probe_needed": false
+      },
+      "looks": [
+        {
+          "look": 1,
+          "conditional_failure_budget": "1/200",
+          "two_tail_three_stat_upper": "819801357942324368558982737884343344422086246400000/192394377780072079377975049842574238329494921531093773",
+          "baseline_trials_fresh": 1024,
+          "baseline_counts": [
+            9,
+            11
+          ],
+          "Bernstein_L": "29/4",
+          "baseline_contrast_intervals": [
+            [
+              "9921905917913935375/10376293541461622784",
+              "20713966276722901867/20752587082923245568"
+            ],
+            [
+              "19764383097607940489/20752587082923245568",
+              "41380295552502074909/41505174165846491136"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 1.0
+              }
+            },
+            "observable_C_interval": [
+              "2280173790397259189/2305843009213693952",
+              "1"
+            ],
+            "observable_B_interval": [
+              "2280173790397259189/2305843009213693952",
+              "2304769459542551185/2305843009213693952"
+            ],
+            "c_interval": [
+              "18343779840597408621/18446744073709551616",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "48960149415/4398046511104",
+              "17588090777421/17592186044416",
+              "48960149415/8796093022208"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "4349086361689/4398046511104",
+              "0"
+            ],
+            "upper_envelope_scale": "17881851673911/17592186044416",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 2,
+          "conditional_failure_budget": "1/600",
+          "two_tail_three_stat_upper": "9108093939412317833890957679241304473600000/5810395924029721007667674717694229558696133581",
+          "baseline_trials_fresh": 8192,
+          "baseline_counts": [
+            76,
+            89
+          ],
+          "Bernstein_L": "33/4",
+          "baseline_contrast_intervals": [
+            [
+              "847228281227129561/864691128455135232",
+              "13732232845813465525/13835058055282163712"
+            ],
+            [
+              "1126675176381165545/1152921504606846976",
+              "4569812819608666803/4611686018427387904"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 1.0
+              }
+            },
+            "observable_C_interval": [
+              "18352895120985896795/18446744073709551616",
+              "1"
+            ],
+            "observable_B_interval": [
+              "18352895120985896795/18446744073709551616",
+              "4603093265035582333/4611686018427387904"
+            ],
+            "c_interval": [
+              "1149984985140532199/1152921504606846976",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "89501335835/17592186044416",
+              "17575796667983/17592186044416",
+              "22375333959/8796093022208"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "17502684708581/17592186044416",
+              "0"
+            ],
+            "upper_envelope_scale": "2213756083967/2199023255552",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 3,
+          "conditional_failure_budget": "1/1200",
+          "two_tail_three_stat_upper": "47154961148971969413120000000/63683434594041034891752339536687",
+          "baseline_trials_fresh": 65536,
+          "baseline_counts": [
+            605,
+            711
+          ],
+          "Bernstein_L": "9",
+          "baseline_contrast_intervals": [
+            [
+              "2271970176890776401/2305843009213693952",
+              "2282083120414648105/2305843009213693952"
+            ],
+            [
+              "1133294186191344317/1152921504606846976",
+              "3416282005444518653/3458764513820540928"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "695097566694199747/1152921504606846976",
+                "fidelity_lower": 0.6029010335193914,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "192544063341127869/288230376151711744",
+                "fidelity_lower": 0.6680214136756397,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "783072214281186795/1152921504606846976",
+                "fidelity_lower": 0.6792068767493578,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "49154791357573817/72057594037927936",
+                "fidelity_lower": 0.6821597641978013,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "779686204014200477/1152921504606846976",
+                "fidelity_lower": 0.6762699809993379,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 1.0
+              }
+            },
+            "observable_C_interval": [
+              "9192006562394118413/9223372036854775808",
+              "1"
+            ],
+            "observable_B_interval": [
+              "18378621984531796797/18446744073709551616",
+              "18399039564380886097/18446744073709551616"
+            ],
+            "c_interval": [
+              "1150959493003089913/1152921504606846976",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "59824894831/17592186044416",
+              "17569438761755/17592186044416",
+              "32483143415/17592186044416"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "8764895226793/8796093022208",
+              "0"
+            ],
+            "upper_envelope_scale": "17661746800001/17592186044416",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 4,
+          "conditional_failure_budget": "1/2000",
+          "two_tail_three_stat_upper": "71377158265220376792946785696589283328000000/158929889035031274912368712962979177800544733919",
+          "baseline_trials_fresh": 524288,
+          "baseline_counts": [
+            4839,
+            5688
+          ],
+          "Bernstein_L": "19/2",
+          "baseline_contrast_intervals": [
+            [
+              "40961032138373403179/41505174165846491136",
+              "41025746691678936991/41505174165846491136"
+            ],
+            [
+              "40868725431598776185/41505174165846491136",
+              "40938825830825862931/41505174165846491136"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "4096288138246485/4503599627370496",
+                "fidelity_lower": 0.9095586813160328,
+                "fidelity_upper_exact": "1152217866067100813/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9993896908532501
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "133189130697263093/144115188075855872",
+                "fidelity_lower": 0.9241852470619419,
+                "fidelity_upper_exact": "1152377437784900869/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.999528097255735
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "66865436983544375/72057594037927936",
+                "fidelity_lower": 0.927944346134418,
+                "fidelity_upper_exact": "576254158201525671/576460752303423488",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9996416163614396
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "267656107688432209/288230376151711744",
+                "fidelity_lower": 0.9286186669913995,
+                "fidelity_upper_exact": "1152518345176171057/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9996503149355225
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "1069077922717327803/1152921504606846976",
+                "fidelity_lower": 0.9272772850931336,
+                "fidelity_upper_exact": "1152498501208281807/1152921504606846976",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.9996331030370456
+              }
+            },
+            "observable_C_interval": [
+              "18411408850309038153/18446744073709551616",
+              "18441743105901784125/18446744073709551616"
+            ],
+            "observable_B_interval": [
+              "9192992155968032093/9223372036854775808",
+              "9196621021045128295/9223372036854775808"
+            ],
+            "c_interval": [
+              "18429067993202527621/18446744073709551616",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "16849147511/8796093022208",
+              "17564289640423/17592186044416",
+              "6646966215/4398046511104"
+            ],
+            "lower_mixture_weights": [
+              "4769294555/17592186044416",
+              "34270242939/34359738368",
+              "2165652301/4398046511104"
+            ],
+            "upper_envelope_scale": "17624575800305/17592186044416",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 5,
+          "conditional_failure_budget": "1/3000",
+          "two_tail_three_stat_upper": "9410292038930423146506/34545912364427506964488811",
+          "baseline_trials_fresh": 4194304,
+          "baseline_counts": [
+            38715,
+            45505
+          ],
+          "Bernstein_L": "10",
+          "baseline_contrast_intervals": [
+            [
+              "5122821963263106247/5188146770730811392",
+              "41005885519184262469/41505174165846491136"
+            ],
+            [
+              "20446005298368594307/20752587082923245568",
+              "40917274291264246219/41505174165846491136"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "554863997176592957/576460752303423488",
+                "fidelity_lower": 0.9625356018765646,
+                "fidelity_upper_exact": "1146138386588323083/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9941165829664727
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "1116760120280923589/1152921504606846976",
+                "fidelity_lower": 0.9686349988430005,
+                "fidelity_upper_exact": "1148002001043279793/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9957330108390642
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "279659147890193001/288230376151711744",
+                "fidelity_lower": 0.9702625782335751,
+                "fidelity_upper_exact": "143573535943782695/144115188075855872",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.996241533322719
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "1118956702852662067/1152921504606846976",
+                "fidelity_lower": 0.9705402305200586,
+                "fidelity_upper_exact": "1148674398655277581/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9963162228004259
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "559160290736394021/576460752303423488",
+                "fidelity_lower": 0.9699884831744395,
+                "fidelity_upper_exact": "1148503551897185605/1152921504606846976",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.9961680368593976
+              }
+            },
+            "observable_C_interval": [
+              "9210556303641050047/9223372036854775808",
+              "9216020871760154715/9223372036854775808"
+            ],
+            "observable_B_interval": [
+              "4597100343761102437/4611686018427387904",
+              "18391015527517853937/18446744073709551616"
+            ],
+            "c_interval": [
+              "18433923885584354521/18446744073709551616",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "3055508903/2199023255552",
+              "17558601985473/17592186044416",
+              "20809349287/17592186044416"
+            ],
+            "lower_mixture_weights": [
+              "3505308673/4398046511104",
+              "8776072021085/8796093022208",
+              "448481437/549755813888"
+            ],
+            "upper_envelope_scale": "550120481437/549755813888",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 6,
+          "conditional_failure_budget": "1/4200",
+          "two_tail_three_stat_upper": "29123443240901073193057861763341297310594613903360000000/137280832255651972740447895801364955700134046167079938956161",
+          "baseline_trials_fresh": 33554432,
+          "baseline_counts": [
+            309722,
+            364043
+          ],
+          "Bernstein_L": "41/4",
+          "baseline_contrast_intervals": [
+            [
+              "40990181359860381377/41505174165846491136",
+              "40998504294872132203/41505174165846491136"
+            ],
+            [
+              "10225060447014167591/10376293541461622784",
+              "20454632078418469697/20752587082923245568"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "1123359864534888253/1152921504606846976",
+                "fidelity_lower": 0.9743593644893982,
+                "fidelity_upper_exact": "285404591831052407/288230376151711744",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9901960912018102
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "282045160887237221/288230376151711744",
+                "fidelity_lower": 0.9785407237534919,
+                "fidelity_upper_exact": "572370560159793289/576460752303423488",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9929046476671888
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "564757319072416345/576460752303423488",
+                "fidelity_lower": 0.9796977796246448,
+                "fidelity_upper_exact": "1145626182936872517/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9936723171171465
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "1129734185667428743/1152921504606846976",
+                "fidelity_lower": 0.9798882067454148,
+                "fidelity_upper_exact": "1145768065750432727/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9937953808409068
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "564649043528260661/576460752303423488",
+                "fidelity_lower": 0.9795099514963238,
+                "fidelity_upper_exact": "1145486418721979447/1152921504606846976",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.9935510909848082
+              }
+            },
+            "observable_C_interval": [
+              "18424624843460695751/18446744073709551616",
+              "4607131890266375331/4611686018427387904"
+            ],
+            "observable_B_interval": [
+              "4597313614400464525/4611686018427387904",
+              "4597546964364165259/4611686018427387904"
+            ],
+            "c_interval": [
+              "4608920285309716417/4611686018427387904",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "5273635447/4398046511104",
+              "8778265814429/8796093022208",
+              "9363437525/8796093022208"
+            ],
+            "lower_mixture_weights": [
+              "17372620243/17592186044416",
+              "17554225588351/17592186044416",
+              "16420834543/17592186044416"
+            ],
+            "upper_envelope_scale": "274943016339/274877906944",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 7,
+          "conditional_failure_budget": "1/5600",
+          "two_tail_three_stat_upper": "590463603437274614140124528640000000/3573830346680646649459474900268825379497",
+          "baseline_trials_fresh": 268435456,
+          "baseline_counts": [
+            2477779,
+            2912346
+          ],
+          "Bernstein_L": "21/2",
+          "baseline_contrast_intervals": [
+            [
+              "1708036214226210319/1729382256910270464",
+              "13665281600250528869/13835058055282163712"
+            ],
+            [
+              "4544794927559636865/4611686018427387904",
+              "1704432512217773023/1729382256910270464"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "281846394251161149/288230376151711744",
+                "fidelity_lower": 0.9778511134538077,
+                "fidelity_upper_exact": "1139605786375882885/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9884504554926271
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "282887883064702733/288230376151711744",
+                "fidelity_lower": 0.9814645036434433,
+                "fidelity_upper_exact": "571643695179430171/576460752303423488",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9916437379218874
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "1132724957353306051/1152921504606846976",
+                "fidelity_lower": 0.9824822876728039,
+                "fidelity_upper_exact": "572151310171865879/576460752303423488",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9925243095660234
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "283228731605675163/288230376151711744",
+                "fidelity_lower": 0.982647059574998,
+                "fidelity_upper_exact": "1144469327678188521/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9926689051293733
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "1132537641562933877/1152921504606846976",
+                "fidelity_lower": 0.982319817123314,
+                "fidelity_upper_exact": "286034586834290903/288230376151711744",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.992381825445542
+              }
+            },
+            "observable_C_interval": [
+              "18425878488000377065/18446744073709551616",
+              "2303409232156345813/2305843009213693952"
+            ],
+            "observable_B_interval": [
+              "9194777951127116373/9223372036854775808",
+              "18389889616172641539/18446744073709551616"
+            ],
+            "c_interval": [
+              "18436308328985314219/18446744073709551616",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "4974743297/4398046511104",
+              "2194473950471/2199023255552",
+              "8992661237/8796093022208"
+            ],
+            "lower_mixture_weights": [
+              "18568245371/17592186044416",
+              "8777483556331/8796093022208",
+              "17160831369/17592186044416"
+            ],
+            "upper_envelope_scale": "8796837949715/8796093022208",
+            "status": "PROBE_CAN_RESOLVE_IF_SUFFICIENT_CONTRAST",
+            "probe_needed": true,
+            "required_c_sufficient": "4294561195/4294967296",
+            "probe_candidate": "RUN2"
+          },
+          "probe_ticks": 4096,
+          "probe_trials_fresh": 128,
+          "probe_nonzero_count": 11,
+          "probe_contrast_interval": [
+            "1813546307859110549/3458764513820540928",
+            "6826246505753467627/6917529027641081856"
+          ],
+          "after_probe": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "1135940278956854233/1152921504606846976",
+                "fidelity_lower": 0.9852711346070491,
+                "fidelity_upper_exact": null,
+                "memory_bits_per_group": 0
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "142536271363763585/144115188075855872",
+                "fidelity_lower": 0.9890440644516856,
+                "fidelity_upper_exact": null,
+                "memory_bits_per_group": 0
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "71341660151213311/72057594037927936",
+                "fidelity_lower": 0.9900644214357506,
+                "fidelity_upper_exact": null,
+                "memory_bits_per_group": 2
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "1141663267596900577/1152921504606846976",
+                "fidelity_lower": 0.9902350359803676,
+                "fidelity_upper_exact": null,
+                "memory_bits_per_group": 2
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "142659081664812255/144115188075855872",
+                "fidelity_lower": 0.9898962321009692,
+                "fidelity_upper_exact": null,
+                "memory_bits_per_group": 3
+              }
+            },
+            "observable_C_interval": [
+              "18425878488000377065/18446744073709551616",
+              "2303409232156345813/2305843009213693952"
+            ],
+            "observable_B_interval": [
+              "9194777951127116373/9223372036854775808",
+              "18389889616172641539/18446744073709551616"
+            ],
+            "c_interval": [
+              "4611329527344173471/4611686018427387904",
+              "2305842766104791217/2305843009213693952"
+            ],
+            "upper_mixture_weights": [
+              "4974743297/4398046511104",
+              "2194473950471/2199023255552",
+              "8992661237/8796093022208"
+            ],
+            "lower_mixture_weights": [
+              "18568245371/17592186044416",
+              "8777483556331/8796093022208",
+              "17160831369/17592186044416"
+            ],
+            "upper_envelope_scale": "8796837949715/8796093022208",
+            "status": "CERTIFIED_ACCEPT",
+            "selected": "RUN2",
+            "certified_fidelity_lower": 0.9902350359803676,
+            "probe_needed": false
+          }
+        }
+      ],
+      "looks_used": 7,
+      "baseline_trials": 306783232,
+      "probe_trials": 128,
+      "total_readout_records": 920349952,
+      "extra_pair_idle_locations": 1572864,
+      "weighted_cost_equal_record_and_idle": 921922816,
+      "confidence_lower_simultaneously_all_looks": "99/100",
+      "spent_failure_budget_exact": "7/800",
+      "rounded_expected_counts_not_hardware": true,
+      "design_rates_for_comparison_only": [
+        "1/1000",
+        "1/100000",
+        "1/1000"
+      ]
+    },
+    "moderate_64": {
+      "decision": {
+        "policy_bounds": {
+          "NONE": {
+            "fidelity_lower_exact": "247177844819765591/288230376151711744",
+            "fidelity_lower": 0.8575704203003992,
+            "fidelity_upper_exact": "283212969675457531/288230376151711744",
+            "memory_bits_per_group": 0,
+            "fidelity_upper": 0.9825923743942475
+          },
+          "RUN1": {
+            "fidelity_lower_exact": "1021658353131040131/1152921504606846976",
+            "fidelity_lower": 0.8861473648021091,
+            "fidelity_upper_exact": "1139747165247302767/1152921504606846976",
+            "memory_bits_per_group": 0,
+            "fidelity_upper": 0.9885730821162567
+          },
+          "BLOCK2": {
+            "fidelity_lower_exact": "1026126756804656273/1152921504606846976",
+            "fidelity_lower": 0.8900230871784905,
+            "fidelity_upper_exact": "570358930835567781/576460752303423488",
+            "memory_bits_per_group": 2,
+            "fidelity_upper": 0.9894150270534915
+          },
+          "RUN2": {
+            "fidelity_lower_exact": "1026821241890869547/1152921504606846976",
+            "fidelity_lower": 0.8906254569698755,
+            "fidelity_upper_exact": "1140856457512721173/1152921504606846976",
+            "memory_bits_per_group": 2,
+            "fidelity_upper": 0.9895352397835271
+          },
+          "RUN3": {
+            "fidelity_lower_exact": "1025434662540264493/1152921504606846976",
+            "fidelity_lower": 0.8894227910944759,
+            "fidelity_upper_exact": "1140580113854417213/1152921504606846976",
+            "memory_bits_per_group": 3,
+            "fidelity_upper": 0.9892955498677785
+          }
+        },
+        "observable_C_interval": [
+          "9210556303641050047/9223372036854775808",
+          "9216020871760154715/9223372036854775808"
+        ],
+        "observable_B_interval": [
+          "4597100343761102437/4611686018427387904",
+          "18391015527517853937/18446744073709551616"
+        ],
+        "c_interval": [
+          "18433923885584354521/18446744073709551616",
+          "1"
+        ],
+        "upper_mixture_weights": [
+          "3055508903/2199023255552",
+          "17558601985473/17592186044416",
+          "20809349287/17592186044416"
+        ],
+        "lower_mixture_weights": [
+          "3505308673/4398046511104",
+          "8776072021085/8796093022208",
+          "448481437/549755813888"
+        ],
+        "upper_envelope_scale": "550120481437/549755813888",
+        "status": "CERTIFIED_REJECT_LIBRARY",
+        "probe_needed": false
+      },
+      "looks": [
+        {
+          "look": 1,
+          "conditional_failure_budget": "1/200",
+          "two_tail_three_stat_upper": "819801357942324368558982737884343344422086246400000/192394377780072079377975049842574238329494921531093773",
+          "baseline_trials_fresh": 1024,
+          "baseline_counts": [
+            9,
+            11
+          ],
+          "Bernstein_L": "29/4",
+          "baseline_contrast_intervals": [
+            [
+              "9921905917913935375/10376293541461622784",
+              "20713966276722901867/20752587082923245568"
+            ],
+            [
+              "19764383097607940489/20752587082923245568",
+              "41380295552502074909/41505174165846491136"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 1.0
+              }
+            },
+            "observable_C_interval": [
+              "2280173790397259189/2305843009213693952",
+              "1"
+            ],
+            "observable_B_interval": [
+              "2280173790397259189/2305843009213693952",
+              "2304769459542551185/2305843009213693952"
+            ],
+            "c_interval": [
+              "18343779840597408621/18446744073709551616",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "48960149415/4398046511104",
+              "17588090777421/17592186044416",
+              "48960149415/8796093022208"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "4349086361689/4398046511104",
+              "0"
+            ],
+            "upper_envelope_scale": "17881851673911/17592186044416",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 2,
+          "conditional_failure_budget": "1/600",
+          "two_tail_three_stat_upper": "9108093939412317833890957679241304473600000/5810395924029721007667674717694229558696133581",
+          "baseline_trials_fresh": 8192,
+          "baseline_counts": [
+            76,
+            89
+          ],
+          "Bernstein_L": "33/4",
+          "baseline_contrast_intervals": [
+            [
+              "847228281227129561/864691128455135232",
+              "13732232845813465525/13835058055282163712"
+            ],
+            [
+              "1126675176381165545/1152921504606846976",
+              "4569812819608666803/4611686018427387904"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 1.0
+              }
+            },
+            "observable_C_interval": [
+              "18352895120985896795/18446744073709551616",
+              "1"
+            ],
+            "observable_B_interval": [
+              "18352895120985896795/18446744073709551616",
+              "4603093265035582333/4611686018427387904"
+            ],
+            "c_interval": [
+              "1149984985140532199/1152921504606846976",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "89501335835/17592186044416",
+              "17575796667983/17592186044416",
+              "22375333959/8796093022208"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "17502684708581/17592186044416",
+              "0"
+            ],
+            "upper_envelope_scale": "2213756083967/2199023255552",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 3,
+          "conditional_failure_budget": "1/1200",
+          "two_tail_three_stat_upper": "47154961148971969413120000000/63683434594041034891752339536687",
+          "baseline_trials_fresh": 65536,
+          "baseline_counts": [
+            605,
+            711
+          ],
+          "Bernstein_L": "9",
+          "baseline_contrast_intervals": [
+            [
+              "2271970176890776401/2305843009213693952",
+              "2282083120414648105/2305843009213693952"
+            ],
+            [
+              "1133294186191344317/1152921504606846976",
+              "3416282005444518653/3458764513820540928"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 1.0
+              }
+            },
+            "observable_C_interval": [
+              "9192006562394118413/9223372036854775808",
+              "1"
+            ],
+            "observable_B_interval": [
+              "18378621984531796797/18446744073709551616",
+              "18399039564380886097/18446744073709551616"
+            ],
+            "c_interval": [
+              "1150959493003089913/1152921504606846976",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "59824894831/17592186044416",
+              "17569438761755/17592186044416",
+              "32483143415/17592186044416"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "8764895226793/8796093022208",
+              "0"
+            ],
+            "upper_envelope_scale": "17661746800001/17592186044416",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 4,
+          "conditional_failure_budget": "1/2000",
+          "two_tail_three_stat_upper": "71377158265220376792946785696589283328000000/158929889035031274912368712962979177800544733919",
+          "baseline_trials_fresh": 524288,
+          "baseline_counts": [
+            4839,
+            5688
+          ],
+          "Bernstein_L": "19/2",
+          "baseline_contrast_intervals": [
+            [
+              "40961032138373403179/41505174165846491136",
+              "41025746691678936991/41505174165846491136"
+            ],
+            [
+              "40868725431598776185/41505174165846491136",
+              "40938825830825862931/41505174165846491136"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "319337319848723719/576460752303423488",
+                "fidelity_lower": 0.5539619454970954,
+                "fidelity_upper_exact": "1151360931296479325/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9986464184212612
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "370296949205466217/576460752303423488",
+                "fidelity_lower": 0.6423628108693136,
+                "fidelity_upper_exact": "1151914070213435489/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9991261899536213
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "377447615689926017/576460752303423488",
+                "fidelity_lower": 0.6547672398887865,
+                "fidelity_upper_exact": "1152069502681034925/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9992610061288582
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "378578740784211663/576460752303423488",
+                "fidelity_lower": 0.6567294291441103,
+                "fidelity_upper_exact": "1152081429016160981/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.999271350575621
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "752636466686375547/1152921504606846976",
+                "fidelity_lower": 0.6528080738185459,
+                "fidelity_upper_exact": "1152057689707249759/1152921504606846976",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.9992507600073851
+              }
+            },
+            "observable_C_interval": [
+              "18411408850309038153/18446744073709551616",
+              "18441743105901784125/18446744073709551616"
+            ],
+            "observable_B_interval": [
+              "9192992155968032093/9223372036854775808",
+              "9196621021045128295/9223372036854775808"
+            ],
+            "c_interval": [
+              "18429067993202527621/18446744073709551616",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "16849147511/8796093022208",
+              "17564289640423/17592186044416",
+              "6646966215/4398046511104"
+            ],
+            "lower_mixture_weights": [
+              "4769294555/17592186044416",
+              "34270242939/34359738368",
+              "2165652301/4398046511104"
+            ],
+            "upper_envelope_scale": "17624575800305/17592186044416",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 5,
+          "conditional_failure_budget": "1/3000",
+          "two_tail_three_stat_upper": "9410292038930423146506/34545912364427506964488811",
+          "baseline_trials_fresh": 4194304,
+          "baseline_counts": [
+            38715,
+            45505
+          ],
+          "Bernstein_L": "10",
+          "baseline_contrast_intervals": [
+            [
+              "5122821963263106247/5188146770730811392",
+              "41005885519184262469/41505174165846491136"
+            ],
+            [
+              "20446005298368594307/20752587082923245568",
+              "40917274291264246219/41505174165846491136"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "247177844819765591/288230376151711744",
+                "fidelity_lower": 0.8575704203003992,
+                "fidelity_upper_exact": "283212969675457531/288230376151711744",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9825923743942475
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "1021658353131040131/1152921504606846976",
+                "fidelity_lower": 0.8861473648021091,
+                "fidelity_upper_exact": "1139747165247302767/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9885730821162567
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "1026126756804656273/1152921504606846976",
+                "fidelity_lower": 0.8900230871784905,
+                "fidelity_upper_exact": "570358930835567781/576460752303423488",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9894150270534915
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "1026821241890869547/1152921504606846976",
+                "fidelity_lower": 0.8906254569698755,
+                "fidelity_upper_exact": "1140856457512721173/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9895352397835271
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "1025434662540264493/1152921504606846976",
+                "fidelity_lower": 0.8894227910944759,
+                "fidelity_upper_exact": "1140580113854417213/1152921504606846976",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.9892955498677785
+              }
+            },
+            "observable_C_interval": [
+              "9210556303641050047/9223372036854775808",
+              "9216020871760154715/9223372036854775808"
+            ],
+            "observable_B_interval": [
+              "4597100343761102437/4611686018427387904",
+              "18391015527517853937/18446744073709551616"
+            ],
+            "c_interval": [
+              "18433923885584354521/18446744073709551616",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "3055508903/2199023255552",
+              "17558601985473/17592186044416",
+              "20809349287/17592186044416"
+            ],
+            "lower_mixture_weights": [
+              "3505308673/4398046511104",
+              "8776072021085/8796093022208",
+              "448481437/549755813888"
+            ],
+            "upper_envelope_scale": "550120481437/549755813888",
+            "status": "CERTIFIED_REJECT_LIBRARY",
+            "probe_needed": false
+          }
+        }
+      ],
+      "looks_used": 5,
+      "baseline_trials": 4793344,
+      "probe_trials": 0,
+      "total_readout_records": 14380032,
+      "extra_pair_idle_locations": 0,
+      "weighted_cost_equal_record_and_idle": 14380032,
+      "confidence_lower_simultaneously_all_looks": "99/100",
+      "spent_failure_budget_exact": "1/120",
+      "rounded_expected_counts_not_hardware": true,
+      "design_rates_for_comparison_only": [
+        "1/1000",
+        "1/100000",
+        "1/1000"
+      ]
+    },
+    "weak_96": {
+      "decision": {
+        "policy_bounds": {
+          "NONE": {
+            "fidelity_lower_exact": "1151066343642528509/1152921504606846976",
+            "fidelity_lower": 0.9983909043617405,
+            "fidelity_upper_exact": null,
+            "memory_bits_per_group": 0
+          },
+          "RUN1": {
+            "fidelity_lower_exact": "1151723708441442031/1152921504606846976",
+            "fidelity_lower": 0.9989610774362185,
+            "fidelity_upper_exact": null,
+            "memory_bits_per_group": 0
+          },
+          "BLOCK2": {
+            "fidelity_lower_exact": "1151763697089701791/1152921504606846976",
+            "fidelity_lower": 0.9989957620596729,
+            "fidelity_upper_exact": null,
+            "memory_bits_per_group": 2
+          },
+          "RUN2": {
+            "fidelity_lower_exact": "1151771293258213205/1152921504606846976",
+            "fidelity_lower": 0.9990023506855951,
+            "fidelity_upper_exact": null,
+            "memory_bits_per_group": 2
+          },
+          "RUN3": {
+            "fidelity_lower_exact": "1151756140394069659/1152921504606846976",
+            "fidelity_lower": 0.998989207671016,
+            "fidelity_upper_exact": null,
+            "memory_bits_per_group": 3
+          }
+        },
+        "observable_C_interval": [
+          "18444508277989222659/18446744073709551616",
+          "18444946235854826557/18446744073709551616"
+        ],
+        "observable_B_interval": [
+          "18440985534555806003/18446744073709551616",
+          "18441090548872407253/18446744073709551616"
+        ],
+        "c_interval": [
+          "18446652240928868283/18446744073709551616",
+          "9223368308070780279/9223372036854775808"
+        ],
+        "upper_mixture_weights": [
+          "533055239/4398046511104",
+          "8794316478903/8796093022208",
+          "118038097/1099511627776"
+        ],
+        "lower_mixture_weights": [
+          "1714551787/17592186044416",
+          "4397093512123/4398046511104",
+          "1629700239/17592186044416"
+        ],
+        "upper_envelope_scale": "8796326894157/8796093022208",
+        "status": "CERTIFIED_ACCEPT",
+        "selected": "RUN2",
+        "certified_fidelity_lower": 0.9990023506855951,
+        "probe_needed": false
+      },
+      "looks": [
+        {
+          "look": 1,
+          "conditional_failure_budget": "1/200",
+          "two_tail_three_stat_upper": "819801357942324368558982737884343344422086246400000/192394377780072079377975049842574238329494921531093773",
+          "baseline_trials_fresh": 1024,
+          "baseline_counts": [
+            1,
+            1
+          ],
+          "Bernstein_L": "29/4",
+          "baseline_contrast_intervals": [
+            [
+              "20183612261199069485/20752587082923245568",
+              "1"
+            ],
+            [
+              "20183612261199069485/20752587082923245568",
+              "1"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 1.0
+              }
+            },
+            "observable_C_interval": [
+              "4579746016431507123/4611686018427387904",
+              "1"
+            ],
+            "observable_B_interval": [
+              "4579746016431507123/4611686018427387904",
+              "1"
+            ],
+            "c_interval": [
+              "18382753078655311233/18446744073709551616",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "60920719139/8796093022208",
+              "1",
+              "60920719139/17592186044416"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "8735172303069/8796093022208",
+              "0"
+            ],
+            "upper_envelope_scale": "17774948201833/17592186044416",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 2,
+          "conditional_failure_budget": "1/600",
+          "two_tail_three_stat_upper": "9108093939412317833890957679241304473600000/5810395924029721007667674717694229558696133581",
+          "baseline_trials_fresh": 8192,
+          "baseline_counts": [
+            8,
+            9
+          ],
+          "Bernstein_L": "33/4",
+          "baseline_contrast_intervals": [
+            [
+              "13756456790161644043/13835058055282163712",
+              "13833341596561177529/13835058055282163712"
+            ],
+            [
+              "859565968021199383/864691128455135232",
+              "13832512940431792387/13835058055282163712"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "80703774159164773/576460752303423488",
+                "fidelity_lower": 0.13999873163383353,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "21688041793778343/144115188075855872",
+                "fidelity_lower": 0.15049102099053374,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "88513354601306553/576460752303423488",
+                "fidelity_lower": 0.15354619416434623,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "169984129695134025/1152921504606846976",
+                "fidelity_lower": 0.14743773016281764,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 1.0
+              }
+            },
+            "observable_C_interval": [
+              "4605121911626882243/4611686018427387904",
+              "1"
+            ],
+            "observable_B_interval": [
+              "4605121911626882243/4611686018427387904",
+              "18446171894181383301/18446744073709551616"
+            ],
+            "c_interval": [
+              "9216805592612507279/9223372036854775808",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "3130010033/2199023255552",
+              "4397978301989/4398046511104",
+              "3130010033/4398046511104"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "2195893245519/2199023255552",
+              "0"
+            ],
+            "upper_envelope_scale": "550921041511/549755813888",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 3,
+          "conditional_failure_budget": "1/1200",
+          "two_tail_three_stat_upper": "47154961148971969413120000000/63683434594041034891752339536687",
+          "baseline_trials_fresh": 65536,
+          "baseline_counts": [
+            61,
+            72
+          ],
+          "Bernstein_L": "9",
+          "baseline_contrast_intervals": [
+            [
+              "4601530211706147721/4611686018427387904",
+              "13825677878174762803/13835058055282163712"
+            ],
+            [
+              "3450183233217371585/3458764513820540928",
+              "4607791959916015133/4611686018427387904"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "1065498571913126759/1152921504606846976",
+                "fidelity_lower": 0.9241726931587316,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "1082904549280168749/1152921504606846976",
+                "fidelity_lower": 0.9392699719391959,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "541730225452863379/576460752303423488",
+                "fidelity_lower": 0.9397521397392905,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "270916776694871545/288230376151711744",
+                "fidelity_lower": 0.93993138513712,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "67703401092467067/72057594037927936",
+                "fidelity_lower": 0.9395734342286114,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 1.0
+              }
+            },
+            "observable_C_interval": [
+              "18436579869318841607/18446744073709551616",
+              "1"
+            ],
+            "observable_B_interval": [
+              "18436579869318841607/18446744073709551616",
+              "4610904138180465135/4611686018427387904"
+            ],
+            "c_interval": [
+              "2305207658907293815/2305843009213693952",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "9693340675/17592186044416",
+              "17590694726197/17592186044416",
+              "2423335169/8796093022208"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "17582492703741/17592186044416",
+              "0"
+            ],
+            "upper_envelope_scale": "8802617368605/8796093022208",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 4,
+          "conditional_failure_budget": "1/2000",
+          "two_tail_three_stat_upper": "71377158265220376792946785696589283328000000/158929889035031274912368712962979177800544733919",
+          "baseline_trials_fresh": 524288,
+          "baseline_counts": [
+            486,
+            572
+          ],
+          "Bernstein_L": "19/2",
+          "baseline_contrast_intervals": [
+            [
+              "41442307615495385963/41505174165846491136",
+              "41463371844152201959/41505174165846491136"
+            ],
+            [
+              "20716187984417700151/20752587082923245568",
+              "41455153448607292645/41505174165846491136"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "279740079239040371/288230376151711744",
+                "fidelity_lower": 0.9705433652551512,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "35176941121278363/36028797018963968",
+                "fidelity_lower": 0.9763562492181678,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "1125862873753084789/1152921504606846976",
+                "fidelity_lower": 0.9765303789150942,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "1125940413054230987/1152921504606846976",
+                "fidelity_lower": 0.9765976335380988,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "281446401854907417/288230376151711744",
+                "fidelity_lower": 0.9764633610538206,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 1.0
+              }
+            },
+            "observable_C_interval": [
+              "9219923934042458637/9223372036854775808",
+              "1"
+            ],
+            "observable_B_interval": [
+              "4609938732589575091/4611686018427387904",
+              "18442097616034540903/18446744073709551616"
+            ],
+            "c_interval": [
+              "18443295648573797057/18446744073709551616",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "6576734185/17592186044416",
+              "17589970440743/17592186044416",
+              "1666341627/8796093022208"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "17585564994069/17592186044416",
+              "0"
+            ],
+            "upper_envelope_scale": "8799939929091/8796093022208",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 5,
+          "conditional_failure_budget": "1/3000",
+          "two_tail_three_stat_upper": "9410292038930423146506/34545912364427506964488811",
+          "baseline_trials_fresh": 4194304,
+          "baseline_counts": [
+            3890,
+            4577
+          ],
+          "Bernstein_L": "10",
+          "baseline_contrast_intervals": [
+            [
+              "5181248580440540851/5188146770730811392",
+              "41457442248505884223/41505174165846491136"
+            ],
+            [
+              "1295019150927925189/1297036692682702848",
+              "10362172390105033591/10376293541461622784"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "1143619601395744821/1152921504606846976",
+                "fidelity_lower": 0.9919318850642185,
+                "fidelity_upper_exact": "1152886807880144375/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9999699053868247
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "1145585987891836439/1152921504606846976",
+                "fidelity_lower": 0.9936374534730255,
+                "fidelity_upper_exact": "1152901245256614965/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9999824278147722
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "286422854118286161/288230376151711744",
+                "fidelity_lower": 0.9937288981905427,
+                "fidelity_upper_exact": "1152905064925375015/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9999857408493065
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "1145714233302636911/1152921504606846976",
+                "fidelity_lower": 0.9937486886354264,
+                "fidelity_upper_exact": "288226315344912155/288230376151711744",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9999859112462267
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "1145668706364682497/1152921504606846976",
+                "fidelity_lower": 0.993709200311397,
+                "fidelity_upper_exact": "576452435290340123/576460752303423488",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.9999855722821542
+              }
+            },
+            "observable_C_interval": [
+              "4610749879228200245/4611686018427387904",
+              "9223227500980923133/9223372036854775808"
+            ],
+            "observable_B_interval": [
+              "4610152322335572107/4611686018427387904",
+              "18441438238602086015/18446744073709551616"
+            ],
+            "c_interval": [
+              "4611217925071689607/4611686018427387904",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "892771911/4398046511104",
+              "17589518184931/17592186044416",
+              "1393726497/8796093022208"
+            ],
+            "lower_mixture_weights": [
+              "275680301/17592186044416",
+              "8793737603725/8796093022208",
+              "93059439/2199023255552"
+            ],
+            "upper_envelope_scale": "17595876725569/17592186044416",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 6,
+          "conditional_failure_budget": "1/4200",
+          "two_tail_three_stat_upper": "29123443240901073193057861763341297310594613903360000000/137280832255651972740447895801364955700134046167079938956161",
+          "baseline_trials_fresh": 33554432,
+          "baseline_counts": [
+            31122,
+            36618
+          ],
+          "Bernstein_L": "41/4",
+          "baseline_contrast_intervals": [
+            [
+              "2590781598745875929/2594073385365405696",
+              "41455151794527870859/41505174165846491136"
+            ],
+            [
+              "10360832407133398013/10376293541461622784",
+              "41446199009500897663/41505174165846491136"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "1148668662436020691/1152921504606846976",
+                "fidelity_lower": 0.9963112474233218,
+                "fidelity_upper_exact": "576125035089551315/576460752303423488",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9994176234678064
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "1149581252921110817/1152921504606846976",
+                "fidelity_lower": 0.9971027934925412,
+                "fidelity_upper_exact": "288126501644536531/288230376151711744",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9996396129076953
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "574817274453416399/576460752303423488",
+                "fidelity_lower": 0.9971490203913448,
+                "fidelity_upper_exact": "1152525195721905345/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9996562568367768
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "71852818732030275/72057594037927936",
+                "fidelity_lower": 0.9971581717564719,
+                "fidelity_upper_exact": "576264087571947905/576460752303423488",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9996588410734126
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "1149624051072491367/1152921504606846976",
+                "fidelity_lower": 0.9971399149715053,
+                "fidelity_upper_exact": "1152522233940956909/1152921504606846976",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.9996536879013058
+              }
+            },
+            "observable_C_interval": [
+              "9222056784037585401/9223372036854775808",
+              "18445340779574614927/18446744073709551616"
+            ],
+            "observable_B_interval": [
+              "4610222305442943253/4611686018427387904",
+              "18441183518710859659/18446744073709551616"
+            ],
+            "c_interval": [
+              "9222714387000128033/9223372036854775808",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "2508645663/17592186044416",
+              "17588865422385/17592186044416",
+              "2122668173/17592186044416"
+            ],
+            "lower_mixture_weights": [
+              "669142787/8796093022208",
+              "549629372207/549755813888",
+              "349289103/4398046511104"
+            ],
+            "upper_envelope_scale": "17593496736221/17592186044416",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 7,
+          "conditional_failure_budget": "1/5600",
+          "two_tail_three_stat_upper": "590463603437274614140124528640000000/3573830346680646649459474900268825379497",
+          "baseline_trials_fresh": 268435456,
+          "baseline_counts": [
+            248975,
+            292941
+          ],
+          "Bernstein_L": "21/2",
+          "baseline_contrast_intervals": [
+            [
+              "3454447631389640069/3458764513820540928",
+              "1727263159530896501/1729382256910270464"
+            ],
+            [
+              "1726844486887776127/1729382256910270464",
+              "13815097265847665597/13835058055282163712"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "1149925295429182445/1152921504606846976",
+                "fidelity_lower": 0.9974012028002841,
+                "fidelity_upper_exact": "287950758959229189/288230376151711744",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9990298829838276
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "1150574260972808609/1152921504606846976",
+                "fidelity_lower": 0.9979640906820982,
+                "fidelity_upper_exact": "1152223159040357787/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9993942817757334
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "1150614259642519269/1152921504606846976",
+                "fidelity_lower": 0.9979987839977758,
+                "fidelity_upper_exact": "576125535367194643/576460752303423488",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9994184913111788
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "1150621764129188249/1152921504606846976",
+                "fidelity_lower": 0.9980052931023756,
+                "fidelity_upper_exact": "288063983984776283/288230376151711744",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9994227112035968
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "575303396993018129/576460752303423488",
+                "fidelity_lower": 0.9979923085729934,
+                "fidelity_upper_exact": "576123116346051561/576460752303423488",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.999414294978413
+              }
+            },
+            "observable_C_interval": [
+              "18444508277989222659/18446744073709551616",
+              "18444946235854826557/18446744073709551616"
+            ],
+            "observable_B_interval": [
+              "18440985534555806003/18446744073709551616",
+              "18441090548872407253/18446744073709551616"
+            ],
+            "c_interval": [
+              "18445626141974266417/18446744073709551616",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "533055239/4398046511104",
+              "8794316478903/8796093022208",
+              "118038097/1099511627776"
+            ],
+            "lower_mixture_weights": [
+              "1714551787/17592186044416",
+              "4397093512123/4398046511104",
+              "1629700239/17592186044416"
+            ],
+            "upper_envelope_scale": "8796326894157/8796093022208",
+            "status": "PROBE_CAN_RESOLVE_IF_SUFFICIENT_CONTRAST",
+            "probe_needed": true,
+            "required_c_sufficient": "4294945239/4294967296",
+            "probe_candidate": "RUN2"
+          },
+          "probe_ticks": 131072,
+          "probe_trials_fresh": 128,
+          "probe_nonzero_count": 28,
+          "probe_contrast_interval": [
+            "13/48",
+            "6214164686945826037/6917529027641081856"
+          ],
+          "after_probe": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "1151066343642528509/1152921504606846976",
+                "fidelity_lower": 0.9983909043617405,
+                "fidelity_upper_exact": null,
+                "memory_bits_per_group": 0
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "1151723708441442031/1152921504606846976",
+                "fidelity_lower": 0.9989610774362185,
+                "fidelity_upper_exact": null,
+                "memory_bits_per_group": 0
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "1151763697089701791/1152921504606846976",
+                "fidelity_lower": 0.9989957620596729,
+                "fidelity_upper_exact": null,
+                "memory_bits_per_group": 2
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "1151771293258213205/1152921504606846976",
+                "fidelity_lower": 0.9990023506855951,
+                "fidelity_upper_exact": null,
+                "memory_bits_per_group": 2
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "1151756140394069659/1152921504606846976",
+                "fidelity_lower": 0.998989207671016,
+                "fidelity_upper_exact": null,
+                "memory_bits_per_group": 3
+              }
+            },
+            "observable_C_interval": [
+              "18444508277989222659/18446744073709551616",
+              "18444946235854826557/18446744073709551616"
+            ],
+            "observable_B_interval": [
+              "18440985534555806003/18446744073709551616",
+              "18441090548872407253/18446744073709551616"
+            ],
+            "c_interval": [
+              "18446652240928868283/18446744073709551616",
+              "9223368308070780279/9223372036854775808"
+            ],
+            "upper_mixture_weights": [
+              "533055239/4398046511104",
+              "8794316478903/8796093022208",
+              "118038097/1099511627776"
+            ],
+            "lower_mixture_weights": [
+              "1714551787/17592186044416",
+              "4397093512123/4398046511104",
+              "1629700239/17592186044416"
+            ],
+            "upper_envelope_scale": "8796326894157/8796093022208",
+            "status": "CERTIFIED_ACCEPT",
+            "selected": "RUN2",
+            "certified_fidelity_lower": 0.9990023506855951,
+            "probe_needed": false
+          }
+        }
+      ],
+      "looks_used": 7,
+      "baseline_trials": 306783232,
+      "probe_trials": 128,
+      "total_readout_records": 920349952,
+      "extra_pair_idle_locations": 50331648,
+      "weighted_cost_equal_record_and_idle": 970681600,
+      "confidence_lower_simultaneously_all_looks": "99/100",
+      "spent_failure_budget_exact": "7/800",
+      "rounded_expected_counts_not_hardware": true,
+      "design_rates_for_comparison_only": [
+        "1/10000",
+        "1/1000000",
+        "1/10000"
+      ]
+    },
+    "readout_32_strict": {
+      "decision": {
+        "policy_bounds": {
+          "NONE": {
+            "fidelity_lower_exact": "566351956824477605/576460752303423488",
+            "fidelity_lower": 0.9824640351688244,
+            "fidelity_upper_exact": "1135495302093616567/1152921504606846976",
+            "memory_bits_per_group": 0,
+            "fidelity_upper": 0.9848851787015865
+          },
+          "RUN1": {
+            "fidelity_lower_exact": "268860289307734453/288230376151711744",
+            "fidelity_lower": 0.9327965112400862,
+            "fidelity_upper_exact": "1080338517023623979/1152921504606846976",
+            "memory_bits_per_group": 0,
+            "fidelity_upper": 0.937044293741425
+          },
+          "BLOCK2": {
+            "fidelity_lower_exact": "567446631296511677/576460752303423488",
+            "fidelity_lower": 0.9843629926740144,
+            "fidelity_upper_exact": "142055532643358859/144115188075855872",
+            "memory_bits_per_group": 2,
+            "fidelity_upper": 0.9857082694752971
+          },
+          "RUN2": {
+            "fidelity_lower_exact": "1134710193802980715/1152921504606846976",
+            "fidelity_lower": 0.9842042058101116,
+            "fidelity_upper_exact": "568114028274521637/576460752303423488",
+            "memory_bits_per_group": 2,
+            "fidelity_upper": 0.9855207418795643
+          },
+          "RUN3": {
+            "fidelity_lower_exact": "141885675010939937/144115188075855872",
+            "fidelity_lower": 0.9845296453851733,
+            "fidelity_upper_exact": "568334123084872933/576460752303423488",
+            "memory_bits_per_group": 3,
+            "fidelity_upper": 0.9859025455140213
+          }
+        },
+        "observable_C_interval": [
+          "9222040512440871131/9223372036854775808",
+          "9222686738326987957/9223372036854775808"
+        ],
+        "observable_B_interval": [
+          "141216206630492333/144115188075855872",
+          "9037995430269165745/9223372036854775808"
+        ],
+        "c_interval": [
+          "144104785165906835/144115188075855872",
+          "1"
+        ],
+        "upper_mixture_weights": [
+          "2539681271/17592186044416",
+          "2176842948031/2199023255552",
+          "176286233879/17592186044416"
+        ],
+        "lower_mixture_weights": [
+          "653551605/8796093022208",
+          "17413976418297/17592186044416",
+          "21939883491/2199023255552"
+        ],
+        "upper_envelope_scale": "8796784749699/8796093022208",
+        "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+        "probe_needed": false
+      },
+      "looks": [
+        {
+          "look": 1,
+          "conditional_failure_budget": "1/200",
+          "two_tail_three_stat_upper": "819801357942324368558982737884343344422086246400000/192394377780072079377975049842574238329494921531093773",
+          "baseline_trials_fresh": 1024,
+          "baseline_counts": [
+            60,
+            60
+          ],
+          "Bernstein_L": "29/4",
+          "baseline_contrast_intervals": [
+            [
+              "36062696433914263981/41505174165846491136",
+              "39616678673713919723/41505174165846491136"
+            ],
+            [
+              "36062696433914263981/41505174165846491136",
+              "39616678673713919723/41505174165846491136"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 1.0
+              }
+            },
+            "observable_C_interval": [
+              "17809786422437587681/18446744073709551616",
+              "1"
+            ],
+            "observable_B_interval": [
+              "17809786422437587681/18446744073709551616",
+              "9116616422106795695/9223372036854775808"
+            ],
+            "c_interval": [
+              "18125467501340024953/18446744073709551616",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "607450152657/17592186044416",
+              "17490375956499/17592186044416",
+              "303725076329/17592186044416"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "16984735891759/17592186044416",
+              "0"
+            ],
+            "upper_envelope_scale": "18401551185485/17592186044416",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 2,
+          "conditional_failure_budget": "1/600",
+          "two_tail_three_stat_upper": "9108093939412317833890957679241304473600000/5810395924029721007667674717694229558696133581",
+          "baseline_trials_fresh": 8192,
+          "baseline_counts": [
+            479,
+            481
+          ],
+          "Bernstein_L": "33/4",
+          "baseline_contrast_intervals": [
+            [
+              "4176653626504605935/4611686018427387904",
+              "12944632458764618351/13835058055282163712"
+            ],
+            [
+              "1565630367240268805/1729382256910270464",
+              "12940545559198367011/13835058055282163712"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1152921501872978253/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9999999976287469
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1152921491283543217/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.999999988443876
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1152921501872764725/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9999999976285616
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "576460750936188765/576460752303423488",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9999999976282258
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "72057593867111323/72057594037927936",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.9999999976294432
+              }
+            },
+            "observable_C_interval": [
+              "2268164167935904849/2305843009213693952",
+              "1"
+            ],
+            "observable_B_interval": [
+              "8997708292098060877/9223372036854775808",
+              "9071245305351933231/9223372036854775808"
+            ],
+            "c_interval": [
+              "9147703965812624499/9223372036854775808",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "287466745589/17592186044416",
+              "17447106687743/17592186044416",
+              "215209717519/17592186044416"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "17233242954103/17592186044416",
+              "672991939/8796093022208"
+            ],
+            "upper_envelope_scale": "17949783150851/17592186044416",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 3,
+          "conditional_failure_budget": "1/1200",
+          "two_tail_three_stat_upper": "47154961148971969413120000000/63683434594041034891752339536687",
+          "baseline_trials_fresh": 65536,
+          "baseline_counts": [
+            3836,
+            3845
+          ],
+          "Bernstein_L": "9",
+          "baseline_contrast_intervals": [
+            [
+              "12677902119206447317/13835058055282163712",
+              "12827613614152104913/13835058055282163712"
+            ],
+            [
+              "1584410277435998315/1729382256910270464",
+              "12825167031895133359/13835058055282163712"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1152119447857456991/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9993043266638838
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1149161513346969827/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9967387274460118
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "36003441709798141/36028797018963968",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9992962487991902
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "288025310348683761/288230376151711744",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9992885350747347
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1152119284897325767/1152921504606846976",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.9993041853185012
+              }
+            },
+            "observable_C_interval": [
+              "18336886906428771785/18446744073709551616",
+              "1"
+            ],
+            "observable_B_interval": [
+              "18048300972442673241/18446744073709551616",
+              "18101349070727642903/18446744073709551616"
+            ],
+            "c_interval": [
+              "4597933366412072223/4611686018427387904",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "104767958909/17592186044416",
+              "17427488872737/17592186044416",
+              "94996238057/8796093022208"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "17349809588847/17592186044416",
+              "112313192225/17592186044416"
+            ],
+            "upper_envelope_scale": "1107640581735/1099511627776",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 4,
+          "conditional_failure_budget": "1/2000",
+          "two_tail_three_stat_upper": "71377158265220376792946785696589283328000000/158929889035031274912368712962979177800544733919",
+          "baseline_trials_fresh": 524288,
+          "baseline_counts": [
+            30685,
+            30764
+          ],
+          "Bernstein_L": "19/2",
+          "baseline_contrast_intervals": [
+            [
+              "38184333173858036543/41505174165846491136",
+              "19173103293337329725/20752587082923245568"
+            ],
+            [
+              "9543972702523282595/10376293541461622784",
+              "38337971568752838061/41505174165846491136"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "893981553325200561/1152921504606846976",
+                "fidelity_lower": 0.7754053938217186,
+                "fidelity_upper_exact": "1147303438721217901/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9951271046093074
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "411452398613249105/576460752303423488",
+                "fidelity_lower": 0.7137561351213703,
+                "fidelity_upper_exact": "1127089298867889487/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9775941331341839
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "968278231154565529/1152921504606846976",
+                "fidelity_lower": 0.8398474894305611,
+                "fidelity_upper_exact": "573608259134179635/576460752303423488",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9950517131342492
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "485365711969086553/576460752303423488",
+                "fidelity_lower": 0.8419752949869715,
+                "fidelity_upper_exact": "1147133872473094075/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9949800293336305
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "482930635562444209/576460752303423488",
+                "fidelity_lower": 0.8377511107785719,
+                "fidelity_upper_exact": "1147301399253108645/1152921504606846976",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.9951253356527036
+              }
+            },
+            "observable_C_interval": [
+              "18405732613147318707/18446744073709551616",
+              "1"
+            ],
+            "observable_B_interval": [
+              "4516535973899809079/4611686018427387904",
+              "2260657539284740597/2305843009213693952"
+            ],
+            "c_interval": [
+              "9213113466736664485/9223372036854775808",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "39111576617/17592186044416",
+              "17419817155833/17592186044416",
+              "90742153671/8796093022208"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "8695572974383/8796093022208",
+              "152813100275/17592186044416"
+            ],
+            "upper_envelope_scale": "1102525814987/1099511627776",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 5,
+          "conditional_failure_budget": "1/3000",
+          "two_tail_three_stat_upper": "9410292038930423146506/34545912364427506964488811",
+          "baseline_trials_fresh": 4194304,
+          "baseline_counts": [
+            245477,
+            246112
+          ],
+          "Bernstein_L": "10",
+          "baseline_contrast_intervals": [
+            [
+              "38236905033798367409/41505174165846491136",
+              "38295463437690063709/41505174165846491136"
+            ],
+            [
+              "19114244483943181891/20752587082923245568",
+              "9571780736726801161/10376293541461622784"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "68139759325612279/72057594037927936",
+                "fidelity_lower": 0.9456291211963935,
+                "fidelity_upper_exact": "1142026588125303371/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9905501663053299
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "512638957033643143/576460752303423488",
+                "fidelity_lower": 0.8892868334665265,
+                "fidelity_upper_exact": "1103206910414091985/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9568794631775839
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "1109224482117116485/1152921504606846976",
+                "fidelity_lower": 0.9620988746283891,
+                "fidelity_upper_exact": "1141843251039871127/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9903911467322716
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "554804932461493287/576460752303423488",
+                "fidelity_lower": 0.9624331409286794,
+                "fidelity_upper_exact": "1141669200651430397/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9902401820848561
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "1108859898420263433/1152921504606846976",
+                "fidelity_lower": 0.9617826486794443,
+                "fidelity_upper_exact": "571010948461623409/576460752303423488",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.9905460973361608
+              }
+            },
+            "observable_C_interval": [
+              "9215303185896412091/9223372036854775808",
+              "1"
+            ],
+            "observable_B_interval": [
+              "9036179507685803421/9223372036854775808",
+              "18079274332303858453/18446744073709551616"
+            ],
+            "c_interval": [
+              "18438673457267547705/18446744073709551616",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "3847527961/4398046511104",
+              "17416962817199/17592186044416",
+              "44630176823/4398046511104"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "8702985140601/8796093022208",
+              "167528171295/17592186044416"
+            ],
+            "upper_envelope_scale": "17610873636335/17592186044416",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 6,
+          "conditional_failure_budget": "1/4200",
+          "two_tail_three_stat_upper": "29123443240901073193057861763341297310594613903360000000/137280832255651972740447895801364955700134046167079938956161",
+          "baseline_trials_fresh": 33554432,
+          "baseline_counts": [
+            1963819,
+            1968892
+          ],
+          "Bernstein_L": "41/4",
+          "baseline_contrast_intervals": [
+            [
+              "38255824357235036675/41505174165846491136",
+              "9569191167556720891/10376293541461622784"
+            ],
+            [
+              "19123722058064375005/20752587082923245568",
+              "38268411443893517173/41505174165846491136"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "561071714456602517/576460752303423488",
+                "fidelity_lower": 0.973304274774424,
+                "fidelity_upper_exact": "569553864180727673/576460752303423488",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9880184590276142
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "530564275649051575/576460752303423488",
+                "fidelity_lower": 0.9203823044830396,
+                "fidelity_upper_exact": "545034091550301763/576460752303423488",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9454834338200008
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "564543406171156671/576460752303423488",
+                "fidelity_lower": 0.9793266998930154,
+                "fidelity_upper_exact": "284717128393656603/288230376151711744",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9878109732743577
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "564527114726231509/576460752303423488",
+                "fidelity_lower": 0.979298438741046,
+                "fidelity_upper_exact": "1138641544364490577/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9876141088657845
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "141141561595800791/144115188075855872",
+                "fidelity_lower": 0.9793663213450486,
+                "fidelity_upper_exact": "569550711497753241/576460752303423488",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.9880129899944461
+              }
+            },
+            "observable_C_interval": [
+              "2304959685511610971/2305843009213693952",
+              "1"
+            ],
+            "observable_B_interval": [
+              "2259324264549231011/2305843009213693952",
+              "18077067007767463289/18446744073709551616"
+            ],
+            "c_interval": [
+              "18443210440452224373/18446744073709551616",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "3369612511/8796093022208",
+              "2176988785355/2199023255552",
+              "22181866009/2199023255552"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "17411361503833/17592186044416",
+              "172906149065/17592186044416"
+            ],
+            "upper_envelope_scale": "8800052217967/8796093022208",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 7,
+          "conditional_failure_budget": "1/5600",
+          "two_tail_three_stat_upper": "590463603437274614140124528640000000/3573830346680646649459474900268825379497",
+          "baseline_trials_fresh": 268435456,
+          "baseline_counts": [
+            15710552,
+            15751138
+          ],
+          "Bernstein_L": "21/2",
+          "baseline_contrast_intervals": [
+            [
+              "4251395992396503049/4611686018427387904",
+              "12756684864640295413/13835058055282163712"
+            ],
+            [
+              "199240583082324259/216172782113783808",
+              "6376948713597897941/6917529027641081856"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "282478320979832923/288230376151711744",
+                "fidelity_lower": 0.980043549716456,
+                "fidelity_upper_exact": "1137612210785912723/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9867213043040993
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "1070701979701422593/1152921504606846976",
+                "fidelity_lower": 0.9286859299814503,
+                "fidelity_upper_exact": "1084285622974837797/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9404678624192941
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "1133314753080455679/1152921504606846976",
+                "fidelity_lower": 0.9829938539197625,
+                "fidelity_upper_exact": "568764283318322993/576460752303423488",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9866487545694188
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "70822795848013333/72057594037927936",
+                "fidelity_lower": 0.9828637327348918,
+                "fidelity_upper_exact": "1137285287709305829/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9864377437361851
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "141684381278945735/144115188075855872",
+                "fidelity_lower": 0.983132889535344,
+                "fidelity_upper_exact": "17777789223961373/18014398509481984",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.9868655461687454
+              }
+            },
+            "observable_C_interval": [
+              "2305365082623335893/2305843009213693952",
+              "18446533957161595489/18446744073709551616"
+            ],
+            "observable_B_interval": [
+              "9037695059762220313/9223372036854775808",
+              "18076274709391928109/18446744073709551616"
+            ],
+            "c_interval": [
+              "2305604033534893221/2305843009213693952",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "3646290515/17592186044416",
+              "4353858073539/4398046511104",
+              "22121896603/2199023255552"
+            ],
+            "lower_mixture_weights": [
+              "200382755/17592186044416",
+              "17413287534957/17592186044416",
+              "174830413625/17592186044416"
+            ],
+            "upper_envelope_scale": "17596053757495/17592186044416",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 8,
+          "conditional_failure_budget": "1/7200",
+          "two_tail_three_stat_upper": "832098378311459234087367478952608494588417540096000000/6466794923564265203181367714296157441445659812732143258251",
+          "baseline_trials_fresh": 2147483648,
+          "baseline_counts": [
+            125684415,
+            126009100
+          ],
+          "Bernstein_L": "43/4",
+          "baseline_contrast_intervals": [
+            [
+              "38264971496771941381/41505174165846491136",
+              "9566912714082341309/10376293541461622784"
+            ],
+            [
+              "19128301349423626181/20752587082923245568",
+              "19129642758388041187/20752587082923245568"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "566351956824477605/576460752303423488",
+                "fidelity_lower": 0.9824640351688244,
+                "fidelity_upper_exact": "1135495302093616567/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9848851787015865
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "268860289307734453/288230376151711744",
+                "fidelity_lower": 0.9327965112400862,
+                "fidelity_upper_exact": "1080338517023623979/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.937044293741425
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "567446631296511677/576460752303423488",
+                "fidelity_lower": 0.9843629926740144,
+                "fidelity_upper_exact": "142055532643358859/144115188075855872",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9857082694752971
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "1134710193802980715/1152921504606846976",
+                "fidelity_lower": 0.9842042058101116,
+                "fidelity_upper_exact": "568114028274521637/576460752303423488",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9855207418795643
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "141885675010939937/144115188075855872",
+                "fidelity_lower": 0.9845296453851733,
+                "fidelity_upper_exact": "568334123084872933/576460752303423488",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.9859025455140213
+              }
+            },
+            "observable_C_interval": [
+              "9222040512440871131/9223372036854775808",
+              "9222686738326987957/9223372036854775808"
+            ],
+            "observable_B_interval": [
+              "141216206630492333/144115188075855872",
+              "9037995430269165745/9223372036854775808"
+            ],
+            "c_interval": [
+              "144104785165906835/144115188075855872",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "2539681271/17592186044416",
+              "2176842948031/2199023255552",
+              "176286233879/17592186044416"
+            ],
+            "lower_mixture_weights": [
+              "653551605/8796093022208",
+              "17413976418297/17592186044416",
+              "21939883491/2199023255552"
+            ],
+            "upper_envelope_scale": "8796784749699/8796093022208",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        }
+      ],
+      "looks_used": 8,
+      "baseline_trials": 2454266880,
+      "probe_trials": 0,
+      "total_readout_records": 7362800640,
+      "extra_pair_idle_locations": 0,
+      "weighted_cost_equal_record_and_idle": 7362800640,
+      "confidence_lower_simultaneously_all_looks": "99/100",
+      "spent_failure_budget_exact": "2/225",
+      "budget_status": "INCONCLUSIVE_BUDGET_EXHAUSTED",
+      "rounded_expected_counts_not_hardware": true,
+      "design_rates_for_comparison_only": [
+        "1/10000",
+        "1/1000000",
+        "1/100"
+      ]
+    },
+    "readout_32_high_target": {
+      "decision": {
+        "policy_bounds": {
+          "NONE": {
+            "fidelity_lower_exact": "561071714456602517/576460752303423488",
+            "fidelity_lower": 0.973304274774424,
+            "fidelity_upper_exact": "569553864180727673/576460752303423488",
+            "memory_bits_per_group": 0,
+            "fidelity_upper": 0.9880184590276142
+          },
+          "RUN1": {
+            "fidelity_lower_exact": "530564275649051575/576460752303423488",
+            "fidelity_lower": 0.9203823044830396,
+            "fidelity_upper_exact": "545034091550301763/576460752303423488",
+            "memory_bits_per_group": 0,
+            "fidelity_upper": 0.9454834338200008
+          },
+          "BLOCK2": {
+            "fidelity_lower_exact": "564543406171156671/576460752303423488",
+            "fidelity_lower": 0.9793266998930154,
+            "fidelity_upper_exact": "284717128393656603/288230376151711744",
+            "memory_bits_per_group": 2,
+            "fidelity_upper": 0.9878109732743577
+          },
+          "RUN2": {
+            "fidelity_lower_exact": "564527114726231509/576460752303423488",
+            "fidelity_lower": 0.979298438741046,
+            "fidelity_upper_exact": "1138641544364490577/1152921504606846976",
+            "memory_bits_per_group": 2,
+            "fidelity_upper": 0.9876141088657845
+          },
+          "RUN3": {
+            "fidelity_lower_exact": "141141561595800791/144115188075855872",
+            "fidelity_lower": 0.9793663213450486,
+            "fidelity_upper_exact": "569550711497753241/576460752303423488",
+            "memory_bits_per_group": 3,
+            "fidelity_upper": 0.9880129899944461
+          }
+        },
+        "observable_C_interval": [
+          "2304959685511610971/2305843009213693952",
+          "1"
+        ],
+        "observable_B_interval": [
+          "2259324264549231011/2305843009213693952",
+          "18077067007767463289/18446744073709551616"
+        ],
+        "c_interval": [
+          "18443210440452224373/18446744073709551616",
+          "1"
+        ],
+        "upper_mixture_weights": [
+          "3369612511/8796093022208",
+          "2176988785355/2199023255552",
+          "22181866009/2199023255552"
+        ],
+        "lower_mixture_weights": [
+          "0",
+          "17411361503833/17592186044416",
+          "172906149065/17592186044416"
+        ],
+        "upper_envelope_scale": "8800052217967/8796093022208",
+        "status": "CERTIFIED_REJECT_LIBRARY",
+        "probe_needed": false
+      },
+      "looks": [
+        {
+          "look": 1,
+          "conditional_failure_budget": "1/200",
+          "two_tail_three_stat_upper": "819801357942324368558982737884343344422086246400000/192394377780072079377975049842574238329494921531093773",
+          "baseline_trials_fresh": 1024,
+          "baseline_counts": [
+            60,
+            60
+          ],
+          "Bernstein_L": "29/4",
+          "baseline_contrast_intervals": [
+            [
+              "36062696433914263981/41505174165846491136",
+              "39616678673713919723/41505174165846491136"
+            ],
+            [
+              "36062696433914263981/41505174165846491136",
+              "39616678673713919723/41505174165846491136"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 1.0
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 1.0
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 1.0
+              }
+            },
+            "observable_C_interval": [
+              "17809786422437587681/18446744073709551616",
+              "1"
+            ],
+            "observable_B_interval": [
+              "17809786422437587681/18446744073709551616",
+              "9116616422106795695/9223372036854775808"
+            ],
+            "c_interval": [
+              "18125467501340024953/18446744073709551616",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "607450152657/17592186044416",
+              "17490375956499/17592186044416",
+              "303725076329/17592186044416"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "16984735891759/17592186044416",
+              "0"
+            ],
+            "upper_envelope_scale": "18401551185485/17592186044416",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 2,
+          "conditional_failure_budget": "1/600",
+          "two_tail_three_stat_upper": "9108093939412317833890957679241304473600000/5810395924029721007667674717694229558696133581",
+          "baseline_trials_fresh": 8192,
+          "baseline_counts": [
+            479,
+            481
+          ],
+          "Bernstein_L": "33/4",
+          "baseline_contrast_intervals": [
+            [
+              "4176653626504605935/4611686018427387904",
+              "12944632458764618351/13835058055282163712"
+            ],
+            [
+              "1565630367240268805/1729382256910270464",
+              "12940545559198367011/13835058055282163712"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1152921501872978253/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9999999976287469
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1152921491283543217/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.999999988443876
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1152921501872764725/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9999999976285616
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "576460750936188765/576460752303423488",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9999999976282258
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "72057593867111323/72057594037927936",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.9999999976294432
+              }
+            },
+            "observable_C_interval": [
+              "2268164167935904849/2305843009213693952",
+              "1"
+            ],
+            "observable_B_interval": [
+              "8997708292098060877/9223372036854775808",
+              "9071245305351933231/9223372036854775808"
+            ],
+            "c_interval": [
+              "9147703965812624499/9223372036854775808",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "287466745589/17592186044416",
+              "17447106687743/17592186044416",
+              "215209717519/17592186044416"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "17233242954103/17592186044416",
+              "672991939/8796093022208"
+            ],
+            "upper_envelope_scale": "17949783150851/17592186044416",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 3,
+          "conditional_failure_budget": "1/1200",
+          "two_tail_three_stat_upper": "47154961148971969413120000000/63683434594041034891752339536687",
+          "baseline_trials_fresh": 65536,
+          "baseline_counts": [
+            3836,
+            3845
+          ],
+          "Bernstein_L": "9",
+          "baseline_contrast_intervals": [
+            [
+              "12677902119206447317/13835058055282163712",
+              "12827613614152104913/13835058055282163712"
+            ],
+            [
+              "1584410277435998315/1729382256910270464",
+              "12825167031895133359/13835058055282163712"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1152119447857456991/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9993043266638838
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1149161513346969827/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9967387274460118
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "36003441709798141/36028797018963968",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9992962487991902
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "288025310348683761/288230376151711744",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9992885350747347
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "0",
+                "fidelity_lower": 0.0,
+                "fidelity_upper_exact": "1152119284897325767/1152921504606846976",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.9993041853185012
+              }
+            },
+            "observable_C_interval": [
+              "18336886906428771785/18446744073709551616",
+              "1"
+            ],
+            "observable_B_interval": [
+              "18048300972442673241/18446744073709551616",
+              "18101349070727642903/18446744073709551616"
+            ],
+            "c_interval": [
+              "4597933366412072223/4611686018427387904",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "104767958909/17592186044416",
+              "17427488872737/17592186044416",
+              "94996238057/8796093022208"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "17349809588847/17592186044416",
+              "112313192225/17592186044416"
+            ],
+            "upper_envelope_scale": "1107640581735/1099511627776",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 4,
+          "conditional_failure_budget": "1/2000",
+          "two_tail_three_stat_upper": "71377158265220376792946785696589283328000000/158929889035031274912368712962979177800544733919",
+          "baseline_trials_fresh": 524288,
+          "baseline_counts": [
+            30685,
+            30764
+          ],
+          "Bernstein_L": "19/2",
+          "baseline_contrast_intervals": [
+            [
+              "38184333173858036543/41505174165846491136",
+              "19173103293337329725/20752587082923245568"
+            ],
+            [
+              "9543972702523282595/10376293541461622784",
+              "38337971568752838061/41505174165846491136"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "893981553325200561/1152921504606846976",
+                "fidelity_lower": 0.7754053938217186,
+                "fidelity_upper_exact": "1147303438721217901/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9951271046093074
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "411452398613249105/576460752303423488",
+                "fidelity_lower": 0.7137561351213703,
+                "fidelity_upper_exact": "1127089298867889487/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9775941331341839
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "968278231154565529/1152921504606846976",
+                "fidelity_lower": 0.8398474894305611,
+                "fidelity_upper_exact": "573608259134179635/576460752303423488",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9950517131342492
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "485365711969086553/576460752303423488",
+                "fidelity_lower": 0.8419752949869715,
+                "fidelity_upper_exact": "1147133872473094075/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9949800293336305
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "482930635562444209/576460752303423488",
+                "fidelity_lower": 0.8377511107785719,
+                "fidelity_upper_exact": "1147301399253108645/1152921504606846976",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.9951253356527036
+              }
+            },
+            "observable_C_interval": [
+              "18405732613147318707/18446744073709551616",
+              "1"
+            ],
+            "observable_B_interval": [
+              "4516535973899809079/4611686018427387904",
+              "2260657539284740597/2305843009213693952"
+            ],
+            "c_interval": [
+              "9213113466736664485/9223372036854775808",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "39111576617/17592186044416",
+              "17419817155833/17592186044416",
+              "90742153671/8796093022208"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "8695572974383/8796093022208",
+              "152813100275/17592186044416"
+            ],
+            "upper_envelope_scale": "1102525814987/1099511627776",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 5,
+          "conditional_failure_budget": "1/3000",
+          "two_tail_three_stat_upper": "9410292038930423146506/34545912364427506964488811",
+          "baseline_trials_fresh": 4194304,
+          "baseline_counts": [
+            245477,
+            246112
+          ],
+          "Bernstein_L": "10",
+          "baseline_contrast_intervals": [
+            [
+              "38236905033798367409/41505174165846491136",
+              "38295463437690063709/41505174165846491136"
+            ],
+            [
+              "19114244483943181891/20752587082923245568",
+              "9571780736726801161/10376293541461622784"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "68139759325612279/72057594037927936",
+                "fidelity_lower": 0.9456291211963935,
+                "fidelity_upper_exact": "1142026588125303371/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9905501663053299
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "512638957033643143/576460752303423488",
+                "fidelity_lower": 0.8892868334665265,
+                "fidelity_upper_exact": "1103206910414091985/1152921504606846976",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9568794631775839
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "1109224482117116485/1152921504606846976",
+                "fidelity_lower": 0.9620988746283891,
+                "fidelity_upper_exact": "1141843251039871127/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9903911467322716
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "554804932461493287/576460752303423488",
+                "fidelity_lower": 0.9624331409286794,
+                "fidelity_upper_exact": "1141669200651430397/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9902401820848561
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "1108859898420263433/1152921504606846976",
+                "fidelity_lower": 0.9617826486794443,
+                "fidelity_upper_exact": "571010948461623409/576460752303423488",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.9905460973361608
+              }
+            },
+            "observable_C_interval": [
+              "9215303185896412091/9223372036854775808",
+              "1"
+            ],
+            "observable_B_interval": [
+              "9036179507685803421/9223372036854775808",
+              "18079274332303858453/18446744073709551616"
+            ],
+            "c_interval": [
+              "18438673457267547705/18446744073709551616",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "3847527961/4398046511104",
+              "17416962817199/17592186044416",
+              "44630176823/4398046511104"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "8702985140601/8796093022208",
+              "167528171295/17592186044416"
+            ],
+            "upper_envelope_scale": "17610873636335/17592186044416",
+            "status": "MORE_BASELINE_INFORMATION_REQUIRED",
+            "probe_needed": false
+          }
+        },
+        {
+          "look": 6,
+          "conditional_failure_budget": "1/4200",
+          "two_tail_three_stat_upper": "29123443240901073193057861763341297310594613903360000000/137280832255651972740447895801364955700134046167079938956161",
+          "baseline_trials_fresh": 33554432,
+          "baseline_counts": [
+            1963819,
+            1968892
+          ],
+          "Bernstein_L": "41/4",
+          "baseline_contrast_intervals": [
+            [
+              "38255824357235036675/41505174165846491136",
+              "9569191167556720891/10376293541461622784"
+            ],
+            [
+              "19123722058064375005/20752587082923245568",
+              "38268411443893517173/41505174165846491136"
+            ]
+          ],
+          "after_baseline": {
+            "policy_bounds": {
+              "NONE": {
+                "fidelity_lower_exact": "561071714456602517/576460752303423488",
+                "fidelity_lower": 0.973304274774424,
+                "fidelity_upper_exact": "569553864180727673/576460752303423488",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9880184590276142
+              },
+              "RUN1": {
+                "fidelity_lower_exact": "530564275649051575/576460752303423488",
+                "fidelity_lower": 0.9203823044830396,
+                "fidelity_upper_exact": "545034091550301763/576460752303423488",
+                "memory_bits_per_group": 0,
+                "fidelity_upper": 0.9454834338200008
+              },
+              "BLOCK2": {
+                "fidelity_lower_exact": "564543406171156671/576460752303423488",
+                "fidelity_lower": 0.9793266998930154,
+                "fidelity_upper_exact": "284717128393656603/288230376151711744",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9878109732743577
+              },
+              "RUN2": {
+                "fidelity_lower_exact": "564527114726231509/576460752303423488",
+                "fidelity_lower": 0.979298438741046,
+                "fidelity_upper_exact": "1138641544364490577/1152921504606846976",
+                "memory_bits_per_group": 2,
+                "fidelity_upper": 0.9876141088657845
+              },
+              "RUN3": {
+                "fidelity_lower_exact": "141141561595800791/144115188075855872",
+                "fidelity_lower": 0.9793663213450486,
+                "fidelity_upper_exact": "569550711497753241/576460752303423488",
+                "memory_bits_per_group": 3,
+                "fidelity_upper": 0.9880129899944461
+              }
+            },
+            "observable_C_interval": [
+              "2304959685511610971/2305843009213693952",
+              "1"
+            ],
+            "observable_B_interval": [
+              "2259324264549231011/2305843009213693952",
+              "18077067007767463289/18446744073709551616"
+            ],
+            "c_interval": [
+              "18443210440452224373/18446744073709551616",
+              "1"
+            ],
+            "upper_mixture_weights": [
+              "3369612511/8796093022208",
+              "2176988785355/2199023255552",
+              "22181866009/2199023255552"
+            ],
+            "lower_mixture_weights": [
+              "0",
+              "17411361503833/17592186044416",
+              "172906149065/17592186044416"
+            ],
+            "upper_envelope_scale": "8800052217967/8796093022208",
+            "status": "CERTIFIED_REJECT_LIBRARY",
+            "probe_needed": false
+          }
+        }
+      ],
+      "looks_used": 6,
+      "baseline_trials": 38347776,
+      "probe_trials": 0,
+      "total_readout_records": 115043328,
+      "extra_pair_idle_locations": 0,
+      "weighted_cost_equal_record_and_idle": 115043328,
+      "confidence_lower_simultaneously_all_looks": "99/100",
+      "spent_failure_budget_exact": "3/350",
+      "rounded_expected_counts_not_hardware": true,
+      "design_rates_for_comparison_only": [
+        "1/10000",
+        "1/1000000",
+        "1/100"
+      ]
+    }
+  },
+  "probability_envelopes_quantization_grid": 17592186044416,
+  "baseline_batch_sizes": [
+    1024,
+    8192,
+    65536,
+    524288,
+    4194304,
+    33554432,
+    268435456,
+    2147483648
+  ],
+  "initial_geometry_for_calibration_can_be_unknown_independent_of_future_faults": true,
+  "round_expected_count_design_examples_not_experimental_data": true,
+  "resource_counts_exclude_base_gate_and_state_preparation_cost": true,
+  "global_optimality_or_physical_validation_claim": false,
+  "physical_validation_claim": false
+}

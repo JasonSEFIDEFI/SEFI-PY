@@ -1,0 +1,114 @@
+{
+  "corrupt_mixture_certificate_rejected": true,
+  "sqrt_boundary_control": true,
+  "checkpoint": "QN090",
+  "status": "PASS",
+  "source_sha256": {
+    "QN081": "55a2b1616ca12e68d2c82b86497b4fb2763ccd0529ff00f306248b017f2030b9",
+    "QN082": "463e59caa83731c06ec2aa657f1bc06ac11bac955332f5b6cf6a822db979f556",
+    "QN083": "90a030836a3fcee9b3abeb3479fa5c2d6b376aeb7690960643a70886d9e8e005",
+    "QN084": "792920bb5320da0f76f9eecd4db7e549692e6a203afaefde678fe44614df05a6",
+    "QN085": "2c40d6d33e2ef346798a9d12991b7c84ca8c9914ac4707550060233e80ff91a4",
+    "QN086": "6178a7b9de647676fb3bb19d7a630716c325d486598d4fcf124cb5f92c1f1807",
+    "QN087": "eefe055aac11134c1cb42c829431be41a6a8d198217bd7731f7b9106c9e98100",
+    "QN088": "288b86982e0ee93a39e33d4c104c5f5c320cadd1ffa66c1585c1cd29f4b41caf",
+    "QN089": "bcc671e1272f355753c96fed059e8d88bf5e83af9b41f3145f831fd4ff820580"
+  },
+  "prior_verifier_imports": false,
+  "QN081_QN085": {
+    "prior_independent_audit": "QN085",
+    "prior_audit_results": {
+      "QN081": {
+        "independent_moment_checks": 54,
+        "equal_record_probability_checks": 1024,
+        "fidelity_exact_checks": 4
+      },
+      "QN082": {
+        "independent_exact_record_moment_and_TV_checks": 112,
+        "unknown_initial_and_saturation_controls": true
+      },
+      "QN083": {
+        "independent_binomial_grid_checks": 798,
+        "grid_max_failure_probability_numeric": 3.163477243331714e-05,
+        "synthetic_count_confidence_boxes_checked": 40,
+        "sufficient_planning_boxes_checked": 8,
+        "discrimination_bounds_reconstructed": 10
+      },
+      "QN084": {
+        "candidate_rows_checked": 224,
+        "independent_sufficient_budget_replays": 204,
+        "cost_selection_checks": 40,
+        "QN083_one_tick_budget_overlaps": 8,
+        "corrupt_planning_box_rejected": true
+      }
+    },
+    "equal_record_hidden_phase_witness_rechecked": true,
+    "full_QN081_QN084_independent_reaudit_claim": false
+  },
+  "QN086": {
+    "coefficient_interval_overlap_checks": 216,
+    "endpoint_interval_overlap_checks": 216,
+    "independent_directed_grid": 17592186044416
+  },
+  "QN087": {
+    "thresholds_checked": 78,
+    "sufficient_design_budgets_independently_rechecked": 307,
+    "cost_selections_checked": 20,
+    "conditional_exact_C_B_assumption": true
+  },
+  "QN088": {
+    "confidence_looks_checked": 37,
+    "confidence_regions_and_decision_logic_checked": 40,
+    "terminal_policy_certificates_independently_recomputed": 13
+  },
+  "QN089": {
+    "confidence_looks_checked": 42,
+    "confidence_regions_and_decision_logic_checked": 45,
+    "terminal_policy_certificates_independently_recomputed": 13
+  },
+  "independent_persistent_event_replays": 16,
+  "resource_comparison": {
+    "moderate_16": {
+      "same_certified_decision_with_reduced_cost": true,
+      "old_cost": 2583808,
+      "new_cost": 774272,
+      "ratio_exact": "20186/6049"
+    },
+    "moderate_32": {
+      "same_certified_decision_with_reduced_cost": true,
+      "old_cost": 921922816,
+      "new_cost": 101011584,
+      "ratio_exact": "7202522/789153"
+    },
+    "moderate_64": {
+      "same_certified_decision_with_reduced_cost": true,
+      "old_cost": 14380032,
+      "new_cost": 1527680,
+      "ratio_exact": "3624/385"
+    },
+    "weak_96": {
+      "same_certified_decision_with_reduced_cost": true,
+      "old_cost": 970681600,
+      "new_cost": 123031680,
+      "ratio_exact": "3290/417"
+    },
+    "readout_32_strict": {
+      "same_certified_decision_with_reduced_cost": false,
+      "old_cost": 7362800640,
+      "new_cost": 6263492480,
+      "ratio_exact": "11504376/9786707"
+    },
+    "readout_32_high_target": {
+      "same_certified_decision_with_reduced_cost": true,
+      "old_cost": 115043328,
+      "new_cost": 6115200,
+      "ratio_exact": "299592/15925"
+    }
+  },
+  "certified_cost_reductions": 5,
+  "independent_finite_sample_theory_scope": "Bernstein inversion, union budget, count and confidence reconstruction; terminal policy decisions independently re-certified",
+  "nonterminal_transfer_coefficients_not_all_recomputed": true,
+  "independent_interval_overlap_not_bitwise_coefficient_reproduction": true,
+  "global_sample_or_policy_optimum_claim": false,
+  "physical_validation_claim": false
+}

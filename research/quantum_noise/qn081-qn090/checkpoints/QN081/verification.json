@@ -1,0 +1,256 @@
+{
+  "checkpoint": "QN081",
+  "status": "PASS",
+  "exact_rational_arithmetic": true,
+  "quotient_geometry_checks": 256,
+  "cases": {
+    "base": {
+      "rates_gate_idle_readout": [
+        "1/100",
+        "1/1000",
+        "1/200"
+      ],
+      "C": "208131371/210937500",
+      "B": "2289445081/2343750000",
+      "data_Z_increment_probability_exact": "2312728121/316406250000",
+      "data_Z_increment_probability_numeric": 0.0073093629503209875,
+      "primitive_fault_paths": 2048,
+      "walsh_checks": 8,
+      "exact_temporal_moments": [
+        "5241558778915096561/5493164062500000000",
+        "27473938432821918108891726631954026721/30174851417541503906250000000000000000",
+        "1190134406478765245879831870794755757141796276863547161/1342618816124740988016128540039062500000000000000000000"
+      ],
+      "reconstructed": {
+        "status": "IDENTIFIED_COMBINATIONS",
+        "C": "208131371/210937500",
+        "B": "2289445081/2343750000",
+        "readout_rate": "1/200"
+      },
+      "transcript_depth": 4,
+      "observable_histories_per_policy": {
+        "NONE": 256,
+        "RUN1": 256,
+        "RUN2": 256,
+        "HISTORY": 256
+      }
+    },
+    "indistinguishable_partner": {
+      "rates_gate_idle_readout": [
+        "1682629/223801600",
+        "1/500",
+        "1/200"
+      ],
+      "C": "208131371/210937500",
+      "B": "2289445081/2343750000",
+      "data_Z_increment_probability_exact": "630214873/79101562500",
+      "data_Z_increment_probability_numeric": 0.007967160863604938,
+      "primitive_fault_paths": 2048,
+      "walsh_checks": 8,
+      "exact_temporal_moments": [
+        "5241558778915096561/5493164062500000000",
+        "27473938432821918108891726631954026721/30174851417541503906250000000000000000",
+        "1190134406478765245879831870794755757141796276863547161/1342618816124740988016128540039062500000000000000000000"
+      ],
+      "reconstructed": {
+        "status": "IDENTIFIED_COMBINATIONS",
+        "C": "208131371/210937500",
+        "B": "2289445081/2343750000",
+        "readout_rate": "1/200"
+      },
+      "transcript_depth": 4,
+      "observable_histories_per_policy": {
+        "NONE": 256,
+        "RUN1": 256,
+        "RUN2": 256,
+        "HISTORY": 256
+      }
+    },
+    "equal_first_record_distinct_temporal": {
+      "rates_gate_idle_readout": [
+        "3/3200",
+        "0",
+        "51961169/4682812500"
+      ],
+      "C": "999/1000",
+      "B": "2289445081/2343750000",
+      "data_Z_increment_probability_exact": "1/2000",
+      "data_Z_increment_probability_numeric": 0.0005,
+      "primitive_fault_paths": 2048,
+      "walsh_checks": 8,
+      "exact_temporal_moments": [
+        "5241558778915096561/5493164062500000000",
+        "27473938432821918108891726631954026721/30174851417541503906250000000000000000",
+        "338506395430798853019654963832305563229441/372529029846191406250000000000000000000000"
+      ],
+      "reconstructed": {
+        "status": "IDENTIFIED_COMBINATIONS",
+        "C": "999/1000",
+        "B": "2289445081/2343750000",
+        "readout_rate": "51961169/4682812500"
+      },
+      "transcript_depth": 4,
+      "observable_histories_per_policy": {
+        "NONE": 256,
+        "RUN1": 256,
+        "RUN2": 256,
+        "HISTORY": 256
+      }
+    },
+    "noiseless": {
+      "rates_gate_idle_readout": [
+        "0",
+        "0",
+        "0"
+      ],
+      "C": "1",
+      "B": "1",
+      "data_Z_increment_probability_exact": "0",
+      "data_Z_increment_probability_numeric": 0.0,
+      "primitive_fault_paths": 2048,
+      "walsh_checks": 8,
+      "exact_temporal_moments": [
+        "1",
+        "1",
+        "1"
+      ],
+      "reconstructed": {
+        "status": "IDENTIFIED_COMBINATIONS",
+        "C": "1",
+        "B": "1",
+        "readout_rate": "0"
+      },
+      "transcript_depth": 4,
+      "observable_histories_per_policy": {
+        "NONE": 1,
+        "RUN1": 1,
+        "RUN2": 1,
+        "HISTORY": 1
+      }
+    },
+    "saturated_a": {
+      "rates_gate_idle_readout": [
+        "1/100",
+        "1/1000",
+        "1/2"
+      ],
+      "C": "208131371/210937500",
+      "B": "0",
+      "data_Z_increment_probability_exact": "2312728121/316406250000",
+      "data_Z_increment_probability_numeric": 0.0073093629503209875,
+      "primitive_fault_paths": 2048,
+      "walsh_checks": 8,
+      "exact_temporal_moments": [
+        "0",
+        "0",
+        "0"
+      ],
+      "reconstructed": {
+        "status": "UNIDENTIFIABLE_SATURATED",
+        "B": "0"
+      },
+      "transcript_depth": 4,
+      "observable_histories_per_policy": {
+        "NONE": 256,
+        "RUN1": 256,
+        "RUN2": 256,
+        "HISTORY": 256
+      }
+    },
+    "saturated_b": {
+      "rates_gate_idle_readout": [
+        "1/10",
+        "1/20",
+        "1/2"
+      ],
+      "C": "13132/16875",
+      "B": "0",
+      "data_Z_increment_probability_exact": "69277/506250",
+      "data_Z_increment_probability_numeric": 0.13684345679012347,
+      "primitive_fault_paths": 2048,
+      "walsh_checks": 8,
+      "exact_temporal_moments": [
+        "0",
+        "0",
+        "0"
+      ],
+      "reconstructed": {
+        "status": "UNIDENTIFIABLE_SATURATED",
+        "B": "0"
+      },
+      "transcript_depth": 4,
+      "observable_histories_per_policy": {
+        "NONE": 256,
+        "RUN1": 256,
+        "RUN2": 256,
+        "HISTORY": 256
+      }
+    }
+  },
+  "equal_record_transcript_probability_checks": 1024,
+  "all_horizon_equivalence_by_equal_transition_observation_kernel": true,
+  "any_causal_virtual_controller_equivalence_including_randomized_by_conditioning": true,
+  "identified_combinations_when_B_positive": "C=(1-4*pi/3)^2*(1-16*pg/15); B=C*(1-2*pr)",
+  "individual_readout_rate_identified_when_B_positive": true,
+  "gate_and_idle_rates_generally_not_separately_identifiable": true,
+  "exact_equal_record_rate_family": [
+    [
+      "2806129/225000000",
+      "0",
+      "1/200"
+    ],
+    [
+      "10099891/898800400",
+      "1/2000",
+      "1/200"
+    ],
+    [
+      "1/100",
+      "1/1000",
+      "1/200"
+    ],
+    [
+      "7852891/896403600",
+      "3/2000",
+      "1/200"
+    ],
+    [
+      "1682629/223801600",
+      "1/500",
+      "1/200"
+    ],
+    [
+      "5608891/894010000",
+      "1/400",
+      "1/200"
+    ]
+  ],
+  "different_hidden_Z_probability_verified": true,
+  "same_records_different_one_injection_logical_fidelity": {
+    "NONE": {
+      "base_exact": "3963843045635185424890419215106626036787693373911009418035618002574115574817275843997545266119985793443512904094868215581/3972971915708640698918833436721620433473844968830235302448272705078125000000000000000000000000000000000000000000000000000",
+      "partner_exact": "967491898347805533054894456521391777295134719114631381472653720875829056328874554232888063348838452535634752599115807/969963846608554858134480819512114363641075431843319165636785328388214111328125000000000000000000000000000000000000000",
+      "base": 0.9977022565809336,
+      "partner": 0.9974515047448496,
+      "signed_difference_exact": "996230002573961497571521195005316986821564417479279523628361866719760094205669859635758643143491857552957448889870109/3972971915708640698918833436721620433473844968830235302448272705078125000000000000000000000000000000000000000000000000000",
+      "signed_difference": 0.000250751836083963
+    },
+    "RUN1": {
+      "base_exact": "3961749685480883913295944314715810789737646350346403551478660181578650391455604173755750514602980037390046107219868215581/3972971915708640698918833436721620433473844968830235302448272705078125000000000000000000000000000000000000000000000000000",
+      "partner_exact": "966981363897192413079493599471723117406560175675198591852814231126366604145755445656951134222436043497091051427240807/969963846608554858134480819512114363641075431843319165636785328388214111328125000000000000000000000000000000000000000",
+      "base": 0.9971753562658258,
+      "partner": 0.9969251609513173,
+      "signed_difference_exact": "994018957983789322338531279632900840375870780790119249533090885052780874589868344878668827882003225961160573889870109/3972971915708640698918833436721620433473844968830235302448272705078125000000000000000000000000000000000000000000000000000",
+      "signed_difference": 0.00025019531450840645
+    }
+  },
+  "single_time_insufficient_temporal_control_verified": true,
+  "saturated_readout_unidentifiability_verified": true,
+  "extra_quantum_measurements": 0,
+  "additional_idle_ticks": 0,
+  "homogeneous_independent_rates_and_uniform_fault_labels": true,
+  "clean_initial_state_for_first_moment": true,
+  "finite_sample_confidence_claim": false,
+  "physical_validation_claim": false,
+  "global_recovery_optimality_claim": false
+}
