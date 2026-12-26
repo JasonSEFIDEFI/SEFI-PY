@@ -134,3 +134,50 @@ Use a fresh isolated Python environment and the instructions for the precise pro
 ## Rights and attribution
 
 See the existing [research license](LICENSE); commercial use requires prior written permission. Linked images and dependencies retain their specific terms. [Rights, image credits and licensing](https://github.com/JasonSEFIDEFI/Research/blob/main/RIGHTS_AND_LICENSING.md).
+
+<!-- RESEARCH-STATUS-BEGIN -->
+
+## Current Research Direction
+
+**Updated: December 25, 2026**
+
+### Central Research Objective
+
+Develop a mathematical framework that determines what quantum
+noise information is necessary for recovery, how to obtain that
+information economically, and how to use it to achieve a specified
+computational reliability at minimum cost.
+
+### Scientific Programme
+
+The research investigates the relationships between:
+
+- Underlying field dynamics and observable quantum noise.
+- Geometry, information, and quantum coherence.
+- Noise characterization and recovery-relevant information.
+- Geometry-aware quantum information protection.
+- Computational reliability and resource optimization.
+
+The programme seeks to understand the structures and interactions
+that produce noise before attempting to correct their effects.
+
+### Research Status
+
+Checkpoints QN001–QN100 constitute the current public research archive.
+
+Subsequent mathematical investigations are undergoing private
+manuscript preparation and internal verification.
+
+Exact mathematical results, model-dependent conclusions,
+physical hypotheses, and experimental validation are distinguished
+throughout the research programme.
+
+### Quantum Information Technology (QIT)
+
+The associated educational initiative emphasizes geometric
+reasoning, mathematical foundations, information, and rigorous
+computational verification.
+
+**Teach a way of thinking, not a theory to believe.**
+
+<!-- RESEARCH-STATUS-END -->
